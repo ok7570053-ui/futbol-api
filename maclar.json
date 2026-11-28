@@ -229,12 +229,12 @@
     "deplasman": "Charlton Athletic FC",
     "ev_logo": "https://crests.football-data.org/59.png",
     "dep_logo": "https://crests.football-data.org/348.png",
-    "hakem": null,
-    "skor_yazi": " - ",
+    "hakem": "Anthony Backhouse",
+    "skor_yazi": "0 - 0",
     "iy_skor_yazi": " - ",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 0,
+      "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
     }
@@ -253,12 +253,12 @@
     "deplasman": "Wolverhampton Wanderers FC",
     "ev_logo": "https://crests.football-data.org/1126.png",
     "dep_logo": "https://crests.football-data.org/76.png",
-    "hakem": null,
-    "skor_yazi": " - ",
+    "hakem": "Farai Hallam",
+    "skor_yazi": "0 - 0",
     "iy_skor_yazi": " - ",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 0,
+      "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
     }
@@ -278,11 +278,11 @@
     "ev_logo": "https://crests.football-data.org/1081.png",
     "dep_logo": "https://crests.football-data.org/68.png",
     "hakem": "Tom Reeves",
-    "skor_yazi": " - ",
+    "skor_yazi": "0 - 0",
     "iy_skor_yazi": " - ",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 0,
+      "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
     }
@@ -295,18 +295,18 @@
     "tarih_tr": "2026-11-28",
     "saat_tr": "16:00",
     "tarih_saat_utc": "2026-11-28T13:00:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "IN_PLAY",
+    "durum": "Canli",
     "ev_sahibi": "Real Betis Balompié",
     "deplasman": "Rayo Vallecano de Madrid",
     "ev_logo": "https://crests.football-data.org/90.png",
     "dep_logo": "https://crests.football-data.org/87.png",
     "hakem": "Luis Bestard Servera",
-    "skor_yazi": " - ",
+    "skor_yazi": "0 - 0",
     "iy_skor_yazi": " - ",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 0,
+      "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
     }
@@ -349,7 +349,7 @@
     "deplasman": "SV 07 Elversberg",
     "ev_logo": "https://crests.football-data.org/1.png",
     "dep_logo": "https://crests.football-data.org/719.png",
-    "hakem": null,
+    "hakem": "Sören Storks",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -373,7 +373,7 @@
     "deplasman": "1. FC Union Berlin",
     "ev_logo": "https://crests.football-data.org/15.png",
     "dep_logo": "https://crests.football-data.org/28.png",
-    "hakem": null,
+    "hakem": "Timo Gerach",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -397,7 +397,7 @@
     "deplasman": "FC Bayern München",
     "ev_logo": "https://crests.football-data.org/7.png",
     "dep_logo": "https://crests.football-data.org/5.png",
-    "hakem": null,
+    "hakem": "Bastian Dankert",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -421,7 +421,7 @@
     "deplasman": "FC Schalke 04",
     "ev_logo": "https://crests.football-data.org/29.png",
     "dep_logo": "https://crests.football-data.org/6.png",
-    "hakem": null,
+    "hakem": "Florian Exner",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -613,7 +613,7 @@
     "deplasman": "Coventry City FC",
     "ev_logo": "https://crests.football-data.org/341.png",
     "dep_logo": "https://crests.football-data.org/1076.png",
-    "hakem": null,
+    "hakem": "Paul Tierney",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -637,7 +637,7 @@
     "deplasman": "Brentford FC",
     "ev_logo": "https://crests.football-data.org/66.png",
     "dep_logo": "https://crests.football-data.org/402.png",
-    "hakem": null,
+    "hakem": "Robert Jones",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -661,7 +661,7 @@
     "deplasman": "Athletic Club",
     "ev_logo": "https://crests.football-data.org/84.png",
     "dep_logo": "https://crests.football-data.org/77.png",
-    "hakem": null,
+    "hakem": "Miguel Ortiz Arias",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -685,7 +685,7 @@
     "deplasman": "Telstar 1963",
     "ev_logo": "https://crests.football-data.org/670.png",
     "dep_logo": "https://crests.football-data.org/1912.png",
-    "hakem": null,
+    "hakem": "Danny Makkelie",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -709,7 +709,7 @@
     "deplasman": "Rio Ave FC",
     "ev_logo": "https://crests.football-data.org/712.png",
     "dep_logo": "https://crests.football-data.org/496.png",
-    "hakem": null,
+    "hakem": "Diogo Rosa",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -733,7 +733,7 @@
     "deplasman": "CD Santa Clara",
     "ev_logo": "https://crests.football-data.org/583.png",
     "dep_logo": "https://crests.football-data.org/5530.png",
-    "hakem": null,
+    "hakem": "Luí­s Carlos Mateus Filipe",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
