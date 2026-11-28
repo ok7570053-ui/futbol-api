@@ -775,17 +775,17 @@
     "tarih_tr": "2026-11-28",
     "saat_tr": "20:00",
     "tarih_saat_utc": "2026-11-28T17:00:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Torino FC",
     "deplasman": "SS Lazio",
     "ev_logo": "https://crests.football-data.org/586.png",
     "dep_logo": "https://crests.football-data.org/110.png",
     "hakem": "Daniele Chiffi",
-    "skor_yazi": "0 - 2",
+    "skor_yazi": "1 - 2",
     "iy_skor_yazi": "0 - 2",
     "skor": {
-      "ev": 0,
+      "ev": 1,
       "deplasman": 2,
       "iy_ev": 0,
       "iy_deplasman": 2
@@ -806,11 +806,11 @@
     "ev_logo": "https://crests.football-data.org/10.png",
     "dep_logo": "https://crests.football-data.org/19.png",
     "hakem": "Sascha Stegemann",
-    "skor_yazi": "1 - 1",
+    "skor_yazi": "2 - 2",
     "iy_skor_yazi": "1 - 1",
     "skor": {
-      "ev": 1,
-      "deplasman": 1,
+      "ev": 2,
+      "deplasman": 2,
       "iy_ev": 1,
       "iy_deplasman": 1
     }
@@ -830,10 +830,10 @@
     "ev_logo": "https://crests.football-data.org/285.png",
     "dep_logo": "https://crests.football-data.org/78.png",
     "hakem": "Alejandro Quintero González",
-    "skor_yazi": "1 - 3",
+    "skor_yazi": "2 - 3",
     "iy_skor_yazi": "1 - 3",
     "skor": {
-      "ev": 1,
+      "ev": 2,
       "deplasman": 3,
       "iy_ev": 1,
       "iy_deplasman": 3
@@ -854,10 +854,10 @@
     "ev_logo": "https://crests.football-data.org/349.png",
     "dep_logo": "https://crests.football-data.org/58.png",
     "hakem": "Michael Salisbury",
-    "skor_yazi": "1 - 2",
+    "skor_yazi": "2 - 2",
     "iy_skor_yazi": "1 - 2",
     "skor": {
-      "ev": 1,
+      "ev": 2,
       "deplasman": 2,
       "iy_ev": 1,
       "iy_deplasman": 2
@@ -878,13 +878,13 @@
     "ev_logo": "https://crests.football-data.org/674.png",
     "dep_logo": "https://crests.football-data.org/718.png",
     "hakem": "Dennis Higler",
-    "skor_yazi": "1 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "2 - 0",
+    "iy_skor_yazi": "2 - 0",
     "skor": {
-      "ev": 1,
+      "ev": 2,
       "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "iy_ev": 2,
+      "iy_deplasman": 0
     }
   },
   {
@@ -902,13 +902,13 @@
     "ev_logo": "https://crests.football-data.org/5527.png",
     "dep_logo": "https://crests.football-data.org/7822.png",
     "hakem": "Vitor Ferreira",
-    "skor_yazi": "0 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "0 - 1",
+    "iy_skor_yazi": "0 - 1",
     "skor": {
       "ev": 0,
-      "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "deplasman": 1,
+      "iy_ev": 0,
+      "iy_deplasman": 1
     }
   },
   {
@@ -1093,7 +1093,7 @@
     "deplasman": "CF Estrela da Amadora",
     "ev_logo": "https://crests.football-data.org/5543.png",
     "dep_logo": "https://crests.football-data.org/9136.png",
-    "hakem": null,
+    "hakem": "Claudio Pereira",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
