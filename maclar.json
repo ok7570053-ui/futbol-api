@@ -751,18 +751,18 @@
     "tarih_tr": "2026-11-28",
     "saat_tr": "19:15",
     "tarih_saat_utc": "2026-11-28T16:15:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Angers SCO",
     "deplasman": "Racing Club de Lens",
     "ev_logo": "https://crests.football-data.org/532.png",
     "dep_logo": "https://crests.football-data.org/546.png",
     "hakem": "Romain Lissorgue",
-    "skor_yazi": "2 - 1",
+    "skor_yazi": "2 - 5",
     "iy_skor_yazi": "1 - 1",
     "skor": {
       "ev": 2,
-      "deplasman": 1,
+      "deplasman": 5,
       "iy_ev": 1,
       "iy_deplasman": 1
     }
@@ -782,13 +782,13 @@
     "ev_logo": "https://crests.football-data.org/586.png",
     "dep_logo": "https://crests.football-data.org/110.png",
     "hakem": "Daniele Chiffi",
-    "skor_yazi": "0 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "0 - 2",
+    "iy_skor_yazi": "0 - 2",
     "skor": {
       "ev": 0,
-      "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "deplasman": 2,
+      "iy_ev": 0,
+      "iy_deplasman": 2
     }
   },
   {
@@ -806,13 +806,13 @@
     "ev_logo": "https://crests.football-data.org/10.png",
     "dep_logo": "https://crests.football-data.org/19.png",
     "hakem": "Sascha Stegemann",
-    "skor_yazi": "0 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "1 - 1",
+    "iy_skor_yazi": "1 - 1",
     "skor": {
-      "ev": 0,
-      "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 1,
+      "deplasman": 1,
+      "iy_ev": 1,
+      "iy_deplasman": 1
     }
   },
   {
@@ -830,13 +830,13 @@
     "ev_logo": "https://crests.football-data.org/285.png",
     "dep_logo": "https://crests.football-data.org/78.png",
     "hakem": "Alejandro Quintero González",
-    "skor_yazi": "0 - 1",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "1 - 3",
+    "iy_skor_yazi": "1 - 3",
     "skor": {
-      "ev": 0,
-      "deplasman": 1,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 1,
+      "deplasman": 3,
+      "iy_ev": 1,
+      "iy_deplasman": 3
     }
   },
   {
@@ -854,13 +854,13 @@
     "ev_logo": "https://crests.football-data.org/349.png",
     "dep_logo": "https://crests.football-data.org/58.png",
     "hakem": "Michael Salisbury",
-    "skor_yazi": "0 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "1 - 2",
+    "iy_skor_yazi": "1 - 2",
     "skor": {
-      "ev": 0,
-      "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 1,
+      "deplasman": 2,
+      "iy_ev": 1,
+      "iy_deplasman": 2
     }
   },
   {
@@ -871,18 +871,18 @@
     "tarih_tr": "2026-11-28",
     "saat_tr": "20:45",
     "tarih_saat_utc": "2026-11-28T17:45:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "IN_PLAY",
+    "durum": "Canli",
     "ev_sahibi": "PSV",
     "deplasman": "Go Ahead Eagles",
     "ev_logo": "https://crests.football-data.org/674.png",
     "dep_logo": "https://crests.football-data.org/718.png",
     "hakem": "Dennis Higler",
-    "skor_yazi": " - ",
+    "skor_yazi": "1 - 0",
     "iy_skor_yazi": " - ",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 1,
+      "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
     }
@@ -895,18 +895,18 @@
     "tarih_tr": "2026-11-28",
     "saat_tr": "21:00",
     "tarih_saat_utc": "2026-11-28T18:00:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "IN_PLAY",
+    "durum": "Canli",
     "ev_sahibi": "Académico de Viseu FC",
     "deplasman": "FC Alverca",
     "ev_logo": "https://crests.football-data.org/5527.png",
     "dep_logo": "https://crests.football-data.org/7822.png",
     "hakem": "Vitor Ferreira",
-    "skor_yazi": " - ",
+    "skor_yazi": "0 - 0",
     "iy_skor_yazi": " - ",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 0,
+      "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
     }
@@ -925,7 +925,7 @@
     "deplasman": "RC Strasbourg Alsace",
     "ev_logo": "https://crests.football-data.org/533.png",
     "dep_logo": "https://crests.football-data.org/576.png",
-    "hakem": null,
+    "hakem": "Geoffrey Kubler",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -949,7 +949,7 @@
     "deplasman": "Lille OSC",
     "ev_logo": "https://crests.football-data.org/535.png",
     "dep_logo": "https://crests.football-data.org/521.png",
-    "hakem": null,
+    "hakem": "Mathieu Vernice",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -973,7 +973,7 @@
     "deplasman": "ES Troyes AC",
     "ev_logo": "https://crests.football-data.org/522.png",
     "dep_logo": "https://crests.football-data.org/531.png",
-    "hakem": null,
+    "hakem": "Aurélien Petit",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -997,7 +997,7 @@
     "deplasman": "FC Lorient",
     "ev_logo": "https://crests.football-data.org/524.png",
     "dep_logo": "https://crests.football-data.org/525.png",
-    "hakem": null,
+    "hakem": "Bastien Dechepy",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -1021,7 +1021,7 @@
     "deplasman": "Genoa CFC",
     "ev_logo": "https://crests.football-data.org/108.png",
     "dep_logo": "https://crests.football-data.org/107.png",
-    "hakem": null,
+    "hakem": "Giovanni Ayroldi",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -1045,7 +1045,7 @@
     "deplasman": "Sparta Rotterdam",
     "ev_logo": "https://crests.football-data.org/1909.png",
     "dep_logo": "https://crests.football-data.org/6806.png",
-    "hakem": null,
+    "hakem": "Martin van den Kerkhof",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -1069,7 +1069,7 @@
     "deplasman": "Deportivo Alavés",
     "ev_logo": "https://crests.football-data.org/86.png",
     "dep_logo": "https://crests.football-data.org/263.png",
-    "hakem": null,
+    "hakem": "César Soto Grado",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
