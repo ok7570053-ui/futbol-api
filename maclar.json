@@ -343,8 +343,8 @@
     "tarih_tr": "2026-11-28",
     "saat_tr": "17:30",
     "tarih_saat_utc": "2026-11-28T14:30:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "1. FC Köln",
     "deplasman": "SV 07 Elversberg",
     "ev_logo": "https://crests.football-data.org/1.png",
@@ -367,17 +367,17 @@
     "tarih_tr": "2026-11-28",
     "saat_tr": "17:30",
     "tarih_saat_utc": "2026-11-28T14:30:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "1. FSV Mainz 05",
     "deplasman": "1. FC Union Berlin",
     "ev_logo": "https://crests.football-data.org/15.png",
     "dep_logo": "https://crests.football-data.org/28.png",
     "hakem": "Timo Gerach",
-    "skor_yazi": "0 - 1",
+    "skor_yazi": "2 - 1",
     "iy_skor_yazi": "0 - 1",
     "skor": {
-      "ev": 0,
+      "ev": 2,
       "deplasman": 1,
       "iy_ev": 0,
       "iy_deplasman": 1
@@ -391,8 +391,8 @@
     "tarih_tr": "2026-11-28",
     "saat_tr": "17:30",
     "tarih_saat_utc": "2026-11-28T14:30:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Hamburger SV",
     "deplasman": "FC Bayern München",
     "ev_logo": "https://crests.football-data.org/7.png",
@@ -415,17 +415,17 @@
     "tarih_tr": "2026-11-28",
     "saat_tr": "17:30",
     "tarih_saat_utc": "2026-11-28T14:30:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "SC Paderborn 07",
     "deplasman": "FC Schalke 04",
     "ev_logo": "https://crests.football-data.org/29.png",
     "dep_logo": "https://crests.football-data.org/6.png",
     "hakem": "Florian Exner",
-    "skor_yazi": "5 - 1",
+    "skor_yazi": "8 - 1",
     "iy_skor_yazi": "3 - 0",
     "skor": {
-      "ev": 5,
+      "ev": 8,
       "deplasman": 1,
       "iy_ev": 3,
       "iy_deplasman": 0
@@ -446,11 +446,11 @@
     "ev_logo": "https://crests.football-data.org/332.png",
     "dep_logo": "https://crests.football-data.org/60.png",
     "hakem": null,
-    "skor_yazi": "1 - 1",
+    "skor_yazi": "2 - 3",
     "iy_skor_yazi": "1 - 1",
     "skor": {
-      "ev": 1,
-      "deplasman": 1,
+      "ev": 2,
+      "deplasman": 3,
       "iy_ev": 1,
       "iy_deplasman": 1
     }
@@ -487,18 +487,18 @@
     "tarih_tr": "2026-11-28",
     "saat_tr": "18:00",
     "tarih_saat_utc": "2026-11-28T15:00:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Millwall FC",
     "deplasman": "Burnley FC",
     "ev_logo": "https://crests.football-data.org/384.png",
     "dep_logo": "https://crests.football-data.org/328.png",
-    "hakem": null,
-    "skor_yazi": "0 - 0",
+    "hakem": "Matt Donohue",
+    "skor_yazi": "0 - 1",
     "iy_skor_yazi": "0 - 0",
     "skor": {
       "ev": 0,
-      "deplasman": 0,
+      "deplasman": 1,
       "iy_ev": 0,
       "iy_deplasman": 0
     }
@@ -518,10 +518,10 @@
     "ev_logo": "https://crests.football-data.org/69.png",
     "dep_logo": "https://crests.football-data.org/356.png",
     "hakem": null,
-    "skor_yazi": "0 - 1",
+    "skor_yazi": "1 - 1",
     "iy_skor_yazi": "0 - 1",
     "skor": {
-      "ev": 0,
+      "ev": 1,
       "deplasman": 1,
       "iy_ev": 0,
       "iy_deplasman": 1
@@ -542,10 +542,10 @@
     "ev_logo": "https://crests.football-data.org/74.png",
     "dep_logo": "https://crests.football-data.org/387.png",
     "hakem": null,
-    "skor_yazi": "0 - 0",
+    "skor_yazi": "1 - 0",
     "iy_skor_yazi": "0 - 0",
     "skor": {
-      "ev": 0,
+      "ev": 1,
       "deplasman": 0,
       "iy_ev": 0,
       "iy_deplasman": 0
@@ -566,10 +566,10 @@
     "ev_logo": "https://crests.football-data.org/563.png",
     "dep_logo": "https://crests.football-data.org/70.png",
     "hakem": null,
-    "skor_yazi": "0 - 0",
+    "skor_yazi": "1 - 0",
     "iy_skor_yazi": "0 - 0",
     "skor": {
-      "ev": 0,
+      "ev": 1,
       "deplasman": 0,
       "iy_ev": 0,
       "iy_deplasman": 0
@@ -607,17 +607,17 @@
     "tarih_tr": "2026-11-28",
     "saat_tr": "18:00",
     "tarih_saat_utc": "2026-11-28T15:00:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Leeds United FC",
     "deplasman": "Coventry City FC",
     "ev_logo": "https://crests.football-data.org/341.png",
     "dep_logo": "https://crests.football-data.org/1076.png",
     "hakem": "Paul Tierney",
-    "skor_yazi": "2 - 0",
+    "skor_yazi": "3 - 0",
     "iy_skor_yazi": "2 - 0",
     "skor": {
-      "ev": 2,
+      "ev": 3,
       "deplasman": 0,
       "iy_ev": 2,
       "iy_deplasman": 0
@@ -638,11 +638,11 @@
     "ev_logo": "https://crests.football-data.org/66.png",
     "dep_logo": "https://crests.football-data.org/402.png",
     "hakem": "Robert Jones",
-    "skor_yazi": "0 - 2",
+    "skor_yazi": "0 - 4",
     "iy_skor_yazi": "0 - 2",
     "skor": {
       "ev": 0,
-      "deplasman": 2,
+      "deplasman": 4,
       "iy_ev": 0,
       "iy_deplasman": 2
     }
@@ -662,13 +662,13 @@
     "ev_logo": "https://crests.football-data.org/84.png",
     "dep_logo": "https://crests.football-data.org/77.png",
     "hakem": "Miguel Ortiz Arias",
-    "skor_yazi": "1 - 4",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "2 - 4",
+    "iy_skor_yazi": "1 - 4",
     "skor": {
-      "ev": 1,
+      "ev": 2,
       "deplasman": 4,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "iy_ev": 1,
+      "iy_deplasman": 4
     }
   },
   {
@@ -687,12 +687,12 @@
     "dep_logo": "https://crests.football-data.org/1912.png",
     "hakem": "Danny Makkelie",
     "skor_yazi": "0 - 0",
-    "iy_skor_yazi": " - ",
+    "iy_skor_yazi": "0 - 0",
     "skor": {
       "ev": 0,
       "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "iy_ev": 0,
+      "iy_deplasman": 0
     }
   },
   {
@@ -711,12 +711,12 @@
     "dep_logo": "https://crests.football-data.org/496.png",
     "hakem": "Diogo Rosa",
     "skor_yazi": "0 - 0",
-    "iy_skor_yazi": " - ",
+    "iy_skor_yazi": "0 - 0",
     "skor": {
       "ev": 0,
       "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "iy_ev": 0,
+      "iy_deplasman": 0
     }
   },
   {
@@ -734,13 +734,13 @@
     "ev_logo": "https://crests.football-data.org/583.png",
     "dep_logo": "https://crests.football-data.org/5530.png",
     "hakem": "Luí­s Carlos Mateus Filipe",
-    "skor_yazi": "0 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "0 - 2",
+    "iy_skor_yazi": "0 - 1",
     "skor": {
       "ev": 0,
-      "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "deplasman": 2,
+      "iy_ev": 0,
+      "iy_deplasman": 1
     }
   },
   {
@@ -751,18 +751,18 @@
     "tarih_tr": "2026-11-28",
     "saat_tr": "19:15",
     "tarih_saat_utc": "2026-11-28T16:15:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "IN_PLAY",
+    "durum": "Canli",
     "ev_sahibi": "Angers SCO",
     "deplasman": "Racing Club de Lens",
     "ev_logo": "https://crests.football-data.org/532.png",
     "dep_logo": "https://crests.football-data.org/546.png",
     "hakem": "Romain Lissorgue",
-    "skor_yazi": " - ",
+    "skor_yazi": "1 - 0",
     "iy_skor_yazi": " - ",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 1,
+      "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
     }
