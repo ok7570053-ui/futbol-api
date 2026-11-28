@@ -230,13 +230,13 @@
     "ev_logo": "https://crests.football-data.org/59.png",
     "dep_logo": "https://crests.football-data.org/348.png",
     "hakem": "Anthony Backhouse",
-    "skor_yazi": "0 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "1 - 0",
+    "iy_skor_yazi": "0 - 0",
     "skor": {
-      "ev": 0,
+      "ev": 1,
       "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "iy_ev": 0,
+      "iy_deplasman": 0
     }
   },
   {
@@ -255,12 +255,12 @@
     "dep_logo": "https://crests.football-data.org/76.png",
     "hakem": "Farai Hallam",
     "skor_yazi": "0 - 0",
-    "iy_skor_yazi": " - ",
+    "iy_skor_yazi": "0 - 0",
     "skor": {
       "ev": 0,
       "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "iy_ev": 0,
+      "iy_deplasman": 0
     }
   },
   {
@@ -278,13 +278,13 @@
     "ev_logo": "https://crests.football-data.org/1081.png",
     "dep_logo": "https://crests.football-data.org/68.png",
     "hakem": "Tom Reeves",
-    "skor_yazi": "0 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "1 - 1",
+    "iy_skor_yazi": "0 - 0",
     "skor": {
-      "ev": 0,
-      "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 1,
+      "deplasman": 1,
+      "iy_ev": 0,
+      "iy_deplasman": 0
     }
   },
   {
@@ -303,12 +303,12 @@
     "dep_logo": "https://crests.football-data.org/87.png",
     "hakem": "Luis Bestard Servera",
     "skor_yazi": "0 - 0",
-    "iy_skor_yazi": " - ",
+    "iy_skor_yazi": "0 - 0",
     "skor": {
       "ev": 0,
       "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "iy_ev": 0,
+      "iy_deplasman": 0
     }
   },
   {
@@ -319,18 +319,18 @@
     "tarih_tr": "2026-11-28",
     "saat_tr": "17:00",
     "tarih_saat_utc": "2026-11-28T14:00:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "IN_PLAY",
+    "durum": "Canli",
     "ev_sahibi": "Frosinone Calcio",
     "deplasman": "Parma Calcio 1913",
     "ev_logo": "https://crests.football-data.org/470.png",
     "dep_logo": "https://crests.football-data.org/112.png",
     "hakem": "Kevin Bonacina",
-    "skor_yazi": " - ",
+    "skor_yazi": "0 - 0",
     "iy_skor_yazi": " - ",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 0,
+      "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
     }
@@ -757,7 +757,7 @@
     "deplasman": "Racing Club de Lens",
     "ev_logo": "https://crests.football-data.org/532.png",
     "dep_logo": "https://crests.football-data.org/546.png",
-    "hakem": null,
+    "hakem": "Romain Lissorgue",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
