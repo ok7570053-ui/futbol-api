@@ -7,20 +7,20 @@
     "tarih_tr": "2026-11-28",
     "saat_tr": "21:00",
     "tarih_saat_utc": "2026-11-28T18:00:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Académico de Viseu FC",
     "deplasman": "FC Alverca",
     "ev_logo": "https://crests.football-data.org/5527.png",
     "dep_logo": "https://crests.football-data.org/7822.png",
     "hakem": "Vitor Ferreira",
-    "skor_yazi": " - ",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "1 - 2",
+    "iy_skor_yazi": "0 - 1",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 1,
+      "deplasman": 2,
+      "iy_ev": 0,
+      "iy_deplasman": 1
     }
   },
   {
@@ -31,20 +31,20 @@
     "tarih_tr": "2026-11-28",
     "saat_tr": "22:45",
     "tarih_saat_utc": "2026-11-28T19:45:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Le Havre AC",
     "deplasman": "RC Strasbourg Alsace",
     "ev_logo": "https://crests.football-data.org/533.png",
     "dep_logo": "https://crests.football-data.org/576.png",
     "hakem": "Geoffrey Kubler",
-    "skor_yazi": " - ",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "1 - 3",
+    "iy_skor_yazi": "0 - 1",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 1,
+      "deplasman": 3,
+      "iy_ev": 0,
+      "iy_deplasman": 1
     }
   },
   {
@@ -55,20 +55,20 @@
     "tarih_tr": "2026-11-28",
     "saat_tr": "22:45",
     "tarih_saat_utc": "2026-11-28T19:45:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Le Mans FC",
     "deplasman": "Lille OSC",
     "ev_logo": "https://crests.football-data.org/535.png",
     "dep_logo": "https://crests.football-data.org/521.png",
     "hakem": "Mathieu Vernice",
-    "skor_yazi": " - ",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "2 - 1",
+    "iy_skor_yazi": "1 - 0",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 2,
+      "deplasman": 1,
+      "iy_ev": 1,
+      "iy_deplasman": 0
     }
   },
   {
@@ -79,20 +79,20 @@
     "tarih_tr": "2026-11-28",
     "saat_tr": "22:45",
     "tarih_saat_utc": "2026-11-28T19:45:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "OGC Nice",
     "deplasman": "ES Troyes AC",
     "ev_logo": "https://crests.football-data.org/522.png",
     "dep_logo": "https://crests.football-data.org/531.png",
     "hakem": "Aurélien Petit",
-    "skor_yazi": " - ",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "4 - 1",
+    "iy_skor_yazi": "2 - 1",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 4,
+      "deplasman": 1,
+      "iy_ev": 2,
+      "iy_deplasman": 1
     }
   },
   {
@@ -103,20 +103,20 @@
     "tarih_tr": "2026-11-28",
     "saat_tr": "22:45",
     "tarih_saat_utc": "2026-11-28T19:45:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Paris Saint-Germain FC",
     "deplasman": "FC Lorient",
     "ev_logo": "https://crests.football-data.org/524.png",
     "dep_logo": "https://crests.football-data.org/525.png",
     "hakem": "Bastien Dechepy",
-    "skor_yazi": " - ",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "2 - 0",
+    "iy_skor_yazi": "1 - 0",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 2,
+      "deplasman": 0,
+      "iy_ev": 1,
+      "iy_deplasman": 0
     }
   },
   {
@@ -127,20 +127,20 @@
     "tarih_tr": "2026-11-28",
     "saat_tr": "22:45",
     "tarih_saat_utc": "2026-11-28T19:45:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "FC Internazionale Milano",
     "deplasman": "Genoa CFC",
     "ev_logo": "https://crests.football-data.org/108.png",
     "dep_logo": "https://crests.football-data.org/107.png",
     "hakem": "Giovanni Ayroldi",
-    "skor_yazi": " - ",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "4 - 0",
+    "iy_skor_yazi": "3 - 0",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 4,
+      "deplasman": 0,
+      "iy_ev": 3,
+      "iy_deplasman": 0
     }
   },
   {
@@ -151,20 +151,20 @@
     "tarih_tr": "2026-11-28",
     "saat_tr": "23:00",
     "tarih_saat_utc": "2026-11-28T20:00:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "SC Cambuur-Leeuwarden",
     "deplasman": "Sparta Rotterdam",
     "ev_logo": "https://crests.football-data.org/1909.png",
     "dep_logo": "https://crests.football-data.org/6806.png",
     "hakem": "Martin van den Kerkhof",
-    "skor_yazi": " - ",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "2 - 2",
+    "iy_skor_yazi": "1 - 0",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 2,
+      "deplasman": 2,
+      "iy_ev": 1,
+      "iy_deplasman": 0
     }
   },
   {
@@ -175,20 +175,20 @@
     "tarih_tr": "2026-11-28",
     "saat_tr": "23:00",
     "tarih_saat_utc": "2026-11-28T20:00:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Real Madrid CF",
     "deplasman": "Deportivo Alavés",
     "ev_logo": "https://crests.football-data.org/86.png",
     "dep_logo": "https://crests.football-data.org/263.png",
     "hakem": "César Soto Grado",
-    "skor_yazi": " - ",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "1 - 2",
+    "iy_skor_yazi": "0 - 1",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 1,
+      "deplasman": 2,
+      "iy_ev": 0,
+      "iy_deplasman": 1
     }
   },
   {
@@ -199,20 +199,20 @@
     "tarih_tr": "2026-11-28",
     "saat_tr": "23:30",
     "tarih_saat_utc": "2026-11-28T20:30:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Vitória SC",
     "deplasman": "CF Estrela da Amadora",
     "ev_logo": "https://crests.football-data.org/5543.png",
     "dep_logo": "https://crests.football-data.org/9136.png",
     "hakem": "Claudio Pereira",
-    "skor_yazi": " - ",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "1 - 1",
+    "iy_skor_yazi": "1 - 1",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 1,
+      "deplasman": 1,
+      "iy_ev": 1,
+      "iy_deplasman": 1
     }
   },
   {
@@ -223,18 +223,18 @@
     "tarih_tr": "2026-11-29",
     "saat_tr": "03:00",
     "tarih_saat_utc": "2026-11-29T00:00:00Z",
-    "durum_kod": "FINISHED",
-    "durum": "Bitti",
+    "durum_kod": "IN_PLAY",
+    "durum": "Canli",
     "ev_sahibi": "Botafogo FR",
     "deplasman": "EC Bahia",
     "ev_logo": "https://crests.football-data.org/1770.png",
     "dep_logo": "https://crests.football-data.org/1777.png",
     "hakem": "Ramon Abatti Abel",
-    "skor_yazi": "1 - 2",
+    "skor_yazi": "0 - 1",
     "iy_skor_yazi": "0 - 1",
     "skor": {
-      "ev": 1,
-      "deplasman": 2,
+      "ev": 0,
+      "deplasman": 1,
       "iy_ev": 0,
       "iy_deplasman": 1
     }
