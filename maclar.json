@@ -223,18 +223,18 @@
     "tarih_tr": "2026-11-29",
     "saat_tr": "03:00",
     "tarih_saat_utc": "2026-11-29T00:00:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Botafogo FR",
     "deplasman": "EC Bahia",
     "ev_logo": "https://crests.football-data.org/1770.png",
     "dep_logo": "https://crests.football-data.org/1777.png",
     "hakem": "Ramon Abatti Abel",
-    "skor_yazi": "0 - 1",
+    "skor_yazi": "1 - 2",
     "iy_skor_yazi": "0 - 1",
     "skor": {
-      "ev": 0,
-      "deplasman": 1,
+      "ev": 1,
+      "deplasman": 2,
       "iy_ev": 0,
       "iy_deplasman": 1
     }
