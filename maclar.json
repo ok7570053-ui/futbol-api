@@ -254,13 +254,13 @@
     "ev_logo": "https://crests.football-data.org/680.png",
     "dep_logo": "https://crests.football-data.org/676.png",
     "hakem": "Serdar Gözübüyük",
-    "skor_yazi": "1 - 1",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "2 - 3",
+    "iy_skor_yazi": "1 - 2",
     "skor": {
-      "ev": 1,
-      "deplasman": 1,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 2,
+      "deplasman": 3,
+      "iy_ev": 1,
+      "iy_deplasman": 2
     }
   },
   {
@@ -278,13 +278,13 @@
     "ev_logo": "https://crests.football-data.org/115.png",
     "dep_logo": "https://crests.football-data.org/99.png",
     "hakem": "Federico La Penna",
-    "skor_yazi": "0 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "1 - 0",
+    "iy_skor_yazi": "1 - 0",
     "skor": {
-      "ev": 0,
+      "ev": 1,
       "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "iy_ev": 1,
+      "iy_deplasman": 0
     }
   },
   {
@@ -295,18 +295,18 @@
     "tarih_tr": "2026-11-29",
     "saat_tr": "15:00",
     "tarih_saat_utc": "2026-11-29T12:00:00Z",
-    "durum_kod": "SCHEDULED",
-    "durum": "Baslamadi",
+    "durum_kod": "IN_PLAY",
+    "durum": "Canli",
     "ev_sahibi": "Swansea City AFC",
     "deplasman": "Cardiff City FC",
     "ev_logo": "https://crests.football-data.org/72.png",
     "dep_logo": "https://crests.football-data.org/715.png",
     "hakem": null,
-    "skor_yazi": " - ",
+    "skor_yazi": "1 - 0",
     "iy_skor_yazi": " - ",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 1,
+      "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
     }
@@ -319,18 +319,18 @@
     "tarih_tr": "2026-11-29",
     "saat_tr": "15:00",
     "tarih_saat_utc": "2026-11-29T12:00:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "IN_PLAY",
+    "durum": "Canli",
     "ev_sahibi": "Everton FC",
     "deplasman": "Liverpool FC",
     "ev_logo": "https://crests.football-data.org/62.png",
     "dep_logo": "https://crests.football-data.org/64.png",
     "hakem": "Michael Oliver",
-    "skor_yazi": " - ",
+    "skor_yazi": "1 - 1",
     "iy_skor_yazi": " - ",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 1,
+      "deplasman": 1,
       "iy_ev": null,
       "iy_deplasman": null
     }
@@ -421,7 +421,7 @@
     "deplasman": "Olympique de Marseille",
     "ev_logo": "https://crests.football-data.org/519.png",
     "dep_logo": "https://crests.football-data.org/516.png",
-    "hakem": null,
+    "hakem": "François Letexier",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -445,7 +445,7 @@
     "deplasman": "SSC Napoli",
     "ev_logo": "https://crests.football-data.org/471.png",
     "dep_logo": "https://crests.football-data.org/113.png",
-    "hakem": null,
+    "hakem": "Marco Guida",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -469,7 +469,7 @@
     "deplasman": "Newcastle United FC",
     "ev_logo": "https://crests.football-data.org/397.png",
     "dep_logo": "https://crests.football-data.org/67.png",
-    "hakem": null,
+    "hakem": "Simon Hooper",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -493,7 +493,7 @@
     "deplasman": "Hull City AFC",
     "ev_logo": "https://crests.football-data.org/354.png",
     "dep_logo": "https://crests.football-data.org/322.png",
-    "hakem": null,
+    "hakem": "Jarred Gillett",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -517,7 +517,7 @@
     "deplasman": "AFC Bournemouth",
     "ev_logo": "https://crests.football-data.org/63.png",
     "dep_logo": "https://crests.football-data.org/bournemouth.png",
-    "hakem": null,
+    "hakem": "Stuart Attwell",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -541,7 +541,7 @@
     "deplasman": "Tottenham Hotspur FC",
     "ev_logo": "https://crests.football-data.org/71.png",
     "dep_logo": "https://crests.football-data.org/73.png",
-    "hakem": null,
+    "hakem": "Peter Bankes",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -565,7 +565,7 @@
     "deplasman": "RB Leipzig",
     "ev_logo": "https://crests.football-data.org/17.png",
     "dep_logo": "https://crests.football-data.org/721.png",
-    "hakem": null,
+    "hakem": "Benjamin Brand",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
