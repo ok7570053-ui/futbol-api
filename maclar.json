@@ -247,18 +247,18 @@
     "tarih_tr": "2026-11-29",
     "saat_tr": "14:15",
     "tarih_saat_utc": "2026-11-29T11:15:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "ADO Den Haag",
     "deplasman": "FC Utrecht",
     "ev_logo": "https://crests.football-data.org/680.png",
     "dep_logo": "https://crests.football-data.org/676.png",
     "hakem": "Serdar Gözübüyük",
-    "skor_yazi": "2 - 3",
+    "skor_yazi": "3 - 4",
     "iy_skor_yazi": "1 - 2",
     "skor": {
-      "ev": 2,
-      "deplasman": 3,
+      "ev": 3,
+      "deplasman": 4,
       "iy_ev": 1,
       "iy_deplasman": 2
     }
@@ -271,8 +271,8 @@
     "tarih_tr": "2026-11-29",
     "saat_tr": "14:30",
     "tarih_saat_utc": "2026-11-29T11:30:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Udinese Calcio",
     "deplasman": "ACF Fiorentina",
     "ev_logo": "https://crests.football-data.org/115.png",
@@ -302,13 +302,13 @@
     "ev_logo": "https://crests.football-data.org/72.png",
     "dep_logo": "https://crests.football-data.org/715.png",
     "hakem": null,
-    "skor_yazi": "1 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "3 - 0",
+    "iy_skor_yazi": "1 - 0",
     "skor": {
-      "ev": 1,
+      "ev": 3,
       "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "iy_ev": 1,
+      "iy_deplasman": 0
     }
   },
   {
@@ -327,12 +327,12 @@
     "dep_logo": "https://crests.football-data.org/64.png",
     "hakem": "Michael Oliver",
     "skor_yazi": "1 - 1",
-    "iy_skor_yazi": " - ",
+    "iy_skor_yazi": "1 - 1",
     "skor": {
       "ev": 1,
       "deplasman": 1,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "iy_ev": 1,
+      "iy_deplasman": 1
     }
   },
   {
@@ -343,18 +343,18 @@
     "tarih_tr": "2026-11-29",
     "saat_tr": "16:00",
     "tarih_saat_utc": "2026-11-29T13:00:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "IN_PLAY",
+    "durum": "Canli",
     "ev_sahibi": "Valencia CF",
     "deplasman": "CA Osasuna",
     "ev_logo": "https://crests.football-data.org/95.png",
     "dep_logo": "https://crests.football-data.org/79.png",
     "hakem": "Javier Alberola Rojas",
-    "skor_yazi": " - ",
+    "skor_yazi": "0 - 0",
     "iy_skor_yazi": " - ",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 0,
+      "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
     }
@@ -367,18 +367,18 @@
     "tarih_tr": "2026-11-29",
     "saat_tr": "16:30",
     "tarih_saat_utc": "2026-11-29T13:30:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "IN_PLAY",
+    "durum": "Canli",
     "ev_sahibi": "Feyenoord Rotterdam",
     "deplasman": "AFC Ajax",
     "ev_logo": "https://crests.football-data.org/675.png",
     "dep_logo": "https://crests.football-data.org/678.png",
     "hakem": "Allard Lindhout",
-    "skor_yazi": " - ",
+    "skor_yazi": "0 - 0",
     "iy_skor_yazi": " - ",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 0,
+      "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
     }
@@ -391,18 +391,18 @@
     "tarih_tr": "2026-11-29",
     "saat_tr": "16:30",
     "tarih_saat_utc": "2026-11-29T13:30:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "IN_PLAY",
+    "durum": "Canli",
     "ev_sahibi": "Fortuna Sittard",
     "deplasman": "SC Heerenveen",
     "ev_logo": "https://crests.football-data.org/1920.png",
     "dep_logo": "https://crests.football-data.org/673.png",
     "hakem": "Jannick van der Laan",
-    "skor_yazi": " - ",
+    "skor_yazi": "0 - 0",
     "iy_skor_yazi": " - ",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 0,
+      "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
     }
@@ -589,7 +589,7 @@
     "deplasman": "FC Barcelona",
     "ev_logo": "https://crests.football-data.org/560.png",
     "dep_logo": "https://crests.football-data.org/81.png",
-    "hakem": null,
+    "hakem": "Isidro Díaz de Mera",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
