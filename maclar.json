@@ -727,8 +727,8 @@
     "tarih_tr": "2026-11-29",
     "saat_tr": "20:30",
     "tarih_saat_utc": "2026-11-29T17:30:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "RC Celta de Vigo",
     "deplasman": "Villarreal CF",
     "ev_logo": "https://crests.football-data.org/558.png",
@@ -751,17 +751,17 @@
     "tarih_tr": "2026-11-29",
     "saat_tr": "21:00",
     "tarih_saat_utc": "2026-11-29T18:00:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Gil Vicente FC",
     "deplasman": "GD Estoril Praia",
     "ev_logo": "https://crests.football-data.org/5533.png",
     "dep_logo": "https://crests.football-data.org/582.png",
     "hakem": "Anzhony Rodrigues",
-    "skor_yazi": "2 - 1",
+    "skor_yazi": "4 - 1",
     "iy_skor_yazi": "1 - 0",
     "skor": {
-      "ev": 2,
+      "ev": 4,
       "deplasman": 1,
       "iy_ev": 1,
       "iy_deplasman": 0
@@ -782,11 +782,11 @@
     "ev_logo": "https://crests.football-data.org/4.png",
     "dep_logo": "https://crests.football-data.org/3.png",
     "hakem": "Daniel Schlager",
-    "skor_yazi": "1 - 0",
+    "skor_yazi": "1 - 2",
     "iy_skor_yazi": "1 - 0",
     "skor": {
       "ev": 1,
-      "deplasman": 0,
+      "deplasman": 2,
       "iy_ev": 1,
       "iy_deplasman": 0
     }
@@ -806,13 +806,13 @@
     "ev_logo": "https://crests.football-data.org/4241.png",
     "dep_logo": "https://crests.football-data.org/1783.png",
     "hakem": "Fernando de Salles Nascimento",
-    "skor_yazi": "1 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "1 - 1",
+    "iy_skor_yazi": "1 - 1",
     "skor": {
       "ev": 1,
-      "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "deplasman": 1,
+      "iy_ev": 1,
+      "iy_deplasman": 1
     }
   },
   {
@@ -830,13 +830,13 @@
     "ev_logo": "https://crests.football-data.org/1782.png",
     "dep_logo": "https://crests.football-data.org/6685.png",
     "hakem": "Wilton Sampaio",
-    "skor_yazi": "0 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "1 - 1",
+    "iy_skor_yazi": "1 - 1",
     "skor": {
-      "ev": 0,
-      "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 1,
+      "deplasman": 1,
+      "iy_ev": 1,
+      "iy_deplasman": 1
     }
   },
   {
@@ -854,13 +854,13 @@
     "ev_logo": "https://crests.football-data.org/1915.png",
     "dep_logo": "https://crests.football-data.org/666.png",
     "hakem": "Sander Van der Eijk",
-    "skor_yazi": "0 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "0 - 1",
+    "iy_skor_yazi": "0 - 1",
     "skor": {
       "ev": 0,
-      "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "deplasman": 1,
+      "iy_ev": 0,
+      "iy_deplasman": 1
     }
   },
   {
@@ -871,18 +871,18 @@
     "tarih_tr": "2026-11-29",
     "saat_tr": "22:45",
     "tarih_saat_utc": "2026-11-29T19:45:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "IN_PLAY",
+    "durum": "Canli",
     "ev_sahibi": "Olympique Lyonnais",
     "deplasman": "AS Monaco FC",
     "ev_logo": "https://crests.football-data.org/523.png",
     "dep_logo": "https://crests.football-data.org/548.png",
     "hakem": "Jérôme Brisard",
-    "skor_yazi": " - ",
+    "skor_yazi": "1 - 1",
     "iy_skor_yazi": " - ",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 1,
+      "deplasman": 1,
       "iy_ev": null,
       "iy_deplasman": null
     }
@@ -895,18 +895,18 @@
     "tarih_tr": "2026-11-29",
     "saat_tr": "22:45",
     "tarih_saat_utc": "2026-11-29T19:45:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "IN_PLAY",
+    "durum": "Canli",
     "ev_sahibi": "Como 1907",
     "deplasman": "Juventus FC",
     "ev_logo": "https://crests.football-data.org/7397.png",
     "dep_logo": "https://crests.football-data.org/109.png",
     "hakem": "Maurizio Mariani",
-    "skor_yazi": " - ",
+    "skor_yazi": "0 - 0",
     "iy_skor_yazi": " - ",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 0,
+      "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
     }
@@ -919,18 +919,18 @@
     "tarih_tr": "2026-11-29",
     "saat_tr": "23:00",
     "tarih_saat_utc": "2026-11-29T20:00:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "IN_PLAY",
+    "durum": "Canli",
     "ev_sahibi": "Real Sociedad de Fútbol",
     "deplasman": "Sevilla FC",
     "ev_logo": "https://crests.football-data.org/92.png",
     "dep_logo": "https://crests.football-data.org/559.png",
     "hakem": "Carlos Muñiz Muñoz",
-    "skor_yazi": " - ",
+    "skor_yazi": "0 - 1",
     "iy_skor_yazi": " - ",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 0,
+      "deplasman": 1,
       "iy_ev": null,
       "iy_deplasman": null
     }
