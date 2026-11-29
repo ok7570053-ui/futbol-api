@@ -583,18 +583,18 @@
     "tarih_tr": "2026-11-29",
     "saat_tr": "18:15",
     "tarih_saat_utc": "2026-11-29T15:15:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "RC Deportivo La Coruña",
     "deplasman": "FC Barcelona",
     "ev_logo": "https://crests.football-data.org/560.png",
     "dep_logo": "https://crests.football-data.org/81.png",
     "hakem": "Isidro Díaz de Mera",
-    "skor_yazi": "1 - 3",
+    "skor_yazi": "1 - 5",
     "iy_skor_yazi": "1 - 2",
     "skor": {
       "ev": 1,
-      "deplasman": 3,
+      "deplasman": 5,
       "iy_ev": 1,
       "iy_deplasman": 2
     }
@@ -614,11 +614,11 @@
     "ev_logo": "https://crests.football-data.org/684.png",
     "dep_logo": "https://crests.football-data.org/682.png",
     "hakem": "Marc Nagtegaal",
-    "skor_yazi": "1 - 0",
+    "skor_yazi": "1 - 1",
     "iy_skor_yazi": "1 - 0",
     "skor": {
       "ev": 1,
-      "deplasman": 0,
+      "deplasman": 1,
       "iy_ev": 1,
       "iy_deplasman": 0
     }
@@ -639,12 +639,12 @@
     "dep_logo": "https://crests.football-data.org/529.png",
     "hakem": "Guillaume Paradis",
     "skor_yazi": "2 - 0",
-    "iy_skor_yazi": " - ",
+    "iy_skor_yazi": "2 - 0",
     "skor": {
       "ev": 2,
       "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "iy_ev": 2,
+      "iy_deplasman": 0
     }
   },
   {
@@ -662,13 +662,13 @@
     "ev_logo": "https://crests.football-data.org/2.png",
     "dep_logo": "https://crests.football-data.org/16.png",
     "hakem": "Matthias Jöllenbeck",
-    "skor_yazi": "0 - 1",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "0 - 4",
+    "iy_skor_yazi": "0 - 4",
     "skor": {
       "ev": 0,
-      "deplasman": 1,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "deplasman": 4,
+      "iy_ev": 0,
+      "iy_deplasman": 4
     }
   },
   {
@@ -686,13 +686,13 @@
     "ev_logo": "https://crests.football-data.org/57.png",
     "dep_logo": "https://crests.football-data.org/65.png",
     "hakem": "John Brooks",
-    "skor_yazi": "0 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "1 - 1",
+    "iy_skor_yazi": "1 - 1",
     "skor": {
-      "ev": 0,
-      "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 1,
+      "deplasman": 1,
+      "iy_ev": 1,
+      "iy_deplasman": 1
     }
   },
   {
@@ -703,18 +703,18 @@
     "tarih_tr": "2026-11-29",
     "saat_tr": "20:00",
     "tarih_saat_utc": "2026-11-29T17:00:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "IN_PLAY",
+    "durum": "Canli",
     "ev_sahibi": "AS Roma",
     "deplasman": "AC Monza",
     "ev_logo": "https://crests.football-data.org/100.png",
     "dep_logo": "https://crests.football-data.org/5911.png",
     "hakem": "Giuseppe Collu",
-    "skor_yazi": " - ",
+    "skor_yazi": "2 - 0",
     "iy_skor_yazi": " - ",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 2,
+      "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
     }
@@ -727,18 +727,18 @@
     "tarih_tr": "2026-11-29",
     "saat_tr": "20:30",
     "tarih_saat_utc": "2026-11-29T17:30:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "IN_PLAY",
+    "durum": "Canli",
     "ev_sahibi": "RC Celta de Vigo",
     "deplasman": "Villarreal CF",
     "ev_logo": "https://crests.football-data.org/558.png",
     "dep_logo": "https://crests.football-data.org/94.png",
     "hakem": "Jon González Esteban",
-    "skor_yazi": " - ",
+    "skor_yazi": "0 - 0",
     "iy_skor_yazi": " - ",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 0,
+      "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
     }
@@ -805,7 +805,7 @@
     "deplasman": "CR Flamengo",
     "ev_logo": "https://crests.football-data.org/4241.png",
     "dep_logo": "https://crests.football-data.org/1783.png",
-    "hakem": null,
+    "hakem": "Fernando de Salles Nascimento",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -829,7 +829,7 @@
     "deplasman": "Santos FC",
     "ev_logo": "https://crests.football-data.org/1782.png",
     "dep_logo": "https://crests.football-data.org/6685.png",
-    "hakem": null,
+    "hakem": "Wilton Sampaio",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -853,7 +853,7 @@
     "deplasman": "FC Twente '65",
     "ev_logo": "https://crests.football-data.org/1915.png",
     "dep_logo": "https://crests.football-data.org/666.png",
-    "hakem": null,
+    "hakem": "Sander Van der Eijk",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
