@@ -295,18 +295,18 @@
     "tarih_tr": "2026-11-30",
     "saat_tr": "01:30",
     "tarih_saat_utc": "2026-11-29T22:30:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "CA Mineiro",
     "deplasman": "CR Vasco da Gama",
     "ev_logo": "https://crests.football-data.org/1766.png",
     "dep_logo": "https://crests.football-data.org/1780.png",
     "hakem": "Rafael Klein",
-    "skor_yazi": "0 - 1",
+    "skor_yazi": "0 - 2",
     "iy_skor_yazi": "0 - 1",
     "skor": {
       "ev": 0,
-      "deplasman": 1,
+      "deplasman": 2,
       "iy_ev": 0,
       "iy_deplasman": 1
     }
