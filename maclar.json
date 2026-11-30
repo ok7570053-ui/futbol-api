@@ -319,20 +319,20 @@
     "tarih_tr": "2026-11-30",
     "saat_tr": "20:30",
     "tarih_saat_utc": "2026-11-30T17:30:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "TIMED",
+    "durum": "Baslamadi",
     "ev_sahibi": "US Lecce",
     "deplasman": "Atalanta BC",
     "ev_logo": "https://crests.football-data.org/5890.png",
     "dep_logo": "https://crests.football-data.org/102.png",
     "hakem": "Mattia Drigo",
-    "skor_yazi": "1 - 2",
-    "iy_skor_yazi": "1 - 2",
+    "skor_yazi": " - ",
+    "iy_skor_yazi": " - ",
     "skor": {
-      "ev": 1,
-      "deplasman": 2,
-      "iy_ev": 1,
-      "iy_deplasman": 2
+      "ev": null,
+      "deplasman": null,
+      "iy_ev": null,
+      "iy_deplasman": null
     }
   },
   {
