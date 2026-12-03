@@ -247,20 +247,20 @@
     "tarih_tr": "2026-12-03",
     "saat_tr": "03:30",
     "tarih_saat_utc": "2026-12-03T00:30:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "CA Paranaense",
     "deplasman": "São Paulo FC",
     "ev_logo": "https://crests.football-data.org/1768.png",
     "dep_logo": "https://crests.football-data.org/1776.png",
     "hakem": "Wilton Sampaio",
-    "skor_yazi": "1 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "1 - 1",
+    "iy_skor_yazi": "1 - 1",
     "skor": {
       "ev": 1,
-      "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "deplasman": 1,
+      "iy_ev": 1,
+      "iy_deplasman": 1
     }
   },
   {
@@ -271,20 +271,20 @@
     "tarih_tr": "2026-12-03",
     "saat_tr": "03:30",
     "tarih_saat_utc": "2026-12-03T00:30:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "CR Flamengo",
     "deplasman": "Chapecoense AF",
     "ev_logo": "https://crests.football-data.org/1783.png",
     "dep_logo": "https://crests.football-data.org/1772_large.png",
     "hakem": "Edina Alves Batista",
     "skor_yazi": "0 - 0",
-    "iy_skor_yazi": " - ",
+    "iy_skor_yazi": "0 - 0",
     "skor": {
       "ev": 0,
       "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "iy_ev": 0,
+      "iy_deplasman": 0
     }
   },
   {
@@ -295,20 +295,20 @@
     "tarih_tr": "2026-12-03",
     "saat_tr": "03:30",
     "tarih_saat_utc": "2026-12-03T00:30:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "CR Vasco da Gama",
     "deplasman": "EC Vitória",
     "ev_logo": "https://crests.football-data.org/1780.png",
     "dep_logo": "https://crests.football-data.org/1782.png",
     "hakem": "Savio Pereira Sampaio",
-    "skor_yazi": "1 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "3 - 0",
+    "iy_skor_yazi": "2 - 0",
     "skor": {
-      "ev": 1,
+      "ev": 3,
       "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "iy_ev": 2,
+      "iy_deplasman": 0
     }
   },
   {
@@ -319,20 +319,20 @@
     "tarih_tr": "2026-12-03",
     "saat_tr": "03:30",
     "tarih_saat_utc": "2026-12-03T00:30:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Clube do Remo",
     "deplasman": "SC Corinthians Paulista",
     "ev_logo": "https://crests.football-data.org/4287.png",
     "dep_logo": "https://crests.football-data.org/1779.png",
     "hakem": "Paulo Zanovelli da Silva",
-    "skor_yazi": "0 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "0 - 3",
+    "iy_skor_yazi": "0 - 0",
     "skor": {
       "ev": 0,
-      "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "deplasman": 3,
+      "iy_ev": 0,
+      "iy_deplasman": 0
     }
   },
   {
@@ -343,20 +343,20 @@
     "tarih_tr": "2026-12-03",
     "saat_tr": "03:30",
     "tarih_saat_utc": "2026-12-03T00:30:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Cruzeiro EC",
     "deplasman": "SC Internacional",
     "ev_logo": "https://crests.football-data.org/1771.png",
     "dep_logo": "https://crests.football-data.org/6684.png",
     "hakem": "Davi de Oliveira Lacerda",
-    "skor_yazi": "0 - 1",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "3 - 2",
+    "iy_skor_yazi": "0 - 1",
     "skor": {
-      "ev": 0,
-      "deplasman": 1,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 3,
+      "deplasman": 2,
+      "iy_ev": 0,
+      "iy_deplasman": 1
     }
   },
   {
@@ -367,20 +367,20 @@
     "tarih_tr": "2026-12-03",
     "saat_tr": "03:30",
     "tarih_saat_utc": "2026-12-03T00:30:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "EC Bahia",
     "deplasman": "CA Mineiro",
     "ev_logo": "https://crests.football-data.org/1777.png",
     "dep_logo": "https://crests.football-data.org/1766.png",
     "hakem": "Anderson Daronco",
-    "skor_yazi": "1 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "2 - 1",
+    "iy_skor_yazi": "1 - 1",
     "skor": {
-      "ev": 1,
-      "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 2,
+      "deplasman": 1,
+      "iy_ev": 1,
+      "iy_deplasman": 1
     }
   },
   {
@@ -391,20 +391,20 @@
     "tarih_tr": "2026-12-03",
     "saat_tr": "03:30",
     "tarih_saat_utc": "2026-12-03T00:30:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Grêmio FBPA",
     "deplasman": "Mirassol FC",
     "ev_logo": "https://crests.football-data.org/1767.png",
     "dep_logo": "https://crests.football-data.org/4364.png",
     "hakem": "Ramon Abatti Abel",
-    "skor_yazi": "0 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "1 - 0",
+    "iy_skor_yazi": "0 - 0",
     "skor": {
-      "ev": 0,
+      "ev": 1,
       "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "iy_ev": 0,
+      "iy_deplasman": 0
     }
   },
   {
@@ -415,20 +415,20 @@
     "tarih_tr": "2026-12-03",
     "saat_tr": "03:30",
     "tarih_saat_utc": "2026-12-03T00:30:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "RB Bragantino",
     "deplasman": "Fluminense FC",
     "ev_logo": "https://crests.football-data.org/4286.png",
     "dep_logo": "https://crests.football-data.org/1765.png",
     "hakem": "Lucas Casagrande",
-    "skor_yazi": "0 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "2 - 1",
+    "iy_skor_yazi": "0 - 0",
     "skor": {
-      "ev": 0,
-      "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 2,
+      "deplasman": 1,
+      "iy_ev": 0,
+      "iy_deplasman": 0
     }
   },
   {
@@ -439,20 +439,20 @@
     "tarih_tr": "2026-12-03",
     "saat_tr": "03:30",
     "tarih_saat_utc": "2026-12-03T00:30:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "SE Palmeiras",
     "deplasman": "Coritiba FBC",
     "ev_logo": "https://crests.football-data.org/1769.png",
     "dep_logo": "https://crests.football-data.org/4241.png",
     "hakem": null,
-    "skor_yazi": "0 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "1 - 1",
+    "iy_skor_yazi": "0 - 0",
     "skor": {
-      "ev": 0,
-      "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 1,
+      "deplasman": 1,
+      "iy_ev": 0,
+      "iy_deplasman": 0
     }
   },
   {
@@ -463,20 +463,20 @@
     "tarih_tr": "2026-12-03",
     "saat_tr": "03:30",
     "tarih_saat_utc": "2026-12-03T00:30:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Santos FC",
     "deplasman": "Botafogo FR",
     "ev_logo": "https://crests.football-data.org/6685.png",
     "dep_logo": "https://crests.football-data.org/1770.png",
     "hakem": "Rodrigo Pereira de Lima",
-    "skor_yazi": "2 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "4 - 0",
+    "iy_skor_yazi": "3 - 0",
     "skor": {
-      "ev": 2,
+      "ev": 4,
       "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "iy_ev": 3,
+      "iy_deplasman": 0
     }
   },
   {
