@@ -31,18 +31,18 @@
     "tarih_tr": "2026-12-04",
     "saat_tr": "22:00",
     "tarih_saat_utc": "2026-12-04T19:00:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "IN_PLAY",
+    "durum": "Canli",
     "ev_sahibi": "Telstar 1963",
     "deplasman": "FC Groningen",
     "ev_logo": "https://crests.football-data.org/1912.png",
     "dep_logo": "https://crests.football-data.org/677.png",
     "hakem": "Marc Nagtegaal",
-    "skor_yazi": " - ",
+    "skor_yazi": "0 - 0",
     "iy_skor_yazi": " - ",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 0,
+      "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
     }
@@ -181,7 +181,7 @@
     "deplasman": "CS Marítimo",
     "ev_logo": "https://crests.football-data.org/498.png",
     "dep_logo": "https://crests.football-data.org/5575.png",
-    "hakem": null,
+    "hakem": "Luís Godinho",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
