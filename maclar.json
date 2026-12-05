@@ -7,20 +7,20 @@
     "tarih_tr": "2026-12-04",
     "saat_tr": "22:00",
     "tarih_saat_utc": "2026-12-04T19:00:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Telstar 1963",
     "deplasman": "FC Groningen",
     "ev_logo": "https://crests.football-data.org/1912.png",
     "dep_logo": "https://crests.football-data.org/677.png",
     "hakem": "Marc Nagtegaal",
-    "skor_yazi": " - ",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "1 - 1",
+    "iy_skor_yazi": "0 - 1",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 1,
+      "deplasman": 1,
+      "iy_ev": 0,
+      "iy_deplasman": 1
     }
   },
   {
@@ -31,18 +31,18 @@
     "tarih_tr": "2026-12-04",
     "saat_tr": "22:30",
     "tarih_saat_utc": "2026-12-04T19:30:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "FC Bayern München",
     "deplasman": "SC Paderborn 07",
     "ev_logo": "https://crests.football-data.org/5.png",
     "dep_logo": "https://crests.football-data.org/29.png",
     "hakem": "Christian Dingert",
-    "skor_yazi": " - ",
+    "skor_yazi": "1 - 0",
     "iy_skor_yazi": " - ",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 1,
+      "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
     }
@@ -55,20 +55,20 @@
     "tarih_tr": "2026-12-04",
     "saat_tr": "22:45",
     "tarih_saat_utc": "2026-12-04T19:45:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Toulouse FC",
     "deplasman": "Paris Saint-Germain FC",
     "ev_logo": "https://crests.football-data.org/511.png",
     "dep_logo": "https://crests.football-data.org/524.png",
     "hakem": "Mathieu Vernice",
-    "skor_yazi": " - ",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "0 - 2",
+    "iy_skor_yazi": "0 - 2",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 0,
+      "deplasman": 2,
+      "iy_ev": 0,
+      "iy_deplasman": 2
     }
   },
   {
@@ -79,20 +79,20 @@
     "tarih_tr": "2026-12-04",
     "saat_tr": "22:45",
     "tarih_saat_utc": "2026-12-04T19:45:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Bologna FC 1909",
     "deplasman": "AS Roma",
     "ev_logo": "https://crests.football-data.org/103.png",
     "dep_logo": "https://crests.football-data.org/100.png",
     "hakem": "Matteo Marcenaro",
-    "skor_yazi": " - ",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "1 - 0",
+    "iy_skor_yazi": "1 - 0",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 1,
+      "deplasman": 0,
+      "iy_ev": 1,
+      "iy_deplasman": 0
     }
   },
   {
@@ -103,20 +103,20 @@
     "tarih_tr": "2026-12-04",
     "saat_tr": "23:00",
     "tarih_saat_utc": "2026-12-04T20:00:00Z",
-    "durum_kod": "SCHEDULED",
-    "durum": "Baslamadi",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Sheffield United FC",
     "deplasman": "West Ham United FC",
     "ev_logo": "https://crests.football-data.org/356.png",
     "dep_logo": "https://crests.football-data.org/563.png",
     "hakem": "Samuel Allison",
-    "skor_yazi": " - ",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "1 - 1",
+    "iy_skor_yazi": "1 - 0",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 1,
+      "deplasman": 1,
+      "iy_ev": 1,
+      "iy_deplasman": 0
     }
   },
   {
@@ -127,20 +127,20 @@
     "tarih_tr": "2026-12-04",
     "saat_tr": "23:00",
     "tarih_saat_utc": "2026-12-04T20:00:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Deportivo Alavés",
     "deplasman": "RCD Espanyol de Barcelona",
     "ev_logo": "https://crests.football-data.org/263.png",
     "dep_logo": "https://crests.football-data.org/80.png",
     "hakem": "Alejandro Hernández Hernández",
-    "skor_yazi": " - ",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "2 - 2",
+    "iy_skor_yazi": "1 - 1",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 2,
+      "deplasman": 2,
+      "iy_ev": 1,
+      "iy_deplasman": 1
     }
   },
   {
@@ -151,20 +151,20 @@
     "tarih_tr": "2026-12-04",
     "saat_tr": "23:15",
     "tarih_saat_utc": "2026-12-04T20:15:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Sporting Clube de Portugal",
     "deplasman": "CS Marítimo",
     "ev_logo": "https://crests.football-data.org/498.png",
     "dep_logo": "https://crests.football-data.org/5575.png",
     "hakem": "Luís Godinho",
-    "skor_yazi": " - ",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "3 - 2",
+    "iy_skor_yazi": "1 - 2",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 3,
+      "deplasman": 2,
+      "iy_ev": 1,
+      "iy_deplasman": 2
     }
   },
   {
