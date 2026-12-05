@@ -247,18 +247,18 @@
     "tarih_tr": "2026-12-05",
     "saat_tr": "23:30",
     "tarih_saat_utc": "2026-12-05T20:30:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Sporting Clube de Braga",
     "deplasman": "FC Arouca",
     "ev_logo": "https://crests.football-data.org/5613.png",
     "dep_logo": "https://crests.football-data.org/712.png",
     "hakem": "João Pinheiro",
-    "skor_yazi": "2 - 1",
+    "skor_yazi": "3 - 2",
     "iy_skor_yazi": "2 - 1",
     "skor": {
-      "ev": 2,
-      "deplasman": 1,
+      "ev": 3,
+      "deplasman": 2,
       "iy_ev": 2,
       "iy_deplasman": 1
     }
