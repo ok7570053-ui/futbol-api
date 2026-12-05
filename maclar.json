@@ -39,12 +39,12 @@
     "dep_logo": "https://crests.football-data.org/29.png",
     "hakem": "Christian Dingert",
     "skor_yazi": "1 - 0",
-    "iy_skor_yazi": " - ",
+    "iy_skor_yazi": "1 - 0",
     "skor": {
       "ev": 1,
       "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "iy_ev": 1,
+      "iy_deplasman": 0
     }
   },
   {
