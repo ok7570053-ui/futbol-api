@@ -182,13 +182,13 @@
     "ev_logo": "https://crests.football-data.org/60.png",
     "dep_logo": "https://crests.football-data.org/59.png",
     "hakem": "James Bell",
-    "skor_yazi": "2 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "3 - 1",
+    "iy_skor_yazi": "3 - 0",
     "skor": {
-      "ev": 2,
-      "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 3,
+      "deplasman": 1,
+      "iy_ev": 3,
+      "iy_deplasman": 0
     }
   },
   {
@@ -206,13 +206,13 @@
     "ev_logo": "https://crests.football-data.org/387.png",
     "dep_logo": "https://crests.football-data.org/72.png",
     "hakem": "Steve Martin",
-    "skor_yazi": "1 - 2",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "2 - 4",
+    "iy_skor_yazi": "1 - 2",
     "skor": {
-      "ev": 1,
-      "deplasman": 2,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 2,
+      "deplasman": 4,
+      "iy_ev": 1,
+      "iy_deplasman": 2
     }
   },
   {
@@ -231,12 +231,12 @@
     "dep_logo": "https://crests.football-data.org/342.png",
     "hakem": "James Robinson",
     "skor_yazi": "0 - 1",
-    "iy_skor_yazi": " - ",
+    "iy_skor_yazi": "0 - 1",
     "skor": {
       "ev": 0,
       "deplasman": 1,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "iy_ev": 0,
+      "iy_deplasman": 1
     }
   },
   {
@@ -254,13 +254,13 @@
     "ev_logo": "https://crests.football-data.org/346.png",
     "dep_logo": "https://crests.football-data.org/384.png",
     "hakem": "Ruebyn Ricardo",
-    "skor_yazi": "1 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "1 - 2",
+    "iy_skor_yazi": "1 - 0",
     "skor": {
       "ev": 1,
-      "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "deplasman": 2,
+      "iy_ev": 1,
+      "iy_deplasman": 0
     }
   },
   {
@@ -278,13 +278,13 @@
     "ev_logo": "https://crests.football-data.org/61.png",
     "dep_logo": "https://crests.football-data.org/64.png",
     "hakem": "Simon Hooper",
-    "skor_yazi": "1 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "2 - 0",
+    "iy_skor_yazi": "1 - 0",
     "skor": {
-      "ev": 1,
+      "ev": 2,
       "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "iy_ev": 1,
+      "iy_deplasman": 0
     }
   },
   {
@@ -302,13 +302,13 @@
     "ev_logo": "https://crests.football-data.org/5335.png",
     "dep_logo": "https://crests.football-data.org/560.png",
     "hakem": "Ricardo de Burgos",
-    "skor_yazi": "0 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "1 - 2",
+    "iy_skor_yazi": "1 - 1",
     "skor": {
-      "ev": 0,
-      "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 1,
+      "deplasman": 2,
+      "iy_ev": 1,
+      "iy_deplasman": 1
     }
   },
   {
@@ -319,18 +319,18 @@
     "tarih_tr": "2026-12-05",
     "saat_tr": "17:00",
     "tarih_saat_utc": "2026-12-05T14:00:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "IN_PLAY",
+    "durum": "Canli",
     "ev_sahibi": "AC Monza",
     "deplasman": "Como 1907",
     "ev_logo": "https://crests.football-data.org/5911.png",
     "dep_logo": "https://crests.football-data.org/7397.png",
-    "hakem": null,
-    "skor_yazi": " - ",
+    "hakem": "Edoardo Mazzoni",
+    "skor_yazi": "0 - 0",
     "iy_skor_yazi": " - ",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 0,
+      "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
     }
@@ -733,7 +733,7 @@
     "deplasman": "Feyenoord Rotterdam",
     "ev_logo": "https://crests.football-data.org/672.png",
     "dep_logo": "https://crests.football-data.org/675.png",
-    "hakem": null,
+    "hakem": "Jeroen Manschot",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -781,7 +781,7 @@
     "deplasman": "AJ Auxerre",
     "ev_logo": "https://crests.football-data.org/521.png",
     "dep_logo": "https://crests.football-data.org/519.png",
-    "hakem": null,
+    "hakem": "Jérôme Brisard",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
