@@ -535,8 +535,8 @@
     "tarih_tr": "2026-12-06",
     "saat_tr": "17:30",
     "tarih_saat_utc": "2026-12-06T14:30:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "FC Schalke 04",
     "deplasman": "Borussia Dortmund",
     "ev_logo": "https://crests.football-data.org/6.png",
@@ -566,11 +566,11 @@
     "ev_logo": "https://crests.football-data.org/77.png",
     "dep_logo": "https://crests.football-data.org/86.png",
     "hakem": "Víctor García Verdura",
-    "skor_yazi": "0 - 0",
+    "skor_yazi": "1 - 1",
     "iy_skor_yazi": "0 - 0",
     "skor": {
-      "ev": 0,
-      "deplasman": 0,
+      "ev": 1,
+      "deplasman": 1,
       "iy_ev": 0,
       "iy_deplasman": 0
     }
@@ -591,12 +591,12 @@
     "dep_logo": "https://crests.football-data.org/5533.png",
     "hakem": "Bruno Costa",
     "skor_yazi": "1 - 0",
-    "iy_skor_yazi": " - ",
+    "iy_skor_yazi": "1 - 0",
     "skor": {
       "ev": 1,
       "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "iy_ev": 1,
+      "iy_deplasman": 0
     }
   },
   {
@@ -614,13 +614,13 @@
     "ev_logo": "https://crests.football-data.org/496.png",
     "dep_logo": "https://crests.football-data.org/6618.png",
     "hakem": "Vitor Ferreira",
-    "skor_yazi": "1 - 1",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "2 - 1",
+    "iy_skor_yazi": "2 - 1",
     "skor": {
-      "ev": 1,
+      "ev": 2,
       "deplasman": 1,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "iy_ev": 2,
+      "iy_deplasman": 1
     }
   },
   {
@@ -631,18 +631,18 @@
     "tarih_tr": "2026-12-06",
     "saat_tr": "19:15",
     "tarih_saat_utc": "2026-12-06T16:15:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "IN_PLAY",
+    "durum": "Canli",
     "ev_sahibi": "Stade Rennais FC 1901",
     "deplasman": "Stade Brestois 29",
     "ev_logo": "https://crests.football-data.org/529.png",
     "dep_logo": "https://crests.football-data.org/512.png",
     "hakem": "Hakim Ben El Hadj Salem",
-    "skor_yazi": " - ",
+    "skor_yazi": "2 - 1",
     "iy_skor_yazi": " - ",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 2,
+      "deplasman": 1,
       "iy_ev": null,
       "iy_deplasman": null
     }
@@ -655,18 +655,18 @@
     "tarih_tr": "2026-12-06",
     "saat_tr": "19:30",
     "tarih_saat_utc": "2026-12-06T16:30:00Z",
-    "durum_kod": "SCHEDULED",
-    "durum": "Baslamadi",
+    "durum_kod": "IN_PLAY",
+    "durum": "Canli",
     "ev_sahibi": "SV 07 Elversberg",
     "deplasman": "VfB Stuttgart",
     "ev_logo": "https://crests.football-data.org/719.png",
     "dep_logo": "https://crests.football-data.org/10.png",
     "hakem": "Max Burda",
-    "skor_yazi": " - ",
+    "skor_yazi": "2 - 0",
     "iy_skor_yazi": " - ",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 2,
+      "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
     }
@@ -679,18 +679,18 @@
     "tarih_tr": "2026-12-06",
     "saat_tr": "19:30",
     "tarih_saat_utc": "2026-12-06T16:30:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "IN_PLAY",
+    "durum": "Canli",
     "ev_sahibi": "Tottenham Hotspur FC",
     "deplasman": "Arsenal FC",
     "ev_logo": "https://crests.football-data.org/73.png",
     "dep_logo": "https://crests.football-data.org/57.png",
     "hakem": "Michael Oliver",
-    "skor_yazi": " - ",
+    "skor_yazi": "0 - 0",
     "iy_skor_yazi": " - ",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 0,
+      "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
     }
@@ -703,18 +703,18 @@
     "tarih_tr": "2026-12-06",
     "saat_tr": "20:00",
     "tarih_saat_utc": "2026-12-06T17:00:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "IN_PLAY",
+    "durum": "Canli",
     "ev_sahibi": "Juventus FC",
     "deplasman": "Udinese Calcio",
     "ev_logo": "https://crests.football-data.org/109.png",
     "dep_logo": "https://crests.football-data.org/115.png",
     "hakem": "Rosario Abisso",
-    "skor_yazi": " - ",
+    "skor_yazi": "0 - 0",
     "iy_skor_yazi": " - ",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 0,
+      "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
     }
