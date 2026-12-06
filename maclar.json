@@ -559,8 +559,8 @@
     "tarih_tr": "2026-12-06",
     "saat_tr": "18:15",
     "tarih_saat_utc": "2026-12-06T15:15:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Athletic Club",
     "deplasman": "Real Madrid CF",
     "ev_logo": "https://crests.football-data.org/77.png",
@@ -583,8 +583,8 @@
     "tarih_tr": "2026-12-06",
     "saat_tr": "18:30",
     "tarih_saat_utc": "2026-12-06T15:30:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "CF Estrela da Amadora",
     "deplasman": "Gil Vicente FC",
     "ev_logo": "https://crests.football-data.org/9136.png",
@@ -607,18 +607,18 @@
     "tarih_tr": "2026-12-06",
     "saat_tr": "18:30",
     "tarih_saat_utc": "2026-12-06T15:30:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Rio Ave FC",
     "deplasman": "Casa Pia AC",
     "ev_logo": "https://crests.football-data.org/496.png",
     "dep_logo": "https://crests.football-data.org/6618.png",
     "hakem": "Vitor Ferreira",
-    "skor_yazi": "2 - 1",
+    "skor_yazi": "2 - 2",
     "iy_skor_yazi": "2 - 1",
     "skor": {
       "ev": 2,
-      "deplasman": 1,
+      "deplasman": 2,
       "iy_ev": 2,
       "iy_deplasman": 1
     }
@@ -638,13 +638,13 @@
     "ev_logo": "https://crests.football-data.org/529.png",
     "dep_logo": "https://crests.football-data.org/512.png",
     "hakem": "Hakim Ben El Hadj Salem",
-    "skor_yazi": "2 - 1",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "3 - 2",
+    "iy_skor_yazi": "2 - 1",
     "skor": {
-      "ev": 2,
-      "deplasman": 1,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 3,
+      "deplasman": 2,
+      "iy_ev": 2,
+      "iy_deplasman": 1
     }
   },
   {
@@ -662,13 +662,13 @@
     "ev_logo": "https://crests.football-data.org/719.png",
     "dep_logo": "https://crests.football-data.org/10.png",
     "hakem": "Max Burda",
-    "skor_yazi": "2 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "3 - 0",
+    "iy_skor_yazi": "3 - 0",
     "skor": {
-      "ev": 2,
+      "ev": 3,
       "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "iy_ev": 3,
+      "iy_deplasman": 0
     }
   },
   {
@@ -686,13 +686,13 @@
     "ev_logo": "https://crests.football-data.org/73.png",
     "dep_logo": "https://crests.football-data.org/57.png",
     "hakem": "Michael Oliver",
-    "skor_yazi": "0 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "1 - 0",
+    "iy_skor_yazi": "1 - 0",
     "skor": {
-      "ev": 0,
+      "ev": 1,
       "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "iy_ev": 1,
+      "iy_deplasman": 0
     }
   },
   {
@@ -710,13 +710,13 @@
     "ev_logo": "https://crests.football-data.org/109.png",
     "dep_logo": "https://crests.football-data.org/115.png",
     "hakem": "Rosario Abisso",
-    "skor_yazi": "0 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "1 - 0",
+    "iy_skor_yazi": "1 - 0",
     "skor": {
-      "ev": 0,
+      "ev": 1,
       "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "iy_ev": 1,
+      "iy_deplasman": 0
     }
   },
   {
@@ -727,18 +727,18 @@
     "tarih_tr": "2026-12-06",
     "saat_tr": "20:30",
     "tarih_saat_utc": "2026-12-06T17:30:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "IN_PLAY",
+    "durum": "Canli",
     "ev_sahibi": "Getafe CF",
     "deplasman": "Valencia CF",
     "ev_logo": "https://crests.football-data.org/82.png",
     "dep_logo": "https://crests.football-data.org/95.png",
     "hakem": "Manuel Orellana Cid",
-    "skor_yazi": " - ",
+    "skor_yazi": "0 - 0",
     "iy_skor_yazi": " - ",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 0,
+      "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
     }
@@ -781,7 +781,7 @@
     "deplasman": "OGC Nice",
     "ev_logo": "https://crests.football-data.org/516.png",
     "dep_logo": "https://crests.football-data.org/522.png",
-    "hakem": null,
+    "hakem": "Ruddy Buquet",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -805,7 +805,7 @@
     "deplasman": "Parma Calcio 1913",
     "ev_logo": "https://crests.football-data.org/98.png",
     "dep_logo": "https://crests.football-data.org/112.png",
-    "hakem": null,
+    "hakem": "Daniele Chiffi",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -829,7 +829,7 @@
     "deplasman": "Real Betis Balompié",
     "ev_logo": "https://crests.football-data.org/78.png",
     "dep_logo": "https://crests.football-data.org/90.png",
-    "hakem": null,
+    "hakem": "Adrián Cordero Vega",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
