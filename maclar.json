@@ -631,18 +631,18 @@
     "tarih_tr": "2026-12-06",
     "saat_tr": "19:15",
     "tarih_saat_utc": "2026-12-06T16:15:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Stade Rennais FC 1901",
     "deplasman": "Stade Brestois 29",
     "ev_logo": "https://crests.football-data.org/529.png",
     "dep_logo": "https://crests.football-data.org/512.png",
     "hakem": "Hakim Ben El Hadj Salem",
-    "skor_yazi": "3 - 2",
+    "skor_yazi": "4 - 3",
     "iy_skor_yazi": "2 - 1",
     "skor": {
-      "ev": 3,
-      "deplasman": 2,
+      "ev": 4,
+      "deplasman": 3,
       "iy_ev": 2,
       "iy_deplasman": 1
     }
@@ -655,18 +655,18 @@
     "tarih_tr": "2026-12-06",
     "saat_tr": "19:30",
     "tarih_saat_utc": "2026-12-06T16:30:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "SV 07 Elversberg",
     "deplasman": "VfB Stuttgart",
     "ev_logo": "https://crests.football-data.org/719.png",
     "dep_logo": "https://crests.football-data.org/10.png",
     "hakem": "Max Burda",
-    "skor_yazi": "3 - 0",
+    "skor_yazi": "5 - 2",
     "iy_skor_yazi": "3 - 0",
     "skor": {
-      "ev": 3,
-      "deplasman": 0,
+      "ev": 5,
+      "deplasman": 2,
       "iy_ev": 3,
       "iy_deplasman": 0
     }
@@ -679,18 +679,18 @@
     "tarih_tr": "2026-12-06",
     "saat_tr": "19:30",
     "tarih_saat_utc": "2026-12-06T16:30:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Tottenham Hotspur FC",
     "deplasman": "Arsenal FC",
     "ev_logo": "https://crests.football-data.org/73.png",
     "dep_logo": "https://crests.football-data.org/57.png",
     "hakem": "Michael Oliver",
-    "skor_yazi": "1 - 0",
+    "skor_yazi": "1 - 1",
     "iy_skor_yazi": "1 - 0",
     "skor": {
       "ev": 1,
-      "deplasman": 0,
+      "deplasman": 1,
       "iy_ev": 1,
       "iy_deplasman": 0
     }
@@ -703,17 +703,17 @@
     "tarih_tr": "2026-12-06",
     "saat_tr": "20:00",
     "tarih_saat_utc": "2026-12-06T17:00:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Juventus FC",
     "deplasman": "Udinese Calcio",
     "ev_logo": "https://crests.football-data.org/109.png",
     "dep_logo": "https://crests.football-data.org/115.png",
     "hakem": "Rosario Abisso",
-    "skor_yazi": "1 - 0",
+    "skor_yazi": "4 - 0",
     "iy_skor_yazi": "1 - 0",
     "skor": {
-      "ev": 1,
+      "ev": 4,
       "deplasman": 0,
       "iy_ev": 1,
       "iy_deplasman": 0
@@ -735,12 +735,12 @@
     "dep_logo": "https://crests.football-data.org/95.png",
     "hakem": "Manuel Orellana Cid",
     "skor_yazi": "0 - 0",
-    "iy_skor_yazi": " - ",
+    "iy_skor_yazi": "0 - 0",
     "skor": {
       "ev": 0,
       "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "iy_ev": 0,
+      "iy_deplasman": 0
     }
   },
   {
@@ -751,20 +751,20 @@
     "tarih_tr": "2026-12-06",
     "saat_tr": "21:00",
     "tarih_saat_utc": "2026-12-06T18:00:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "IN_PLAY",
+    "durum": "Canli",
     "ev_sahibi": "GD Estoril Praia",
     "deplasman": "Vitória SC",
     "ev_logo": "https://crests.football-data.org/582.png",
     "dep_logo": "https://crests.football-data.org/5543.png",
     "hakem": "Miguel Nogueira",
-    "skor_yazi": " - ",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "0 - 0",
+    "iy_skor_yazi": "0 - 0",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 0,
+      "deplasman": 0,
+      "iy_ev": 0,
+      "iy_deplasman": 0
     }
   },
   {
@@ -853,7 +853,7 @@
     "deplasman": "Académico de Viseu FC",
     "ev_logo": "https://crests.football-data.org/5531.png",
     "dep_logo": "https://crests.football-data.org/5527.png",
-    "hakem": null,
+    "hakem": "Sérgio Guelho",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
