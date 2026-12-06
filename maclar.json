@@ -31,18 +31,18 @@
     "tarih_tr": "2026-12-06",
     "saat_tr": "22:45",
     "tarih_saat_utc": "2026-12-06T19:45:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Olympique de Marseille",
     "deplasman": "OGC Nice",
     "ev_logo": "https://crests.football-data.org/516.png",
     "dep_logo": "https://crests.football-data.org/522.png",
     "hakem": "Ruddy Buquet",
-    "skor_yazi": "0 - 1",
+    "skor_yazi": "1 - 0",
     "iy_skor_yazi": "0 - 0",
     "skor": {
-      "ev": 0,
-      "deplasman": 1,
+      "ev": 1,
+      "deplasman": 0,
       "iy_ev": 0,
       "iy_deplasman": 0
     }
@@ -55,20 +55,20 @@
     "tarih_tr": "2026-12-06",
     "saat_tr": "22:45",
     "tarih_saat_utc": "2026-12-06T19:45:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "AC Milan",
     "deplasman": "Parma Calcio 1913",
     "ev_logo": "https://crests.football-data.org/98.png",
     "dep_logo": "https://crests.football-data.org/112.png",
     "hakem": "Daniele Chiffi",
-    "skor_yazi": "0 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "1 - 0",
+    "iy_skor_yazi": "0 - 0",
     "skor": {
-      "ev": 0,
+      "ev": 1,
       "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "iy_ev": 0,
+      "iy_deplasman": 0
     }
   },
   {
@@ -79,18 +79,18 @@
     "tarih_tr": "2026-12-06",
     "saat_tr": "23:00",
     "tarih_saat_utc": "2026-12-06T20:00:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Club Atlético de Madrid",
     "deplasman": "Real Betis Balompié",
     "ev_logo": "https://crests.football-data.org/78.png",
     "dep_logo": "https://crests.football-data.org/90.png",
     "hakem": "Adrián Cordero Vega",
-    "skor_yazi": "2 - 4",
+    "skor_yazi": "5 - 6",
     "iy_skor_yazi": "2 - 1",
     "skor": {
-      "ev": 2,
-      "deplasman": 4,
+      "ev": 5,
+      "deplasman": 6,
       "iy_ev": 2,
       "iy_deplasman": 1
     }
@@ -110,11 +110,11 @@
     "ev_logo": "https://crests.football-data.org/5531.png",
     "dep_logo": "https://crests.football-data.org/5527.png",
     "hakem": "Sérgio Guelho",
-    "skor_yazi": "1 - 0",
+    "skor_yazi": "2 - 1",
     "iy_skor_yazi": "1 - 0",
     "skor": {
-      "ev": 1,
-      "deplasman": 0,
+      "ev": 2,
+      "deplasman": 1,
       "iy_ev": 1,
       "iy_deplasman": 0
     }
