@@ -367,8 +367,8 @@
     "tarih_tr": "2026-12-06",
     "saat_tr": "16:00",
     "tarih_saat_utc": "2026-12-06T13:00:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "CA Osasuna",
     "deplasman": "Elche CF",
     "ev_logo": "https://crests.football-data.org/79.png",
@@ -398,10 +398,10 @@
     "ev_logo": "https://crests.football-data.org/678.png",
     "dep_logo": "https://crests.football-data.org/676.png",
     "hakem": "Dennis Higler",
-    "skor_yazi": "2 - 0",
+    "skor_yazi": "4 - 0",
     "iy_skor_yazi": "2 - 0",
     "skor": {
-      "ev": 2,
+      "ev": 4,
       "deplasman": 0,
       "iy_ev": 2,
       "iy_deplasman": 0
@@ -422,11 +422,11 @@
     "ev_logo": "https://crests.football-data.org/718.png",
     "dep_logo": "https://crests.football-data.org/666.png",
     "hakem": "Alex Bos",
-    "skor_yazi": "1 - 0",
+    "skor_yazi": "2 - 2",
     "iy_skor_yazi": "1 - 0",
     "skor": {
-      "ev": 1,
-      "deplasman": 0,
+      "ev": 2,
+      "deplasman": 2,
       "iy_ev": 1,
       "iy_deplasman": 0
     }
@@ -446,13 +446,13 @@
     "ev_logo": "https://crests.football-data.org/531.png",
     "dep_logo": "https://crests.football-data.org/523.png",
     "hakem": "Geoffrey Kubler",
-    "skor_yazi": "0 - 1",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "0 - 2",
+    "iy_skor_yazi": "0 - 1",
     "skor": {
       "ev": 0,
-      "deplasman": 1,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "deplasman": 2,
+      "iy_ev": 0,
+      "iy_deplasman": 1
     }
   },
   {
@@ -471,12 +471,12 @@
     "dep_logo": "https://crests.football-data.org/63.png",
     "hakem": "Sam Barrott",
     "skor_yazi": "1 - 1",
-    "iy_skor_yazi": " - ",
+    "iy_skor_yazi": "1 - 1",
     "skor": {
       "ev": 1,
       "deplasman": 1,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "iy_ev": 1,
+      "iy_deplasman": 1
     }
   },
   {
@@ -494,13 +494,13 @@
     "ev_logo": "https://crests.football-data.org/67.png",
     "dep_logo": "https://crests.football-data.org/71.png",
     "hakem": "Paul Tierney",
-    "skor_yazi": "0 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "0 - 1",
+    "iy_skor_yazi": "0 - 1",
     "skor": {
       "ev": 0,
-      "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "deplasman": 1,
+      "iy_ev": 0,
+      "iy_deplasman": 1
     }
   },
   {
@@ -518,13 +518,13 @@
     "ev_logo": "https://crests.football-data.org/110.png",
     "dep_logo": "https://crests.football-data.org/102.png",
     "hakem": "Juan Luca Sacchi",
-    "skor_yazi": "0 - 1",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "2 - 2",
+    "iy_skor_yazi": "1 - 2",
     "skor": {
-      "ev": 0,
-      "deplasman": 1,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 2,
+      "deplasman": 2,
+      "iy_ev": 1,
+      "iy_deplasman": 2
     }
   },
   {
@@ -535,20 +535,20 @@
     "tarih_tr": "2026-12-06",
     "saat_tr": "17:30",
     "tarih_saat_utc": "2026-12-06T14:30:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "IN_PLAY",
+    "durum": "Canli",
     "ev_sahibi": "FC Schalke 04",
     "deplasman": "Borussia Dortmund",
     "ev_logo": "https://crests.football-data.org/6.png",
     "dep_logo": "https://crests.football-data.org/4.png",
-    "hakem": null,
-    "skor_yazi": " - ",
-    "iy_skor_yazi": " - ",
+    "hakem": "Sven Jablonski",
+    "skor_yazi": "0 - 1",
+    "iy_skor_yazi": "0 - 1",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 0,
+      "deplasman": 1,
+      "iy_ev": 0,
+      "iy_deplasman": 1
     }
   },
   {
@@ -559,18 +559,18 @@
     "tarih_tr": "2026-12-06",
     "saat_tr": "18:15",
     "tarih_saat_utc": "2026-12-06T15:15:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "IN_PLAY",
+    "durum": "Canli",
     "ev_sahibi": "Athletic Club",
     "deplasman": "Real Madrid CF",
     "ev_logo": "https://crests.football-data.org/77.png",
     "dep_logo": "https://crests.football-data.org/86.png",
     "hakem": "Víctor García Verdura",
-    "skor_yazi": " - ",
+    "skor_yazi": "0 - 0",
     "iy_skor_yazi": " - ",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 0,
+      "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
     }
@@ -655,13 +655,13 @@
     "tarih_tr": "2026-12-06",
     "saat_tr": "19:30",
     "tarih_saat_utc": "2026-12-06T16:30:00Z",
-    "durum_kod": "TIMED",
+    "durum_kod": "SCHEDULED",
     "durum": "Baslamadi",
     "ev_sahibi": "SV 07 Elversberg",
     "deplasman": "VfB Stuttgart",
     "ev_logo": "https://crests.football-data.org/719.png",
     "dep_logo": "https://crests.football-data.org/10.png",
-    "hakem": null,
+    "hakem": "Max Burda",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -709,7 +709,7 @@
     "deplasman": "Udinese Calcio",
     "ev_logo": "https://crests.football-data.org/109.png",
     "dep_logo": "https://crests.football-data.org/115.png",
-    "hakem": null,
+    "hakem": "Rosario Abisso",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
