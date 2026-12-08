@@ -79,18 +79,18 @@
     "tarih_tr": "2026-12-08",
     "saat_tr": "20:45",
     "tarih_saat_utc": "2026-12-08T17:45:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Viking FK",
     "deplasman": "Feyenoord Rotterdam",
     "ev_logo": "https://crests.football-data.org/5720.png",
     "dep_logo": "https://crests.football-data.org/675.png",
     "hakem": "Andrea Colombo",
-    "skor_yazi": "2 - 1",
+    "skor_yazi": "3 - 3",
     "iy_skor_yazi": "2 - 1",
     "skor": {
-      "ev": 2,
-      "deplasman": 1,
+      "ev": 3,
+      "deplasman": 3,
       "iy_ev": 2,
       "iy_deplasman": 1
     }
@@ -103,18 +103,18 @@
     "tarih_tr": "2026-12-08",
     "saat_tr": "20:45",
     "tarih_saat_utc": "2026-12-08T17:45:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Villarreal CF",
     "deplasman": "Sabah FK",
     "ev_logo": "https://crests.football-data.org/94.png",
     "dep_logo": "https://crests.football-data.org/10233.png",
     "hakem": "Irfan Peljto",
-    "skor_yazi": "2 - 1",
+    "skor_yazi": "4 - 2",
     "iy_skor_yazi": "2 - 1",
     "skor": {
-      "ev": 2,
-      "deplasman": 1,
+      "ev": 4,
+      "deplasman": 2,
       "iy_ev": 2,
       "iy_deplasman": 1
     }
@@ -133,7 +133,7 @@
     "deplasman": "Norwich City FC",
     "ev_logo": "https://crests.football-data.org/59.png",
     "dep_logo": "https://crests.football-data.org/68.png",
-    "hakem": null,
+    "hakem": "Aaron Hallam",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -157,7 +157,7 @@
     "deplasman": "Sheffield United FC",
     "ev_logo": "https://crests.football-data.org/384.png",
     "dep_logo": "https://crests.football-data.org/356.png",
-    "hakem": null,
+    "hakem": "David Webb",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -181,7 +181,7 @@
     "deplasman": "Wolverhampton Wanderers FC",
     "ev_logo": "https://crests.football-data.org/69.png",
     "dep_logo": "https://crests.football-data.org/76.png",
-    "hakem": null,
+    "hakem": "Adam Herczeg",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -205,7 +205,7 @@
     "deplasman": "Bolton Wanderers FC",
     "ev_logo": "https://crests.football-data.org/72.png",
     "dep_logo": "https://crests.football-data.org/60.png",
-    "hakem": null,
+    "hakem": "Oliver Langford",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -229,7 +229,7 @@
     "deplasman": "Cardiff City FC",
     "ev_logo": "https://crests.football-data.org/74.png",
     "dep_logo": "https://crests.football-data.org/715.png",
-    "hakem": null,
+    "hakem": "Edward Duckworth",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -253,7 +253,7 @@
     "deplasman": "Charlton Athletic FC",
     "ev_logo": "https://crests.football-data.org/404.png",
     "dep_logo": "https://crests.football-data.org/348.png",
-    "hakem": null,
+    "hakem": "Rob Smith",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
