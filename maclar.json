@@ -1,125 +1,5 @@
 [
   {
-    "id": 558503,
-    "kaynak": "football-data",
-    "lig_kodu": "SA",
-    "lig": "Serie A",
-    "tarih_tr": "2026-12-07",
-    "saat_tr": "22:45",
-    "tarih_saat_utc": "2026-12-07T19:45:00Z",
-    "durum_kod": "FINISHED",
-    "durum": "Bitti",
-    "ev_sahibi": "ACF Fiorentina",
-    "deplasman": "Cagliari Calcio",
-    "ev_logo": "https://crests.football-data.org/99.png",
-    "dep_logo": "https://crests.football-data.org/104.png",
-    "hakem": "Kevin Bonacina",
-    "skor_yazi": "3 - 1",
-    "iy_skor_yazi": "2 - 1",
-    "skor": {
-      "ev": 3,
-      "deplasman": 1,
-      "iy_ev": 2,
-      "iy_deplasman": 1
-    }
-  },
-  {
-    "id": 564769,
-    "kaynak": "football-data",
-    "lig_kodu": "PD",
-    "lig": "Primera Division",
-    "tarih_tr": "2026-12-07",
-    "saat_tr": "23:00",
-    "tarih_saat_utc": "2026-12-07T20:00:00Z",
-    "durum_kod": "FINISHED",
-    "durum": "Bitti",
-    "ev_sahibi": "Sevilla FC",
-    "deplasman": "Málaga CF",
-    "ev_logo": "https://crests.football-data.org/559.png",
-    "dep_logo": "https://crests.football-data.org/84.png",
-    "hakem": "Francisco Hernández Maeso",
-    "skor_yazi": "6 - 1",
-    "iy_skor_yazi": "2 - 1",
-    "skor": {
-      "ev": 6,
-      "deplasman": 1,
-      "iy_ev": 2,
-      "iy_deplasman": 1
-    }
-  },
-  {
-    "id": 567367,
-    "kaynak": "football-data",
-    "lig_kodu": "PPL",
-    "lig": "Primeira Liga",
-    "tarih_tr": "2026-12-07",
-    "saat_tr": "23:15",
-    "tarih_saat_utc": "2026-12-07T20:15:00Z",
-    "durum_kod": "FINISHED",
-    "durum": "Bitti",
-    "ev_sahibi": "FC Alverca",
-    "deplasman": "Moreirense FC",
-    "ev_logo": "https://crests.football-data.org/7822.png",
-    "dep_logo": "https://crests.football-data.org/583.png",
-    "hakem": "Anzhony Rodrigues",
-    "skor_yazi": "4 - 2",
-    "iy_skor_yazi": "2 - 0",
-    "skor": {
-      "ev": 4,
-      "deplasman": 2,
-      "iy_ev": 2,
-      "iy_deplasman": 0
-    }
-  },
-  {
-    "id": 575414,
-    "kaynak": "football-data",
-    "lig_kodu": "CL",
-    "lig": "UEFA Champions League",
-    "tarih_tr": "2026-12-08",
-    "saat_tr": "20:45",
-    "tarih_saat_utc": "2026-12-08T17:45:00Z",
-    "durum_kod": "FINISHED",
-    "durum": "Bitti",
-    "ev_sahibi": "Viking FK",
-    "deplasman": "Feyenoord Rotterdam",
-    "ev_logo": "https://crests.football-data.org/5720.png",
-    "dep_logo": "https://crests.football-data.org/675.png",
-    "hakem": "Andrea Colombo",
-    "skor_yazi": "3 - 2",
-    "iy_skor_yazi": "2 - 1",
-    "skor": {
-      "ev": 3,
-      "deplasman": 2,
-      "iy_ev": 2,
-      "iy_deplasman": 1
-    }
-  },
-  {
-    "id": 575413,
-    "kaynak": "football-data",
-    "lig_kodu": "CL",
-    "lig": "UEFA Champions League",
-    "tarih_tr": "2026-12-08",
-    "saat_tr": "20:45",
-    "tarih_saat_utc": "2026-12-08T17:45:00Z",
-    "durum_kod": "FINISHED",
-    "durum": "Bitti",
-    "ev_sahibi": "Villarreal CF",
-    "deplasman": "Sabah FK",
-    "ev_logo": "https://crests.football-data.org/94.png",
-    "dep_logo": "https://crests.football-data.org/10233.png",
-    "hakem": "Irfan Peljto",
-    "skor_yazi": "4 - 2",
-    "iy_skor_yazi": "2 - 1",
-    "skor": {
-      "ev": 4,
-      "deplasman": 2,
-      "iy_ev": 2,
-      "iy_deplasman": 1
-    }
-  },
-  {
     "id": 561990,
     "kaynak": "football-data",
     "lig_kodu": "ELC",
@@ -134,11 +14,11 @@
     "ev_logo": "https://crests.football-data.org/59.png",
     "dep_logo": "https://crests.football-data.org/68.png",
     "hakem": "Aaron Hallam",
-    "skor_yazi": "0 - 1",
+    "skor_yazi": "2 - 2",
     "iy_skor_yazi": "0 - 1",
     "skor": {
-      "ev": 0,
-      "deplasman": 1,
+      "ev": 2,
+      "deplasman": 2,
       "iy_ev": 0,
       "iy_deplasman": 1
     }
@@ -158,13 +38,13 @@
     "ev_logo": "https://crests.football-data.org/384.png",
     "dep_logo": "https://crests.football-data.org/356.png",
     "hakem": "David Webb",
-    "skor_yazi": "1 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "2 - 0",
+    "iy_skor_yazi": "1 - 0",
     "skor": {
-      "ev": 1,
+      "ev": 2,
       "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "iy_ev": 1,
+      "iy_deplasman": 0
     }
   },
   {
@@ -182,11 +62,11 @@
     "ev_logo": "https://crests.football-data.org/69.png",
     "dep_logo": "https://crests.football-data.org/76.png",
     "hakem": "Adam Herczeg",
-    "skor_yazi": "0 - 0",
+    "skor_yazi": "0 - 1",
     "iy_skor_yazi": "0 - 0",
     "skor": {
       "ev": 0,
-      "deplasman": 0,
+      "deplasman": 1,
       "iy_ev": 0,
       "iy_deplasman": 0
     }
@@ -206,11 +86,11 @@
     "ev_logo": "https://crests.football-data.org/72.png",
     "dep_logo": "https://crests.football-data.org/60.png",
     "hakem": "Oliver Langford",
-    "skor_yazi": "0 - 1",
+    "skor_yazi": "0 - 2",
     "iy_skor_yazi": "0 - 1",
     "skor": {
       "ev": 0,
-      "deplasman": 1,
+      "deplasman": 2,
       "iy_ev": 0,
       "iy_deplasman": 1
     }
@@ -230,13 +110,13 @@
     "ev_logo": "https://crests.football-data.org/74.png",
     "dep_logo": "https://crests.football-data.org/715.png",
     "hakem": "Edward Duckworth",
-    "skor_yazi": "1 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "1 - 1",
+    "iy_skor_yazi": "1 - 0",
     "skor": {
       "ev": 1,
-      "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "deplasman": 1,
+      "iy_ev": 1,
+      "iy_deplasman": 0
     }
   },
   {
@@ -254,10 +134,10 @@
     "ev_logo": "https://crests.football-data.org/404.png",
     "dep_logo": "https://crests.football-data.org/348.png",
     "hakem": "Rob Smith",
-    "skor_yazi": "0 - 0",
+    "skor_yazi": "1 - 0",
     "iy_skor_yazi": "0 - 0",
     "skor": {
-      "ev": 0,
+      "ev": 1,
       "deplasman": 0,
       "iy_ev": 0,
       "iy_deplasman": 0
@@ -279,12 +159,12 @@
     "dep_logo": "https://crests.football-data.org/498.png",
     "hakem": "István Kovács",
     "skor_yazi": "0 - 0",
-    "iy_skor_yazi": " - ",
+    "iy_skor_yazi": "0 - 0",
     "skor": {
       "ev": 0,
       "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "iy_ev": 0,
+      "iy_deplasman": 0
     }
   },
   {
@@ -302,13 +182,13 @@
     "ev_logo": "https://crests.football-data.org/58.png",
     "dep_logo": "https://crests.football-data.org/524.png",
     "hakem": "Alejandro Hernández Hernández",
-    "skor_yazi": "0 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "1 - 0",
+    "iy_skor_yazi": "1 - 0",
     "skor": {
-      "ev": 0,
+      "ev": 1,
       "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "iy_ev": 1,
+      "iy_deplasman": 0
     }
   },
   {
@@ -326,13 +206,13 @@
     "ev_logo": "https://crests.football-data.org/81.png",
     "dep_logo": "https://crests.football-data.org/65.png",
     "hakem": "Clément Turpin",
-    "skor_yazi": "0 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "1 - 0",
+    "iy_skor_yazi": "1 - 0",
     "skor": {
-      "ev": 0,
+      "ev": 1,
       "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "iy_ev": 1,
+      "iy_deplasman": 0
     }
   },
   {
@@ -350,13 +230,13 @@
     "ev_logo": "https://crests.football-data.org/5.png",
     "dep_logo": "https://crests.football-data.org/930.png",
     "hakem": "Goga Kikacheishvili",
-    "skor_yazi": "1 - 1",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "2 - 4",
+    "iy_skor_yazi": "1 - 3",
     "skor": {
-      "ev": 1,
-      "deplasman": 1,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 2,
+      "deplasman": 4,
+      "iy_ev": 1,
+      "iy_deplasman": 3
     }
   },
   {
@@ -374,13 +254,13 @@
     "ev_logo": "https://crests.football-data.org/66.png",
     "dep_logo": "https://crests.football-data.org/721.png",
     "hakem": "Davide Massa",
-    "skor_yazi": "0 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "1 - 1",
+    "iy_skor_yazi": "1 - 0",
     "skor": {
-      "ev": 0,
-      "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 1,
+      "deplasman": 1,
+      "iy_ev": 1,
+      "iy_deplasman": 0
     }
   },
   {
@@ -398,13 +278,13 @@
     "ev_logo": "https://crests.football-data.org/1899.png",
     "dep_logo": "https://crests.football-data.org/610.png",
     "hakem": "Sandro Schärer",
-    "skor_yazi": "1 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "1 - 2",
+    "iy_skor_yazi": "1 - 1",
     "skor": {
       "ev": 1,
-      "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "deplasman": 2,
+      "iy_ev": 1,
+      "iy_deplasman": 1
     }
   },
   {
@@ -422,13 +302,13 @@
     "ev_logo": "https://crests.football-data.org/113.png",
     "dep_logo": "https://crests.football-data.org/851.png",
     "hakem": "Felix Zwayer",
-    "skor_yazi": "1 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "1 - 1",
+    "iy_skor_yazi": "1 - 1",
     "skor": {
       "ev": 1,
-      "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "deplasman": 1,
+      "iy_ev": 1,
+      "iy_deplasman": 1
     }
   },
   {
@@ -446,13 +326,13 @@
     "ev_logo": "https://crests.football-data.org/332.png",
     "dep_logo": "https://crests.football-data.org/346.png",
     "hakem": "Gavin Ward",
-    "skor_yazi": "1 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "2 - 2",
+    "iy_skor_yazi": "2 - 0",
     "skor": {
-      "ev": 1,
-      "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 2,
+      "deplasman": 2,
+      "iy_ev": 2,
+      "iy_deplasman": 0
     }
   },
   {
@@ -470,11 +350,347 @@
     "ev_logo": "https://crests.football-data.org/563.png",
     "dep_logo": "https://crests.football-data.org/343.png",
     "hakem": "Thomas Kirk",
+    "skor_yazi": "0 - 2",
+    "iy_skor_yazi": "0 - 1",
+    "skor": {
+      "ev": 0,
+      "deplasman": 2,
+      "iy_ev": 0,
+      "iy_deplasman": 1
+    }
+  },
+  {
+    "id": 575422,
+    "kaynak": "football-data",
+    "lig_kodu": "CL",
+    "lig": "UEFA Champions League",
+    "tarih_tr": "2026-12-09",
+    "saat_tr": "20:45",
+    "tarih_saat_utc": "2026-12-09T17:45:00Z",
+    "durum_kod": "TIMED",
+    "durum": "Baslamadi",
+    "ev_sahibi": "Real Betis Balompié",
+    "deplasman": "Como 1907",
+    "ev_logo": "https://crests.football-data.org/90.png",
+    "dep_logo": "https://crests.football-data.org/7397.png",
+    "hakem": null,
+    "skor_yazi": " - ",
+    "iy_skor_yazi": " - ",
+    "skor": {
+      "ev": null,
+      "deplasman": null,
+      "iy_ev": null,
+      "iy_deplasman": null
+    }
+  },
+  {
+    "id": 575423,
+    "kaynak": "football-data",
+    "lig_kodu": "CL",
+    "lig": "UEFA Champions League",
+    "tarih_tr": "2026-12-09",
+    "saat_tr": "20:45",
+    "tarih_saat_utc": "2026-12-09T17:45:00Z",
+    "durum_kod": "TIMED",
+    "durum": "Baslamadi",
+    "ev_sahibi": "ŠK Slovan Bratislava",
+    "deplasman": "FK Shakhtar Donetsk",
+    "ev_logo": "https://crests.football-data.org/7509.png",
+    "dep_logo": "https://crests.football-data.org/1887.png",
+    "hakem": null,
+    "skor_yazi": " - ",
+    "iy_skor_yazi": " - ",
+    "skor": {
+      "ev": null,
+      "deplasman": null,
+      "iy_ev": null,
+      "iy_deplasman": null
+    }
+  },
+  {
+    "id": 564698,
+    "kaynak": "football-data",
+    "lig_kodu": "PD",
+    "lig": "Primera Division",
+    "tarih_tr": "2026-12-09",
+    "saat_tr": "22:00",
+    "tarih_saat_utc": "2026-12-09T19:00:00Z",
+    "durum_kod": "TIMED",
+    "durum": "Baslamadi",
+    "ev_sahibi": "Rayo Vallecano de Madrid",
+    "deplasman": "Athletic Club",
+    "ev_logo": "https://crests.football-data.org/87.png",
+    "dep_logo": "https://crests.football-data.org/77.png",
+    "hakem": "José Sánchez Martínez",
     "skor_yazi": "0 - 0",
     "iy_skor_yazi": " - ",
     "skor": {
       "ev": 0,
       "deplasman": 0,
+      "iy_ev": null,
+      "iy_deplasman": null
+    }
+  },
+  {
+    "id": 562000,
+    "kaynak": "football-data",
+    "lig_kodu": "ELC",
+    "lig": "Championship",
+    "tarih_tr": "2026-12-09",
+    "saat_tr": "22:45",
+    "tarih_saat_utc": "2026-12-09T19:45:00Z",
+    "durum_kod": "SCHEDULED",
+    "durum": "Baslamadi",
+    "ev_sahibi": "Derby County FC",
+    "deplasman": "Bristol City FC",
+    "ev_logo": "https://crests.football-data.org/342.png",
+    "dep_logo": "https://crests.football-data.org/387.png",
+    "hakem": null,
+    "skor_yazi": " - ",
+    "iy_skor_yazi": " - ",
+    "skor": {
+      "ev": null,
+      "deplasman": null,
+      "iy_ev": null,
+      "iy_deplasman": null
+    }
+  },
+  {
+    "id": 561999,
+    "kaynak": "football-data",
+    "lig_kodu": "ELC",
+    "lig": "Championship",
+    "tarih_tr": "2026-12-09",
+    "saat_tr": "22:45",
+    "tarih_saat_utc": "2026-12-09T19:45:00Z",
+    "durum_kod": "SCHEDULED",
+    "durum": "Baslamadi",
+    "ev_sahibi": "Lincoln City FC",
+    "deplasman": "Stoke City FC",
+    "ev_logo": "https://crests.football-data.org/1126.png",
+    "dep_logo": "https://crests.football-data.org/70.png",
+    "hakem": null,
+    "skor_yazi": " - ",
+    "iy_skor_yazi": " - ",
+    "skor": {
+      "ev": null,
+      "deplasman": null,
+      "iy_ev": null,
+      "iy_deplasman": null
+    }
+  },
+  {
+    "id": 561998,
+    "kaynak": "football-data",
+    "lig_kodu": "ELC",
+    "lig": "Championship",
+    "tarih_tr": "2026-12-09",
+    "saat_tr": "22:45",
+    "tarih_saat_utc": "2026-12-09T19:45:00Z",
+    "durum_kod": "SCHEDULED",
+    "durum": "Baslamadi",
+    "ev_sahibi": "Preston North End FC",
+    "deplasman": "Portsmouth FC",
+    "ev_logo": "https://crests.football-data.org/1081.png",
+    "dep_logo": "https://crests.football-data.org/325.png",
+    "hakem": null,
+    "skor_yazi": " - ",
+    "iy_skor_yazi": " - ",
+    "skor": {
+      "ev": null,
+      "deplasman": null,
+      "iy_ev": null,
+      "iy_deplasman": null
+    }
+  },
+  {
+    "id": 575280,
+    "kaynak": "football-data",
+    "lig_kodu": "CL",
+    "lig": "UEFA Champions League",
+    "tarih_tr": "2026-12-09",
+    "saat_tr": "23:00",
+    "tarih_saat_utc": "2026-12-09T20:00:00Z",
+    "durum_kod": "TIMED",
+    "durum": "Baslamadi",
+    "ev_sahibi": "Arsenal FC",
+    "deplasman": "Real Madrid CF",
+    "ev_logo": "https://crests.football-data.org/57.png",
+    "dep_logo": "https://crests.football-data.org/86.png",
+    "hakem": null,
+    "skor_yazi": " - ",
+    "iy_skor_yazi": " - ",
+    "skor": {
+      "ev": null,
+      "deplasman": null,
+      "iy_ev": null,
+      "iy_deplasman": null
+    }
+  },
+  {
+    "id": 575286,
+    "kaynak": "football-data",
+    "lig_kodu": "CL",
+    "lig": "UEFA Champions League",
+    "tarih_tr": "2026-12-09",
+    "saat_tr": "23:00",
+    "tarih_saat_utc": "2026-12-09T20:00:00Z",
+    "durum_kod": "TIMED",
+    "durum": "Baslamadi",
+    "ev_sahibi": "Borussia Dortmund",
+    "deplasman": "FC Internazionale Milano",
+    "ev_logo": "https://crests.football-data.org/4.png",
+    "dep_logo": "https://crests.football-data.org/108.png",
+    "hakem": null,
+    "skor_yazi": " - ",
+    "iy_skor_yazi": " - ",
+    "skor": {
+      "ev": null,
+      "deplasman": null,
+      "iy_ev": null,
+      "iy_deplasman": null
+    }
+  },
+  {
+    "id": 575317,
+    "kaynak": "football-data",
+    "lig_kodu": "CL",
+    "lig": "UEFA Champions League",
+    "tarih_tr": "2026-12-09",
+    "saat_tr": "23:00",
+    "tarih_saat_utc": "2026-12-09T20:00:00Z",
+    "durum_kod": "TIMED",
+    "durum": "Baslamadi",
+    "ev_sahibi": "LASK Linz",
+    "deplasman": "Fenerbahçe SK",
+    "ev_logo": "https://crests.football-data.org/2016.png",
+    "dep_logo": "https://crests.football-data.org/613.png",
+    "hakem": null,
+    "skor_yazi": " - ",
+    "iy_skor_yazi": " - ",
+    "skor": {
+      "ev": null,
+      "deplasman": null,
+      "iy_ev": null,
+      "iy_deplasman": null
+    }
+  },
+  {
+    "id": 575295,
+    "kaynak": "football-data",
+    "lig_kodu": "CL",
+    "lig": "UEFA Champions League",
+    "tarih_tr": "2026-12-09",
+    "saat_tr": "23:00",
+    "tarih_saat_utc": "2026-12-09T20:00:00Z",
+    "durum_kod": "TIMED",
+    "durum": "Baslamadi",
+    "ev_sahibi": "Liverpool FC",
+    "deplasman": "FC Porto",
+    "ev_logo": "https://crests.football-data.org/64.png",
+    "dep_logo": "https://crests.football-data.org/503.png",
+    "hakem": null,
+    "skor_yazi": " - ",
+    "iy_skor_yazi": " - ",
+    "skor": {
+      "ev": null,
+      "deplasman": null,
+      "iy_ev": null,
+      "iy_deplasman": null
+    }
+  },
+  {
+    "id": 575290,
+    "kaynak": "football-data",
+    "lig_kodu": "CL",
+    "lig": "UEFA Champions League",
+    "tarih_tr": "2026-12-09",
+    "saat_tr": "23:00",
+    "tarih_saat_utc": "2026-12-09T20:00:00Z",
+    "durum_kod": "TIMED",
+    "durum": "Baslamadi",
+    "ev_sahibi": "PSV",
+    "deplasman": "Club Atlético de Madrid",
+    "ev_logo": "https://crests.football-data.org/674.png",
+    "dep_logo": "https://crests.football-data.org/78.png",
+    "hakem": null,
+    "skor_yazi": " - ",
+    "iy_skor_yazi": " - ",
+    "skor": {
+      "ev": null,
+      "deplasman": null,
+      "iy_ev": null,
+      "iy_deplasman": null
+    }
+  },
+  {
+    "id": 575315,
+    "kaynak": "football-data",
+    "lig_kodu": "CL",
+    "lig": "UEFA Champions League",
+    "tarih_tr": "2026-12-09",
+    "saat_tr": "23:00",
+    "tarih_saat_utc": "2026-12-09T20:00:00Z",
+    "durum_kod": "TIMED",
+    "durum": "Baslamadi",
+    "ev_sahibi": "Racing Club de Lens",
+    "deplasman": "FK Bodø/Glimt",
+    "ev_logo": "https://crests.football-data.org/546.png",
+    "dep_logo": "https://crests.football-data.org/5721.png",
+    "hakem": null,
+    "skor_yazi": " - ",
+    "iy_skor_yazi": " - ",
+    "skor": {
+      "ev": null,
+      "deplasman": null,
+      "iy_ev": null,
+      "iy_deplasman": null
+    }
+  },
+  {
+    "id": 575322,
+    "kaynak": "football-data",
+    "lig_kodu": "CL",
+    "lig": "UEFA Champions League",
+    "tarih_tr": "2026-12-09",
+    "saat_tr": "23:00",
+    "tarih_saat_utc": "2026-12-09T20:00:00Z",
+    "durum_kod": "TIMED",
+    "durum": "Baslamadi",
+    "ev_sahibi": "VfB Stuttgart",
+    "deplasman": "Lille OSC",
+    "ev_logo": "https://crests.football-data.org/10.png",
+    "dep_logo": "https://crests.football-data.org/521.png",
+    "hakem": null,
+    "skor_yazi": " - ",
+    "iy_skor_yazi": " - ",
+    "skor": {
+      "ev": null,
+      "deplasman": null,
+      "iy_ev": null,
+      "iy_deplasman": null
+    }
+  },
+  {
+    "id": 561997,
+    "kaynak": "football-data",
+    "lig_kodu": "ELC",
+    "lig": "Championship",
+    "tarih_tr": "2026-12-09",
+    "saat_tr": "23:00",
+    "tarih_saat_utc": "2026-12-09T20:00:00Z",
+    "durum_kod": "SCHEDULED",
+    "durum": "Baslamadi",
+    "ev_sahibi": "Southampton FC",
+    "deplasman": "Burnley FC",
+    "ev_logo": "https://crests.football-data.org/340.png",
+    "dep_logo": "https://crests.football-data.org/328.png",
+    "hakem": null,
+    "skor_yazi": " - ",
+    "iy_skor_yazi": " - ",
+    "skor": {
+      "ev": null,
+      "deplasman": null,
       "iy_ev": null,
       "iy_deplasman": null
     }
