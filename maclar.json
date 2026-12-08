@@ -79,20 +79,20 @@
     "tarih_tr": "2026-12-08",
     "saat_tr": "20:45",
     "tarih_saat_utc": "2026-12-08T17:45:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "IN_PLAY",
+    "durum": "Canli",
     "ev_sahibi": "Viking FK",
     "deplasman": "Feyenoord Rotterdam",
     "ev_logo": "https://crests.football-data.org/5720.png",
     "dep_logo": "https://crests.football-data.org/675.png",
     "hakem": "Andrea Colombo",
-    "skor_yazi": " - ",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "2 - 1",
+    "iy_skor_yazi": "2 - 1",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 2,
+      "deplasman": 1,
+      "iy_ev": 2,
+      "iy_deplasman": 1
     }
   },
   {
@@ -103,20 +103,20 @@
     "tarih_tr": "2026-12-08",
     "saat_tr": "20:45",
     "tarih_saat_utc": "2026-12-08T17:45:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "IN_PLAY",
+    "durum": "Canli",
     "ev_sahibi": "Villarreal CF",
     "deplasman": "Sabah FK",
     "ev_logo": "https://crests.football-data.org/94.png",
     "dep_logo": "https://crests.football-data.org/10233.png",
     "hakem": "Irfan Peljto",
-    "skor_yazi": " - ",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "2 - 1",
+    "iy_skor_yazi": "2 - 1",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 2,
+      "deplasman": 1,
+      "iy_ev": 2,
+      "iy_deplasman": 1
     }
   },
   {
@@ -277,7 +277,7 @@
     "deplasman": "Sporting Clube de Portugal",
     "ev_logo": "https://crests.football-data.org/100.png",
     "dep_logo": "https://crests.football-data.org/498.png",
-    "hakem": null,
+    "hakem": "István Kovács",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -301,7 +301,7 @@
     "deplasman": "Paris Saint-Germain FC",
     "ev_logo": "https://crests.football-data.org/58.png",
     "dep_logo": "https://crests.football-data.org/524.png",
-    "hakem": null,
+    "hakem": "Alejandro Hernández Hernández",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -325,7 +325,7 @@
     "deplasman": "Manchester City FC",
     "ev_logo": "https://crests.football-data.org/81.png",
     "dep_logo": "https://crests.football-data.org/65.png",
-    "hakem": null,
+    "hakem": "Clément Turpin",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -349,7 +349,7 @@
     "deplasman": "SK Slavia Praha",
     "ev_logo": "https://crests.football-data.org/5.png",
     "dep_logo": "https://crests.football-data.org/930.png",
-    "hakem": null,
+    "hakem": "Goga Kikacheishvili",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -373,7 +373,7 @@
     "deplasman": "RB Leipzig",
     "ev_logo": "https://crests.football-data.org/66.png",
     "dep_logo": "https://crests.football-data.org/721.png",
-    "hakem": null,
+    "hakem": "Davide Massa",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -397,7 +397,7 @@
     "deplasman": "Galatasaray SK",
     "ev_logo": "https://crests.football-data.org/1899.png",
     "dep_logo": "https://crests.football-data.org/610.png",
-    "hakem": null,
+    "hakem": "Sandro Schärer",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -421,7 +421,7 @@
     "deplasman": "Club Brugge KV",
     "ev_logo": "https://crests.football-data.org/113.png",
     "dep_logo": "https://crests.football-data.org/851.png",
-    "hakem": null,
+    "hakem": "Felix Zwayer",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
