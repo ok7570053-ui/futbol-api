@@ -415,8 +415,8 @@
     "tarih_tr": "2026-12-09",
     "saat_tr": "22:00",
     "tarih_saat_utc": "2026-12-09T19:00:00Z",
-    "durum_kod": "CANCELLED",
-    "durum": "Iptal",
+    "durum_kod": "TIMED",
+    "durum": "Baslamadi",
     "ev_sahibi": "Rayo Vallecano de Madrid",
     "deplasman": "Athletic Club",
     "ev_logo": "https://crests.football-data.org/87.png",
@@ -517,7 +517,7 @@
     "deplasman": "Real Madrid CF",
     "ev_logo": "https://crests.football-data.org/57.png",
     "dep_logo": "https://crests.football-data.org/86.png",
-    "hakem": null,
+    "hakem": "Sven Jablonski",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -541,7 +541,7 @@
     "deplasman": "FC Internazionale Milano",
     "ev_logo": "https://crests.football-data.org/4.png",
     "dep_logo": "https://crests.football-data.org/108.png",
-    "hakem": null,
+    "hakem": "Michael Oliver",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -565,7 +565,7 @@
     "deplasman": "Fenerbahçe SK",
     "ev_logo": "https://crests.football-data.org/2016.png",
     "dep_logo": "https://crests.football-data.org/613.png",
-    "hakem": null,
+    "hakem": "João Pinheiro",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -589,7 +589,7 @@
     "deplasman": "FC Porto",
     "ev_logo": "https://crests.football-data.org/64.png",
     "dep_logo": "https://crests.football-data.org/503.png",
-    "hakem": null,
+    "hakem": "Serdar Gözübüyük",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -613,7 +613,7 @@
     "deplasman": "Club Atlético de Madrid",
     "ev_logo": "https://crests.football-data.org/674.png",
     "dep_logo": "https://crests.football-data.org/78.png",
-    "hakem": null,
+    "hakem": "Halil Meler",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -637,7 +637,7 @@
     "deplasman": "FK Bodø/Glimt",
     "ev_logo": "https://crests.football-data.org/546.png",
     "dep_logo": "https://crests.football-data.org/5721.png",
-    "hakem": null,
+    "hakem": "Danny Makkelie",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -661,7 +661,7 @@
     "deplasman": "Lille OSC",
     "ev_logo": "https://crests.football-data.org/10.png",
     "dep_logo": "https://crests.football-data.org/521.png",
-    "hakem": null,
+    "hakem": "Donatas Rumšas",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
