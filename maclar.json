@@ -703,18 +703,18 @@
     "tarih_tr": "2026-12-12",
     "saat_tr": "20:00",
     "tarih_saat_utc": "2026-12-12T17:00:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "US Lecce",
     "deplasman": "US Sassuolo Calcio",
     "ev_logo": "https://crests.football-data.org/5890.png",
     "dep_logo": "https://crests.football-data.org/471.png",
     "hakem": "Maurizio Mariani",
-    "skor_yazi": "0 - 2",
+    "skor_yazi": "0 - 1",
     "iy_skor_yazi": "0 - 1",
     "skor": {
       "ev": 0,
-      "deplasman": 2,
+      "deplasman": 1,
       "iy_ev": 0,
       "iy_deplasman": 1
     }
@@ -727,20 +727,20 @@
     "tarih_tr": "2026-12-12",
     "saat_tr": "20:30",
     "tarih_saat_utc": "2026-12-12T17:30:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Borussia Mönchengladbach",
     "deplasman": "Eintracht Frankfurt",
     "ev_logo": "https://crests.football-data.org/18.png",
     "dep_logo": "https://crests.football-data.org/19.png",
     "hakem": "Martin Petersen",
-    "skor_yazi": "1 - 1",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "2 - 2",
+    "iy_skor_yazi": "1 - 1",
     "skor": {
-      "ev": 1,
-      "deplasman": 1,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 2,
+      "deplasman": 2,
+      "iy_ev": 1,
+      "iy_deplasman": 1
     }
   },
   {
@@ -751,20 +751,20 @@
     "tarih_tr": "2026-12-12",
     "saat_tr": "20:30",
     "tarih_saat_utc": "2026-12-12T17:30:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Málaga CF",
     "deplasman": "FC Barcelona",
     "ev_logo": "https://crests.football-data.org/84.png",
     "dep_logo": "https://crests.football-data.org/81.png",
     "hakem": "Miguel Sesma Espinosa",
-    "skor_yazi": "0 - 2",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "0 - 6",
+    "iy_skor_yazi": "0 - 3",
     "skor": {
       "ev": 0,
-      "deplasman": 2,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "deplasman": 6,
+      "iy_ev": 0,
+      "iy_deplasman": 3
     }
   },
   {
@@ -775,20 +775,20 @@
     "tarih_tr": "2026-12-12",
     "saat_tr": "20:30",
     "tarih_saat_utc": "2026-12-12T17:30:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Manchester City FC",
     "deplasman": "Chelsea FC",
     "ev_logo": "https://crests.football-data.org/65.png",
     "dep_logo": "https://crests.football-data.org/61.png",
     "hakem": "Sam Barrott",
-    "skor_yazi": "0 - 1",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "3 - 3",
+    "iy_skor_yazi": "0 - 1",
     "skor": {
-      "ev": 0,
-      "deplasman": 1,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 3,
+      "deplasman": 3,
+      "iy_ev": 0,
+      "iy_deplasman": 1
     }
   },
   {
@@ -806,13 +806,13 @@
     "ev_logo": "https://crests.football-data.org/673.png",
     "dep_logo": "https://crests.football-data.org/718.png",
     "hakem": "Serdar Gözübüyük",
-    "skor_yazi": "0 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "3 - 0",
+    "iy_skor_yazi": "0 - 0",
     "skor": {
-      "ev": 0,
+      "ev": 3,
       "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "iy_ev": 0,
+      "iy_deplasman": 0
     }
   },
   {
@@ -830,13 +830,13 @@
     "ev_logo": "https://crests.football-data.org/5575.png",
     "dep_logo": "https://crests.football-data.org/496.png",
     "hakem": "José Bessa",
-    "skor_yazi": "0 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "1 - 1",
+    "iy_skor_yazi": "0 - 1",
     "skor": {
-      "ev": 0,
-      "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 1,
+      "deplasman": 1,
+      "iy_ev": 0,
+      "iy_deplasman": 1
     }
   },
   {
@@ -877,7 +877,7 @@
     "deplasman": "Le Mans FC",
     "ev_logo": "https://crests.football-data.org/533.png",
     "dep_logo": "https://crests.football-data.org/535.png",
-    "hakem": null,
+    "hakem": "Thomas Vincent",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -1021,7 +1021,7 @@
     "deplasman": "Sporting Clube de Portugal",
     "ev_logo": "https://crests.football-data.org/5533.png",
     "dep_logo": "https://crests.football-data.org/498.png",
-    "hakem": null,
+    "hakem": "Miguel Nogueira",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
