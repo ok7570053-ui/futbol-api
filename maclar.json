@@ -151,20 +151,20 @@
     "tarih_tr": "2026-12-12",
     "saat_tr": "15:30",
     "tarih_saat_utc": "2026-12-12T12:30:00Z",
-    "durum_kod": "SCHEDULED",
-    "durum": "Baslamadi",
+    "durum_kod": "IN_PLAY",
+    "durum": "Canli",
     "ev_sahibi": "Preston North End FC",
     "deplasman": "Middlesbrough FC",
     "ev_logo": "https://crests.football-data.org/1081.png",
     "dep_logo": "https://crests.football-data.org/343.png",
     "hakem": "Matthew Corlett",
-    "skor_yazi": " - ",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "1 - 2",
+    "iy_skor_yazi": "0 - 1",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 1,
+      "deplasman": 2,
+      "iy_ev": 0,
+      "iy_deplasman": 1
     }
   },
   {
@@ -175,20 +175,20 @@
     "tarih_tr": "2026-12-12",
     "saat_tr": "15:30",
     "tarih_saat_utc": "2026-12-12T12:30:00Z",
-    "durum_kod": "SCHEDULED",
-    "durum": "Baslamadi",
+    "durum_kod": "IN_PLAY",
+    "durum": "Canli",
     "ev_sahibi": "Queens Park Rangers FC",
     "deplasman": "Watford FC",
     "ev_logo": "https://crests.football-data.org/69.png",
     "dep_logo": "https://crests.football-data.org/346.png",
     "hakem": "Anthony Backhouse",
-    "skor_yazi": " - ",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "2 - 1",
+    "iy_skor_yazi": "1 - 0",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 2,
+      "deplasman": 1,
+      "iy_ev": 1,
+      "iy_deplasman": 0
     }
   },
   {
@@ -199,18 +199,18 @@
     "tarih_tr": "2026-12-12",
     "saat_tr": "15:30",
     "tarih_saat_utc": "2026-12-12T12:30:00Z",
-    "durum_kod": "SCHEDULED",
-    "durum": "Baslamadi",
+    "durum_kod": "IN_PLAY",
+    "durum": "Canli",
     "ev_sahibi": "Stoke City FC",
     "deplasman": "West Bromwich Albion FC",
     "ev_logo": "https://crests.football-data.org/70.png",
     "dep_logo": "https://crests.football-data.org/74.png",
     "hakem": "John Busby",
-    "skor_yazi": " - ",
+    "skor_yazi": "1 - 0",
     "iy_skor_yazi": " - ",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 1,
+      "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
     }
@@ -223,20 +223,20 @@
     "tarih_tr": "2026-12-12",
     "saat_tr": "16:00",
     "tarih_saat_utc": "2026-12-12T13:00:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "IN_PLAY",
+    "durum": "Canli",
     "ev_sahibi": "Levante UD",
     "deplasman": "Deportivo Alavés",
     "ev_logo": "https://crests.football-data.org/88.png",
     "dep_logo": "https://crests.football-data.org/263.png",
     "hakem": "Mateo Busquets Ferrer",
-    "skor_yazi": " - ",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "2 - 0",
+    "iy_skor_yazi": "2 - 0",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 2,
+      "deplasman": 0,
+      "iy_ev": 2,
+      "iy_deplasman": 0
     }
   },
   {
@@ -541,7 +541,7 @@
     "deplasman": "Brentford FC",
     "ev_logo": "https://crests.football-data.org/63.png",
     "dep_logo": "https://crests.football-data.org/402.png",
-    "hakem": null,
+    "hakem": "Chris Kavanagh",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -565,7 +565,7 @@
     "deplasman": "Newcastle United FC",
     "ev_logo": "https://crests.football-data.org/349.png",
     "dep_logo": "https://crests.football-data.org/67.png",
-    "hakem": null,
+    "hakem": "Peter Bankes",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -589,7 +589,7 @@
     "deplasman": "Leeds United FC",
     "ev_logo": "https://crests.football-data.org/64.png",
     "dep_logo": "https://crests.football-data.org/341.png",
-    "hakem": null,
+    "hakem": "Stuart Attwell",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -613,7 +613,7 @@
     "deplasman": "Rayo Vallecano de Madrid",
     "ev_logo": "https://crests.football-data.org/94.png",
     "dep_logo": "https://crests.football-data.org/87.png",
-    "hakem": null,
+    "hakem": "Javier Alberola Rojas",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -637,7 +637,7 @@
     "deplasman": "Fortuna Sittard",
     "ev_logo": "https://crests.football-data.org/676.png",
     "dep_logo": "https://crests.football-data.org/1920.png",
-    "hakem": null,
+    "hakem": "Ingmar Oostrom",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -661,7 +661,7 @@
     "deplasman": "CD Santa Clara",
     "ev_logo": "https://crests.football-data.org/582.png",
     "dep_logo": "https://crests.football-data.org/5530.png",
-    "hakem": null,
+    "hakem": "Iancu Vasilica",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
