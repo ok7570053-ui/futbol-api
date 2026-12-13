@@ -9,6 +9,8 @@
     "tarih_saat_utc": "2026-12-12T12:30:00Z",
     "durum_kod": "FINISHED",
     "durum": "Bitti",
+    "ev_id": 1081,
+    "dep_id": 343,
     "ev_sahibi": "Preston North End FC",
     "deplasman": "Middlesbrough FC",
     "ev_logo": "https://crests.football-data.org/1081.png",
@@ -21,6 +23,32 @@
       "deplasman": 3,
       "iy_ev": 0,
       "iy_deplasman": 1
+    },
+    "ev_istatistik": {
+      "sira": 24,
+      "oynanan": 21,
+      "galibiyet": 3,
+      "beraberlik": 5,
+      "maglubiyet": 13,
+      "atilan": 21,
+      "yenilen": 37,
+      "averaj": -16,
+      "puan": 14,
+      "atilan_ort": 1.0,
+      "yenilen_ort": 1.76
+    },
+    "dep_istatistik": {
+      "sira": 1,
+      "oynanan": 21,
+      "galibiyet": 12,
+      "beraberlik": 6,
+      "maglubiyet": 3,
+      "atilan": 40,
+      "yenilen": 24,
+      "averaj": 16,
+      "puan": 42,
+      "atilan_ort": 1.9,
+      "yenilen_ort": 1.14
     }
   },
   {
@@ -33,6 +61,8 @@
     "tarih_saat_utc": "2026-12-12T12:30:00Z",
     "durum_kod": "FINISHED",
     "durum": "Bitti",
+    "ev_id": 69,
+    "dep_id": 346,
     "ev_sahibi": "Queens Park Rangers FC",
     "deplasman": "Watford FC",
     "ev_logo": "https://crests.football-data.org/69.png",
@@ -45,6 +75,32 @@
       "deplasman": 2,
       "iy_ev": 1,
       "iy_deplasman": 0
+    },
+    "ev_istatistik": {
+      "sira": 9,
+      "oynanan": 21,
+      "galibiyet": 8,
+      "beraberlik": 8,
+      "maglubiyet": 5,
+      "atilan": 30,
+      "yenilen": 24,
+      "averaj": 6,
+      "puan": 32,
+      "atilan_ort": 1.43,
+      "yenilen_ort": 1.14
+    },
+    "dep_istatistik": {
+      "sira": 22,
+      "oynanan": 21,
+      "galibiyet": 4,
+      "beraberlik": 5,
+      "maglubiyet": 12,
+      "atilan": 19,
+      "yenilen": 36,
+      "averaj": -17,
+      "puan": 17,
+      "atilan_ort": 0.9,
+      "yenilen_ort": 1.71
     }
   },
   {
@@ -57,6 +113,8 @@
     "tarih_saat_utc": "2026-12-12T12:30:00Z",
     "durum_kod": "FINISHED",
     "durum": "Bitti",
+    "ev_id": 70,
+    "dep_id": 74,
     "ev_sahibi": "Stoke City FC",
     "deplasman": "West Bromwich Albion FC",
     "ev_logo": "https://crests.football-data.org/70.png",
@@ -69,6 +127,32 @@
       "deplasman": 0,
       "iy_ev": 1,
       "iy_deplasman": 0
+    },
+    "ev_istatistik": {
+      "sira": 3,
+      "oynanan": 21,
+      "galibiyet": 13,
+      "beraberlik": 2,
+      "maglubiyet": 6,
+      "atilan": 29,
+      "yenilen": 22,
+      "averaj": 7,
+      "puan": 41,
+      "atilan_ort": 1.38,
+      "yenilen_ort": 1.05
+    },
+    "dep_istatistik": {
+      "sira": 4,
+      "oynanan": 21,
+      "galibiyet": 11,
+      "beraberlik": 6,
+      "maglubiyet": 4,
+      "atilan": 32,
+      "yenilen": 20,
+      "averaj": 12,
+      "puan": 39,
+      "atilan_ort": 1.52,
+      "yenilen_ort": 0.95
     }
   },
   {
@@ -81,6 +165,8 @@
     "tarih_saat_utc": "2026-12-12T13:00:00Z",
     "durum_kod": "FINISHED",
     "durum": "Bitti",
+    "ev_id": 88,
+    "dep_id": 263,
     "ev_sahibi": "Levante UD",
     "deplasman": "Deportivo Alavés",
     "ev_logo": "https://crests.football-data.org/88.png",
@@ -93,6 +179,32 @@
       "deplasman": 3,
       "iy_ev": 2,
       "iy_deplasman": 0
+    },
+    "ev_istatistik": {
+      "sira": 17,
+      "oynanan": 16,
+      "galibiyet": 2,
+      "beraberlik": 7,
+      "maglubiyet": 7,
+      "atilan": 22,
+      "yenilen": 30,
+      "averaj": -8,
+      "puan": 13,
+      "atilan_ort": 1.38,
+      "yenilen_ort": 1.88
+    },
+    "dep_istatistik": {
+      "sira": 9,
+      "oynanan": 16,
+      "galibiyet": 5,
+      "beraberlik": 6,
+      "maglubiyet": 5,
+      "atilan": 25,
+      "yenilen": 24,
+      "averaj": 1,
+      "puan": 21,
+      "atilan_ort": 1.56,
+      "yenilen_ort": 1.5
     }
   },
   {
@@ -105,6 +217,8 @@
     "tarih_saat_utc": "2026-12-12T14:00:00Z",
     "durum_kod": "FINISHED",
     "durum": "Bitti",
+    "ev_id": 104,
+    "dep_id": 454,
     "ev_sahibi": "Cagliari Calcio",
     "deplasman": "Venezia FC",
     "ev_logo": "https://crests.football-data.org/104.png",
@@ -117,6 +231,32 @@
       "deplasman": 0,
       "iy_ev": 0,
       "iy_deplasman": 0
+    },
+    "ev_istatistik": {
+      "sira": 12,
+      "oynanan": 15,
+      "galibiyet": 5,
+      "beraberlik": 2,
+      "maglubiyet": 8,
+      "atilan": 11,
+      "yenilen": 21,
+      "averaj": -10,
+      "puan": 17,
+      "atilan_ort": 0.73,
+      "yenilen_ort": 1.4
+    },
+    "dep_istatistik": {
+      "sira": 18,
+      "oynanan": 15,
+      "galibiyet": 3,
+      "beraberlik": 2,
+      "maglubiyet": 10,
+      "atilan": 10,
+      "yenilen": 26,
+      "averaj": -16,
+      "puan": 11,
+      "atilan_ort": 0.67,
+      "yenilen_ort": 1.73
     }
   },
   {
@@ -129,6 +269,8 @@
     "tarih_saat_utc": "2026-12-12T14:30:00Z",
     "durum_kod": "FINISHED",
     "durum": "Bitti",
+    "ev_id": 1,
+    "dep_id": 721,
     "ev_sahibi": "1. FC Köln",
     "deplasman": "RB Leipzig",
     "ev_logo": "https://crests.football-data.org/1.png",
@@ -141,6 +283,32 @@
       "deplasman": 1,
       "iy_ev": 3,
       "iy_deplasman": 1
+    },
+    "ev_istatistik": {
+      "sira": 11,
+      "oynanan": 13,
+      "galibiyet": 4,
+      "beraberlik": 4,
+      "maglubiyet": 5,
+      "atilan": 20,
+      "yenilen": 18,
+      "averaj": 2,
+      "puan": 16,
+      "atilan_ort": 1.54,
+      "yenilen_ort": 1.38
+    },
+    "dep_istatistik": {
+      "sira": 5,
+      "oynanan": 13,
+      "galibiyet": 7,
+      "beraberlik": 1,
+      "maglubiyet": 5,
+      "atilan": 36,
+      "yenilen": 23,
+      "averaj": 13,
+      "puan": 22,
+      "atilan_ort": 2.77,
+      "yenilen_ort": 1.77
     }
   },
   {
@@ -153,6 +321,8 @@
     "tarih_saat_utc": "2026-12-12T14:30:00Z",
     "durum_kod": "FINISHED",
     "durum": "Bitti",
+    "ev_id": 4,
+    "dep_id": 16,
     "ev_sahibi": "Borussia Dortmund",
     "deplasman": "FC Augsburg",
     "ev_logo": "https://crests.football-data.org/4.png",
@@ -165,6 +335,32 @@
       "deplasman": 2,
       "iy_ev": 4,
       "iy_deplasman": 0
+    },
+    "ev_istatistik": {
+      "sira": 1,
+      "oynanan": 13,
+      "galibiyet": 9,
+      "beraberlik": 3,
+      "maglubiyet": 1,
+      "atilan": 23,
+      "yenilen": 11,
+      "averaj": 12,
+      "puan": 30,
+      "atilan_ort": 1.77,
+      "yenilen_ort": 0.85
+    },
+    "dep_istatistik": {
+      "sira": 9,
+      "oynanan": 13,
+      "galibiyet": 5,
+      "beraberlik": 3,
+      "maglubiyet": 5,
+      "atilan": 31,
+      "yenilen": 25,
+      "averaj": 6,
+      "puan": 18,
+      "atilan_ort": 2.38,
+      "yenilen_ort": 1.92
     }
   },
   {
@@ -177,6 +373,8 @@
     "tarih_saat_utc": "2026-12-12T14:30:00Z",
     "durum_kod": "FINISHED",
     "durum": "Bitti",
+    "ev_id": 29,
+    "dep_id": 719,
     "ev_sahibi": "SC Paderborn 07",
     "deplasman": "SV 07 Elversberg",
     "ev_logo": "https://crests.football-data.org/29.png",
@@ -189,6 +387,32 @@
       "deplasman": 4,
       "iy_ev": 0,
       "iy_deplasman": 2
+    },
+    "ev_istatistik": {
+      "sira": 14,
+      "oynanan": 13,
+      "galibiyet": 3,
+      "beraberlik": 4,
+      "maglubiyet": 6,
+      "atilan": 17,
+      "yenilen": 21,
+      "averaj": -4,
+      "puan": 13,
+      "atilan_ort": 1.31,
+      "yenilen_ort": 1.62
+    },
+    "dep_istatistik": {
+      "sira": 8,
+      "oynanan": 13,
+      "galibiyet": 6,
+      "beraberlik": 1,
+      "maglubiyet": 6,
+      "atilan": 26,
+      "yenilen": 27,
+      "averaj": -1,
+      "puan": 19,
+      "atilan_ort": 2.0,
+      "yenilen_ort": 2.08
     }
   },
   {
@@ -201,6 +425,8 @@
     "tarih_saat_utc": "2026-12-12T14:30:00Z",
     "durum_kod": "FINISHED",
     "durum": "Bitti",
+    "ev_id": 10,
+    "dep_id": 28,
     "ev_sahibi": "VfB Stuttgart",
     "deplasman": "1. FC Union Berlin",
     "ev_logo": "https://crests.football-data.org/10.png",
@@ -213,6 +439,32 @@
       "deplasman": 1,
       "iy_ev": 1,
       "iy_deplasman": 0
+    },
+    "ev_istatistik": {
+      "sira": 10,
+      "oynanan": 13,
+      "galibiyet": 5,
+      "beraberlik": 2,
+      "maglubiyet": 6,
+      "atilan": 21,
+      "yenilen": 23,
+      "averaj": -2,
+      "puan": 17,
+      "atilan_ort": 1.62,
+      "yenilen_ort": 1.77
+    },
+    "dep_istatistik": {
+      "sira": 17,
+      "oynanan": 13,
+      "galibiyet": 1,
+      "beraberlik": 4,
+      "maglubiyet": 8,
+      "atilan": 11,
+      "yenilen": 32,
+      "averaj": -21,
+      "puan": 7,
+      "atilan_ort": 0.85,
+      "yenilen_ort": 2.46
     }
   },
   {
@@ -225,6 +477,8 @@
     "tarih_saat_utc": "2026-12-12T15:00:00Z",
     "durum_kod": "FINISHED",
     "durum": "Bitti",
+    "ev_id": 59,
+    "dep_id": 342,
     "ev_sahibi": "Blackburn Rovers FC",
     "deplasman": "Derby County FC",
     "ev_logo": "https://crests.football-data.org/59.png",
@@ -237,6 +491,32 @@
       "deplasman": 1,
       "iy_ev": 0,
       "iy_deplasman": 0
+    },
+    "ev_istatistik": {
+      "sira": 14,
+      "oynanan": 21,
+      "galibiyet": 8,
+      "beraberlik": 5,
+      "maglubiyet": 8,
+      "atilan": 29,
+      "yenilen": 31,
+      "averaj": -2,
+      "puan": 29,
+      "atilan_ort": 1.38,
+      "yenilen_ort": 1.48
+    },
+    "dep_istatistik": {
+      "sira": 21,
+      "oynanan": 21,
+      "galibiyet": 4,
+      "beraberlik": 6,
+      "maglubiyet": 11,
+      "atilan": 19,
+      "yenilen": 36,
+      "averaj": -17,
+      "puan": 18,
+      "atilan_ort": 0.9,
+      "yenilen_ort": 1.71
     }
   },
   {
@@ -249,6 +529,8 @@
     "tarih_saat_utc": "2026-12-12T15:00:00Z",
     "durum_kod": "FINISHED",
     "durum": "Bitti",
+    "ev_id": 715,
+    "dep_id": 340,
     "ev_sahibi": "Cardiff City FC",
     "deplasman": "Southampton FC",
     "ev_logo": "https://crests.football-data.org/715.png",
@@ -261,6 +543,32 @@
       "deplasman": 1,
       "iy_ev": 0,
       "iy_deplasman": 0
+    },
+    "ev_istatistik": {
+      "sira": 16,
+      "oynanan": 21,
+      "galibiyet": 6,
+      "beraberlik": 7,
+      "maglubiyet": 8,
+      "atilan": 36,
+      "yenilen": 40,
+      "averaj": -4,
+      "puan": 25,
+      "atilan_ort": 1.71,
+      "yenilen_ort": 1.9
+    },
+    "dep_istatistik": {
+      "sira": 7,
+      "oynanan": 21,
+      "galibiyet": 10,
+      "beraberlik": 6,
+      "maglubiyet": 5,
+      "atilan": 37,
+      "yenilen": 25,
+      "averaj": 12,
+      "puan": 32,
+      "atilan_ort": 1.76,
+      "yenilen_ort": 1.19
     }
   },
   {
@@ -273,6 +581,8 @@
     "tarih_saat_utc": "2026-12-12T15:00:00Z",
     "durum_kod": "FINISHED",
     "durum": "Bitti",
+    "ev_id": 348,
+    "dep_id": 72,
     "ev_sahibi": "Charlton Athletic FC",
     "deplasman": "Swansea City AFC",
     "ev_logo": "https://crests.football-data.org/348.png",
@@ -285,6 +595,32 @@
       "deplasman": 1,
       "iy_ev": 1,
       "iy_deplasman": 0
+    },
+    "ev_istatistik": {
+      "sira": 17,
+      "oynanan": 21,
+      "galibiyet": 6,
+      "beraberlik": 6,
+      "maglubiyet": 9,
+      "atilan": 21,
+      "yenilen": 30,
+      "averaj": -9,
+      "puan": 24,
+      "atilan_ort": 1.0,
+      "yenilen_ort": 1.43
+    },
+    "dep_istatistik": {
+      "sira": 6,
+      "oynanan": 21,
+      "galibiyet": 10,
+      "beraberlik": 4,
+      "maglubiyet": 7,
+      "atilan": 34,
+      "yenilen": 27,
+      "averaj": 7,
+      "puan": 34,
+      "atilan_ort": 1.62,
+      "yenilen_ort": 1.29
     }
   },
   {
@@ -297,6 +633,8 @@
     "tarih_saat_utc": "2026-12-12T15:00:00Z",
     "durum_kod": "FINISHED",
     "durum": "Bitti",
+    "ev_id": 325,
+    "dep_id": 332,
     "ev_sahibi": "Portsmouth FC",
     "deplasman": "Birmingham City FC",
     "ev_logo": "https://crests.football-data.org/325.png",
@@ -309,6 +647,32 @@
       "deplasman": 1,
       "iy_ev": 0,
       "iy_deplasman": 0
+    },
+    "ev_istatistik": {
+      "sira": 13,
+      "oynanan": 21,
+      "galibiyet": 8,
+      "beraberlik": 5,
+      "maglubiyet": 8,
+      "atilan": 23,
+      "yenilen": 23,
+      "averaj": 0,
+      "puan": 29,
+      "atilan_ort": 1.1,
+      "yenilen_ort": 1.1
+    },
+    "dep_istatistik": {
+      "sira": 5,
+      "oynanan": 21,
+      "galibiyet": 10,
+      "beraberlik": 6,
+      "maglubiyet": 5,
+      "atilan": 37,
+      "yenilen": 24,
+      "averaj": 13,
+      "puan": 36,
+      "atilan_ort": 1.76,
+      "yenilen_ort": 1.14
     }
   },
   {
@@ -321,6 +685,8 @@
     "tarih_saat_utc": "2026-12-12T15:00:00Z",
     "durum_kod": "FINISHED",
     "durum": "Bitti",
+    "ev_id": 356,
+    "dep_id": 328,
     "ev_sahibi": "Sheffield United FC",
     "deplasman": "Burnley FC",
     "ev_logo": "https://crests.football-data.org/356.png",
@@ -333,6 +699,32 @@
       "deplasman": 0,
       "iy_ev": 3,
       "iy_deplasman": 0
+    },
+    "ev_istatistik": {
+      "sira": 8,
+      "oynanan": 21,
+      "galibiyet": 8,
+      "beraberlik": 8,
+      "maglubiyet": 5,
+      "atilan": 33,
+      "yenilen": 24,
+      "averaj": 9,
+      "puan": 32,
+      "atilan_ort": 1.57,
+      "yenilen_ort": 1.14
+    },
+    "dep_istatistik": {
+      "sira": 23,
+      "oynanan": 21,
+      "galibiyet": 2,
+      "beraberlik": 10,
+      "maglubiyet": 9,
+      "atilan": 27,
+      "yenilen": 40,
+      "averaj": -13,
+      "puan": 16,
+      "atilan_ort": 1.29,
+      "yenilen_ort": 1.9
     }
   },
   {
@@ -345,6 +737,8 @@
     "tarih_saat_utc": "2026-12-12T15:00:00Z",
     "durum_kod": "FINISHED",
     "durum": "Bitti",
+    "ev_id": 563,
+    "dep_id": 387,
     "ev_sahibi": "West Ham United FC",
     "deplasman": "Bristol City FC",
     "ev_logo": "https://crests.football-data.org/563.png",
@@ -357,6 +751,32 @@
       "deplasman": 0,
       "iy_ev": 0,
       "iy_deplasman": 0
+    },
+    "ev_istatistik": {
+      "sira": 10,
+      "oynanan": 21,
+      "galibiyet": 8,
+      "beraberlik": 7,
+      "maglubiyet": 6,
+      "atilan": 42,
+      "yenilen": 28,
+      "averaj": 14,
+      "puan": 31,
+      "atilan_ort": 2.0,
+      "yenilen_ort": 1.33
+    },
+    "dep_istatistik": {
+      "sira": 20,
+      "oynanan": 21,
+      "galibiyet": 5,
+      "beraberlik": 4,
+      "maglubiyet": 12,
+      "atilan": 19,
+      "yenilen": 37,
+      "averaj": -18,
+      "puan": 19,
+      "atilan_ort": 0.9,
+      "yenilen_ort": 1.76
     }
   },
   {
@@ -369,6 +789,8 @@
     "tarih_saat_utc": "2026-12-12T15:00:00Z",
     "durum_kod": "FINISHED",
     "durum": "Bitti",
+    "ev_id": 76,
+    "dep_id": 384,
     "ev_sahibi": "Wolverhampton Wanderers FC",
     "deplasman": "Millwall FC",
     "ev_logo": "https://crests.football-data.org/76.png",
@@ -381,6 +803,32 @@
       "deplasman": 1,
       "iy_ev": 0,
       "iy_deplasman": 0
+    },
+    "ev_istatistik": {
+      "sira": 2,
+      "oynanan": 21,
+      "galibiyet": 12,
+      "beraberlik": 6,
+      "maglubiyet": 3,
+      "atilan": 37,
+      "yenilen": 21,
+      "averaj": 16,
+      "puan": 42,
+      "atilan_ort": 1.76,
+      "yenilen_ort": 1.0
+    },
+    "dep_istatistik": {
+      "sira": 18,
+      "oynanan": 21,
+      "galibiyet": 6,
+      "beraberlik": 5,
+      "maglubiyet": 10,
+      "atilan": 29,
+      "yenilen": 35,
+      "averaj": -6,
+      "puan": 23,
+      "atilan_ort": 1.38,
+      "yenilen_ort": 1.67
     }
   },
   {
@@ -393,6 +841,8 @@
     "tarih_saat_utc": "2026-12-12T15:00:00Z",
     "durum_kod": "FINISHED",
     "durum": "Bitti",
+    "ev_id": 63,
+    "dep_id": 402,
     "ev_sahibi": "Fulham FC",
     "deplasman": "Brentford FC",
     "ev_logo": "https://crests.football-data.org/63.png",
@@ -405,6 +855,32 @@
       "deplasman": 2,
       "iy_ev": 0,
       "iy_deplasman": 2
+    },
+    "ev_istatistik": {
+      "sira": 16,
+      "oynanan": 15,
+      "galibiyet": 2,
+      "beraberlik": 7,
+      "maglubiyet": 6,
+      "atilan": 15,
+      "yenilen": 20,
+      "averaj": -5,
+      "puan": 13,
+      "atilan_ort": 1.0,
+      "yenilen_ort": 1.33
+    },
+    "dep_istatistik": {
+      "sira": 4,
+      "oynanan": 15,
+      "galibiyet": 6,
+      "beraberlik": 7,
+      "maglubiyet": 2,
+      "atilan": 28,
+      "yenilen": 13,
+      "averaj": 15,
+      "puan": 25,
+      "atilan_ort": 1.87,
+      "yenilen_ort": 0.87
     }
   },
   {
@@ -417,6 +893,8 @@
     "tarih_saat_utc": "2026-12-12T15:00:00Z",
     "durum_kod": "FINISHED",
     "durum": "Bitti",
+    "ev_id": 349,
+    "dep_id": 67,
     "ev_sahibi": "Ipswich Town FC",
     "deplasman": "Newcastle United FC",
     "ev_logo": "https://crests.football-data.org/349.png",
@@ -429,6 +907,32 @@
       "deplasman": 3,
       "iy_ev": 0,
       "iy_deplasman": 3
+    },
+    "ev_istatistik": {
+      "sira": 18,
+      "oynanan": 15,
+      "galibiyet": 3,
+      "beraberlik": 3,
+      "maglubiyet": 9,
+      "atilan": 18,
+      "yenilen": 31,
+      "averaj": -13,
+      "puan": 12,
+      "atilan_ort": 1.2,
+      "yenilen_ort": 2.07
+    },
+    "dep_istatistik": {
+      "sira": 9,
+      "oynanan": 15,
+      "galibiyet": 6,
+      "beraberlik": 4,
+      "maglubiyet": 5,
+      "atilan": 21,
+      "yenilen": 20,
+      "averaj": 1,
+      "puan": 22,
+      "atilan_ort": 1.4,
+      "yenilen_ort": 1.33
     }
   },
   {
@@ -441,6 +945,8 @@
     "tarih_saat_utc": "2026-12-12T15:00:00Z",
     "durum_kod": "FINISHED",
     "durum": "Bitti",
+    "ev_id": 64,
+    "dep_id": 341,
     "ev_sahibi": "Liverpool FC",
     "deplasman": "Leeds United FC",
     "ev_logo": "https://crests.football-data.org/64.png",
@@ -453,6 +959,32 @@
       "deplasman": 0,
       "iy_ev": 0,
       "iy_deplasman": 0
+    },
+    "ev_istatistik": {
+      "sira": 3,
+      "oynanan": 15,
+      "galibiyet": 7,
+      "beraberlik": 5,
+      "maglubiyet": 3,
+      "atilan": 21,
+      "yenilen": 15,
+      "averaj": 6,
+      "puan": 26,
+      "atilan_ort": 1.4,
+      "yenilen_ort": 1.0
+    },
+    "dep_istatistik": {
+      "sira": 6,
+      "oynanan": 15,
+      "galibiyet": 6,
+      "beraberlik": 6,
+      "maglubiyet": 3,
+      "atilan": 19,
+      "yenilen": 12,
+      "averaj": 7,
+      "puan": 24,
+      "atilan_ort": 1.27,
+      "yenilen_ort": 0.8
     }
   },
   {
@@ -465,6 +997,8 @@
     "tarih_saat_utc": "2026-12-12T15:15:00Z",
     "durum_kod": "FINISHED",
     "durum": "Bitti",
+    "ev_id": 94,
+    "dep_id": 87,
     "ev_sahibi": "Villarreal CF",
     "deplasman": "Rayo Vallecano de Madrid",
     "ev_logo": "https://crests.football-data.org/94.png",
@@ -477,6 +1011,32 @@
       "deplasman": 0,
       "iy_ev": 1,
       "iy_deplasman": 0
+    },
+    "ev_istatistik": {
+      "sira": 6,
+      "oynanan": 16,
+      "galibiyet": 7,
+      "beraberlik": 3,
+      "maglubiyet": 6,
+      "atilan": 26,
+      "yenilen": 20,
+      "averaj": 6,
+      "puan": 24,
+      "atilan_ort": 1.62,
+      "yenilen_ort": 1.25
+    },
+    "dep_istatistik": {
+      "sira": 13,
+      "oynanan": 16,
+      "galibiyet": 5,
+      "beraberlik": 3,
+      "maglubiyet": 8,
+      "atilan": 18,
+      "yenilen": 30,
+      "averaj": -12,
+      "puan": 18,
+      "atilan_ort": 1.12,
+      "yenilen_ort": 1.88
     }
   },
   {
@@ -489,6 +1049,8 @@
     "tarih_saat_utc": "2026-12-12T15:30:00Z",
     "durum_kod": "FINISHED",
     "durum": "Bitti",
+    "ev_id": 676,
+    "dep_id": 1920,
     "ev_sahibi": "FC Utrecht",
     "deplasman": "Fortuna Sittard",
     "ev_logo": "https://crests.football-data.org/676.png",
@@ -501,6 +1063,32 @@
       "deplasman": 0,
       "iy_ev": 1,
       "iy_deplasman": 0
+    },
+    "ev_istatistik": {
+      "sira": 12,
+      "oynanan": 16,
+      "galibiyet": 5,
+      "beraberlik": 3,
+      "maglubiyet": 8,
+      "atilan": 28,
+      "yenilen": 44,
+      "averaj": -16,
+      "puan": 18,
+      "atilan_ort": 1.75,
+      "yenilen_ort": 2.75
+    },
+    "dep_istatistik": {
+      "sira": 7,
+      "oynanan": 16,
+      "galibiyet": 6,
+      "beraberlik": 6,
+      "maglubiyet": 4,
+      "atilan": 22,
+      "yenilen": 23,
+      "averaj": -1,
+      "puan": 24,
+      "atilan_ort": 1.38,
+      "yenilen_ort": 1.44
     }
   },
   {
@@ -513,6 +1101,8 @@
     "tarih_saat_utc": "2026-12-12T15:30:00Z",
     "durum_kod": "FINISHED",
     "durum": "Bitti",
+    "ev_id": 582,
+    "dep_id": 5530,
     "ev_sahibi": "GD Estoril Praia",
     "deplasman": "CD Santa Clara",
     "ev_logo": "https://crests.football-data.org/582.png",
@@ -525,6 +1115,32 @@
       "deplasman": 0,
       "iy_ev": 1,
       "iy_deplasman": 0
+    },
+    "ev_istatistik": {
+      "sira": 18,
+      "oynanan": 13,
+      "galibiyet": 1,
+      "beraberlik": 3,
+      "maglubiyet": 9,
+      "atilan": 8,
+      "yenilen": 23,
+      "averaj": -15,
+      "puan": 6,
+      "atilan_ort": 0.62,
+      "yenilen_ort": 1.77
+    },
+    "dep_istatistik": {
+      "sira": 4,
+      "oynanan": 14,
+      "galibiyet": 7,
+      "beraberlik": 4,
+      "maglubiyet": 3,
+      "atilan": 20,
+      "yenilen": 12,
+      "averaj": 8,
+      "puan": 25,
+      "atilan_ort": 1.43,
+      "yenilen_ort": 0.86
     }
   },
   {
@@ -537,6 +1153,8 @@
     "tarih_saat_utc": "2026-12-12T16:15:00Z",
     "durum_kod": "FINISHED",
     "durum": "Bitti",
+    "ev_id": 524,
+    "dep_id": 1045,
     "ev_sahibi": "Paris Saint-Germain FC",
     "deplasman": "Paris FC",
     "ev_logo": "https://crests.football-data.org/524.png",
@@ -549,6 +1167,32 @@
       "deplasman": 0,
       "iy_ev": 2,
       "iy_deplasman": 0
+    },
+    "ev_istatistik": {
+      "sira": 1,
+      "oynanan": 14,
+      "galibiyet": 11,
+      "beraberlik": 2,
+      "maglubiyet": 1,
+      "atilan": 31,
+      "yenilen": 12,
+      "averaj": 19,
+      "puan": 35,
+      "atilan_ort": 2.21,
+      "yenilen_ort": 0.86
+    },
+    "dep_istatistik": {
+      "sira": 3,
+      "oynanan": 14,
+      "galibiyet": 7,
+      "beraberlik": 3,
+      "maglubiyet": 4,
+      "atilan": 21,
+      "yenilen": 13,
+      "averaj": 8,
+      "puan": 24,
+      "atilan_ort": 1.5,
+      "yenilen_ort": 0.93
     }
   },
   {
@@ -561,6 +1205,8 @@
     "tarih_saat_utc": "2026-12-12T17:00:00Z",
     "durum_kod": "FINISHED",
     "durum": "Bitti",
+    "ev_id": 5890,
+    "dep_id": 471,
     "ev_sahibi": "US Lecce",
     "deplasman": "US Sassuolo Calcio",
     "ev_logo": "https://crests.football-data.org/5890.png",
@@ -573,6 +1219,32 @@
       "deplasman": 1,
       "iy_ev": 0,
       "iy_deplasman": 1
+    },
+    "ev_istatistik": {
+      "sira": 15,
+      "oynanan": 15,
+      "galibiyet": 4,
+      "beraberlik": 1,
+      "maglubiyet": 10,
+      "atilan": 14,
+      "yenilen": 28,
+      "averaj": -14,
+      "puan": 13,
+      "atilan_ort": 0.93,
+      "yenilen_ort": 1.87
+    },
+    "dep_istatistik": {
+      "sira": 17,
+      "oynanan": 15,
+      "galibiyet": 3,
+      "beraberlik": 3,
+      "maglubiyet": 9,
+      "atilan": 18,
+      "yenilen": 33,
+      "averaj": -15,
+      "puan": 12,
+      "atilan_ort": 1.2,
+      "yenilen_ort": 2.2
     }
   },
   {
@@ -585,6 +1257,8 @@
     "tarih_saat_utc": "2026-12-12T17:30:00Z",
     "durum_kod": "FINISHED",
     "durum": "Bitti",
+    "ev_id": 18,
+    "dep_id": 19,
     "ev_sahibi": "Borussia Mönchengladbach",
     "deplasman": "Eintracht Frankfurt",
     "ev_logo": "https://crests.football-data.org/18.png",
@@ -597,6 +1271,32 @@
       "deplasman": 2,
       "iy_ev": 1,
       "iy_deplasman": 1
+    },
+    "ev_istatistik": {
+      "sira": 18,
+      "oynanan": 13,
+      "galibiyet": 1,
+      "beraberlik": 3,
+      "maglubiyet": 9,
+      "atilan": 18,
+      "yenilen": 34,
+      "averaj": -16,
+      "puan": 6,
+      "atilan_ort": 1.38,
+      "yenilen_ort": 2.62
+    },
+    "dep_istatistik": {
+      "sira": 6,
+      "oynanan": 13,
+      "galibiyet": 5,
+      "beraberlik": 5,
+      "maglubiyet": 3,
+      "atilan": 22,
+      "yenilen": 25,
+      "averaj": -3,
+      "puan": 20,
+      "atilan_ort": 1.69,
+      "yenilen_ort": 1.92
     }
   },
   {
@@ -609,6 +1309,8 @@
     "tarih_saat_utc": "2026-12-12T17:30:00Z",
     "durum_kod": "FINISHED",
     "durum": "Bitti",
+    "ev_id": 84,
+    "dep_id": 81,
     "ev_sahibi": "Málaga CF",
     "deplasman": "FC Barcelona",
     "ev_logo": "https://crests.football-data.org/84.png",
@@ -621,6 +1323,32 @@
       "deplasman": 6,
       "iy_ev": 0,
       "iy_deplasman": 3
+    },
+    "ev_istatistik": {
+      "sira": 20,
+      "oynanan": 16,
+      "galibiyet": 0,
+      "beraberlik": 5,
+      "maglubiyet": 11,
+      "atilan": 13,
+      "yenilen": 40,
+      "averaj": -27,
+      "puan": 5,
+      "atilan_ort": 0.81,
+      "yenilen_ort": 2.5
+    },
+    "dep_istatistik": {
+      "sira": 1,
+      "oynanan": 17,
+      "galibiyet": 16,
+      "beraberlik": 0,
+      "maglubiyet": 1,
+      "atilan": 68,
+      "yenilen": 18,
+      "averaj": 50,
+      "puan": 48,
+      "atilan_ort": 4.0,
+      "yenilen_ort": 1.06
     }
   },
   {
@@ -633,6 +1361,8 @@
     "tarih_saat_utc": "2026-12-12T17:30:00Z",
     "durum_kod": "FINISHED",
     "durum": "Bitti",
+    "ev_id": 65,
+    "dep_id": 61,
     "ev_sahibi": "Manchester City FC",
     "deplasman": "Chelsea FC",
     "ev_logo": "https://crests.football-data.org/65.png",
@@ -645,6 +1375,32 @@
       "deplasman": 3,
       "iy_ev": 0,
       "iy_deplasman": 1
+    },
+    "ev_istatistik": {
+      "sira": 2,
+      "oynanan": 15,
+      "galibiyet": 8,
+      "beraberlik": 4,
+      "maglubiyet": 3,
+      "atilan": 30,
+      "yenilen": 20,
+      "averaj": 10,
+      "puan": 28,
+      "atilan_ort": 2.0,
+      "yenilen_ort": 1.33
+    },
+    "dep_istatistik": {
+      "sira": 7,
+      "oynanan": 15,
+      "galibiyet": 7,
+      "beraberlik": 2,
+      "maglubiyet": 6,
+      "atilan": 30,
+      "yenilen": 27,
+      "averaj": 3,
+      "puan": 23,
+      "atilan_ort": 2.0,
+      "yenilen_ort": 1.8
     }
   },
   {
@@ -657,6 +1413,8 @@
     "tarih_saat_utc": "2026-12-12T17:45:00Z",
     "durum_kod": "FINISHED",
     "durum": "Bitti",
+    "ev_id": 673,
+    "dep_id": 718,
     "ev_sahibi": "SC Heerenveen",
     "deplasman": "Go Ahead Eagles",
     "ev_logo": "https://crests.football-data.org/673.png",
@@ -669,6 +1427,32 @@
       "deplasman": 0,
       "iy_ev": 0,
       "iy_deplasman": 0
+    },
+    "ev_istatistik": {
+      "sira": 2,
+      "oynanan": 16,
+      "galibiyet": 10,
+      "beraberlik": 3,
+      "maglubiyet": 3,
+      "atilan": 34,
+      "yenilen": 19,
+      "averaj": 15,
+      "puan": 33,
+      "atilan_ort": 2.12,
+      "yenilen_ort": 1.19
+    },
+    "dep_istatistik": {
+      "sira": 9,
+      "oynanan": 16,
+      "galibiyet": 5,
+      "beraberlik": 5,
+      "maglubiyet": 6,
+      "atilan": 27,
+      "yenilen": 37,
+      "averaj": -10,
+      "puan": 20,
+      "atilan_ort": 1.69,
+      "yenilen_ort": 2.31
     }
   },
   {
@@ -681,6 +1465,8 @@
     "tarih_saat_utc": "2026-12-12T18:00:00Z",
     "durum_kod": "FINISHED",
     "durum": "Bitti",
+    "ev_id": 5575,
+    "dep_id": 496,
     "ev_sahibi": "CS Marítimo",
     "deplasman": "Rio Ave FC",
     "ev_logo": "https://crests.football-data.org/5575.png",
@@ -693,6 +1479,32 @@
       "deplasman": 2,
       "iy_ev": 0,
       "iy_deplasman": 1
+    },
+    "ev_istatistik": {
+      "sira": 17,
+      "oynanan": 13,
+      "galibiyet": 2,
+      "beraberlik": 2,
+      "maglubiyet": 9,
+      "atilan": 13,
+      "yenilen": 28,
+      "averaj": -15,
+      "puan": 8,
+      "atilan_ort": 1.0,
+      "yenilen_ort": 2.15
+    },
+    "dep_istatistik": {
+      "sira": 14,
+      "oynanan": 14,
+      "galibiyet": 3,
+      "beraberlik": 3,
+      "maglubiyet": 8,
+      "atilan": 13,
+      "yenilen": 27,
+      "averaj": -14,
+      "puan": 12,
+      "atilan_ort": 0.93,
+      "yenilen_ort": 1.93
     }
   },
   {
@@ -705,6 +1517,8 @@
     "tarih_saat_utc": "2026-12-12T19:45:00Z",
     "durum_kod": "FINISHED",
     "durum": "Bitti",
+    "ev_id": 532,
+    "dep_id": 576,
     "ev_sahibi": "Angers SCO",
     "deplasman": "RC Strasbourg Alsace",
     "ev_logo": "https://crests.football-data.org/532.png",
@@ -717,6 +1531,32 @@
       "deplasman": 0,
       "iy_ev": 1,
       "iy_deplasman": 0
+    },
+    "ev_istatistik": {
+      "sira": 17,
+      "oynanan": 14,
+      "galibiyet": 3,
+      "beraberlik": 2,
+      "maglubiyet": 9,
+      "atilan": 13,
+      "yenilen": 30,
+      "averaj": -17,
+      "puan": 11,
+      "atilan_ort": 0.93,
+      "yenilen_ort": 2.14
+    },
+    "dep_istatistik": {
+      "sira": 15,
+      "oynanan": 14,
+      "galibiyet": 4,
+      "beraberlik": 1,
+      "maglubiyet": 9,
+      "atilan": 21,
+      "yenilen": 27,
+      "averaj": -6,
+      "puan": 13,
+      "atilan_ort": 1.5,
+      "yenilen_ort": 1.93
     }
   },
   {
@@ -729,6 +1569,8 @@
     "tarih_saat_utc": "2026-12-12T19:45:00Z",
     "durum_kod": "FINISHED",
     "durum": "Bitti",
+    "ev_id": 533,
+    "dep_id": 535,
     "ev_sahibi": "Le Havre AC",
     "deplasman": "Le Mans FC",
     "ev_logo": "https://crests.football-data.org/533.png",
@@ -741,6 +1583,32 @@
       "deplasman": 0,
       "iy_ev": 1,
       "iy_deplasman": 0
+    },
+    "ev_istatistik": {
+      "sira": 18,
+      "oynanan": 14,
+      "galibiyet": 2,
+      "beraberlik": 2,
+      "maglubiyet": 10,
+      "atilan": 14,
+      "yenilen": 28,
+      "averaj": -14,
+      "puan": 8,
+      "atilan_ort": 1.0,
+      "yenilen_ort": 2.0
+    },
+    "dep_istatistik": {
+      "sira": 13,
+      "oynanan": 14,
+      "galibiyet": 3,
+      "beraberlik": 6,
+      "maglubiyet": 5,
+      "atilan": 17,
+      "yenilen": 24,
+      "averaj": -7,
+      "puan": 15,
+      "atilan_ort": 1.21,
+      "yenilen_ort": 1.71
     }
   },
   {
@@ -753,6 +1621,8 @@
     "tarih_saat_utc": "2026-12-12T19:45:00Z",
     "durum_kod": "FINISHED",
     "durum": "Bitti",
+    "ev_id": 522,
+    "dep_id": 546,
     "ev_sahibi": "OGC Nice",
     "deplasman": "Racing Club de Lens",
     "ev_logo": "https://crests.football-data.org/522.png",
@@ -765,6 +1635,32 @@
       "deplasman": 2,
       "iy_ev": 0,
       "iy_deplasman": 1
+    },
+    "ev_istatistik": {
+      "sira": 9,
+      "oynanan": 14,
+      "galibiyet": 6,
+      "beraberlik": 2,
+      "maglubiyet": 6,
+      "atilan": 22,
+      "yenilen": 19,
+      "averaj": 3,
+      "puan": 20,
+      "atilan_ort": 1.57,
+      "yenilen_ort": 1.36
+    },
+    "dep_istatistik": {
+      "sira": 8,
+      "oynanan": 14,
+      "galibiyet": 6,
+      "beraberlik": 2,
+      "maglubiyet": 6,
+      "atilan": 25,
+      "yenilen": 20,
+      "averaj": 5,
+      "puan": 20,
+      "atilan_ort": 1.79,
+      "yenilen_ort": 1.43
     }
   },
   {
@@ -777,6 +1673,8 @@
     "tarih_saat_utc": "2026-12-12T19:45:00Z",
     "durum_kod": "FINISHED",
     "durum": "Bitti",
+    "ev_id": 512,
+    "dep_id": 531,
     "ev_sahibi": "Stade Brestois 29",
     "deplasman": "ES Troyes AC",
     "ev_logo": "https://crests.football-data.org/512.png",
@@ -789,6 +1687,32 @@
       "deplasman": 1,
       "iy_ev": 0,
       "iy_deplasman": 0
+    },
+    "ev_istatistik": {
+      "sira": 7,
+      "oynanan": 14,
+      "galibiyet": 6,
+      "beraberlik": 3,
+      "maglubiyet": 5,
+      "atilan": 23,
+      "yenilen": 17,
+      "averaj": 6,
+      "puan": 21,
+      "atilan_ort": 1.64,
+      "yenilen_ort": 1.21
+    },
+    "dep_istatistik": {
+      "sira": 14,
+      "oynanan": 14,
+      "galibiyet": 4,
+      "beraberlik": 2,
+      "maglubiyet": 8,
+      "atilan": 13,
+      "yenilen": 24,
+      "averaj": -11,
+      "puan": 14,
+      "atilan_ort": 0.93,
+      "yenilen_ort": 1.71
     }
   },
   {
@@ -801,6 +1725,8 @@
     "tarih_saat_utc": "2026-12-12T19:45:00Z",
     "durum_kod": "FINISHED",
     "durum": "Bitti",
+    "ev_id": 7397,
+    "dep_id": 103,
     "ev_sahibi": "Como 1907",
     "deplasman": "Bologna FC 1909",
     "ev_logo": "https://crests.football-data.org/7397.png",
@@ -813,6 +1739,32 @@
       "deplasman": 1,
       "iy_ev": 0,
       "iy_deplasman": 1
+    },
+    "ev_istatistik": {
+      "sira": 5,
+      "oynanan": 15,
+      "galibiyet": 10,
+      "beraberlik": 2,
+      "maglubiyet": 3,
+      "atilan": 25,
+      "yenilen": 13,
+      "averaj": 12,
+      "puan": 32,
+      "atilan_ort": 1.67,
+      "yenilen_ort": 0.87
+    },
+    "dep_istatistik": {
+      "sira": 8,
+      "oynanan": 15,
+      "galibiyet": 6,
+      "beraberlik": 4,
+      "maglubiyet": 5,
+      "atilan": 19,
+      "yenilen": 17,
+      "averaj": 2,
+      "puan": 22,
+      "atilan_ort": 1.27,
+      "yenilen_ort": 1.13
     }
   },
   {
@@ -825,6 +1777,8 @@
     "tarih_saat_utc": "2026-12-12T20:00:00Z",
     "durum_kod": "FINISHED",
     "durum": "Bitti",
+    "ev_id": 684,
+    "dep_id": 670,
     "ev_sahibi": "PEC Zwolle",
     "deplasman": "SBV Excelsior",
     "ev_logo": "https://crests.football-data.org/684.png",
@@ -837,6 +1791,32 @@
       "deplasman": 2,
       "iy_ev": 0,
       "iy_deplasman": 2
+    },
+    "ev_istatistik": {
+      "sira": 14,
+      "oynanan": 16,
+      "galibiyet": 4,
+      "beraberlik": 5,
+      "maglubiyet": 7,
+      "atilan": 17,
+      "yenilen": 28,
+      "averaj": -11,
+      "puan": 17,
+      "atilan_ort": 1.06,
+      "yenilen_ort": 1.75
+    },
+    "dep_istatistik": {
+      "sira": 8,
+      "oynanan": 15,
+      "galibiyet": 6,
+      "beraberlik": 2,
+      "maglubiyet": 7,
+      "atilan": 22,
+      "yenilen": 31,
+      "averaj": -9,
+      "puan": 20,
+      "atilan_ort": 1.47,
+      "yenilen_ort": 2.07
     }
   },
   {
@@ -849,6 +1829,8 @@
     "tarih_saat_utc": "2026-12-12T20:00:00Z",
     "durum_kod": "FINISHED",
     "durum": "Bitti",
+    "ev_id": 90,
+    "dep_id": 5335,
     "ev_sahibi": "Real Betis Balompié",
     "deplasman": "Real Racing Club de Santander",
     "ev_logo": "https://crests.football-data.org/90.png",
@@ -861,6 +1843,32 @@
       "deplasman": 1,
       "iy_ev": 0,
       "iy_deplasman": 1
+    },
+    "ev_istatistik": {
+      "sira": 4,
+      "oynanan": 16,
+      "galibiyet": 9,
+      "beraberlik": 4,
+      "maglubiyet": 3,
+      "atilan": 28,
+      "yenilen": 23,
+      "averaj": 5,
+      "puan": 31,
+      "atilan_ort": 1.75,
+      "yenilen_ort": 1.44
+    },
+    "dep_istatistik": {
+      "sira": 10,
+      "oynanan": 16,
+      "galibiyet": 6,
+      "beraberlik": 3,
+      "maglubiyet": 7,
+      "atilan": 25,
+      "yenilen": 36,
+      "averaj": -11,
+      "puan": 21,
+      "atilan_ort": 1.56,
+      "yenilen_ort": 2.25
     }
   },
   {
@@ -873,6 +1881,8 @@
     "tarih_saat_utc": "2026-12-12T20:30:00Z",
     "durum_kod": "FINISHED",
     "durum": "Bitti",
+    "ev_id": 5533,
+    "dep_id": 498,
     "ev_sahibi": "Gil Vicente FC",
     "deplasman": "Sporting Clube de Portugal",
     "ev_logo": "https://crests.football-data.org/5533.png",
@@ -885,6 +1895,32 @@
       "deplasman": 4,
       "iy_ev": 0,
       "iy_deplasman": 0
+    },
+    "ev_istatistik": {
+      "sira": 7,
+      "oynanan": 14,
+      "galibiyet": 6,
+      "beraberlik": 3,
+      "maglubiyet": 5,
+      "atilan": 14,
+      "yenilen": 14,
+      "averaj": 0,
+      "puan": 21,
+      "atilan_ort": 1.0,
+      "yenilen_ort": 1.0
+    },
+    "dep_istatistik": {
+      "sira": 3,
+      "oynanan": 14,
+      "galibiyet": 9,
+      "beraberlik": 3,
+      "maglubiyet": 2,
+      "atilan": 31,
+      "yenilen": 15,
+      "averaj": 16,
+      "puan": 30,
+      "atilan_ort": 2.21,
+      "yenilen_ort": 1.07
     }
   },
   {
@@ -895,20 +1931,48 @@
     "tarih_tr": "2026-12-13",
     "saat_tr": "14:15",
     "tarih_saat_utc": "2026-12-13T11:15:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
+    "ev_id": 674,
+    "dep_id": 1912,
     "ev_sahibi": "PSV",
     "deplasman": "Telstar 1963",
     "ev_logo": "https://crests.football-data.org/674.png",
     "dep_logo": "https://crests.football-data.org/1912.png",
     "hakem": "Allard Lindhout",
-    "skor_yazi": "3 - 0",
+    "skor_yazi": "4 - 1",
     "iy_skor_yazi": "2 - 0",
     "skor": {
-      "ev": 3,
-      "deplasman": 0,
+      "ev": 4,
+      "deplasman": 1,
       "iy_ev": 2,
       "iy_deplasman": 0
+    },
+    "ev_istatistik": {
+      "sira": 1,
+      "oynanan": 16,
+      "galibiyet": 12,
+      "beraberlik": 2,
+      "maglubiyet": 2,
+      "atilan": 54,
+      "yenilen": 18,
+      "averaj": 36,
+      "puan": 38,
+      "atilan_ort": 3.38,
+      "yenilen_ort": 1.12
+    },
+    "dep_istatistik": {
+      "sira": 16,
+      "oynanan": 16,
+      "galibiyet": 2,
+      "beraberlik": 5,
+      "maglubiyet": 9,
+      "atilan": 21,
+      "yenilen": 34,
+      "averaj": -13,
+      "puan": 11,
+      "atilan_ort": 1.31,
+      "yenilen_ort": 2.12
     }
   },
   {
@@ -919,20 +1983,48 @@
     "tarih_tr": "2026-12-13",
     "saat_tr": "14:30",
     "tarih_saat_utc": "2026-12-13T11:30:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
+    "ev_id": 110,
+    "dep_id": 100,
     "ev_sahibi": "SS Lazio",
     "deplasman": "AS Roma",
     "ev_logo": "https://crests.football-data.org/110.png",
     "dep_logo": "https://crests.football-data.org/100.png",
     "hakem": "Fabio Maresca",
-    "skor_yazi": "1 - 1",
+    "skor_yazi": "2 - 1",
     "iy_skor_yazi": "1 - 1",
     "skor": {
-      "ev": 1,
+      "ev": 2,
       "deplasman": 1,
       "iy_ev": 1,
       "iy_deplasman": 1
+    },
+    "ev_istatistik": {
+      "sira": 1,
+      "oynanan": 15,
+      "galibiyet": 12,
+      "beraberlik": 3,
+      "maglubiyet": 0,
+      "atilan": 34,
+      "yenilen": 13,
+      "averaj": 21,
+      "puan": 39,
+      "atilan_ort": 2.27,
+      "yenilen_ort": 0.87
+    },
+    "dep_istatistik": {
+      "sira": 2,
+      "oynanan": 15,
+      "galibiyet": 10,
+      "beraberlik": 3,
+      "maglubiyet": 2,
+      "atilan": 41,
+      "yenilen": 14,
+      "averaj": 27,
+      "puan": 33,
+      "atilan_ort": 2.73,
+      "yenilen_ort": 0.93
     }
   },
   {
@@ -943,20 +2035,48 @@
     "tarih_tr": "2026-12-13",
     "saat_tr": "16:00",
     "tarih_saat_utc": "2026-12-13T13:00:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "IN_PLAY",
+    "durum": "Canli",
+    "ev_id": 78,
+    "dep_id": 95,
     "ev_sahibi": "Club Atlético de Madrid",
     "deplasman": "Valencia CF",
     "ev_logo": "https://crests.football-data.org/78.png",
     "dep_logo": "https://crests.football-data.org/95.png",
     "hakem": "Isidro Díaz de Mera",
-    "skor_yazi": " - ",
+    "skor_yazi": "1 - 1",
     "iy_skor_yazi": " - ",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 1,
+      "deplasman": 1,
       "iy_ev": null,
       "iy_deplasman": null
+    },
+    "ev_istatistik": {
+      "sira": 3,
+      "oynanan": 17,
+      "galibiyet": 12,
+      "beraberlik": 1,
+      "maglubiyet": 4,
+      "atilan": 36,
+      "yenilen": 20,
+      "averaj": 16,
+      "puan": 37,
+      "atilan_ort": 2.12,
+      "yenilen_ort": 1.18
+    },
+    "dep_istatistik": {
+      "sira": 15,
+      "oynanan": 16,
+      "galibiyet": 4,
+      "beraberlik": 4,
+      "maglubiyet": 8,
+      "atilan": 13,
+      "yenilen": 22,
+      "averaj": -9,
+      "puan": 16,
+      "atilan_ort": 0.81,
+      "yenilen_ort": 1.38
     }
   },
   {
@@ -967,20 +2087,48 @@
     "tarih_tr": "2026-12-13",
     "saat_tr": "16:30",
     "tarih_saat_utc": "2026-12-13T13:30:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "IN_PLAY",
+    "durum": "Canli",
+    "ev_id": 677,
+    "dep_id": 675,
     "ev_sahibi": "FC Groningen",
     "deplasman": "Feyenoord Rotterdam",
     "ev_logo": "https://crests.football-data.org/677.png",
     "dep_logo": "https://crests.football-data.org/675.png",
     "hakem": "Sander Van der Eijk",
-    "skor_yazi": " - ",
+    "skor_yazi": "0 - 0",
     "iy_skor_yazi": " - ",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 0,
+      "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
+    },
+    "ev_istatistik": {
+      "sira": 11,
+      "oynanan": 16,
+      "galibiyet": 4,
+      "beraberlik": 6,
+      "maglubiyet": 6,
+      "atilan": 32,
+      "yenilen": 33,
+      "averaj": -1,
+      "puan": 18,
+      "atilan_ort": 2.0,
+      "yenilen_ort": 2.06
+    },
+    "dep_istatistik": {
+      "sira": 5,
+      "oynanan": 16,
+      "galibiyet": 7,
+      "beraberlik": 6,
+      "maglubiyet": 3,
+      "atilan": 39,
+      "yenilen": 22,
+      "averaj": 17,
+      "puan": 27,
+      "atilan_ort": 2.44,
+      "yenilen_ort": 1.38
     }
   },
   {
@@ -991,20 +2139,48 @@
     "tarih_tr": "2026-12-13",
     "saat_tr": "16:30",
     "tarih_saat_utc": "2026-12-13T13:30:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "IN_PLAY",
+    "durum": "Canli",
+    "ev_id": 672,
+    "dep_id": 680,
     "ev_sahibi": "Willem II Tilburg",
     "deplasman": "ADO Den Haag",
     "ev_logo": "https://crests.football-data.org/672.png",
     "dep_logo": "https://crests.football-data.org/680.png",
     "hakem": "Dennis Higler",
-    "skor_yazi": " - ",
+    "skor_yazi": "0 - 0",
     "iy_skor_yazi": " - ",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 0,
+      "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
+    },
+    "ev_istatistik": {
+      "sira": 18,
+      "oynanan": 16,
+      "galibiyet": 1,
+      "beraberlik": 5,
+      "maglubiyet": 10,
+      "atilan": 14,
+      "yenilen": 43,
+      "averaj": -29,
+      "puan": 8,
+      "atilan_ort": 0.88,
+      "yenilen_ort": 2.69
+    },
+    "dep_istatistik": {
+      "sira": 17,
+      "oynanan": 15,
+      "galibiyet": 2,
+      "beraberlik": 4,
+      "maglubiyet": 9,
+      "atilan": 19,
+      "yenilen": 32,
+      "averaj": -13,
+      "puan": 10,
+      "atilan_ort": 1.27,
+      "yenilen_ort": 2.13
     }
   },
   {
@@ -1017,6 +2193,8 @@
     "tarih_saat_utc": "2026-12-13T14:00:00Z",
     "durum_kod": "SCHEDULED",
     "durum": "Baslamadi",
+    "ev_id": 1126,
+    "dep_id": 68,
     "ev_sahibi": "Lincoln City FC",
     "deplasman": "Norwich City FC",
     "ev_logo": "https://crests.football-data.org/1126.png",
@@ -1029,6 +2207,32 @@
       "deplasman": null,
       "iy_ev": null,
       "iy_deplasman": null
+    },
+    "ev_istatistik": {
+      "sira": 19,
+      "oynanan": 20,
+      "galibiyet": 5,
+      "beraberlik": 4,
+      "maglubiyet": 11,
+      "atilan": 19,
+      "yenilen": 34,
+      "averaj": -15,
+      "puan": 19,
+      "atilan_ort": 0.95,
+      "yenilen_ort": 1.7
+    },
+    "dep_istatistik": {
+      "sira": 15,
+      "oynanan": 20,
+      "galibiyet": 8,
+      "beraberlik": 4,
+      "maglubiyet": 8,
+      "atilan": 39,
+      "yenilen": 30,
+      "averaj": 9,
+      "puan": 28,
+      "atilan_ort": 1.95,
+      "yenilen_ort": 1.5
     }
   },
   {
@@ -1041,6 +2245,8 @@
     "tarih_saat_utc": "2026-12-13T14:00:00Z",
     "durum_kod": "TIMED",
     "durum": "Baslamadi",
+    "ev_id": 525,
+    "dep_id": 521,
     "ev_sahibi": "FC Lorient",
     "deplasman": "Lille OSC",
     "ev_logo": "https://crests.football-data.org/525.png",
@@ -1053,6 +2259,32 @@
       "deplasman": null,
       "iy_ev": null,
       "iy_deplasman": null
+    },
+    "ev_istatistik": {
+      "sira": 11,
+      "oynanan": 13,
+      "galibiyet": 5,
+      "beraberlik": 4,
+      "maglubiyet": 4,
+      "atilan": 12,
+      "yenilen": 11,
+      "averaj": 1,
+      "puan": 19,
+      "atilan_ort": 0.92,
+      "yenilen_ort": 0.85
+    },
+    "dep_istatistik": {
+      "sira": 6,
+      "oynanan": 13,
+      "galibiyet": 6,
+      "beraberlik": 4,
+      "maglubiyet": 3,
+      "atilan": 16,
+      "yenilen": 11,
+      "averaj": 5,
+      "puan": 22,
+      "atilan_ort": 1.23,
+      "yenilen_ort": 0.85
     }
   },
   {
@@ -1065,6 +2297,8 @@
     "tarih_saat_utc": "2026-12-13T14:00:00Z",
     "durum_kod": "TIMED",
     "durum": "Baslamadi",
+    "ev_id": 57,
+    "dep_id": 1044,
     "ev_sahibi": "Arsenal FC",
     "deplasman": "AFC Bournemouth",
     "ev_logo": "https://crests.football-data.org/57.png",
@@ -1077,6 +2311,32 @@
       "deplasman": null,
       "iy_ev": null,
       "iy_deplasman": null
+    },
+    "ev_istatistik": {
+      "sira": 1,
+      "oynanan": 14,
+      "galibiyet": 9,
+      "beraberlik": 4,
+      "maglubiyet": 1,
+      "atilan": 21,
+      "yenilen": 11,
+      "averaj": 10,
+      "puan": 31,
+      "atilan_ort": 1.5,
+      "yenilen_ort": 0.79
+    },
+    "dep_istatistik": {
+      "sira": 8,
+      "oynanan": 14,
+      "galibiyet": 6,
+      "beraberlik": 4,
+      "maglubiyet": 4,
+      "atilan": 20,
+      "yenilen": 17,
+      "averaj": 3,
+      "puan": 22,
+      "atilan_ort": 1.43,
+      "yenilen_ort": 1.21
     }
   },
   {
@@ -1089,6 +2349,8 @@
     "tarih_saat_utc": "2026-12-13T14:00:00Z",
     "durum_kod": "TIMED",
     "durum": "Baslamadi",
+    "ev_id": 397,
+    "dep_id": 62,
     "ev_sahibi": "Brighton & Hove Albion FC",
     "deplasman": "Everton FC",
     "ev_logo": "https://crests.football-data.org/397.png",
@@ -1101,6 +2363,32 @@
       "deplasman": null,
       "iy_ev": null,
       "iy_deplasman": null
+    },
+    "ev_istatistik": {
+      "sira": 5,
+      "oynanan": 14,
+      "galibiyet": 7,
+      "beraberlik": 3,
+      "maglubiyet": 4,
+      "atilan": 26,
+      "yenilen": 10,
+      "averaj": 16,
+      "puan": 24,
+      "atilan_ort": 1.86,
+      "yenilen_ort": 0.71
+    },
+    "dep_istatistik": {
+      "sira": 13,
+      "oynanan": 14,
+      "galibiyet": 4,
+      "beraberlik": 6,
+      "maglubiyet": 4,
+      "atilan": 16,
+      "yenilen": 19,
+      "averaj": -3,
+      "puan": 18,
+      "atilan_ort": 1.14,
+      "yenilen_ort": 1.36
     }
   },
   {
@@ -1113,6 +2401,8 @@
     "tarih_saat_utc": "2026-12-13T14:00:00Z",
     "durum_kod": "TIMED",
     "durum": "Baslamadi",
+    "ev_id": 71,
+    "dep_id": 351,
     "ev_sahibi": "Sunderland AFC",
     "deplasman": "Nottingham Forest FC",
     "ev_logo": "https://crests.football-data.org/71.png",
@@ -1125,6 +2415,32 @@
       "deplasman": null,
       "iy_ev": null,
       "iy_deplasman": null
+    },
+    "ev_istatistik": {
+      "sira": 17,
+      "oynanan": 14,
+      "galibiyet": 3,
+      "beraberlik": 3,
+      "maglubiyet": 8,
+      "atilan": 10,
+      "yenilen": 21,
+      "averaj": -11,
+      "puan": 12,
+      "atilan_ort": 0.71,
+      "yenilen_ort": 1.5
+    },
+    "dep_istatistik": {
+      "sira": 15,
+      "oynanan": 14,
+      "galibiyet": 3,
+      "beraberlik": 5,
+      "maglubiyet": 6,
+      "atilan": 13,
+      "yenilen": 18,
+      "averaj": -5,
+      "puan": 14,
+      "atilan_ort": 0.93,
+      "yenilen_ort": 1.29
     }
   },
   {
@@ -1137,6 +2453,8 @@
     "tarih_saat_utc": "2026-12-13T14:00:00Z",
     "durum_kod": "TIMED",
     "durum": "Baslamadi",
+    "ev_id": 108,
+    "dep_id": 586,
     "ev_sahibi": "FC Internazionale Milano",
     "deplasman": "Torino FC",
     "ev_logo": "https://crests.football-data.org/108.png",
@@ -1149,6 +2467,32 @@
       "deplasman": null,
       "iy_ev": null,
       "iy_deplasman": null
+    },
+    "ev_istatistik": {
+      "sira": 3,
+      "oynanan": 14,
+      "galibiyet": 10,
+      "beraberlik": 3,
+      "maglubiyet": 1,
+      "atilan": 40,
+      "yenilen": 21,
+      "averaj": 19,
+      "puan": 33,
+      "atilan_ort": 2.86,
+      "yenilen_ort": 1.5
+    },
+    "dep_istatistik": {
+      "sira": 13,
+      "oynanan": 14,
+      "galibiyet": 4,
+      "beraberlik": 3,
+      "maglubiyet": 7,
+      "atilan": 18,
+      "yenilen": 22,
+      "averaj": -4,
+      "puan": 15,
+      "atilan_ort": 1.29,
+      "yenilen_ort": 1.57
     }
   },
   {
@@ -1161,6 +2505,8 @@
     "tarih_saat_utc": "2026-12-13T14:30:00Z",
     "durum_kod": "TIMED",
     "durum": "Baslamadi",
+    "ev_id": 15,
+    "dep_id": 17,
     "ev_sahibi": "1. FSV Mainz 05",
     "deplasman": "SC Freiburg",
     "ev_logo": "https://crests.football-data.org/15.png",
@@ -1173,6 +2519,32 @@
       "deplasman": null,
       "iy_ev": null,
       "iy_deplasman": null
+    },
+    "ev_istatistik": {
+      "sira": 12,
+      "oynanan": 12,
+      "galibiyet": 5,
+      "beraberlik": 1,
+      "maglubiyet": 6,
+      "atilan": 24,
+      "yenilen": 24,
+      "averaj": 0,
+      "puan": 16,
+      "atilan_ort": 2.0,
+      "yenilen_ort": 2.0
+    },
+    "dep_istatistik": {
+      "sira": 4,
+      "oynanan": 12,
+      "galibiyet": 7,
+      "beraberlik": 3,
+      "maglubiyet": 2,
+      "atilan": 24,
+      "yenilen": 13,
+      "averaj": 11,
+      "puan": 24,
+      "atilan_ort": 2.0,
+      "yenilen_ort": 1.08
     }
   },
   {
@@ -1185,11 +2557,13 @@
     "tarih_saat_utc": "2026-12-13T15:15:00Z",
     "durum_kod": "TIMED",
     "durum": "Baslamadi",
+    "ev_id": 560,
+    "dep_id": 77,
     "ev_sahibi": "RC Deportivo La Coruña",
     "deplasman": "Athletic Club",
     "ev_logo": "https://crests.football-data.org/560.png",
     "dep_logo": "https://crests.football-data.org/77.png",
-    "hakem": null,
+    "hakem": "Carlos Muñiz Muñoz",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -1197,6 +2571,32 @@
       "deplasman": null,
       "iy_ev": null,
       "iy_deplasman": null
+    },
+    "ev_istatistik": {
+      "sira": 12,
+      "oynanan": 15,
+      "galibiyet": 4,
+      "beraberlik": 6,
+      "maglubiyet": 5,
+      "atilan": 19,
+      "yenilen": 23,
+      "averaj": -4,
+      "puan": 18,
+      "atilan_ort": 1.27,
+      "yenilen_ort": 1.53
+    },
+    "dep_istatistik": {
+      "sira": 7,
+      "oynanan": 15,
+      "galibiyet": 6,
+      "beraberlik": 5,
+      "maglubiyet": 4,
+      "atilan": 25,
+      "yenilen": 16,
+      "averaj": 9,
+      "puan": 23,
+      "atilan_ort": 1.67,
+      "yenilen_ort": 1.07
     }
   },
   {
@@ -1209,11 +2609,13 @@
     "tarih_saat_utc": "2026-12-13T15:30:00Z",
     "durum_kod": "TIMED",
     "durum": "Baslamadi",
+    "ev_id": 6618,
+    "dep_id": 5529,
     "ev_sahibi": "Casa Pia AC",
     "deplasman": "CD Nacional",
     "ev_logo": "https://crests.football-data.org/6618.png",
     "dep_logo": "https://crests.football-data.org/5529.png",
-    "hakem": null,
+    "hakem": "Gustavo Correia",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -1221,6 +2623,32 @@
       "deplasman": null,
       "iy_ev": null,
       "iy_deplasman": null
+    },
+    "ev_istatistik": {
+      "sira": 16,
+      "oynanan": 13,
+      "galibiyet": 2,
+      "beraberlik": 4,
+      "maglubiyet": 7,
+      "atilan": 9,
+      "yenilen": 23,
+      "averaj": -14,
+      "puan": 10,
+      "atilan_ort": 0.69,
+      "yenilen_ort": 1.77
+    },
+    "dep_istatistik": {
+      "sira": 13,
+      "oynanan": 13,
+      "galibiyet": 4,
+      "beraberlik": 1,
+      "maglubiyet": 8,
+      "atilan": 13,
+      "yenilen": 24,
+      "averaj": -11,
+      "puan": 13,
+      "atilan_ort": 1.0,
+      "yenilen_ort": 1.85
     }
   },
   {
@@ -1233,11 +2661,13 @@
     "tarih_saat_utc": "2026-12-13T15:30:00Z",
     "durum_kod": "TIMED",
     "durum": "Baslamadi",
+    "ev_id": 583,
+    "dep_id": 5531,
     "ev_sahibi": "Moreirense FC",
     "deplasman": "FC Famalicão",
     "ev_logo": "https://crests.football-data.org/583.png",
     "dep_logo": "https://crests.football-data.org/5531.png",
-    "hakem": null,
+    "hakem": "Claudio Pereira",
     "skor_yazi": " - ",
     "iy_skor_yazi": " - ",
     "skor": {
@@ -1245,6 +2675,32 @@
       "deplasman": null,
       "iy_ev": null,
       "iy_deplasman": null
+    },
+    "ev_istatistik": {
+      "sira": 12,
+      "oynanan": 13,
+      "galibiyet": 4,
+      "beraberlik": 2,
+      "maglubiyet": 7,
+      "atilan": 15,
+      "yenilen": 24,
+      "averaj": -9,
+      "puan": 14,
+      "atilan_ort": 1.15,
+      "yenilen_ort": 1.85
+    },
+    "dep_istatistik": {
+      "sira": 10,
+      "oynanan": 13,
+      "galibiyet": 4,
+      "beraberlik": 4,
+      "maglubiyet": 5,
+      "atilan": 18,
+      "yenilen": 19,
+      "averaj": -1,
+      "puan": 16,
+      "atilan_ort": 1.38,
+      "yenilen_ort": 1.46
     }
   },
   {
@@ -1257,6 +2713,8 @@
     "tarih_saat_utc": "2026-12-13T15:45:00Z",
     "durum_kod": "TIMED",
     "durum": "Baslamadi",
+    "ev_id": 682,
+    "dep_id": 1915,
     "ev_sahibi": "AZ",
     "deplasman": "NEC",
     "ev_logo": "https://crests.football-data.org/682.png",
@@ -1269,6 +2727,32 @@
       "deplasman": null,
       "iy_ev": null,
       "iy_deplasman": null
+    },
+    "ev_istatistik": {
+      "sira": 6,
+      "oynanan": 15,
+      "galibiyet": 8,
+      "beraberlik": 3,
+      "maglubiyet": 4,
+      "atilan": 31,
+      "yenilen": 20,
+      "averaj": 11,
+      "puan": 27,
+      "atilan_ort": 2.07,
+      "yenilen_ort": 1.33
+    },
+    "dep_istatistik": {
+      "sira": 13,
+      "oynanan": 15,
+      "galibiyet": 4,
+      "beraberlik": 5,
+      "maglubiyet": 6,
+      "atilan": 24,
+      "yenilen": 26,
+      "averaj": -2,
+      "puan": 17,
+      "atilan_ort": 1.6,
+      "yenilen_ort": 1.73
     }
   },
   {
@@ -1281,6 +2765,8 @@
     "tarih_saat_utc": "2026-12-13T16:15:00Z",
     "durum_kod": "TIMED",
     "durum": "Baslamadi",
+    "ev_id": 529,
+    "dep_id": 548,
     "ev_sahibi": "Stade Rennais FC 1901",
     "deplasman": "AS Monaco FC",
     "ev_logo": "https://crests.football-data.org/529.png",
@@ -1293,6 +2779,32 @@
       "deplasman": null,
       "iy_ev": null,
       "iy_deplasman": null
+    },
+    "ev_istatistik": {
+      "sira": 10,
+      "oynanan": 13,
+      "galibiyet": 6,
+      "beraberlik": 2,
+      "maglubiyet": 5,
+      "atilan": 28,
+      "yenilen": 28,
+      "averaj": 0,
+      "puan": 20,
+      "atilan_ort": 2.15,
+      "yenilen_ort": 2.15
+    },
+    "dep_istatistik": {
+      "sira": 5,
+      "oynanan": 13,
+      "galibiyet": 6,
+      "beraberlik": 5,
+      "maglubiyet": 2,
+      "atilan": 19,
+      "yenilen": 14,
+      "averaj": 5,
+      "puan": 23,
+      "atilan_ort": 1.46,
+      "yenilen_ort": 1.08
     }
   },
   {
@@ -1305,6 +2817,8 @@
     "tarih_saat_utc": "2026-12-13T16:30:00Z",
     "durum_kod": "TIMED",
     "durum": "Baslamadi",
+    "ev_id": 2,
+    "dep_id": 5,
     "ev_sahibi": "TSG 1899 Hoffenheim",
     "deplasman": "FC Bayern München",
     "ev_logo": "https://crests.football-data.org/2.png",
@@ -1317,6 +2831,32 @@
       "deplasman": null,
       "iy_ev": null,
       "iy_deplasman": null
+    },
+    "ev_istatistik": {
+      "sira": 15,
+      "oynanan": 12,
+      "galibiyet": 4,
+      "beraberlik": 1,
+      "maglubiyet": 7,
+      "atilan": 17,
+      "yenilen": 23,
+      "averaj": -6,
+      "puan": 13,
+      "atilan_ort": 1.42,
+      "yenilen_ort": 1.92
+    },
+    "dep_istatistik": {
+      "sira": 2,
+      "oynanan": 12,
+      "galibiyet": 7,
+      "beraberlik": 5,
+      "maglubiyet": 0,
+      "atilan": 31,
+      "yenilen": 10,
+      "averaj": 21,
+      "puan": 26,
+      "atilan_ort": 2.58,
+      "yenilen_ort": 0.83
     }
   },
   {
@@ -1329,6 +2869,8 @@
     "tarih_saat_utc": "2026-12-13T16:30:00Z",
     "durum_kod": "TIMED",
     "durum": "Baslamadi",
+    "ev_id": 1076,
+    "dep_id": 58,
     "ev_sahibi": "Coventry City FC",
     "deplasman": "Aston Villa FC",
     "ev_logo": "https://crests.football-data.org/1076.png",
@@ -1341,6 +2883,32 @@
       "deplasman": null,
       "iy_ev": null,
       "iy_deplasman": null
+    },
+    "ev_istatistik": {
+      "sira": 14,
+      "oynanan": 14,
+      "galibiyet": 5,
+      "beraberlik": 0,
+      "maglubiyet": 9,
+      "atilan": 16,
+      "yenilen": 27,
+      "averaj": -11,
+      "puan": 15,
+      "atilan_ort": 1.14,
+      "yenilen_ort": 1.93
+    },
+    "dep_istatistik": {
+      "sira": 12,
+      "oynanan": 14,
+      "galibiyet": 4,
+      "beraberlik": 7,
+      "maglubiyet": 3,
+      "atilan": 21,
+      "yenilen": 23,
+      "averaj": -2,
+      "puan": 19,
+      "atilan_ort": 1.5,
+      "yenilen_ort": 1.64
     }
   },
   {
@@ -1353,6 +2921,8 @@
     "tarih_saat_utc": "2026-12-13T17:00:00Z",
     "durum_kod": "TIMED",
     "durum": "Baslamadi",
+    "ev_id": 112,
+    "dep_id": 99,
     "ev_sahibi": "Parma Calcio 1913",
     "deplasman": "ACF Fiorentina",
     "ev_logo": "https://crests.football-data.org/112.png",
@@ -1365,6 +2935,32 @@
       "deplasman": null,
       "iy_ev": null,
       "iy_deplasman": null
+    },
+    "ev_istatistik": {
+      "sira": 20,
+      "oynanan": 14,
+      "galibiyet": 2,
+      "beraberlik": 2,
+      "maglubiyet": 10,
+      "atilan": 10,
+      "yenilen": 26,
+      "averaj": -16,
+      "puan": 8,
+      "atilan_ort": 0.71,
+      "yenilen_ort": 1.86
+    },
+    "dep_istatistik": {
+      "sira": 16,
+      "oynanan": 14,
+      "galibiyet": 3,
+      "beraberlik": 3,
+      "maglubiyet": 8,
+      "atilan": 20,
+      "yenilen": 30,
+      "averaj": -10,
+      "puan": 12,
+      "atilan_ort": 1.43,
+      "yenilen_ort": 2.14
     }
   },
   {
@@ -1377,6 +2973,8 @@
     "tarih_saat_utc": "2026-12-13T17:30:00Z",
     "durum_kod": "TIMED",
     "durum": "Baslamadi",
+    "ev_id": 92,
+    "dep_id": 82,
     "ev_sahibi": "Real Sociedad de Fútbol",
     "deplasman": "Getafe CF",
     "ev_logo": "https://crests.football-data.org/92.png",
@@ -1389,6 +2987,32 @@
       "deplasman": null,
       "iy_ev": null,
       "iy_deplasman": null
+    },
+    "ev_istatistik": {
+      "sira": 8,
+      "oynanan": 16,
+      "galibiyet": 7,
+      "beraberlik": 1,
+      "maglubiyet": 8,
+      "atilan": 26,
+      "yenilen": 34,
+      "averaj": -8,
+      "puan": 22,
+      "atilan_ort": 1.62,
+      "yenilen_ort": 2.12
+    },
+    "dep_istatistik": {
+      "sira": 18,
+      "oynanan": 15,
+      "galibiyet": 3,
+      "beraberlik": 4,
+      "maglubiyet": 8,
+      "atilan": 8,
+      "yenilen": 24,
+      "averaj": -16,
+      "puan": 13,
+      "atilan_ort": 0.53,
+      "yenilen_ort": 1.6
     }
   },
   {
@@ -1401,6 +3025,8 @@
     "tarih_saat_utc": "2026-12-13T18:00:00Z",
     "durum_kod": "TIMED",
     "durum": "Baslamadi",
+    "ev_id": 5543,
+    "dep_id": 7822,
     "ev_sahibi": "Vitória SC",
     "deplasman": "FC Alverca",
     "ev_logo": "https://crests.football-data.org/5543.png",
@@ -1413,6 +3039,32 @@
       "deplasman": null,
       "iy_ev": null,
       "iy_deplasman": null
+    },
+    "ev_istatistik": {
+      "sira": 15,
+      "oynanan": 13,
+      "galibiyet": 2,
+      "beraberlik": 5,
+      "maglubiyet": 6,
+      "atilan": 12,
+      "yenilen": 13,
+      "averaj": -1,
+      "puan": 11,
+      "atilan_ort": 0.92,
+      "yenilen_ort": 1.0
+    },
+    "dep_istatistik": {
+      "sira": 9,
+      "oynanan": 13,
+      "galibiyet": 5,
+      "beraberlik": 3,
+      "maglubiyet": 5,
+      "atilan": 20,
+      "yenilen": 18,
+      "averaj": 2,
+      "puan": 18,
+      "atilan_ort": 1.54,
+      "yenilen_ort": 1.38
     }
   },
   {
@@ -1425,6 +3077,8 @@
     "tarih_saat_utc": "2026-12-13T18:30:00Z",
     "durum_kod": "TIMED",
     "durum": "Baslamadi",
+    "ev_id": 12,
+    "dep_id": 3,
     "ev_sahibi": "SV Werder Bremen",
     "deplasman": "Bayer 04 Leverkusen",
     "ev_logo": "https://crests.football-data.org/12.png",
@@ -1437,6 +3091,32 @@
       "deplasman": null,
       "iy_ev": null,
       "iy_deplasman": null
+    },
+    "ev_istatistik": {
+      "sira": 7,
+      "oynanan": 12,
+      "galibiyet": 5,
+      "beraberlik": 4,
+      "maglubiyet": 3,
+      "atilan": 25,
+      "yenilen": 20,
+      "averaj": 5,
+      "puan": 19,
+      "atilan_ort": 2.08,
+      "yenilen_ort": 1.67
+    },
+    "dep_istatistik": {
+      "sira": 3,
+      "oynanan": 12,
+      "galibiyet": 8,
+      "beraberlik": 1,
+      "maglubiyet": 3,
+      "atilan": 29,
+      "yenilen": 19,
+      "averaj": 10,
+      "puan": 25,
+      "atilan_ort": 2.42,
+      "yenilen_ort": 1.58
     }
   },
   {
@@ -1449,6 +3129,8 @@
     "tarih_saat_utc": "2026-12-13T19:00:00Z",
     "durum_kod": "TIMED",
     "durum": "Baslamadi",
+    "ev_id": 678,
+    "dep_id": 1909,
     "ev_sahibi": "AFC Ajax",
     "deplasman": "SC Cambuur-Leeuwarden",
     "ev_logo": "https://crests.football-data.org/678.png",
@@ -1461,6 +3143,32 @@
       "deplasman": null,
       "iy_ev": null,
       "iy_deplasman": null
+    },
+    "ev_istatistik": {
+      "sira": 3,
+      "oynanan": 15,
+      "galibiyet": 9,
+      "beraberlik": 5,
+      "maglubiyet": 1,
+      "atilan": 40,
+      "yenilen": 16,
+      "averaj": 24,
+      "puan": 32,
+      "atilan_ort": 2.67,
+      "yenilen_ort": 1.07
+    },
+    "dep_istatistik": {
+      "sira": 10,
+      "oynanan": 15,
+      "galibiyet": 5,
+      "beraberlik": 4,
+      "maglubiyet": 6,
+      "atilan": 31,
+      "yenilen": 33,
+      "averaj": -2,
+      "puan": 19,
+      "atilan_ort": 2.07,
+      "yenilen_ort": 2.2
     }
   },
   {
@@ -1473,6 +3181,8 @@
     "tarih_saat_utc": "2026-12-13T19:00:00Z",
     "durum_kod": "TIMED",
     "durum": "Baslamadi",
+    "ev_id": 354,
+    "dep_id": 66,
     "ev_sahibi": "Crystal Palace FC",
     "deplasman": "Manchester United FC",
     "ev_logo": "https://crests.football-data.org/354.png",
@@ -1485,6 +3195,32 @@
       "deplasman": null,
       "iy_ev": null,
       "iy_deplasman": null
+    },
+    "ev_istatistik": {
+      "sira": 20,
+      "oynanan": 14,
+      "galibiyet": 2,
+      "beraberlik": 2,
+      "maglubiyet": 10,
+      "atilan": 18,
+      "yenilen": 35,
+      "averaj": -17,
+      "puan": 8,
+      "atilan_ort": 1.29,
+      "yenilen_ort": 2.5
+    },
+    "dep_istatistik": {
+      "sira": 19,
+      "oynanan": 14,
+      "galibiyet": 2,
+      "beraberlik": 5,
+      "maglubiyet": 7,
+      "atilan": 18,
+      "yenilen": 30,
+      "averaj": -12,
+      "puan": 11,
+      "atilan_ort": 1.29,
+      "yenilen_ort": 2.14
     }
   },
   {
@@ -1497,6 +3233,8 @@
     "tarih_saat_utc": "2026-12-13T19:45:00Z",
     "durum_kod": "TIMED",
     "durum": "Baslamadi",
+    "ev_id": 523,
+    "dep_id": 516,
     "ev_sahibi": "Olympique Lyonnais",
     "deplasman": "Olympique de Marseille",
     "ev_logo": "https://crests.football-data.org/523.png",
@@ -1509,6 +3247,32 @@
       "deplasman": null,
       "iy_ev": null,
       "iy_deplasman": null
+    },
+    "ev_istatistik": {
+      "sira": 4,
+      "oynanan": 13,
+      "galibiyet": 7,
+      "beraberlik": 2,
+      "maglubiyet": 4,
+      "atilan": 19,
+      "yenilen": 13,
+      "averaj": 6,
+      "puan": 23,
+      "atilan_ort": 1.46,
+      "yenilen_ort": 1.0
+    },
+    "dep_istatistik": {
+      "sira": 2,
+      "oynanan": 13,
+      "galibiyet": 8,
+      "beraberlik": 0,
+      "maglubiyet": 5,
+      "atilan": 27,
+      "yenilen": 17,
+      "averaj": 10,
+      "puan": 24,
+      "atilan_ort": 2.08,
+      "yenilen_ort": 1.31
     }
   },
   {
@@ -1521,6 +3285,8 @@
     "tarih_saat_utc": "2026-12-13T19:45:00Z",
     "durum_kod": "TIMED",
     "durum": "Baslamadi",
+    "ev_id": 113,
+    "dep_id": 98,
     "ev_sahibi": "SSC Napoli",
     "deplasman": "AC Milan",
     "ev_logo": "https://crests.football-data.org/113.png",
@@ -1533,6 +3299,32 @@
       "deplasman": null,
       "iy_ev": null,
       "iy_deplasman": null
+    },
+    "ev_istatistik": {
+      "sira": 9,
+      "oynanan": 14,
+      "galibiyet": 5,
+      "beraberlik": 4,
+      "maglubiyet": 5,
+      "atilan": 19,
+      "yenilen": 15,
+      "averaj": 4,
+      "puan": 19,
+      "atilan_ort": 1.36,
+      "yenilen_ort": 1.07
+    },
+    "dep_istatistik": {
+      "sira": 4,
+      "oynanan": 14,
+      "galibiyet": 10,
+      "beraberlik": 3,
+      "maglubiyet": 1,
+      "atilan": 30,
+      "yenilen": 14,
+      "averaj": 16,
+      "puan": 33,
+      "atilan_ort": 2.14,
+      "yenilen_ort": 1.0
     }
   },
   {
@@ -1545,6 +3337,8 @@
     "tarih_saat_utc": "2026-12-13T20:00:00Z",
     "durum_kod": "TIMED",
     "durum": "Baslamadi",
+    "ev_id": 86,
+    "dep_id": 79,
     "ev_sahibi": "Real Madrid CF",
     "deplasman": "CA Osasuna",
     "ev_logo": "https://crests.football-data.org/86.png",
@@ -1557,6 +3351,32 @@
       "deplasman": null,
       "iy_ev": null,
       "iy_deplasman": null
+    },
+    "ev_istatistik": {
+      "sira": 2,
+      "oynanan": 16,
+      "galibiyet": 12,
+      "beraberlik": 1,
+      "maglubiyet": 3,
+      "atilan": 39,
+      "yenilen": 14,
+      "averaj": 25,
+      "puan": 37,
+      "atilan_ort": 2.44,
+      "yenilen_ort": 0.88
+    },
+    "dep_istatistik": {
+      "sira": 11,
+      "oynanan": 15,
+      "galibiyet": 5,
+      "beraberlik": 4,
+      "maglubiyet": 6,
+      "atilan": 16,
+      "yenilen": 24,
+      "averaj": -8,
+      "puan": 19,
+      "atilan_ort": 1.07,
+      "yenilen_ort": 1.6
     }
   },
   {
@@ -1569,6 +3389,8 @@
     "tarih_saat_utc": "2026-12-13T20:30:00Z",
     "durum_kod": "TIMED",
     "durum": "Baslamadi",
+    "ev_id": 503,
+    "dep_id": 9136,
     "ev_sahibi": "FC Porto",
     "deplasman": "CF Estrela da Amadora",
     "ev_logo": "https://crests.football-data.org/503.png",
@@ -1581,6 +3403,32 @@
       "deplasman": null,
       "iy_ev": null,
       "iy_deplasman": null
+    },
+    "ev_istatistik": {
+      "sira": 1,
+      "oynanan": 13,
+      "galibiyet": 12,
+      "beraberlik": 1,
+      "maglubiyet": 0,
+      "atilan": 31,
+      "yenilen": 7,
+      "averaj": 24,
+      "puan": 37,
+      "atilan_ort": 2.38,
+      "yenilen_ort": 0.54
+    },
+    "dep_istatistik": {
+      "sira": 11,
+      "oynanan": 13,
+      "galibiyet": 3,
+      "beraberlik": 5,
+      "maglubiyet": 5,
+      "atilan": 19,
+      "yenilen": 23,
+      "averaj": -4,
+      "puan": 14,
+      "atilan_ort": 1.46,
+      "yenilen_ort": 1.77
     }
   }
 ]
