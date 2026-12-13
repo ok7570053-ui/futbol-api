@@ -1,5 +1,6 @@
 import os
 import json
+import time
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 import requests
@@ -7,7 +8,6 @@ import requests
 FD_API_KEY = os.environ.get("FOOTBALL_DATA_KEY", "").strip()
 FD_BASE_URL = "https://api.football-data.org/v4"
 OUTPUT_FILE = "maclar.json"
-STANDINGS_FILE = "puan_durumu.json"
 TR_TZ = ZoneInfo("Europe/Istanbul")
 
 # Football-Data.org ucretsiz planinda acik olan temel yarismalar
@@ -41,7 +41,6 @@ def get_tr_window():
     start_tr = now_tr.replace(hour=0, minute=0, second=0, microsecond=0)
     end_tr = start_tr + timedelta(days=1) - timedelta(seconds=1)
 
-    # UTC sinirinda kalan gece/sabah maclarini kacirmamak icin genis pencere
     date_from = (start_tr - timedelta(days=2)).astimezone(ZoneInfo("UTC")).strftime("%Y-%m-%d")
     date_to = (end_tr + timedelta(days=1)).astimezone(ZoneInfo("UTC")).strftime("%Y-%m-%d")
 
@@ -52,8 +51,6 @@ def get_tr_window():
 
 def should_include_match(dt_tr, target_date_str, prev_date_str):
     match_date_str = dt_tr.strftime("%Y-%m-%d")
-
-    # Bugunun (TR) ve bir onceki gunun (TR) tum maclarini dahil et
     return match_date_str in (target_date_str, prev_date_str)
 
 
@@ -132,6 +129,7 @@ def format_match(m, target_date_str, prev_date_str):
         },
         "ev_istatistik": None,
         "dep_istatistik": None,
+        "puan_durumu": None,
     }
 
 
@@ -246,6 +244,9 @@ def fetch_standings_for_competitions(comp_codes):
         url = f"{FD_BASE_URL}/competitions/{code}/standings"
         try:
             resp = requests.get(url, headers=headers, timeout=20)
+            if resp.status_code == 429:
+                time.sleep(2.0)
+                resp = requests.get(url, headers=headers, timeout=20)
             resp.raise_for_status()
             data = resp.json()
             parsed = parse_competition_standings(code, data)
@@ -299,12 +300,115 @@ def enrich_matches_with_standings(matches, standings_by_code):
         code = m.get("lig_kodu")
         if code not in lookup_by_comp:
             continue
+
+        m["puan_durumu"] = standings_by_code[code].get("siralama", [])
         by_id, by_name = lookup_by_comp[code]
 
         ev_stat = by_id.get(m.get("ev_id")) or by_name.get(normalize_team_key(m.get("ev_sahibi")))
         dep_stat = by_id.get(m.get("dep_id")) or by_name.get(normalize_team_key(m.get("deplasman")))
 
         if ev_stat:
+            m["ev_istatistik"] = ev_stat
+        if dep_stat:
+            m["dep_istatistik"] = dep_stat
+
+    # Maci olmayan liglerin puan durumlarini da ilk maca gomerek maclar.json icinde tasimak
+    matches[0]["tum_puan_durumlari"] = standings_by_code
+
+
+def extract_standings_map_from_matches(matches):
+    extracted = {}
+    for m in matches or []:
+        if not isinstance(m, dict):
+            continue
+        all_tables = m.get("tum_puan_durumlari")
+        if isinstance(all_tables, dict):
+            for code, st_data in all_tables.items():
+                if code and isinstance(st_data, dict) and isinstance(st_data.get("siralama"), list) and st_data["siralama"]:
+                    extracted[code] = st_data
+
+        code = m.get("lig_kodu")
+        table = m.get("puan_durumu")
+        if code and isinstance(table, list) and len(table) > 0 and code not in extracted:
+            extracted[code] = {
+                "lig_kodu": code,
+                "lig": m.get("lig") or code,
+                "siralama": table,
+            }
+    return extracted
+
+
+def load_existing_matches(filepath):
+    if not os.path.exists(filepath):
+        return []
+    try:
+        with open(filepath, "r", encoding="utf-8") as f:
+            content = json.load(f)
+            if isinstance(content, list):
+                return content
+            if isinstance(content, dict) and isinstance(content.get("matches"), list):
+                return content["matches"]
+    except Exception as e:
+        print(f"Mevcut {filepath} okunamadi: {e}")
+    return []
+
+
+def save_matches(filepath, matches):
+    with open(filepath, "w", encoding="utf-8") as f:
+        json.dump(matches, f, ensure_ascii=False, indent=2)
+
+
+def print_match_summary(matches):
+    for m in matches:
+        ev_s = (m.get("ev_istatistik") or {}).get("sira")
+        dep_s = (m.get("dep_istatistik") or {}).get("sira")
+        sira_txt = f" [Sira: {ev_s or '-'} vs {dep_s or '-'}]" if (ev_s or dep_s) else ""
+        print(
+            f"[{m['tarih_tr']} {m['saat_tr']}] ({m['lig_kodu']}) {m['ev_sahibi']} vs {m['deplasman']}{sira_txt} "
+            f"| Skor: {m['skor_yazi']} (IY: {m['iy_skor_yazi']}) | Hakem: {m['hakem'] or '-'} | Durum: {m['durum']}"
+        )
+
+
+def main():
+    target_date_str, prev_date_str, date_from, date_to = get_tr_window()
+    print(f"Football-Data cekimi basladi | Bugun (TR): {target_date_str} | Dun (TR): {prev_date_str} (Tum maclar)")
+
+    result = fetch_matches(target_date_str, prev_date_str, date_from, date_to)
+
+    if result is None:
+        existing = load_existing_matches(OUTPUT_FILE)
+        print(f"API hatasi nedeniyle mevcut {OUTPUT_FILE} korundu ({len(existing)} mac).")
+        return
+
+    existing_matches = load_existing_matches(OUTPUT_FILE)
+    existing_standings = extract_standings_map_from_matches(existing_matches)
+
+    # Maci olsun olmasin tum liglerin puan durumunu cek
+    fetched_standings = fetch_standings_for_competitions(FD_COMPETITIONS)
+
+    merged_standings = dict(existing_standings)
+    for code, st_data in fetched_standings.items():
+        merged_standings[code] = st_data
+
+    print(f"Pencere icin toplam {len(result)} mac bulundu.")
+    if result:
+        enrich_matches_with_standings(result, merged_standings)
+        print_match_summary(result)
+        save_matches(OUTPUT_FILE, result)
+        print(f"{OUTPUT_FILE} guncellendi ({len(result)} mac, {len(merged_standings)} lig puan durumu).")
+    else:
+        if existing_matches:
+            enrich_matches_with_standings(existing_matches, merged_standings)
+            save_matches(OUTPUT_FILE, existing_matches)
+            print(f"Yeni mac 0 geldi; mevcut {OUTPUT_FILE} korundu ve puan durumlari guncellendi.")
+        else:
+            save_matches(OUTPUT_FILE, [])
+            print(f"Mac yok; {OUTPUT_FILE} bos liste [] olarak kaydedildi.")
+
+
+if __name__ == "__main__":
+    main()
+stat:
             m["ev_istatistik"] = ev_stat
         if dep_stat:
             m["dep_istatistik"] = dep_stat
