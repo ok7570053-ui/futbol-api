@@ -740,11 +740,11 @@
             "galibiyet": 13,
             "beraberlik": 1,
             "maglubiyet": 3,
-            "atilan": 40,
+            "atilan": 44,
             "yenilen": 14,
-            "averaj": 26,
+            "averaj": 30,
             "puan": 40,
-            "atilan_ort": 2.35,
+            "atilan_ort": 2.59,
             "yenilen_ort": 0.82
           },
           {
@@ -911,11 +911,11 @@
             "beraberlik": 4,
             "maglubiyet": 7,
             "atilan": 16,
-            "yenilen": 25,
-            "averaj": -9,
+            "yenilen": 29,
+            "averaj": -13,
             "puan": 19,
             "atilan_ort": 1.0,
-            "yenilen_ort": 1.56
+            "yenilen_ort": 1.81
           },
           {
             "sira": 13,
@@ -2361,12 +2361,12 @@
             "galibiyet": 12,
             "beraberlik": 2,
             "maglubiyet": 0,
-            "atilan": 31,
-            "yenilen": 7,
+            "atilan": 33,
+            "yenilen": 9,
             "averaj": 24,
             "puan": 38,
-            "atilan_ort": 2.21,
-            "yenilen_ort": 0.5
+            "atilan_ort": 2.36,
+            "yenilen_ort": 0.64
           },
           {
             "sira": 2,
@@ -2548,12 +2548,12 @@
             "galibiyet": 3,
             "beraberlik": 6,
             "maglubiyet": 5,
-            "atilan": 19,
-            "yenilen": 23,
+            "atilan": 21,
+            "yenilen": 25,
             "averaj": -4,
             "puan": 15,
-            "atilan_ort": 1.36,
-            "yenilen_ort": 1.64
+            "atilan_ort": 1.5,
+            "yenilen_ort": 1.79
           },
           {
             "sira": 13,
@@ -3898,11 +3898,11 @@
         "galibiyet": 13,
         "beraberlik": 1,
         "maglubiyet": 3,
-        "atilan": 40,
+        "atilan": 44,
         "yenilen": 14,
-        "averaj": 26,
+        "averaj": 30,
         "puan": 40,
-        "atilan_ort": 2.35,
+        "atilan_ort": 2.59,
         "yenilen_ort": 0.82
       },
       {
@@ -4069,11 +4069,11 @@
         "beraberlik": 4,
         "maglubiyet": 7,
         "atilan": 16,
-        "yenilen": 25,
-        "averaj": -9,
+        "yenilen": 29,
+        "averaj": -13,
         "puan": 19,
         "atilan_ort": 1.0,
-        "yenilen_ort": 1.56
+        "yenilen_ort": 1.81
       },
       {
         "sira": 13,
@@ -7770,11 +7770,11 @@
         "galibiyet": 13,
         "beraberlik": 1,
         "maglubiyet": 3,
-        "atilan": 40,
+        "atilan": 44,
         "yenilen": 14,
-        "averaj": 26,
+        "averaj": 30,
         "puan": 40,
-        "atilan_ort": 2.35,
+        "atilan_ort": 2.59,
         "yenilen_ort": 0.82
       },
       {
@@ -7941,11 +7941,11 @@
         "beraberlik": 4,
         "maglubiyet": 7,
         "atilan": 16,
-        "yenilen": 25,
-        "averaj": -9,
+        "yenilen": 29,
+        "averaj": -13,
         "puan": 19,
         "atilan_ort": 1.0,
-        "yenilen_ort": 1.56
+        "yenilen_ort": 1.81
       },
       {
         "sira": 13,
@@ -8147,12 +8147,12 @@
         "galibiyet": 12,
         "beraberlik": 2,
         "maglubiyet": 0,
-        "atilan": 31,
-        "yenilen": 7,
+        "atilan": 33,
+        "yenilen": 9,
         "averaj": 24,
         "puan": 38,
-        "atilan_ort": 2.21,
-        "yenilen_ort": 0.5
+        "atilan_ort": 2.36,
+        "yenilen_ort": 0.64
       },
       {
         "sira": 2,
@@ -8334,12 +8334,12 @@
         "galibiyet": 3,
         "beraberlik": 6,
         "maglubiyet": 5,
-        "atilan": 19,
-        "yenilen": 23,
+        "atilan": 21,
+        "yenilen": 25,
         "averaj": -4,
         "puan": 15,
-        "atilan_ort": 1.36,
-        "yenilen_ort": 1.64
+        "atilan_ort": 1.5,
+        "yenilen_ort": 1.79
       },
       {
         "sira": 13,
@@ -8507,12 +8507,12 @@
         "galibiyet": 12,
         "beraberlik": 2,
         "maglubiyet": 0,
-        "atilan": 31,
-        "yenilen": 7,
+        "atilan": 33,
+        "yenilen": 9,
         "averaj": 24,
         "puan": 38,
-        "atilan_ort": 2.21,
-        "yenilen_ort": 0.5
+        "atilan_ort": 2.36,
+        "yenilen_ort": 0.64
       },
       {
         "sira": 2,
@@ -8694,12 +8694,12 @@
         "galibiyet": 3,
         "beraberlik": 6,
         "maglubiyet": 5,
-        "atilan": 19,
-        "yenilen": 23,
+        "atilan": 21,
+        "yenilen": 25,
         "averaj": -4,
         "puan": 15,
-        "atilan_ort": 1.36,
-        "yenilen_ort": 1.64
+        "atilan_ort": 1.5,
+        "yenilen_ort": 1.79
       },
       {
         "sira": 13,
@@ -10752,11 +10752,11 @@
         "galibiyet": 13,
         "beraberlik": 1,
         "maglubiyet": 3,
-        "atilan": 40,
+        "atilan": 44,
         "yenilen": 14,
-        "averaj": 26,
+        "averaj": 30,
         "puan": 40,
-        "atilan_ort": 2.35,
+        "atilan_ort": 2.59,
         "yenilen_ort": 0.82
       },
       {
@@ -10923,11 +10923,11 @@
         "beraberlik": 4,
         "maglubiyet": 7,
         "atilan": 16,
-        "yenilen": 25,
-        "averaj": -9,
+        "yenilen": 29,
+        "averaj": -13,
         "puan": 19,
         "atilan_ort": 1.0,
-        "yenilen_ort": 1.56
+        "yenilen_ort": 1.81
       },
       {
         "sira": 13,
@@ -11129,12 +11129,12 @@
         "galibiyet": 12,
         "beraberlik": 2,
         "maglubiyet": 0,
-        "atilan": 31,
-        "yenilen": 7,
+        "atilan": 33,
+        "yenilen": 9,
         "averaj": 24,
         "puan": 38,
-        "atilan_ort": 2.21,
-        "yenilen_ort": 0.5
+        "atilan_ort": 2.36,
+        "yenilen_ort": 0.64
       },
       {
         "sira": 2,
@@ -11316,12 +11316,12 @@
         "galibiyet": 3,
         "beraberlik": 6,
         "maglubiyet": 5,
-        "atilan": 19,
-        "yenilen": 23,
+        "atilan": 21,
+        "yenilen": 25,
         "averaj": -4,
         "puan": 15,
-        "atilan_ort": 1.36,
-        "yenilen_ort": 1.64
+        "atilan_ort": 1.5,
+        "yenilen_ort": 1.79
       },
       {
         "sira": 13,
@@ -12549,8 +12549,8 @@
     "tarih_tr": "2026-12-13",
     "saat_tr": "22:45",
     "tarih_saat_utc": "2026-12-13T19:45:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_id": 523,
     "dep_id": 516,
     "ev_sahibi": "Olympique Lyonnais",
@@ -12909,8 +12909,8 @@
     "tarih_tr": "2026-12-13",
     "saat_tr": "22:45",
     "tarih_saat_utc": "2026-12-13T19:45:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_id": 113,
     "dep_id": 98,
     "ev_sahibi": "SSC Napoli",
@@ -13303,8 +13303,8 @@
     "tarih_tr": "2026-12-13",
     "saat_tr": "23:00",
     "tarih_saat_utc": "2026-12-13T20:00:00Z",
-    "durum_kod": "IN_PLAY",
-    "durum": "Canli",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_id": 86,
     "dep_id": 79,
     "ev_sahibi": "Real Madrid CF",
@@ -13312,10 +13312,10 @@
     "ev_logo": "https://crests.football-data.org/86.png",
     "dep_logo": "https://crests.football-data.org/79.png",
     "hakem": "Alejandro Quintero González",
-    "skor_yazi": "1 - 0",
+    "skor_yazi": "5 - 0",
     "iy_skor_yazi": "1 - 0",
     "skor": {
-      "ev": 1,
+      "ev": 5,
       "deplasman": 0,
       "iy_ev": 1,
       "iy_deplasman": 0
@@ -13326,11 +13326,11 @@
       "galibiyet": 13,
       "beraberlik": 1,
       "maglubiyet": 3,
-      "atilan": 40,
+      "atilan": 44,
       "yenilen": 14,
-      "averaj": 26,
+      "averaj": 30,
       "puan": 40,
-      "atilan_ort": 2.35,
+      "atilan_ort": 2.59,
       "yenilen_ort": 0.82
     },
     "dep_istatistik": {
@@ -13340,11 +13340,11 @@
       "beraberlik": 4,
       "maglubiyet": 7,
       "atilan": 16,
-      "yenilen": 25,
-      "averaj": -9,
+      "yenilen": 29,
+      "averaj": -13,
       "puan": 19,
       "atilan_ort": 1.0,
-      "yenilen_ort": 1.56
+      "yenilen_ort": 1.81
     },
     "puan_durumu": [
       {
@@ -13374,11 +13374,11 @@
         "galibiyet": 13,
         "beraberlik": 1,
         "maglubiyet": 3,
-        "atilan": 40,
+        "atilan": 44,
         "yenilen": 14,
-        "averaj": 26,
+        "averaj": 30,
         "puan": 40,
-        "atilan_ort": 2.35,
+        "atilan_ort": 2.59,
         "yenilen_ort": 0.82
       },
       {
@@ -13545,11 +13545,11 @@
         "beraberlik": 4,
         "maglubiyet": 7,
         "atilan": 16,
-        "yenilen": 25,
-        "averaj": -9,
+        "yenilen": 29,
+        "averaj": -13,
         "puan": 19,
         "atilan_ort": 1.0,
-        "yenilen_ort": 1.56
+        "yenilen_ort": 1.81
       },
       {
         "sira": 13,
@@ -13706,13 +13706,13 @@
     "ev_logo": "https://crests.football-data.org/503.png",
     "dep_logo": "https://crests.football-data.org/9136.png",
     "hakem": "João Gonçalves",
-    "skor_yazi": "0 - 0",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "2 - 2",
+    "iy_skor_yazi": "1 - 1",
     "skor": {
-      "ev": 0,
-      "deplasman": 0,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 2,
+      "deplasman": 2,
+      "iy_ev": 1,
+      "iy_deplasman": 1
     },
     "ev_istatistik": {
       "sira": 1,
@@ -13720,12 +13720,12 @@
       "galibiyet": 12,
       "beraberlik": 2,
       "maglubiyet": 0,
-      "atilan": 31,
-      "yenilen": 7,
+      "atilan": 33,
+      "yenilen": 9,
       "averaj": 24,
       "puan": 38,
-      "atilan_ort": 2.21,
-      "yenilen_ort": 0.5
+      "atilan_ort": 2.36,
+      "yenilen_ort": 0.64
     },
     "dep_istatistik": {
       "sira": 12,
@@ -13733,12 +13733,12 @@
       "galibiyet": 3,
       "beraberlik": 6,
       "maglubiyet": 5,
-      "atilan": 19,
-      "yenilen": 23,
+      "atilan": 21,
+      "yenilen": 25,
       "averaj": -4,
       "puan": 15,
-      "atilan_ort": 1.36,
-      "yenilen_ort": 1.64
+      "atilan_ort": 1.5,
+      "yenilen_ort": 1.79
     },
     "puan_durumu": [
       {
@@ -13751,12 +13751,12 @@
         "galibiyet": 12,
         "beraberlik": 2,
         "maglubiyet": 0,
-        "atilan": 31,
-        "yenilen": 7,
+        "atilan": 33,
+        "yenilen": 9,
         "averaj": 24,
         "puan": 38,
-        "atilan_ort": 2.21,
-        "yenilen_ort": 0.5
+        "atilan_ort": 2.36,
+        "yenilen_ort": 0.64
       },
       {
         "sira": 2,
@@ -13938,12 +13938,12 @@
         "galibiyet": 3,
         "beraberlik": 6,
         "maglubiyet": 5,
-        "atilan": 19,
-        "yenilen": 23,
+        "atilan": 21,
+        "yenilen": 25,
         "averaj": -4,
         "puan": 15,
-        "atilan_ort": 1.36,
-        "yenilen_ort": 1.64
+        "atilan_ort": 1.5,
+        "yenilen_ort": 1.79
       },
       {
         "sira": 13,
@@ -14916,11 +14916,11 @@
         "galibiyet": 13,
         "beraberlik": 1,
         "maglubiyet": 3,
-        "atilan": 40,
+        "atilan": 44,
         "yenilen": 14,
-        "averaj": 26,
+        "averaj": 30,
         "puan": 40,
-        "atilan_ort": 2.35,
+        "atilan_ort": 2.59,
         "yenilen_ort": 0.82
       },
       {
@@ -15087,11 +15087,11 @@
         "beraberlik": 4,
         "maglubiyet": 7,
         "atilan": 16,
-        "yenilen": 25,
-        "averaj": -9,
+        "yenilen": 29,
+        "averaj": -13,
         "puan": 19,
         "atilan_ort": 1.0,
-        "yenilen_ort": 1.56
+        "yenilen_ort": 1.81
       },
       {
         "sira": 13,
@@ -15687,12 +15687,12 @@
         "galibiyet": 12,
         "beraberlik": 2,
         "maglubiyet": 0,
-        "atilan": 31,
-        "yenilen": 7,
+        "atilan": 33,
+        "yenilen": 9,
         "averaj": 24,
         "puan": 38,
-        "atilan_ort": 2.21,
-        "yenilen_ort": 0.5
+        "atilan_ort": 2.36,
+        "yenilen_ort": 0.64
       },
       {
         "sira": 2,
@@ -15874,12 +15874,12 @@
         "galibiyet": 3,
         "beraberlik": 6,
         "maglubiyet": 5,
-        "atilan": 19,
-        "yenilen": 23,
+        "atilan": 21,
+        "yenilen": 25,
         "averaj": -4,
         "puan": 15,
-        "atilan_ort": 1.36,
-        "yenilen_ort": 1.64
+        "atilan_ort": 1.5,
+        "yenilen_ort": 1.79
       },
       {
         "sira": 13,
