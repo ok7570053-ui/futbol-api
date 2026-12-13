@@ -52,15 +52,8 @@ def get_tr_window():
 def should_include_match(dt_tr, target_date_str, prev_date_str):
     match_date_str = dt_tr.strftime("%Y-%m-%d")
 
-    # Bugunun (TR) tum maclarini dahil et
-    if match_date_str == target_date_str:
-        return True
-
-    # Dun aksam 21:00 ve sonrasinda baslayan gece maclarini (00:00 gecildiginde de) dahil et
-    if match_date_str == prev_date_str and dt_tr.hour >= 21:
-        return True
-
-    return False
+    # Bugunun (TR) ve bir onceki gunun (TR) tum maclarini dahil et
+    return match_date_str in (target_date_str, prev_date_str)
 
 
 def extract_referee(m):
@@ -204,7 +197,7 @@ def print_match_summary(matches):
 
 def main():
     target_date_str, prev_date_str, date_from, date_to = get_tr_window()
-    print(f"Football-Data cekimi basladi | Bugun (TR): {target_date_str} | Gece Penceresi: {prev_date_str} (21:00+)")
+    print(f"Football-Data cekimi basladi | Bugun (TR): {target_date_str} | Dun (TR): {prev_date_str} (Tum maclar)")
 
     result = fetch_matches(target_date_str, prev_date_str, date_from, date_to)
 
