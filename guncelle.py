@@ -7,6 +7,7 @@ import requests
 FD_API_KEY = os.environ.get("FOOTBALL_DATA_KEY", "").strip()
 FD_BASE_URL = "https://api.football-data.org/v4"
 OUTPUT_FILE = "maclar.json"
+STANDINGS_FILE = "puan_durumu.json"
 TR_TZ = ZoneInfo("Europe/Istanbul")
 
 # Football-Data.org ucretsiz planinda acik olan temel yarismalar
@@ -114,6 +115,8 @@ def format_match(m, target_date_str, prev_date_str):
         "tarih_saat_utc": utc_str,
         "durum_kod": status_raw,
         "durum": STATUS_MAP.get(status_raw, status_raw),
+        "ev_id": home.get("id"),
+        "dep_id": away.get("id"),
         "ev_sahibi": home.get("name"),
         "deplasman": away.get("name"),
         "ev_logo": home.get("crest"),
@@ -127,6 +130,8 @@ def format_match(m, target_date_str, prev_date_str):
             "iy_ev": iy_ev_skor,
             "iy_deplasman": iy_dep_skor,
         },
+        "ev_istatistik": None,
+        "dep_istatistik": None,
     }
 
 
@@ -167,6 +172,144 @@ def fetch_matches(target_date_str, prev_date_str, date_from, date_to):
     return matches
 
 
+def parse_competition_standings(comp_code, data):
+    comp_info = data.get("competition", {}) or {}
+    season_info = data.get("season", {}) or {}
+    standings_blocks = data.get("standings", []) or []
+
+    total_table = None
+    for block in standings_blocks:
+        if isinstance(block, dict) and block.get("type") == "TOTAL":
+            total_table = block.get("table", [])
+            break
+
+    if not total_table:
+        for block in standings_blocks:
+            if isinstance(block, dict) and isinstance(block.get("table"), list):
+                total_table = block.get("table", [])
+                break
+
+    rows = []
+    for entry in total_table or []:
+        if not isinstance(entry, dict):
+            continue
+        team = entry.get("team", {}) or {}
+        played = int(entry.get("playedGames") or 0)
+        won = int(entry.get("won") or 0)
+        draw = int(entry.get("draw") or 0)
+        lost = int(entry.get("lost") or 0)
+        gf = int(entry.get("goalsFor") or 0)
+        ga = int(entry.get("goalsAgainst") or 0)
+        gd = int(entry.get("goalDifference") if entry.get("goalDifference") is not None else (gf - ga))
+        pts = int(entry.get("points") or 0)
+
+        rows.append({
+            "sira": entry.get("position"),
+            "takim_id": team.get("id"),
+            "takim": team.get("name"),
+            "kisa_ad": team.get("tla") or team.get("shortName"),
+            "logo": team.get("crest"),
+            "oynanan": played,
+            "galibiyet": won,
+            "beraberlik": draw,
+            "maglubiyet": lost,
+            "atilan": gf,
+            "yenilen": ga,
+            "averaj": gd,
+            "puan": pts,
+            "atilan_ort": round(gf / played, 2) if played > 0 else 0.0,
+            "yenilen_ort": round(ga / played, 2) if played > 0 else 0.0,
+        })
+
+    return {
+        "lig_kodu": comp_info.get("code") or comp_code,
+        "lig": comp_info.get("name") or comp_code,
+        "sezon_baslangic": season_info.get("startDate"),
+        "sezon_bitis": season_info.get("endDate"),
+        "siralama": rows,
+    }
+
+
+def fetch_standings_for_competitions(comp_codes):
+    if not FD_API_KEY or not comp_codes:
+        return {}
+
+    headers = {
+        "X-Auth-Token": FD_API_KEY,
+        "Accept": "application/json",
+    }
+
+    standings_by_code = {}
+    unique_codes = [c for c in dict.fromkeys(comp_codes) if c]
+
+    for code in unique_codes:
+        url = f"{FD_BASE_URL}/competitions/{code}/standings"
+        try:
+            resp = requests.get(url, headers=headers, timeout=20)
+            resp.raise_for_status()
+            data = resp.json()
+            parsed = parse_competition_standings(code, data)
+            if parsed["siralama"]:
+                standings_by_code[code] = parsed
+                print(f"Puan durumu cekildi: {code} ({len(parsed['siralama'])} takim)")
+            else:
+                print(f"UYARI: {code} icin bos puan durumu dondu.")
+        except requests.RequestException as e:
+            print(f"Puan durumu API hatasi ({code}): {e}")
+        except ValueError as e:
+            print(f"Puan durumu JSON hatasi ({code}): {e}")
+
+    return standings_by_code
+
+
+def normalize_team_key(name):
+    return "".join(ch for ch in str(name or "").lower().strip() if ch.isalnum())
+
+
+def enrich_matches_with_standings(matches, standings_by_code):
+    if not matches or not standings_by_code:
+        return
+
+    lookup_by_comp = {}
+    for code, comp_data in standings_by_code.items():
+        by_id = {}
+        by_name = {}
+        for row in comp_data.get("siralama", []):
+            stat_obj = {
+                "sira": row["sira"],
+                "oynanan": row["oynanan"],
+                "galibiyet": row["galibiyet"],
+                "beraberlik": row["beraberlik"],
+                "maglubiyet": row["maglubiyet"],
+                "atilan": row["atilan"],
+                "yenilen": row["yenilen"],
+                "averaj": row["averaj"],
+                "puan": row["puan"],
+                "atilan_ort": row["atilan_ort"],
+                "yenilen_ort": row["yenilen_ort"],
+            }
+            if row.get("takim_id") is not None:
+                by_id[row["takim_id"]] = stat_obj
+            norm = normalize_team_key(row.get("takim"))
+            if norm:
+                by_name[norm] = stat_obj
+        lookup_by_comp[code] = (by_id, by_name)
+
+    for m in matches:
+        code = m.get("lig_kodu")
+        if code not in lookup_by_comp:
+            continue
+        by_id, by_name = lookup_by_comp[code]
+
+        ev_stat = by_id.get(m.get("ev_id")) or by_name.get(normalize_team_key(m.get("ev_sahibi")))
+        dep_stat = by_id.get(m.get("dep_id")) or by_name.get(normalize_team_key(m.get("deplasman")))
+
+        if ev_stat:
+            m["ev_istatistik"] = ev_stat
+        if dep_stat:
+            m["dep_istatistik"] = dep_stat
+
+
 def load_existing_matches(filepath):
     if not os.path.exists(filepath):
         return []
@@ -182,15 +325,36 @@ def load_existing_matches(filepath):
     return []
 
 
+def load_existing_standings(filepath):
+    if not os.path.exists(filepath):
+        return {}
+    try:
+        with open(filepath, "r", encoding="utf-8") as f:
+            content = json.load(f)
+            if isinstance(content, dict):
+                return content
+    except Exception as e:
+        print(f"Mevcut {filepath} okunamadi: {e}")
+    return {}
+
+
 def save_matches(filepath, matches):
     with open(filepath, "w", encoding="utf-8") as f:
         json.dump(matches, f, ensure_ascii=False, indent=2)
 
 
+def save_standings(filepath, standings_map):
+    with open(filepath, "w", encoding="utf-8") as f:
+        json.dump(standings_map, f, ensure_ascii=False, indent=2)
+
+
 def print_match_summary(matches):
     for m in matches:
+        ev_s = (m.get("ev_istatistik") or {}).get("sira")
+        dep_s = (m.get("dep_istatistik") or {}).get("sira")
+        sira_txt = f" [Sira: {ev_s or '-'} vs {dep_s or '-'}]" if (ev_s or dep_s) else ""
         print(
-            f"[{m['tarih_tr']} {m['saat_tr']}] ({m['lig_kodu']}) {m['ev_sahibi']} vs {m['deplasman']} "
+            f"[{m['tarih_tr']} {m['saat_tr']}] ({m['lig_kodu']}) {m['ev_sahibi']} vs {m['deplasman']}{sira_txt} "
             f"| Skor: {m['skor_yazi']} (IY: {m['iy_skor_yazi']}) | Hakem: {m['hakem'] or '-'} | Durum: {m['durum']}"
         )
 
@@ -206,6 +370,20 @@ def main():
         existing = load_existing_matches(OUTPUT_FILE)
         print(f"API hatasi nedeniyle mevcut {OUTPUT_FILE} korundu ({len(existing)} mac).")
         return
+
+    existing_standings = load_existing_standings(STANDINGS_FILE)
+    active_comp_codes = [m.get("lig_kodu") for m in result if m.get("lig_kodu") in FD_COMPETITIONS]
+    fetched_standings = fetch_standings_for_competitions(active_comp_codes)
+
+    merged_standings = dict(existing_standings)
+    for code, st_data in fetched_standings.items():
+        merged_standings[code] = st_data
+
+    if merged_standings:
+        save_standings(STANDINGS_FILE, merged_standings)
+        print(f"{STANDINGS_FILE} guncellendi ({len(merged_standings)} lig).")
+
+    enrich_matches_with_standings(result, merged_standings)
 
     print(f"Pencere icin toplam {len(result)} mac bulundu.")
     if result:
