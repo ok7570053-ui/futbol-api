@@ -7,20 +7,20 @@
     "tarih_tr": "2026-12-12",
     "saat_tr": "21:00",
     "tarih_saat_utc": "2026-12-12T18:00:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "CS Marítimo",
     "deplasman": "Rio Ave FC",
     "ev_logo": "https://crests.football-data.org/5575.png",
     "dep_logo": "https://crests.football-data.org/496.png",
     "hakem": "José Bessa",
-    "skor_yazi": " - ",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "1 - 2",
+    "iy_skor_yazi": "0 - 1",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 1,
+      "deplasman": 2,
+      "iy_ev": 0,
+      "iy_deplasman": 1
     }
   },
   {
@@ -31,20 +31,20 @@
     "tarih_tr": "2026-12-12",
     "saat_tr": "22:45",
     "tarih_saat_utc": "2026-12-12T19:45:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Angers SCO",
     "deplasman": "RC Strasbourg Alsace",
     "ev_logo": "https://crests.football-data.org/532.png",
     "dep_logo": "https://crests.football-data.org/576.png",
     "hakem": "Jérémie Pignard",
-    "skor_yazi": " - ",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "1 - 0",
+    "iy_skor_yazi": "1 - 0",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 1,
+      "deplasman": 0,
+      "iy_ev": 1,
+      "iy_deplasman": 0
     }
   },
   {
@@ -55,20 +55,20 @@
     "tarih_tr": "2026-12-12",
     "saat_tr": "22:45",
     "tarih_saat_utc": "2026-12-12T19:45:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Le Havre AC",
     "deplasman": "Le Mans FC",
     "ev_logo": "https://crests.football-data.org/533.png",
     "dep_logo": "https://crests.football-data.org/535.png",
     "hakem": "Thomas Vincent",
-    "skor_yazi": " - ",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "2 - 0",
+    "iy_skor_yazi": "1 - 0",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 2,
+      "deplasman": 0,
+      "iy_ev": 1,
+      "iy_deplasman": 0
     }
   },
   {
@@ -79,20 +79,20 @@
     "tarih_tr": "2026-12-12",
     "saat_tr": "22:45",
     "tarih_saat_utc": "2026-12-12T19:45:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "OGC Nice",
     "deplasman": "Racing Club de Lens",
     "ev_logo": "https://crests.football-data.org/522.png",
     "dep_logo": "https://crests.football-data.org/546.png",
     "hakem": "Eric Wattellier",
-    "skor_yazi": " - ",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "1 - 2",
+    "iy_skor_yazi": "0 - 1",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 1,
+      "deplasman": 2,
+      "iy_ev": 0,
+      "iy_deplasman": 1
     }
   },
   {
@@ -103,20 +103,20 @@
     "tarih_tr": "2026-12-12",
     "saat_tr": "22:45",
     "tarih_saat_utc": "2026-12-12T19:45:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Stade Brestois 29",
     "deplasman": "ES Troyes AC",
     "ev_logo": "https://crests.football-data.org/512.png",
     "dep_logo": "https://crests.football-data.org/531.png",
     "hakem": "Marc Bollengier",
-    "skor_yazi": " - ",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "0 - 1",
+    "iy_skor_yazi": "0 - 0",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 0,
+      "deplasman": 1,
+      "iy_ev": 0,
+      "iy_deplasman": 0
     }
   },
   {
@@ -127,20 +127,20 @@
     "tarih_tr": "2026-12-12",
     "saat_tr": "22:45",
     "tarih_saat_utc": "2026-12-12T19:45:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Como 1907",
     "deplasman": "Bologna FC 1909",
     "ev_logo": "https://crests.football-data.org/7397.png",
     "dep_logo": "https://crests.football-data.org/103.png",
     "hakem": "Marco Guida",
-    "skor_yazi": " - ",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "2 - 1",
+    "iy_skor_yazi": "0 - 1",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 2,
+      "deplasman": 1,
+      "iy_ev": 0,
+      "iy_deplasman": 1
     }
   },
   {
@@ -151,20 +151,20 @@
     "tarih_tr": "2026-12-12",
     "saat_tr": "23:00",
     "tarih_saat_utc": "2026-12-12T20:00:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "PEC Zwolle",
     "deplasman": "SBV Excelsior",
     "ev_logo": "https://crests.football-data.org/684.png",
     "dep_logo": "https://crests.football-data.org/670.png",
     "hakem": "Martijn Vos",
-    "skor_yazi": " - ",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "0 - 2",
+    "iy_skor_yazi": "0 - 2",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 0,
+      "deplasman": 2,
+      "iy_ev": 0,
+      "iy_deplasman": 2
     }
   },
   {
@@ -175,20 +175,20 @@
     "tarih_tr": "2026-12-12",
     "saat_tr": "23:00",
     "tarih_saat_utc": "2026-12-12T20:00:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Real Betis Balompié",
     "deplasman": "Real Racing Club de Santander",
     "ev_logo": "https://crests.football-data.org/90.png",
     "dep_logo": "https://crests.football-data.org/5335.png",
     "hakem": "Miguel Ortiz Arias",
-    "skor_yazi": " - ",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "1 - 1",
+    "iy_skor_yazi": "0 - 1",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 1,
+      "deplasman": 1,
+      "iy_ev": 0,
+      "iy_deplasman": 1
     }
   },
   {
@@ -199,20 +199,20 @@
     "tarih_tr": "2026-12-12",
     "saat_tr": "23:30",
     "tarih_saat_utc": "2026-12-12T20:30:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_sahibi": "Gil Vicente FC",
     "deplasman": "Sporting Clube de Portugal",
     "ev_logo": "https://crests.football-data.org/5533.png",
     "dep_logo": "https://crests.football-data.org/498.png",
     "hakem": "Miguel Nogueira",
-    "skor_yazi": " - ",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "0 - 4",
+    "iy_skor_yazi": "0 - 0",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 0,
+      "deplasman": 4,
+      "iy_ev": 0,
+      "iy_deplasman": 0
     }
   },
   {
