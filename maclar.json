@@ -469,6 +469,23 @@
           },
           {
             "sira": 7,
+            "takim_id": 322,
+            "takim": "Hull City AFC",
+            "kisa_ad": "HUL",
+            "logo": "https://crests.football-data.org/322.png",
+            "oynanan": 15,
+            "galibiyet": 6,
+            "beraberlik": 6,
+            "maglubiyet": 3,
+            "atilan": 20,
+            "yenilen": 14,
+            "averaj": 6,
+            "puan": 24,
+            "atilan_ort": 1.33,
+            "yenilen_ort": 0.93
+          },
+          {
+            "sira": 8,
             "takim_id": 61,
             "takim": "Chelsea FC",
             "kisa_ad": "CHE",
@@ -485,7 +502,7 @@
             "yenilen_ort": 1.8
           },
           {
-            "sira": 8,
+            "sira": 9,
             "takim_id": 58,
             "takim": "Aston Villa FC",
             "kisa_ad": "AVL",
@@ -502,7 +519,7 @@
             "yenilen_ort": 1.53
           },
           {
-            "sira": 9,
+            "sira": 10,
             "takim_id": 67,
             "takim": "Newcastle United FC",
             "kisa_ad": "NEW",
@@ -519,7 +536,7 @@
             "yenilen_ort": 1.33
           },
           {
-            "sira": 10,
+            "sira": 11,
             "takim_id": 1044,
             "takim": "AFC Bournemouth",
             "kisa_ad": "BOU",
@@ -536,37 +553,20 @@
             "yenilen_ort": 1.4
           },
           {
-            "sira": 11,
-            "takim_id": 322,
-            "takim": "Hull City AFC",
-            "kisa_ad": "HUL",
-            "logo": "https://crests.football-data.org/322.png",
-            "oynanan": 14,
-            "galibiyet": 5,
-            "beraberlik": 6,
-            "maglubiyet": 3,
-            "atilan": 19,
-            "yenilen": 14,
-            "averaj": 5,
-            "puan": 21,
-            "atilan_ort": 1.36,
-            "yenilen_ort": 1.0
-          },
-          {
             "sira": 12,
             "takim_id": 73,
             "takim": "Tottenham Hotspur FC",
             "kisa_ad": "TOT",
             "logo": "https://crests.football-data.org/73.png",
-            "oynanan": 14,
+            "oynanan": 15,
             "galibiyet": 5,
             "beraberlik": 5,
-            "maglubiyet": 4,
+            "maglubiyet": 5,
             "atilan": 16,
-            "yenilen": 13,
-            "averaj": 3,
+            "yenilen": 14,
+            "averaj": 2,
             "puan": 20,
-            "atilan_ort": 1.14,
+            "atilan_ort": 1.07,
             "yenilen_ort": 0.93
           },
           {
@@ -885,6 +885,23 @@
           },
           {
             "sira": 11,
+            "takim_id": 80,
+            "takim": "RCD Espanyol de Barcelona",
+            "kisa_ad": "ESP",
+            "logo": "https://crests.football-data.org/80.png",
+            "oynanan": 16,
+            "galibiyet": 5,
+            "beraberlik": 5,
+            "maglubiyet": 6,
+            "atilan": 17,
+            "yenilen": 16,
+            "averaj": 1,
+            "puan": 20,
+            "atilan_ort": 1.06,
+            "yenilen_ort": 1.0
+          },
+          {
+            "sira": 12,
             "takim_id": 560,
             "takim": "RC Deportivo La Coruña",
             "kisa_ad": "DEP",
@@ -901,7 +918,7 @@
             "yenilen_ort": 1.5
           },
           {
-            "sira": 12,
+            "sira": 13,
             "takim_id": 79,
             "takim": "CA Osasuna",
             "kisa_ad": "OSA",
@@ -918,7 +935,7 @@
             "yenilen_ort": 1.81
           },
           {
-            "sira": 13,
+            "sira": 14,
             "takim_id": 87,
             "takim": "Rayo Vallecano de Madrid",
             "kisa_ad": "RAY",
@@ -933,23 +950,6 @@
             "puan": 18,
             "atilan_ort": 1.12,
             "yenilen_ort": 1.88
-          },
-          {
-            "sira": 14,
-            "takim_id": 80,
-            "takim": "RCD Espanyol de Barcelona",
-            "kisa_ad": "ESP",
-            "logo": "https://crests.football-data.org/80.png",
-            "oynanan": 15,
-            "galibiyet": 4,
-            "beraberlik": 5,
-            "maglubiyet": 6,
-            "atilan": 16,
-            "yenilen": 16,
-            "averaj": 0,
-            "puan": 17,
-            "atilan_ort": 1.07,
-            "yenilen_ort": 1.07
           },
           {
             "sira": 15,
@@ -974,16 +974,16 @@
             "takim": "RC Celta de Vigo",
             "kisa_ad": "CEL",
             "logo": "https://crests.football-data.org/558.png",
-            "oynanan": 15,
+            "oynanan": 16,
             "galibiyet": 2,
             "beraberlik": 7,
-            "maglubiyet": 6,
+            "maglubiyet": 7,
             "atilan": 13,
-            "yenilen": 18,
-            "averaj": -5,
+            "yenilen": 19,
+            "averaj": -6,
             "puan": 13,
-            "atilan_ort": 0.87,
-            "yenilen_ort": 1.2
+            "atilan_ort": 0.81,
+            "yenilen_ort": 1.19
           },
           {
             "sira": 17,
@@ -1483,16 +1483,16 @@
             "takim": "Juventus FC",
             "kisa_ad": "JUV",
             "logo": "https://crests.football-data.org/109.png",
-            "oynanan": 14,
+            "oynanan": 15,
             "galibiyet": 7,
-            "beraberlik": 3,
+            "beraberlik": 4,
             "maglubiyet": 4,
             "atilan": 23,
             "yenilen": 15,
             "averaj": 8,
-            "puan": 24,
-            "atilan_ort": 1.64,
-            "yenilen_ort": 1.07
+            "puan": 25,
+            "atilan_ort": 1.53,
+            "yenilen_ort": 1.0
           },
           {
             "sira": 8,
@@ -1521,11 +1521,11 @@
             "galibiyet": 6,
             "beraberlik": 4,
             "maglubiyet": 5,
-            "atilan": 27,
+            "atilan": 28,
             "yenilen": 27,
-            "averaj": 0,
+            "averaj": 1,
             "puan": 22,
-            "atilan_ort": 1.8,
+            "atilan_ort": 1.87,
             "yenilen_ort": 1.8
           },
           {
@@ -1556,11 +1556,11 @@
             "beraberlik": 2,
             "maglubiyet": 8,
             "atilan": 15,
-            "yenilen": 24,
-            "averaj": -9,
+            "yenilen": 25,
+            "averaj": -10,
             "puan": 17,
             "atilan_ort": 1.0,
-            "yenilen_ort": 1.6
+            "yenilen_ort": 1.67
           },
           {
             "sira": 12,
@@ -1602,16 +1602,16 @@
             "takim": "AC Monza",
             "kisa_ad": "MON",
             "logo": "https://crests.football-data.org/5911.png",
-            "oynanan": 14,
+            "oynanan": 15,
             "galibiyet": 4,
-            "beraberlik": 1,
+            "beraberlik": 2,
             "maglubiyet": 9,
             "atilan": 22,
             "yenilen": 29,
             "averaj": -7,
-            "puan": 13,
-            "atilan_ort": 1.57,
-            "yenilen_ort": 2.07
+            "puan": 14,
+            "atilan_ort": 1.47,
+            "yenilen_ort": 1.93
           },
           {
             "sira": 15,
@@ -2374,16 +2374,16 @@
             "takim": "Sport Lisboa e Benfica",
             "kisa_ad": "BEN",
             "logo": "https://crests.football-data.org/1903.png",
-            "oynanan": 13,
+            "oynanan": 14,
             "galibiyet": 11,
-            "beraberlik": 1,
+            "beraberlik": 2,
             "maglubiyet": 1,
             "atilan": 38,
             "yenilen": 10,
             "averaj": 28,
-            "puan": 34,
-            "atilan_ort": 2.92,
-            "yenilen_ort": 0.77
+            "puan": 35,
+            "atilan_ort": 2.71,
+            "yenilen_ort": 0.71
           },
           {
             "sira": 3,
@@ -2442,16 +2442,16 @@
             "takim": "Sporting Clube de Braga",
             "kisa_ad": "SCB",
             "logo": "https://crests.football-data.org/5613.png",
-            "oynanan": 13,
+            "oynanan": 14,
             "galibiyet": 6,
-            "beraberlik": 3,
+            "beraberlik": 4,
             "maglubiyet": 4,
             "atilan": 17,
             "yenilen": 14,
             "averaj": 3,
-            "puan": 21,
-            "atilan_ort": 1.31,
-            "yenilen_ort": 1.08
+            "puan": 22,
+            "atilan_ort": 1.21,
+            "yenilen_ort": 1.0
           },
           {
             "sira": 7,
@@ -3585,16 +3585,16 @@
         "takim": "Juventus FC",
         "kisa_ad": "JUV",
         "logo": "https://crests.football-data.org/109.png",
-        "oynanan": 14,
+        "oynanan": 15,
         "galibiyet": 7,
-        "beraberlik": 3,
+        "beraberlik": 4,
         "maglubiyet": 4,
         "atilan": 23,
         "yenilen": 15,
         "averaj": 8,
-        "puan": 24,
-        "atilan_ort": 1.64,
-        "yenilen_ort": 1.07
+        "puan": 25,
+        "atilan_ort": 1.53,
+        "yenilen_ort": 1.0
       },
       {
         "sira": 8,
@@ -3623,11 +3623,11 @@
         "galibiyet": 6,
         "beraberlik": 4,
         "maglubiyet": 5,
-        "atilan": 27,
+        "atilan": 28,
         "yenilen": 27,
-        "averaj": 0,
+        "averaj": 1,
         "puan": 22,
-        "atilan_ort": 1.8,
+        "atilan_ort": 1.87,
         "yenilen_ort": 1.8
       },
       {
@@ -3658,11 +3658,11 @@
         "beraberlik": 2,
         "maglubiyet": 8,
         "atilan": 15,
-        "yenilen": 24,
-        "averaj": -9,
+        "yenilen": 25,
+        "averaj": -10,
         "puan": 17,
         "atilan_ort": 1.0,
-        "yenilen_ort": 1.6
+        "yenilen_ort": 1.67
       },
       {
         "sira": 12,
@@ -3704,16 +3704,16 @@
         "takim": "AC Monza",
         "kisa_ad": "MON",
         "logo": "https://crests.football-data.org/5911.png",
-        "oynanan": 14,
+        "oynanan": 15,
         "galibiyet": 4,
-        "beraberlik": 1,
+        "beraberlik": 2,
         "maglubiyet": 9,
         "atilan": 22,
         "yenilen": 29,
         "averaj": -7,
-        "puan": 13,
-        "atilan_ort": 1.57,
-        "yenilen_ort": 2.07
+        "puan": 14,
+        "atilan_ort": 1.47,
+        "yenilen_ort": 1.93
       },
       {
         "sira": 15,
@@ -4043,6 +4043,23 @@
       },
       {
         "sira": 11,
+        "takim_id": 80,
+        "takim": "RCD Espanyol de Barcelona",
+        "kisa_ad": "ESP",
+        "logo": "https://crests.football-data.org/80.png",
+        "oynanan": 16,
+        "galibiyet": 5,
+        "beraberlik": 5,
+        "maglubiyet": 6,
+        "atilan": 17,
+        "yenilen": 16,
+        "averaj": 1,
+        "puan": 20,
+        "atilan_ort": 1.06,
+        "yenilen_ort": 1.0
+      },
+      {
+        "sira": 12,
         "takim_id": 560,
         "takim": "RC Deportivo La Coruña",
         "kisa_ad": "DEP",
@@ -4059,7 +4076,7 @@
         "yenilen_ort": 1.5
       },
       {
-        "sira": 12,
+        "sira": 13,
         "takim_id": 79,
         "takim": "CA Osasuna",
         "kisa_ad": "OSA",
@@ -4076,7 +4093,7 @@
         "yenilen_ort": 1.81
       },
       {
-        "sira": 13,
+        "sira": 14,
         "takim_id": 87,
         "takim": "Rayo Vallecano de Madrid",
         "kisa_ad": "RAY",
@@ -4091,23 +4108,6 @@
         "puan": 18,
         "atilan_ort": 1.12,
         "yenilen_ort": 1.88
-      },
-      {
-        "sira": 14,
-        "takim_id": 80,
-        "takim": "RCD Espanyol de Barcelona",
-        "kisa_ad": "ESP",
-        "logo": "https://crests.football-data.org/80.png",
-        "oynanan": 15,
-        "galibiyet": 4,
-        "beraberlik": 5,
-        "maglubiyet": 6,
-        "atilan": 16,
-        "yenilen": 16,
-        "averaj": 0,
-        "puan": 17,
-        "atilan_ort": 1.07,
-        "yenilen_ort": 1.07
       },
       {
         "sira": 15,
@@ -4132,16 +4132,16 @@
         "takim": "RC Celta de Vigo",
         "kisa_ad": "CEL",
         "logo": "https://crests.football-data.org/558.png",
-        "oynanan": 15,
+        "oynanan": 16,
         "galibiyet": 2,
         "beraberlik": 7,
-        "maglubiyet": 6,
+        "maglubiyet": 7,
         "atilan": 13,
-        "yenilen": 18,
-        "averaj": -5,
+        "yenilen": 19,
+        "averaj": -6,
         "puan": 13,
-        "atilan_ort": 0.87,
-        "yenilen_ort": 1.2
+        "atilan_ort": 0.81,
+        "yenilen_ort": 1.19
       },
       {
         "sira": 17,
@@ -5794,7 +5794,7 @@
       "yenilen_ort": 0.8
     },
     "dep_istatistik": {
-      "sira": 10,
+      "sira": 11,
       "oynanan": 15,
       "galibiyet": 6,
       "beraberlik": 4,
@@ -5911,6 +5911,23 @@
       },
       {
         "sira": 7,
+        "takim_id": 322,
+        "takim": "Hull City AFC",
+        "kisa_ad": "HUL",
+        "logo": "https://crests.football-data.org/322.png",
+        "oynanan": 15,
+        "galibiyet": 6,
+        "beraberlik": 6,
+        "maglubiyet": 3,
+        "atilan": 20,
+        "yenilen": 14,
+        "averaj": 6,
+        "puan": 24,
+        "atilan_ort": 1.33,
+        "yenilen_ort": 0.93
+      },
+      {
+        "sira": 8,
         "takim_id": 61,
         "takim": "Chelsea FC",
         "kisa_ad": "CHE",
@@ -5927,7 +5944,7 @@
         "yenilen_ort": 1.8
       },
       {
-        "sira": 8,
+        "sira": 9,
         "takim_id": 58,
         "takim": "Aston Villa FC",
         "kisa_ad": "AVL",
@@ -5944,7 +5961,7 @@
         "yenilen_ort": 1.53
       },
       {
-        "sira": 9,
+        "sira": 10,
         "takim_id": 67,
         "takim": "Newcastle United FC",
         "kisa_ad": "NEW",
@@ -5961,7 +5978,7 @@
         "yenilen_ort": 1.33
       },
       {
-        "sira": 10,
+        "sira": 11,
         "takim_id": 1044,
         "takim": "AFC Bournemouth",
         "kisa_ad": "BOU",
@@ -5978,37 +5995,20 @@
         "yenilen_ort": 1.4
       },
       {
-        "sira": 11,
-        "takim_id": 322,
-        "takim": "Hull City AFC",
-        "kisa_ad": "HUL",
-        "logo": "https://crests.football-data.org/322.png",
-        "oynanan": 14,
-        "galibiyet": 5,
-        "beraberlik": 6,
-        "maglubiyet": 3,
-        "atilan": 19,
-        "yenilen": 14,
-        "averaj": 5,
-        "puan": 21,
-        "atilan_ort": 1.36,
-        "yenilen_ort": 1.0
-      },
-      {
         "sira": 12,
         "takim_id": 73,
         "takim": "Tottenham Hotspur FC",
         "kisa_ad": "TOT",
         "logo": "https://crests.football-data.org/73.png",
-        "oynanan": 14,
+        "oynanan": 15,
         "galibiyet": 5,
         "beraberlik": 5,
-        "maglubiyet": 4,
+        "maglubiyet": 5,
         "atilan": 16,
-        "yenilen": 13,
-        "averaj": 3,
+        "yenilen": 14,
+        "averaj": 2,
         "puan": 20,
-        "atilan_ort": 1.14,
+        "atilan_ort": 1.07,
         "yenilen_ort": 0.93
       },
       {
@@ -6305,6 +6305,23 @@
       },
       {
         "sira": 7,
+        "takim_id": 322,
+        "takim": "Hull City AFC",
+        "kisa_ad": "HUL",
+        "logo": "https://crests.football-data.org/322.png",
+        "oynanan": 15,
+        "galibiyet": 6,
+        "beraberlik": 6,
+        "maglubiyet": 3,
+        "atilan": 20,
+        "yenilen": 14,
+        "averaj": 6,
+        "puan": 24,
+        "atilan_ort": 1.33,
+        "yenilen_ort": 0.93
+      },
+      {
+        "sira": 8,
         "takim_id": 61,
         "takim": "Chelsea FC",
         "kisa_ad": "CHE",
@@ -6321,7 +6338,7 @@
         "yenilen_ort": 1.8
       },
       {
-        "sira": 8,
+        "sira": 9,
         "takim_id": 58,
         "takim": "Aston Villa FC",
         "kisa_ad": "AVL",
@@ -6338,7 +6355,7 @@
         "yenilen_ort": 1.53
       },
       {
-        "sira": 9,
+        "sira": 10,
         "takim_id": 67,
         "takim": "Newcastle United FC",
         "kisa_ad": "NEW",
@@ -6355,7 +6372,7 @@
         "yenilen_ort": 1.33
       },
       {
-        "sira": 10,
+        "sira": 11,
         "takim_id": 1044,
         "takim": "AFC Bournemouth",
         "kisa_ad": "BOU",
@@ -6372,37 +6389,20 @@
         "yenilen_ort": 1.4
       },
       {
-        "sira": 11,
-        "takim_id": 322,
-        "takim": "Hull City AFC",
-        "kisa_ad": "HUL",
-        "logo": "https://crests.football-data.org/322.png",
-        "oynanan": 14,
-        "galibiyet": 5,
-        "beraberlik": 6,
-        "maglubiyet": 3,
-        "atilan": 19,
-        "yenilen": 14,
-        "averaj": 5,
-        "puan": 21,
-        "atilan_ort": 1.36,
-        "yenilen_ort": 1.0
-      },
-      {
         "sira": 12,
         "takim_id": 73,
         "takim": "Tottenham Hotspur FC",
         "kisa_ad": "TOT",
         "logo": "https://crests.football-data.org/73.png",
-        "oynanan": 14,
+        "oynanan": 15,
         "galibiyet": 5,
         "beraberlik": 5,
-        "maglubiyet": 4,
+        "maglubiyet": 5,
         "atilan": 16,
-        "yenilen": 13,
-        "averaj": 3,
+        "yenilen": 14,
+        "averaj": 2,
         "puan": 20,
-        "atilan_ort": 1.14,
+        "atilan_ort": 1.07,
         "yenilen_ort": 0.93
       },
       {
@@ -6699,6 +6699,23 @@
       },
       {
         "sira": 7,
+        "takim_id": 322,
+        "takim": "Hull City AFC",
+        "kisa_ad": "HUL",
+        "logo": "https://crests.football-data.org/322.png",
+        "oynanan": 15,
+        "galibiyet": 6,
+        "beraberlik": 6,
+        "maglubiyet": 3,
+        "atilan": 20,
+        "yenilen": 14,
+        "averaj": 6,
+        "puan": 24,
+        "atilan_ort": 1.33,
+        "yenilen_ort": 0.93
+      },
+      {
+        "sira": 8,
         "takim_id": 61,
         "takim": "Chelsea FC",
         "kisa_ad": "CHE",
@@ -6715,7 +6732,7 @@
         "yenilen_ort": 1.8
       },
       {
-        "sira": 8,
+        "sira": 9,
         "takim_id": 58,
         "takim": "Aston Villa FC",
         "kisa_ad": "AVL",
@@ -6732,7 +6749,7 @@
         "yenilen_ort": 1.53
       },
       {
-        "sira": 9,
+        "sira": 10,
         "takim_id": 67,
         "takim": "Newcastle United FC",
         "kisa_ad": "NEW",
@@ -6749,7 +6766,7 @@
         "yenilen_ort": 1.33
       },
       {
-        "sira": 10,
+        "sira": 11,
         "takim_id": 1044,
         "takim": "AFC Bournemouth",
         "kisa_ad": "BOU",
@@ -6766,37 +6783,20 @@
         "yenilen_ort": 1.4
       },
       {
-        "sira": 11,
-        "takim_id": 322,
-        "takim": "Hull City AFC",
-        "kisa_ad": "HUL",
-        "logo": "https://crests.football-data.org/322.png",
-        "oynanan": 14,
-        "galibiyet": 5,
-        "beraberlik": 6,
-        "maglubiyet": 3,
-        "atilan": 19,
-        "yenilen": 14,
-        "averaj": 5,
-        "puan": 21,
-        "atilan_ort": 1.36,
-        "yenilen_ort": 1.0
-      },
-      {
         "sira": 12,
         "takim_id": 73,
         "takim": "Tottenham Hotspur FC",
         "kisa_ad": "TOT",
         "logo": "https://crests.football-data.org/73.png",
-        "oynanan": 14,
+        "oynanan": 15,
         "galibiyet": 5,
         "beraberlik": 5,
-        "maglubiyet": 4,
+        "maglubiyet": 5,
         "atilan": 16,
-        "yenilen": 13,
-        "averaj": 3,
+        "yenilen": 14,
+        "averaj": 2,
         "puan": 20,
-        "atilan_ort": 1.14,
+        "atilan_ort": 1.07,
         "yenilen_ort": 0.93
       },
       {
@@ -7097,16 +7097,16 @@
         "takim": "Juventus FC",
         "kisa_ad": "JUV",
         "logo": "https://crests.football-data.org/109.png",
-        "oynanan": 14,
+        "oynanan": 15,
         "galibiyet": 7,
-        "beraberlik": 3,
+        "beraberlik": 4,
         "maglubiyet": 4,
         "atilan": 23,
         "yenilen": 15,
         "averaj": 8,
-        "puan": 24,
-        "atilan_ort": 1.64,
-        "yenilen_ort": 1.07
+        "puan": 25,
+        "atilan_ort": 1.53,
+        "yenilen_ort": 1.0
       },
       {
         "sira": 8,
@@ -7135,11 +7135,11 @@
         "galibiyet": 6,
         "beraberlik": 4,
         "maglubiyet": 5,
-        "atilan": 27,
+        "atilan": 28,
         "yenilen": 27,
-        "averaj": 0,
+        "averaj": 1,
         "puan": 22,
-        "atilan_ort": 1.8,
+        "atilan_ort": 1.87,
         "yenilen_ort": 1.8
       },
       {
@@ -7170,11 +7170,11 @@
         "beraberlik": 2,
         "maglubiyet": 8,
         "atilan": 15,
-        "yenilen": 24,
-        "averaj": -9,
+        "yenilen": 25,
+        "averaj": -10,
         "puan": 17,
         "atilan_ort": 1.0,
-        "yenilen_ort": 1.6
+        "yenilen_ort": 1.67
       },
       {
         "sira": 12,
@@ -7216,16 +7216,16 @@
         "takim": "AC Monza",
         "kisa_ad": "MON",
         "logo": "https://crests.football-data.org/5911.png",
-        "oynanan": 14,
+        "oynanan": 15,
         "galibiyet": 4,
-        "beraberlik": 1,
+        "beraberlik": 2,
         "maglubiyet": 9,
         "atilan": 22,
         "yenilen": 29,
         "averaj": -7,
-        "puan": 13,
-        "atilan_ort": 1.57,
-        "yenilen_ort": 2.07
+        "puan": 14,
+        "atilan_ort": 1.47,
+        "yenilen_ort": 1.93
       },
       {
         "sira": 15,
@@ -7717,7 +7717,7 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "sira": 11,
+      "sira": 12,
       "oynanan": 16,
       "galibiyet": 4,
       "beraberlik": 7,
@@ -7915,6 +7915,23 @@
       },
       {
         "sira": 11,
+        "takim_id": 80,
+        "takim": "RCD Espanyol de Barcelona",
+        "kisa_ad": "ESP",
+        "logo": "https://crests.football-data.org/80.png",
+        "oynanan": 16,
+        "galibiyet": 5,
+        "beraberlik": 5,
+        "maglubiyet": 6,
+        "atilan": 17,
+        "yenilen": 16,
+        "averaj": 1,
+        "puan": 20,
+        "atilan_ort": 1.06,
+        "yenilen_ort": 1.0
+      },
+      {
+        "sira": 12,
         "takim_id": 560,
         "takim": "RC Deportivo La Coruña",
         "kisa_ad": "DEP",
@@ -7931,7 +7948,7 @@
         "yenilen_ort": 1.5
       },
       {
-        "sira": 12,
+        "sira": 13,
         "takim_id": 79,
         "takim": "CA Osasuna",
         "kisa_ad": "OSA",
@@ -7948,7 +7965,7 @@
         "yenilen_ort": 1.81
       },
       {
-        "sira": 13,
+        "sira": 14,
         "takim_id": 87,
         "takim": "Rayo Vallecano de Madrid",
         "kisa_ad": "RAY",
@@ -7963,23 +7980,6 @@
         "puan": 18,
         "atilan_ort": 1.12,
         "yenilen_ort": 1.88
-      },
-      {
-        "sira": 14,
-        "takim_id": 80,
-        "takim": "RCD Espanyol de Barcelona",
-        "kisa_ad": "ESP",
-        "logo": "https://crests.football-data.org/80.png",
-        "oynanan": 15,
-        "galibiyet": 4,
-        "beraberlik": 5,
-        "maglubiyet": 6,
-        "atilan": 16,
-        "yenilen": 16,
-        "averaj": 0,
-        "puan": 17,
-        "atilan_ort": 1.07,
-        "yenilen_ort": 1.07
       },
       {
         "sira": 15,
@@ -8004,16 +8004,16 @@
         "takim": "RC Celta de Vigo",
         "kisa_ad": "CEL",
         "logo": "https://crests.football-data.org/558.png",
-        "oynanan": 15,
+        "oynanan": 16,
         "galibiyet": 2,
         "beraberlik": 7,
-        "maglubiyet": 6,
+        "maglubiyet": 7,
         "atilan": 13,
-        "yenilen": 18,
-        "averaj": -5,
+        "yenilen": 19,
+        "averaj": -6,
         "puan": 13,
-        "atilan_ort": 0.87,
-        "yenilen_ort": 1.2
+        "atilan_ort": 0.81,
+        "yenilen_ort": 1.19
       },
       {
         "sira": 17,
@@ -8160,16 +8160,16 @@
         "takim": "Sport Lisboa e Benfica",
         "kisa_ad": "BEN",
         "logo": "https://crests.football-data.org/1903.png",
-        "oynanan": 13,
+        "oynanan": 14,
         "galibiyet": 11,
-        "beraberlik": 1,
+        "beraberlik": 2,
         "maglubiyet": 1,
         "atilan": 38,
         "yenilen": 10,
         "averaj": 28,
-        "puan": 34,
-        "atilan_ort": 2.92,
-        "yenilen_ort": 0.77
+        "puan": 35,
+        "atilan_ort": 2.71,
+        "yenilen_ort": 0.71
       },
       {
         "sira": 3,
@@ -8228,16 +8228,16 @@
         "takim": "Sporting Clube de Braga",
         "kisa_ad": "SCB",
         "logo": "https://crests.football-data.org/5613.png",
-        "oynanan": 13,
+        "oynanan": 14,
         "galibiyet": 6,
-        "beraberlik": 3,
+        "beraberlik": 4,
         "maglubiyet": 4,
         "atilan": 17,
         "yenilen": 14,
         "averaj": 3,
-        "puan": 21,
-        "atilan_ort": 1.31,
-        "yenilen_ort": 1.08
+        "puan": 22,
+        "atilan_ort": 1.21,
+        "yenilen_ort": 1.0
       },
       {
         "sira": 7,
@@ -8520,16 +8520,16 @@
         "takim": "Sport Lisboa e Benfica",
         "kisa_ad": "BEN",
         "logo": "https://crests.football-data.org/1903.png",
-        "oynanan": 13,
+        "oynanan": 14,
         "galibiyet": 11,
-        "beraberlik": 1,
+        "beraberlik": 2,
         "maglubiyet": 1,
         "atilan": 38,
         "yenilen": 10,
         "averaj": 28,
-        "puan": 34,
-        "atilan_ort": 2.92,
-        "yenilen_ort": 0.77
+        "puan": 35,
+        "atilan_ort": 2.71,
+        "yenilen_ort": 0.71
       },
       {
         "sira": 3,
@@ -8588,16 +8588,16 @@
         "takim": "Sporting Clube de Braga",
         "kisa_ad": "SCB",
         "logo": "https://crests.football-data.org/5613.png",
-        "oynanan": 13,
+        "oynanan": 14,
         "galibiyet": 6,
-        "beraberlik": 3,
+        "beraberlik": 4,
         "maglubiyet": 4,
         "atilan": 17,
         "yenilen": 14,
         "averaj": 3,
-        "puan": 21,
-        "atilan_ort": 1.31,
-        "yenilen_ort": 1.08
+        "puan": 22,
+        "atilan_ort": 1.21,
+        "yenilen_ort": 1.0
       },
       {
         "sira": 7,
@@ -9924,7 +9924,7 @@
       "yenilen_ort": 2.2
     },
     "dep_istatistik": {
-      "sira": 8,
+      "sira": 9,
       "oynanan": 15,
       "galibiyet": 5,
       "beraberlik": 7,
@@ -10041,6 +10041,23 @@
       },
       {
         "sira": 7,
+        "takim_id": 322,
+        "takim": "Hull City AFC",
+        "kisa_ad": "HUL",
+        "logo": "https://crests.football-data.org/322.png",
+        "oynanan": 15,
+        "galibiyet": 6,
+        "beraberlik": 6,
+        "maglubiyet": 3,
+        "atilan": 20,
+        "yenilen": 14,
+        "averaj": 6,
+        "puan": 24,
+        "atilan_ort": 1.33,
+        "yenilen_ort": 0.93
+      },
+      {
+        "sira": 8,
         "takim_id": 61,
         "takim": "Chelsea FC",
         "kisa_ad": "CHE",
@@ -10057,7 +10074,7 @@
         "yenilen_ort": 1.8
       },
       {
-        "sira": 8,
+        "sira": 9,
         "takim_id": 58,
         "takim": "Aston Villa FC",
         "kisa_ad": "AVL",
@@ -10074,7 +10091,7 @@
         "yenilen_ort": 1.53
       },
       {
-        "sira": 9,
+        "sira": 10,
         "takim_id": 67,
         "takim": "Newcastle United FC",
         "kisa_ad": "NEW",
@@ -10091,7 +10108,7 @@
         "yenilen_ort": 1.33
       },
       {
-        "sira": 10,
+        "sira": 11,
         "takim_id": 1044,
         "takim": "AFC Bournemouth",
         "kisa_ad": "BOU",
@@ -10108,37 +10125,20 @@
         "yenilen_ort": 1.4
       },
       {
-        "sira": 11,
-        "takim_id": 322,
-        "takim": "Hull City AFC",
-        "kisa_ad": "HUL",
-        "logo": "https://crests.football-data.org/322.png",
-        "oynanan": 14,
-        "galibiyet": 5,
-        "beraberlik": 6,
-        "maglubiyet": 3,
-        "atilan": 19,
-        "yenilen": 14,
-        "averaj": 5,
-        "puan": 21,
-        "atilan_ort": 1.36,
-        "yenilen_ort": 1.0
-      },
-      {
         "sira": 12,
         "takim_id": 73,
         "takim": "Tottenham Hotspur FC",
         "kisa_ad": "TOT",
         "logo": "https://crests.football-data.org/73.png",
-        "oynanan": 14,
+        "oynanan": 15,
         "galibiyet": 5,
         "beraberlik": 5,
-        "maglubiyet": 4,
+        "maglubiyet": 5,
         "atilan": 16,
-        "yenilen": 13,
-        "averaj": 3,
+        "yenilen": 14,
+        "averaj": 2,
         "puan": 20,
-        "atilan_ort": 1.14,
+        "atilan_ort": 1.07,
         "yenilen_ort": 0.93
       },
       {
@@ -10439,16 +10439,16 @@
         "takim": "Juventus FC",
         "kisa_ad": "JUV",
         "logo": "https://crests.football-data.org/109.png",
-        "oynanan": 14,
+        "oynanan": 15,
         "galibiyet": 7,
-        "beraberlik": 3,
+        "beraberlik": 4,
         "maglubiyet": 4,
         "atilan": 23,
         "yenilen": 15,
         "averaj": 8,
-        "puan": 24,
-        "atilan_ort": 1.64,
-        "yenilen_ort": 1.07
+        "puan": 25,
+        "atilan_ort": 1.53,
+        "yenilen_ort": 1.0
       },
       {
         "sira": 8,
@@ -10477,11 +10477,11 @@
         "galibiyet": 6,
         "beraberlik": 4,
         "maglubiyet": 5,
-        "atilan": 27,
+        "atilan": 28,
         "yenilen": 27,
-        "averaj": 0,
+        "averaj": 1,
         "puan": 22,
-        "atilan_ort": 1.8,
+        "atilan_ort": 1.87,
         "yenilen_ort": 1.8
       },
       {
@@ -10512,11 +10512,11 @@
         "beraberlik": 2,
         "maglubiyet": 8,
         "atilan": 15,
-        "yenilen": 24,
-        "averaj": -9,
+        "yenilen": 25,
+        "averaj": -10,
         "puan": 17,
         "atilan_ort": 1.0,
-        "yenilen_ort": 1.6
+        "yenilen_ort": 1.67
       },
       {
         "sira": 12,
@@ -10558,16 +10558,16 @@
         "takim": "AC Monza",
         "kisa_ad": "MON",
         "logo": "https://crests.football-data.org/5911.png",
-        "oynanan": 14,
+        "oynanan": 15,
         "galibiyet": 4,
-        "beraberlik": 1,
+        "beraberlik": 2,
         "maglubiyet": 9,
         "atilan": 22,
         "yenilen": 29,
         "averaj": -7,
-        "puan": 13,
-        "atilan_ort": 1.57,
-        "yenilen_ort": 2.07
+        "puan": 14,
+        "atilan_ort": 1.47,
+        "yenilen_ort": 1.93
       },
       {
         "sira": 15,
@@ -10897,6 +10897,23 @@
       },
       {
         "sira": 11,
+        "takim_id": 80,
+        "takim": "RCD Espanyol de Barcelona",
+        "kisa_ad": "ESP",
+        "logo": "https://crests.football-data.org/80.png",
+        "oynanan": 16,
+        "galibiyet": 5,
+        "beraberlik": 5,
+        "maglubiyet": 6,
+        "atilan": 17,
+        "yenilen": 16,
+        "averaj": 1,
+        "puan": 20,
+        "atilan_ort": 1.06,
+        "yenilen_ort": 1.0
+      },
+      {
+        "sira": 12,
         "takim_id": 560,
         "takim": "RC Deportivo La Coruña",
         "kisa_ad": "DEP",
@@ -10913,7 +10930,7 @@
         "yenilen_ort": 1.5
       },
       {
-        "sira": 12,
+        "sira": 13,
         "takim_id": 79,
         "takim": "CA Osasuna",
         "kisa_ad": "OSA",
@@ -10930,7 +10947,7 @@
         "yenilen_ort": 1.81
       },
       {
-        "sira": 13,
+        "sira": 14,
         "takim_id": 87,
         "takim": "Rayo Vallecano de Madrid",
         "kisa_ad": "RAY",
@@ -10945,23 +10962,6 @@
         "puan": 18,
         "atilan_ort": 1.12,
         "yenilen_ort": 1.88
-      },
-      {
-        "sira": 14,
-        "takim_id": 80,
-        "takim": "RCD Espanyol de Barcelona",
-        "kisa_ad": "ESP",
-        "logo": "https://crests.football-data.org/80.png",
-        "oynanan": 15,
-        "galibiyet": 4,
-        "beraberlik": 5,
-        "maglubiyet": 6,
-        "atilan": 16,
-        "yenilen": 16,
-        "averaj": 0,
-        "puan": 17,
-        "atilan_ort": 1.07,
-        "yenilen_ort": 1.07
       },
       {
         "sira": 15,
@@ -10986,16 +10986,16 @@
         "takim": "RC Celta de Vigo",
         "kisa_ad": "CEL",
         "logo": "https://crests.football-data.org/558.png",
-        "oynanan": 15,
+        "oynanan": 16,
         "galibiyet": 2,
         "beraberlik": 7,
-        "maglubiyet": 6,
+        "maglubiyet": 7,
         "atilan": 13,
-        "yenilen": 18,
-        "averaj": -5,
+        "yenilen": 19,
+        "averaj": -6,
         "puan": 13,
-        "atilan_ort": 0.87,
-        "yenilen_ort": 1.2
+        "atilan_ort": 0.81,
+        "yenilen_ort": 1.19
       },
       {
         "sira": 17,
@@ -11142,16 +11142,16 @@
         "takim": "Sport Lisboa e Benfica",
         "kisa_ad": "BEN",
         "logo": "https://crests.football-data.org/1903.png",
-        "oynanan": 13,
+        "oynanan": 14,
         "galibiyet": 11,
-        "beraberlik": 1,
+        "beraberlik": 2,
         "maglubiyet": 1,
         "atilan": 38,
         "yenilen": 10,
         "averaj": 28,
-        "puan": 34,
-        "atilan_ort": 2.92,
-        "yenilen_ort": 0.77
+        "puan": 35,
+        "atilan_ort": 2.71,
+        "yenilen_ort": 0.71
       },
       {
         "sira": 3,
@@ -11210,16 +11210,16 @@
         "takim": "Sporting Clube de Braga",
         "kisa_ad": "SCB",
         "logo": "https://crests.football-data.org/5613.png",
-        "oynanan": 13,
+        "oynanan": 14,
         "galibiyet": 6,
-        "beraberlik": 3,
+        "beraberlik": 4,
         "maglubiyet": 4,
         "atilan": 17,
         "yenilen": 14,
         "averaj": 3,
-        "puan": 21,
-        "atilan_ort": 1.31,
-        "yenilen_ort": 1.08
+        "puan": 22,
+        "atilan_ort": 1.21,
+        "yenilen_ort": 1.0
       },
       {
         "sira": 7,
@@ -12303,6 +12303,23 @@
       },
       {
         "sira": 7,
+        "takim_id": 322,
+        "takim": "Hull City AFC",
+        "kisa_ad": "HUL",
+        "logo": "https://crests.football-data.org/322.png",
+        "oynanan": 15,
+        "galibiyet": 6,
+        "beraberlik": 6,
+        "maglubiyet": 3,
+        "atilan": 20,
+        "yenilen": 14,
+        "averaj": 6,
+        "puan": 24,
+        "atilan_ort": 1.33,
+        "yenilen_ort": 0.93
+      },
+      {
+        "sira": 8,
         "takim_id": 61,
         "takim": "Chelsea FC",
         "kisa_ad": "CHE",
@@ -12319,7 +12336,7 @@
         "yenilen_ort": 1.8
       },
       {
-        "sira": 8,
+        "sira": 9,
         "takim_id": 58,
         "takim": "Aston Villa FC",
         "kisa_ad": "AVL",
@@ -12336,7 +12353,7 @@
         "yenilen_ort": 1.53
       },
       {
-        "sira": 9,
+        "sira": 10,
         "takim_id": 67,
         "takim": "Newcastle United FC",
         "kisa_ad": "NEW",
@@ -12353,7 +12370,7 @@
         "yenilen_ort": 1.33
       },
       {
-        "sira": 10,
+        "sira": 11,
         "takim_id": 1044,
         "takim": "AFC Bournemouth",
         "kisa_ad": "BOU",
@@ -12370,37 +12387,20 @@
         "yenilen_ort": 1.4
       },
       {
-        "sira": 11,
-        "takim_id": 322,
-        "takim": "Hull City AFC",
-        "kisa_ad": "HUL",
-        "logo": "https://crests.football-data.org/322.png",
-        "oynanan": 14,
-        "galibiyet": 5,
-        "beraberlik": 6,
-        "maglubiyet": 3,
-        "atilan": 19,
-        "yenilen": 14,
-        "averaj": 5,
-        "puan": 21,
-        "atilan_ort": 1.36,
-        "yenilen_ort": 1.0
-      },
-      {
         "sira": 12,
         "takim_id": 73,
         "takim": "Tottenham Hotspur FC",
         "kisa_ad": "TOT",
         "logo": "https://crests.football-data.org/73.png",
-        "oynanan": 14,
+        "oynanan": 15,
         "galibiyet": 5,
         "beraberlik": 5,
-        "maglubiyet": 4,
+        "maglubiyet": 5,
         "atilan": 16,
-        "yenilen": 13,
-        "averaj": 3,
+        "yenilen": 14,
+        "averaj": 2,
         "puan": 20,
-        "atilan_ort": 1.14,
+        "atilan_ort": 1.07,
         "yenilen_ort": 0.93
       },
       {
@@ -13061,16 +13061,16 @@
         "takim": "Juventus FC",
         "kisa_ad": "JUV",
         "logo": "https://crests.football-data.org/109.png",
-        "oynanan": 14,
+        "oynanan": 15,
         "galibiyet": 7,
-        "beraberlik": 3,
+        "beraberlik": 4,
         "maglubiyet": 4,
         "atilan": 23,
         "yenilen": 15,
         "averaj": 8,
-        "puan": 24,
-        "atilan_ort": 1.64,
-        "yenilen_ort": 1.07
+        "puan": 25,
+        "atilan_ort": 1.53,
+        "yenilen_ort": 1.0
       },
       {
         "sira": 8,
@@ -13099,11 +13099,11 @@
         "galibiyet": 6,
         "beraberlik": 4,
         "maglubiyet": 5,
-        "atilan": 27,
+        "atilan": 28,
         "yenilen": 27,
-        "averaj": 0,
+        "averaj": 1,
         "puan": 22,
-        "atilan_ort": 1.8,
+        "atilan_ort": 1.87,
         "yenilen_ort": 1.8
       },
       {
@@ -13134,11 +13134,11 @@
         "beraberlik": 2,
         "maglubiyet": 8,
         "atilan": 15,
-        "yenilen": 24,
-        "averaj": -9,
+        "yenilen": 25,
+        "averaj": -10,
         "puan": 17,
         "atilan_ort": 1.0,
-        "yenilen_ort": 1.6
+        "yenilen_ort": 1.67
       },
       {
         "sira": 12,
@@ -13180,16 +13180,16 @@
         "takim": "AC Monza",
         "kisa_ad": "MON",
         "logo": "https://crests.football-data.org/5911.png",
-        "oynanan": 14,
+        "oynanan": 15,
         "galibiyet": 4,
-        "beraberlik": 1,
+        "beraberlik": 2,
         "maglubiyet": 9,
         "atilan": 22,
         "yenilen": 29,
         "averaj": -7,
-        "puan": 13,
-        "atilan_ort": 1.57,
-        "yenilen_ort": 2.07
+        "puan": 14,
+        "atilan_ort": 1.47,
+        "yenilen_ort": 1.93
       },
       {
         "sira": 15,
@@ -13334,7 +13334,7 @@
       "yenilen_ort": 0.82
     },
     "dep_istatistik": {
-      "sira": 12,
+      "sira": 13,
       "oynanan": 16,
       "galibiyet": 5,
       "beraberlik": 4,
@@ -13519,6 +13519,23 @@
       },
       {
         "sira": 11,
+        "takim_id": 80,
+        "takim": "RCD Espanyol de Barcelona",
+        "kisa_ad": "ESP",
+        "logo": "https://crests.football-data.org/80.png",
+        "oynanan": 16,
+        "galibiyet": 5,
+        "beraberlik": 5,
+        "maglubiyet": 6,
+        "atilan": 17,
+        "yenilen": 16,
+        "averaj": 1,
+        "puan": 20,
+        "atilan_ort": 1.06,
+        "yenilen_ort": 1.0
+      },
+      {
+        "sira": 12,
         "takim_id": 560,
         "takim": "RC Deportivo La Coruña",
         "kisa_ad": "DEP",
@@ -13535,7 +13552,7 @@
         "yenilen_ort": 1.5
       },
       {
-        "sira": 12,
+        "sira": 13,
         "takim_id": 79,
         "takim": "CA Osasuna",
         "kisa_ad": "OSA",
@@ -13552,7 +13569,7 @@
         "yenilen_ort": 1.81
       },
       {
-        "sira": 13,
+        "sira": 14,
         "takim_id": 87,
         "takim": "Rayo Vallecano de Madrid",
         "kisa_ad": "RAY",
@@ -13567,23 +13584,6 @@
         "puan": 18,
         "atilan_ort": 1.12,
         "yenilen_ort": 1.88
-      },
-      {
-        "sira": 14,
-        "takim_id": 80,
-        "takim": "RCD Espanyol de Barcelona",
-        "kisa_ad": "ESP",
-        "logo": "https://crests.football-data.org/80.png",
-        "oynanan": 15,
-        "galibiyet": 4,
-        "beraberlik": 5,
-        "maglubiyet": 6,
-        "atilan": 16,
-        "yenilen": 16,
-        "averaj": 0,
-        "puan": 17,
-        "atilan_ort": 1.07,
-        "yenilen_ort": 1.07
       },
       {
         "sira": 15,
@@ -13608,16 +13608,16 @@
         "takim": "RC Celta de Vigo",
         "kisa_ad": "CEL",
         "logo": "https://crests.football-data.org/558.png",
-        "oynanan": 15,
+        "oynanan": 16,
         "galibiyet": 2,
         "beraberlik": 7,
-        "maglubiyet": 6,
+        "maglubiyet": 7,
         "atilan": 13,
-        "yenilen": 18,
-        "averaj": -5,
+        "yenilen": 19,
+        "averaj": -6,
         "puan": 13,
-        "atilan_ort": 0.87,
-        "yenilen_ort": 1.2
+        "atilan_ort": 0.81,
+        "yenilen_ort": 1.19
       },
       {
         "sira": 17,
@@ -13764,16 +13764,16 @@
         "takim": "Sport Lisboa e Benfica",
         "kisa_ad": "BEN",
         "logo": "https://crests.football-data.org/1903.png",
-        "oynanan": 13,
+        "oynanan": 14,
         "galibiyet": 11,
-        "beraberlik": 1,
+        "beraberlik": 2,
         "maglubiyet": 1,
         "atilan": 38,
         "yenilen": 10,
         "averaj": 28,
-        "puan": 34,
-        "atilan_ort": 2.92,
-        "yenilen_ort": 0.77
+        "puan": 35,
+        "atilan_ort": 2.71,
+        "yenilen_ort": 0.71
       },
       {
         "sira": 3,
@@ -13832,16 +13832,16 @@
         "takim": "Sporting Clube de Braga",
         "kisa_ad": "SCB",
         "logo": "https://crests.football-data.org/5613.png",
-        "oynanan": 13,
+        "oynanan": 14,
         "galibiyet": 6,
-        "beraberlik": 3,
+        "beraberlik": 4,
         "maglubiyet": 4,
         "atilan": 17,
         "yenilen": 14,
         "averaj": 3,
-        "puan": 21,
-        "atilan_ort": 1.31,
-        "yenilen_ort": 1.08
+        "puan": 22,
+        "atilan_ort": 1.21,
+        "yenilen_ort": 1.0
       },
       {
         "sira": 7,
@@ -14057,8 +14057,8 @@
     "tarih_tr": "2026-12-14",
     "saat_tr": "20:30",
     "tarih_saat_utc": "2026-12-14T17:30:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_id": 102,
     "dep_id": 107,
     "ev_sahibi": "Atalanta BC",
@@ -14066,13 +14066,13 @@
     "ev_logo": "https://crests.football-data.org/102.png",
     "dep_logo": "https://crests.football-data.org/107.png",
     "hakem": "Luca Pairetto",
-    "skor_yazi": " - ",
-    "iy_skor_yazi": " - ",
+    "skor_yazi": "3 - 0",
+    "iy_skor_yazi": "1 - 0",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 3,
+      "deplasman": 0,
+      "iy_ev": 1,
+      "iy_deplasman": 0
     },
     "ev_istatistik": {
       "sira": 9,
@@ -14080,11 +14080,11 @@
       "galibiyet": 6,
       "beraberlik": 4,
       "maglubiyet": 5,
-      "atilan": 27,
+      "atilan": 28,
       "yenilen": 27,
-      "averaj": 0,
+      "averaj": 1,
       "puan": 22,
-      "atilan_ort": 1.8,
+      "atilan_ort": 1.87,
       "yenilen_ort": 1.8
     },
     "dep_istatistik": {
@@ -14094,11 +14094,11 @@
       "beraberlik": 2,
       "maglubiyet": 8,
       "atilan": 15,
-      "yenilen": 24,
-      "averaj": -9,
+      "yenilen": 25,
+      "averaj": -10,
       "puan": 17,
       "atilan_ort": 1.0,
-      "yenilen_ort": 1.6
+      "yenilen_ort": 1.67
     },
     "puan_durumu": [
       {
@@ -14209,16 +14209,16 @@
         "takim": "Juventus FC",
         "kisa_ad": "JUV",
         "logo": "https://crests.football-data.org/109.png",
-        "oynanan": 14,
+        "oynanan": 15,
         "galibiyet": 7,
-        "beraberlik": 3,
+        "beraberlik": 4,
         "maglubiyet": 4,
         "atilan": 23,
         "yenilen": 15,
         "averaj": 8,
-        "puan": 24,
-        "atilan_ort": 1.64,
-        "yenilen_ort": 1.07
+        "puan": 25,
+        "atilan_ort": 1.53,
+        "yenilen_ort": 1.0
       },
       {
         "sira": 8,
@@ -14247,11 +14247,11 @@
         "galibiyet": 6,
         "beraberlik": 4,
         "maglubiyet": 5,
-        "atilan": 27,
+        "atilan": 28,
         "yenilen": 27,
-        "averaj": 0,
+        "averaj": 1,
         "puan": 22,
-        "atilan_ort": 1.8,
+        "atilan_ort": 1.87,
         "yenilen_ort": 1.8
       },
       {
@@ -14282,11 +14282,11 @@
         "beraberlik": 2,
         "maglubiyet": 8,
         "atilan": 15,
-        "yenilen": 24,
-        "averaj": -9,
+        "yenilen": 25,
+        "averaj": -10,
         "puan": 17,
         "atilan_ort": 1.0,
-        "yenilen_ort": 1.6
+        "yenilen_ort": 1.67
       },
       {
         "sira": 12,
@@ -14328,16 +14328,16 @@
         "takim": "AC Monza",
         "kisa_ad": "MON",
         "logo": "https://crests.football-data.org/5911.png",
-        "oynanan": 14,
+        "oynanan": 15,
         "galibiyet": 4,
-        "beraberlik": 1,
+        "beraberlik": 2,
         "maglubiyet": 9,
         "atilan": 22,
         "yenilen": 29,
         "averaj": -7,
-        "puan": 13,
-        "atilan_ort": 1.57,
-        "yenilen_ort": 2.07
+        "puan": 14,
+        "atilan_ort": 1.47,
+        "yenilen_ort": 1.93
       },
       {
         "sira": 15,
@@ -14451,8 +14451,8 @@
     "tarih_tr": "2026-12-14",
     "saat_tr": "22:45",
     "tarih_saat_utc": "2026-12-14T19:45:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "IN_PLAY",
+    "durum": "Canli",
     "ev_id": 109,
     "dep_id": 5911,
     "ev_sahibi": "Juventus FC",
@@ -14460,39 +14460,39 @@
     "ev_logo": "https://crests.football-data.org/109.png",
     "dep_logo": "https://crests.football-data.org/5911.png",
     "hakem": "Matteo Marchetti",
-    "skor_yazi": " - ",
+    "skor_yazi": "1 - 0",
     "iy_skor_yazi": " - ",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 1,
+      "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
     },
     "ev_istatistik": {
       "sira": 7,
-      "oynanan": 14,
+      "oynanan": 15,
       "galibiyet": 7,
-      "beraberlik": 3,
+      "beraberlik": 4,
       "maglubiyet": 4,
       "atilan": 23,
       "yenilen": 15,
       "averaj": 8,
-      "puan": 24,
-      "atilan_ort": 1.64,
-      "yenilen_ort": 1.07
+      "puan": 25,
+      "atilan_ort": 1.53,
+      "yenilen_ort": 1.0
     },
     "dep_istatistik": {
       "sira": 14,
-      "oynanan": 14,
+      "oynanan": 15,
       "galibiyet": 4,
-      "beraberlik": 1,
+      "beraberlik": 2,
       "maglubiyet": 9,
       "atilan": 22,
       "yenilen": 29,
       "averaj": -7,
-      "puan": 13,
-      "atilan_ort": 1.57,
-      "yenilen_ort": 2.07
+      "puan": 14,
+      "atilan_ort": 1.47,
+      "yenilen_ort": 1.93
     },
     "puan_durumu": [
       {
@@ -14603,16 +14603,16 @@
         "takim": "Juventus FC",
         "kisa_ad": "JUV",
         "logo": "https://crests.football-data.org/109.png",
-        "oynanan": 14,
+        "oynanan": 15,
         "galibiyet": 7,
-        "beraberlik": 3,
+        "beraberlik": 4,
         "maglubiyet": 4,
         "atilan": 23,
         "yenilen": 15,
         "averaj": 8,
-        "puan": 24,
-        "atilan_ort": 1.64,
-        "yenilen_ort": 1.07
+        "puan": 25,
+        "atilan_ort": 1.53,
+        "yenilen_ort": 1.0
       },
       {
         "sira": 8,
@@ -14641,11 +14641,11 @@
         "galibiyet": 6,
         "beraberlik": 4,
         "maglubiyet": 5,
-        "atilan": 27,
+        "atilan": 28,
         "yenilen": 27,
-        "averaj": 0,
+        "averaj": 1,
         "puan": 22,
-        "atilan_ort": 1.8,
+        "atilan_ort": 1.87,
         "yenilen_ort": 1.8
       },
       {
@@ -14676,11 +14676,11 @@
         "beraberlik": 2,
         "maglubiyet": 8,
         "atilan": 15,
-        "yenilen": 24,
-        "averaj": -9,
+        "yenilen": 25,
+        "averaj": -10,
         "puan": 17,
         "atilan_ort": 1.0,
-        "yenilen_ort": 1.6
+        "yenilen_ort": 1.67
       },
       {
         "sira": 12,
@@ -14722,16 +14722,16 @@
         "takim": "AC Monza",
         "kisa_ad": "MON",
         "logo": "https://crests.football-data.org/5911.png",
-        "oynanan": 14,
+        "oynanan": 15,
         "galibiyet": 4,
-        "beraberlik": 1,
+        "beraberlik": 2,
         "maglubiyet": 9,
         "atilan": 22,
         "yenilen": 29,
         "averaj": -7,
-        "puan": 13,
-        "atilan_ort": 1.57,
-        "yenilen_ort": 2.07
+        "puan": 14,
+        "atilan_ort": 1.47,
+        "yenilen_ort": 1.93
       },
       {
         "sira": 15,
@@ -14845,8 +14845,8 @@
     "tarih_tr": "2026-12-14",
     "saat_tr": "23:00",
     "tarih_saat_utc": "2026-12-14T20:00:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "IN_PLAY",
+    "durum": "Canli",
     "ev_id": 80,
     "dep_id": 558,
     "ev_sahibi": "RCD Espanyol de Barcelona",
@@ -14854,39 +14854,39 @@
     "ev_logo": "https://crests.football-data.org/80.png",
     "dep_logo": "https://crests.football-data.org/558.png",
     "hakem": "César Soto Grado",
-    "skor_yazi": " - ",
+    "skor_yazi": "1 - 0",
     "iy_skor_yazi": " - ",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 1,
+      "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
     },
     "ev_istatistik": {
-      "sira": 14,
-      "oynanan": 15,
-      "galibiyet": 4,
+      "sira": 11,
+      "oynanan": 16,
+      "galibiyet": 5,
       "beraberlik": 5,
       "maglubiyet": 6,
-      "atilan": 16,
+      "atilan": 17,
       "yenilen": 16,
-      "averaj": 0,
-      "puan": 17,
-      "atilan_ort": 1.07,
-      "yenilen_ort": 1.07
+      "averaj": 1,
+      "puan": 20,
+      "atilan_ort": 1.06,
+      "yenilen_ort": 1.0
     },
     "dep_istatistik": {
       "sira": 16,
-      "oynanan": 15,
+      "oynanan": 16,
       "galibiyet": 2,
       "beraberlik": 7,
-      "maglubiyet": 6,
+      "maglubiyet": 7,
       "atilan": 13,
-      "yenilen": 18,
-      "averaj": -5,
+      "yenilen": 19,
+      "averaj": -6,
       "puan": 13,
-      "atilan_ort": 0.87,
-      "yenilen_ort": 1.2
+      "atilan_ort": 0.81,
+      "yenilen_ort": 1.19
     },
     "puan_durumu": [
       {
@@ -15061,6 +15061,23 @@
       },
       {
         "sira": 11,
+        "takim_id": 80,
+        "takim": "RCD Espanyol de Barcelona",
+        "kisa_ad": "ESP",
+        "logo": "https://crests.football-data.org/80.png",
+        "oynanan": 16,
+        "galibiyet": 5,
+        "beraberlik": 5,
+        "maglubiyet": 6,
+        "atilan": 17,
+        "yenilen": 16,
+        "averaj": 1,
+        "puan": 20,
+        "atilan_ort": 1.06,
+        "yenilen_ort": 1.0
+      },
+      {
+        "sira": 12,
         "takim_id": 560,
         "takim": "RC Deportivo La Coruña",
         "kisa_ad": "DEP",
@@ -15077,7 +15094,7 @@
         "yenilen_ort": 1.5
       },
       {
-        "sira": 12,
+        "sira": 13,
         "takim_id": 79,
         "takim": "CA Osasuna",
         "kisa_ad": "OSA",
@@ -15094,7 +15111,7 @@
         "yenilen_ort": 1.81
       },
       {
-        "sira": 13,
+        "sira": 14,
         "takim_id": 87,
         "takim": "Rayo Vallecano de Madrid",
         "kisa_ad": "RAY",
@@ -15109,23 +15126,6 @@
         "puan": 18,
         "atilan_ort": 1.12,
         "yenilen_ort": 1.88
-      },
-      {
-        "sira": 14,
-        "takim_id": 80,
-        "takim": "RCD Espanyol de Barcelona",
-        "kisa_ad": "ESP",
-        "logo": "https://crests.football-data.org/80.png",
-        "oynanan": 15,
-        "galibiyet": 4,
-        "beraberlik": 5,
-        "maglubiyet": 6,
-        "atilan": 16,
-        "yenilen": 16,
-        "averaj": 0,
-        "puan": 17,
-        "atilan_ort": 1.07,
-        "yenilen_ort": 1.07
       },
       {
         "sira": 15,
@@ -15150,16 +15150,16 @@
         "takim": "RC Celta de Vigo",
         "kisa_ad": "CEL",
         "logo": "https://crests.football-data.org/558.png",
-        "oynanan": 15,
+        "oynanan": 16,
         "galibiyet": 2,
         "beraberlik": 7,
-        "maglubiyet": 6,
+        "maglubiyet": 7,
         "atilan": 13,
-        "yenilen": 18,
-        "averaj": -5,
+        "yenilen": 19,
+        "averaj": -6,
         "puan": 13,
-        "atilan_ort": 0.87,
-        "yenilen_ort": 1.2
+        "atilan_ort": 0.81,
+        "yenilen_ort": 1.19
       },
       {
         "sira": 17,
@@ -15239,8 +15239,8 @@
     "tarih_tr": "2026-12-14",
     "saat_tr": "23:00",
     "tarih_saat_utc": "2026-12-14T20:00:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "IN_PLAY",
+    "durum": "Canli",
     "ev_id": 322,
     "dep_id": 73,
     "ev_sahibi": "Hull City AFC",
@@ -15248,38 +15248,38 @@
     "ev_logo": "https://crests.football-data.org/322.png",
     "dep_logo": "https://crests.football-data.org/73.png",
     "hakem": "Tony Harrington",
-    "skor_yazi": " - ",
+    "skor_yazi": "2 - 0",
     "iy_skor_yazi": " - ",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 2,
+      "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
     },
     "ev_istatistik": {
-      "sira": 11,
-      "oynanan": 14,
-      "galibiyet": 5,
+      "sira": 7,
+      "oynanan": 15,
+      "galibiyet": 6,
       "beraberlik": 6,
       "maglubiyet": 3,
-      "atilan": 19,
+      "atilan": 20,
       "yenilen": 14,
-      "averaj": 5,
-      "puan": 21,
-      "atilan_ort": 1.36,
-      "yenilen_ort": 1.0
+      "averaj": 6,
+      "puan": 24,
+      "atilan_ort": 1.33,
+      "yenilen_ort": 0.93
     },
     "dep_istatistik": {
       "sira": 12,
-      "oynanan": 14,
+      "oynanan": 15,
       "galibiyet": 5,
       "beraberlik": 5,
-      "maglubiyet": 4,
+      "maglubiyet": 5,
       "atilan": 16,
-      "yenilen": 13,
-      "averaj": 3,
+      "yenilen": 14,
+      "averaj": 2,
       "puan": 20,
-      "atilan_ort": 1.14,
+      "atilan_ort": 1.07,
       "yenilen_ort": 0.93
     },
     "puan_durumu": [
@@ -15387,6 +15387,23 @@
       },
       {
         "sira": 7,
+        "takim_id": 322,
+        "takim": "Hull City AFC",
+        "kisa_ad": "HUL",
+        "logo": "https://crests.football-data.org/322.png",
+        "oynanan": 15,
+        "galibiyet": 6,
+        "beraberlik": 6,
+        "maglubiyet": 3,
+        "atilan": 20,
+        "yenilen": 14,
+        "averaj": 6,
+        "puan": 24,
+        "atilan_ort": 1.33,
+        "yenilen_ort": 0.93
+      },
+      {
+        "sira": 8,
         "takim_id": 61,
         "takim": "Chelsea FC",
         "kisa_ad": "CHE",
@@ -15403,7 +15420,7 @@
         "yenilen_ort": 1.8
       },
       {
-        "sira": 8,
+        "sira": 9,
         "takim_id": 58,
         "takim": "Aston Villa FC",
         "kisa_ad": "AVL",
@@ -15420,7 +15437,7 @@
         "yenilen_ort": 1.53
       },
       {
-        "sira": 9,
+        "sira": 10,
         "takim_id": 67,
         "takim": "Newcastle United FC",
         "kisa_ad": "NEW",
@@ -15437,7 +15454,7 @@
         "yenilen_ort": 1.33
       },
       {
-        "sira": 10,
+        "sira": 11,
         "takim_id": 1044,
         "takim": "AFC Bournemouth",
         "kisa_ad": "BOU",
@@ -15454,37 +15471,20 @@
         "yenilen_ort": 1.4
       },
       {
-        "sira": 11,
-        "takim_id": 322,
-        "takim": "Hull City AFC",
-        "kisa_ad": "HUL",
-        "logo": "https://crests.football-data.org/322.png",
-        "oynanan": 14,
-        "galibiyet": 5,
-        "beraberlik": 6,
-        "maglubiyet": 3,
-        "atilan": 19,
-        "yenilen": 14,
-        "averaj": 5,
-        "puan": 21,
-        "atilan_ort": 1.36,
-        "yenilen_ort": 1.0
-      },
-      {
         "sira": 12,
         "takim_id": 73,
         "takim": "Tottenham Hotspur FC",
         "kisa_ad": "TOT",
         "logo": "https://crests.football-data.org/73.png",
-        "oynanan": 14,
+        "oynanan": 15,
         "galibiyet": 5,
         "beraberlik": 5,
-        "maglubiyet": 4,
+        "maglubiyet": 5,
         "atilan": 16,
-        "yenilen": 13,
-        "averaj": 3,
+        "yenilen": 14,
+        "averaj": 2,
         "puan": 20,
-        "atilan_ort": 1.14,
+        "atilan_ort": 1.07,
         "yenilen_ort": 0.93
       },
       {
@@ -15633,8 +15633,8 @@
     "tarih_tr": "2026-12-14",
     "saat_tr": "23:15",
     "tarih_saat_utc": "2026-12-14T20:15:00Z",
-    "durum_kod": "TIMED",
-    "durum": "Baslamadi",
+    "durum_kod": "IN_PLAY",
+    "durum": "Canli",
     "ev_id": 1903,
     "dep_id": 5613,
     "ev_sahibi": "Sport Lisboa e Benfica",
@@ -15642,39 +15642,39 @@
     "ev_logo": "https://crests.football-data.org/1903.png",
     "dep_logo": "https://crests.football-data.org/5613.png",
     "hakem": "David Silva",
-    "skor_yazi": " - ",
+    "skor_yazi": "0 - 0",
     "iy_skor_yazi": " - ",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 0,
+      "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
     },
     "ev_istatistik": {
       "sira": 2,
-      "oynanan": 13,
+      "oynanan": 14,
       "galibiyet": 11,
-      "beraberlik": 1,
+      "beraberlik": 2,
       "maglubiyet": 1,
       "atilan": 38,
       "yenilen": 10,
       "averaj": 28,
-      "puan": 34,
-      "atilan_ort": 2.92,
-      "yenilen_ort": 0.77
+      "puan": 35,
+      "atilan_ort": 2.71,
+      "yenilen_ort": 0.71
     },
     "dep_istatistik": {
       "sira": 6,
-      "oynanan": 13,
+      "oynanan": 14,
       "galibiyet": 6,
-      "beraberlik": 3,
+      "beraberlik": 4,
       "maglubiyet": 4,
       "atilan": 17,
       "yenilen": 14,
       "averaj": 3,
-      "puan": 21,
-      "atilan_ort": 1.31,
-      "yenilen_ort": 1.08
+      "puan": 22,
+      "atilan_ort": 1.21,
+      "yenilen_ort": 1.0
     },
     "puan_durumu": [
       {
@@ -15700,16 +15700,16 @@
         "takim": "Sport Lisboa e Benfica",
         "kisa_ad": "BEN",
         "logo": "https://crests.football-data.org/1903.png",
-        "oynanan": 13,
+        "oynanan": 14,
         "galibiyet": 11,
-        "beraberlik": 1,
+        "beraberlik": 2,
         "maglubiyet": 1,
         "atilan": 38,
         "yenilen": 10,
         "averaj": 28,
-        "puan": 34,
-        "atilan_ort": 2.92,
-        "yenilen_ort": 0.77
+        "puan": 35,
+        "atilan_ort": 2.71,
+        "yenilen_ort": 0.71
       },
       {
         "sira": 3,
@@ -15768,16 +15768,16 @@
         "takim": "Sporting Clube de Braga",
         "kisa_ad": "SCB",
         "logo": "https://crests.football-data.org/5613.png",
-        "oynanan": 13,
+        "oynanan": 14,
         "galibiyet": 6,
-        "beraberlik": 3,
+        "beraberlik": 4,
         "maglubiyet": 4,
         "atilan": 17,
         "yenilen": 14,
         "averaj": 3,
-        "puan": 21,
-        "atilan_ort": 1.31,
-        "yenilen_ort": 1.08
+        "puan": 22,
+        "atilan_ort": 1.21,
+        "yenilen_ort": 1.0
       },
       {
         "sira": 7,
