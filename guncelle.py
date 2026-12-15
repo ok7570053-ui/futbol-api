@@ -35,6 +35,8 @@ STATUS_MAP = {
     "CANCELLED": "Iptal",
 }
 
+FINISHED_CODES = {"FINISHED", "AWARDED", "CANCELLED", "POSTPONED", "SUSPENDED"}
+
 
 def get_tr_window():
     now_tr = datetime.now(TR_TZ)
@@ -151,6 +153,8 @@ def fetch_matches(target_date_str, prev_date_str, date_from, date_to):
     url = f"{FD_BASE_URL}/matches"
     try:
         resp = requests.get(url, headers=headers, params=params, timeout=20)
+        if resp.status_code != 200:
+            print(f"Football-Data HTTP {resp.status_code}: {resp.text[:300]}")
         resp.raise_for_status()
         data = resp.json()
     except requests.RequestException as e:
@@ -168,6 +172,45 @@ def fetch_matches(target_date_str, prev_date_str, date_from, date_to):
 
     matches.sort(key=lambda x: (x["tarih_tr"], x["saat_tr"], x["lig_kodu"] or "", x["ev_sahibi"] or ""))
     return matches
+
+
+def preserve_finished_data(new_matches, existing_matches):
+    if not existing_matches:
+        return new_matches
+
+    by_id = {}
+    for old_m in existing_matches:
+        if isinstance(old_m, dict) and old_m.get("id") is not None:
+            by_id[str(old_m["id"])] = old_m
+
+    merged = []
+    for m in new_matches:
+        old_m = by_id.get(str(m.get("id")))
+        if not old_m:
+            merged.append(m)
+            continue
+
+        new_code = str(m.get("durum_kod") or "").upper()
+        old_code = str(old_m.get("durum_kod") or "").upper()
+        new_skor = m.get("skor") or {}
+        old_skor = old_m.get("skor") or {}
+
+        new_has_ft = new_skor.get("ev") is not None and new_skor.get("deplasman") is not None
+        old_has_ft = old_skor.get("ev") is not None and old_skor.get("deplasman") is not None
+
+        if old_code in FINISHED_CODES and old_has_ft and new_code not in FINISHED_CODES and not new_has_ft:
+            m["durum_kod"] = old_m.get("durum_kod")
+            m["durum"] = old_m.get("durum")
+            m["skor"] = old_skor
+            m["skor_yazi"] = old_m.get("skor_yazi")
+            m["iy_skor_yazi"] = old_m.get("iy_skor_yazi")
+
+        if not m.get("hakem") and old_m.get("hakem"):
+            m["hakem"] = old_m["hakem"]
+
+        merged.append(m)
+
+    return merged
 
 
 def parse_competition_standings(comp_code, data):
@@ -312,7 +355,6 @@ def enrich_matches_with_standings(matches, standings_by_code):
         if dep_stat:
             m["dep_istatistik"] = dep_stat
 
-    # Maci olmayan liglerin puan durumlarini da ilk maca gomerek maclar.json icinde tasimak
     matches[0]["tum_puan_durumlari"] = standings_by_code
 
 
@@ -381,9 +423,9 @@ def main():
         return
 
     existing_matches = load_existing_matches(OUTPUT_FILE)
+    result = preserve_finished_data(result, existing_matches)
     existing_standings = extract_standings_map_from_matches(existing_matches)
 
-    # Maci olsun olmasin tum liglerin puan durumunu cek
     fetched_standings = fetch_standings_for_competitions(FD_COMPETITIONS)
 
     merged_standings = dict(existing_standings)
