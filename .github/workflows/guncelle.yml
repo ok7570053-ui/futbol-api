@@ -2,7 +2,7 @@ name: Maclari Guncelle
 
 on:
   schedule:
-    - cron: "*/10 * * * *"
+    - cron: "* * * * *"
   workflow_dispatch:
 
 permissions:
@@ -28,7 +28,7 @@ jobs:
 
       - name: Maclari guncelle
         env:
-          FOOTBALL_DATA_KEY: ${{ secrets.FOOTBALL_DATA_KEY }}
+          PITCHAPI_KEY: ${{ secrets.PITCHAPI_KEY }}
         run: python guncelle.py
 
       - name: Degisiklikleri kaydet
