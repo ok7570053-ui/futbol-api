@@ -51,7 +51,6 @@ def get_tr_window():
 
 
 def get_season_str(dt_tr):
-    # Avrupa ligleri ağırlıklı sezonsal format (ör: 2026-2027 veya yıl)
     if dt_tr.month >= 7:
         return f"{dt_tr.year}-{dt_tr.year + 1}"
     return f"{dt_tr.year - 1}-{dt_tr.year}"
@@ -364,7 +363,6 @@ def enrich_finished_match_details(matches, headers):
 
 
 def _compute_team_stats_from_league_matches(league_matches):
-    # Her takım için oynanan, atılan, yenilen ve form bilgilerini hesaplar
     team_records = {}
 
     for item in league_matches:
@@ -615,42 +613,6 @@ def main():
     print(f"PitchAPI cekimi basladi | Bugun (TR): {target_date_str} | Dun (TR): {prev_date_str}")
 
     result = fetch_matches(target_date_str, prev_date_str, now_tr)
-
-    if result is None:
-        existing = load_existing_matches(OUTPUT_FILE)
-        print(f"API hatasi nedeniyle mevcut {OUTPUT_FILE} korundu ({len(existing)} mac).")
-        return
-
-    existing_matches = load_existing_matches(OUTPUT_FILE)
-    result = preserve_finished_data(result, existing_matches)
-
-    print(f"Pencere icin toplam {len(result)} mac bulundu.")
-    if result:
-        print_match_summary(result)
-        save_matches(OUTPUT_FILE, result)
-        print(f"{OUTPUT_FILE} guncellendi ({len(result)} mac).")
-    else:
-        if existing_matches:
-            save_matches(OUTPUT_FILE, existing_matches)
-            print(f"Yeni mac 0 geldi; mevcut {OUTPUT_FILE} korundu.")
-        else:
-            save_matches(OUTPUT_FILE, [])
-            print(f"Mac yok; {OUTPUT_FILE} bos liste [] olarak kaydedildi.")
-
-
-if __name__ == "__main__":
-    main()
-
-            f"[{m['tarih_tr']} {m['saat_tr']}] ({m['lig_kodu'] or '-'}) {m['ev_sahibi']} vs {m['deplasman']} "
-            f"| Skor: {m['skor_yazi']} (IY: {m['iy_skor_yaz']}) | Durum: {m['durum']}"
-        )
-
-
-def main():
-    target_date_str, prev_date_str = get_tr_window()
-    print(f"PitchAPI cekimi basladi | Bugun (TR): {target_date_str} | Dun (TR): {prev_date_str}")
-
-    result = fetch_matches(target_date_str, prev_date_str)
 
     if result is None:
         existing = load_existing_matches(OUTPUT_FILE)
