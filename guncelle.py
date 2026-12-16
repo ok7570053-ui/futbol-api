@@ -1,54 +1,48 @@
 import os
 import json
-import time
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 import requests
 
-FD_API_KEY = os.environ.get("FOOTBALL_DATA_KEY", "").strip()
-FD_BASE_URL = "https://api.football-data.org/v4"
+PITCHAPI_KEY = os.environ.get("PITCHAPI_KEY", "").strip()
+PITCHAPI_BASE_URL = "https://api.pitchapi.dev/v1"
 OUTPUT_FILE = "maclar.json"
 TR_TZ = ZoneInfo("Europe/Istanbul")
 
-# Football-Data.org ucretsiz planinda acik olan temel yarismalar
-FD_COMPETITIONS = [
-    "PL",   # Premier League
-    "PD",   # LaLiga
-    "BL1",  # Bundesliga
-    "SA",   # Serie A
-    "FL1",  # Ligue 1
-    "DED",  # Eredivisie
-    "PPL",  # Primeira Liga
-    "ELC",  # Championship
-    "BSA",  # Brasileiro Serie A
-    "CL",   # UEFA Champions League
-]
+# İstersen lig filtreleme için kullanabilirsin; boş bırakırsan gelen tüm maçları alır
+TARGET_LEAGUES = []
 
 STATUS_MAP = {
     "SCHEDULED": "Baslamadi",
     "TIMED": "Baslamadi",
+    "UPCOMING": "Baslamadi",
+    "NOT_STARTED": "Baslamadi",
+    "NS": "Baslamadi",
+    "LIVE": "Canli",
     "IN_PLAY": "Canli",
+    "1H": "Canli",
+    "2H": "Canli",
     "PAUSED": "Devre Arasi",
+    "HT": "Devre Arasi",
     "FINISHED": "Bitti",
+    "PLAYED": "Bitti",
+    "FT": "Bitti",
+    "ENDED": "Bitti",
     "POSTPONED": "Ertelendi",
     "SUSPENDED": "Askida",
     "CANCELLED": "Iptal",
 }
 
-FINISHED_CODES = {"FINISHED", "AWARDED", "CANCELLED", "POSTPONED", "SUSPENDED"}
+FINISHED_CODES = {"FINISHED", "PLAYED", "FT", "ENDED", "AWARDED", "CANCELLED", "POSTPONED", "SUSPENDED"}
 
 
 def get_tr_window():
     now_tr = datetime.now(TR_TZ)
     start_tr = now_tr.replace(hour=0, minute=0, second=0, microsecond=0)
-    end_tr = start_tr + timedelta(days=1) - timedelta(seconds=1)
-
-    date_from = (start_tr - timedelta(days=2)).astimezone(ZoneInfo("UTC")).strftime("%Y-%m-%d")
-    date_to = (end_tr + timedelta(days=1)).astimezone(ZoneInfo("UTC")).strftime("%Y-%m-%d")
 
     target_date_str = start_tr.strftime("%Y-%m-%d")
     prev_date_str = (start_tr - timedelta(days=1)).strftime("%Y-%m-%d")
-    return target_date_str, prev_date_str, date_from, date_to
+    return target_date_str, prev_date_str
 
 
 def should_include_match(dt_tr, target_date_str, prev_date_str):
@@ -56,23 +50,40 @@ def should_include_match(dt_tr, target_date_str, prev_date_str):
     return match_date_str in (target_date_str, prev_date_str)
 
 
-def extract_referee(m):
-    referees = m.get("referees")
-    if not isinstance(referees, list) or not referees:
-        return None
-    for ref in referees:
-        if isinstance(ref, dict) and ref.get("name"):
-            return ref.get("name")
-    return None
+def _extract_name_and_id(obj, fallback_name_key=None, raw=None):
+    if isinstance(obj, dict):
+        obj_id = obj.get("id") or obj.get("team_id") or obj.get("league_id")
+        name = obj.get("name") or obj.get("title") or obj.get("short_name") or obj.get("shortName")
+        code = obj.get("code") or obj.get("tla") or obj.get("country_code")
+        logo = obj.get("logo") or obj.get("crest") or obj.get("image_url") or obj.get("logo_url")
+        return obj_id, name, code, logo
+    if isinstance(obj, str) and obj.strip():
+        return None, obj.strip(), None, None
+    if fallback_name_key and isinstance(raw, dict):
+        val = raw.get(fallback_name_key)
+        if isinstance(val, str) and val.strip():
+            return None, val.strip(), None, None
+    return None, None, None, None
 
 
 def format_match(m, target_date_str, prev_date_str):
-    utc_str = m.get("utcDate")
+    if not isinstance(m, dict):
+        return None
+
+    utc_str = (
+        m.get("time_utc")
+        or m.get("utcDate")
+        or m.get("start_time_utc")
+        or m.get("date_utc")
+        or m.get("date")
+    )
     if not utc_str:
         return None
 
     try:
-        dt_utc = datetime.fromisoformat(utc_str.replace("Z", "+00:00"))
+        dt_utc = datetime.fromisoformat(str(utc_str).replace("Z", "+00:00"))
+        if dt_utc.tzinfo is None:
+            dt_utc = dt_utc.replace(tzinfo=ZoneInfo("UTC"))
     except ValueError:
         return None
 
@@ -81,48 +92,54 @@ def format_match(m, target_date_str, prev_date_str):
         return None
 
     match_date_tr = dt_tr.strftime("%Y-%m-%d")
-    comp = m.get("competition", {}) or {}
-    home = m.get("homeTeam", {}) or {}
-    away = m.get("awayTeam", {}) or {}
-    score = m.get("score", {}) or {}
-    full_time = score.get("fullTime", {}) or {}
-    half_time = score.get("halfTime", {}) or {}
 
-    ev_skor = full_time.get("home")
-    dep_skor = full_time.get("away")
-    iy_ev_skor = half_time.get("home")
-    iy_dep_skor = half_time.get("away")
-    status_raw = m.get("status", "")
+    comp_raw = m.get("league") or m.get("competition") or {}
+    home_raw = m.get("home_team") or m.get("homeTeam") or m.get("home") or {}
+    away_raw = m.get("away_team") or m.get("awayTeam") or m.get("away") or {}
 
-    if ev_skor is not None and dep_skor is not None:
-        skor_yazi = f"{ev_skor} - {dep_skor}"
-    else:
-        skor_yazi = " - "
+    comp_id, comp_name, comp_code, _ = _extract_name_and_id(comp_raw, "league_name", m)
+    ev_id, ev_sahibi, _, ev_logo = _extract_name_and_id(home_raw, "home_team_name", m)
+    dep_id, deplasman, _, dep_logo = _extract_name_and_id(away_raw, "away_team_name", m)
 
-    if iy_ev_skor is not None and iy_dep_skor is not None:
-        iy_skor_yazi = f"{iy_ev_skor} - {iy_dep_skor}"
-    else:
-        iy_skor_yazi = " - "
+    if not ev_sahibi or not deplasman:
+        return None
+
+    lig_kodu = comp_code or (comp_id if isinstance(comp_id, str) else None)
+    if TARGET_LEAGUES and lig_kodu not in TARGET_LEAGUES and comp_id not in TARGET_LEAGUES:
+        return None
+
+    score = m.get("score") if isinstance(m.get("score"), dict) else {}
+    full_time = score.get("fullTime") if isinstance(score.get("fullTime"), dict) else {}
+    half_time = score.get("halfTime") if isinstance(score.get("halfTime"), dict) else {}
+
+    ev_skor = m.get("score_home") if m.get("score_home") is not None else full_time.get("home")
+    dep_skor = m.get("score_away") if m.get("score_away") is not None else full_time.get("away")
+    iy_ev_skor = m.get("ht_score_home") if m.get("ht_score_home") is not None else half_time.get("home")
+    iy_dep_skor = m.get("ht_score_away") if m.get("ht_score_away") is not None else half_time.get("away")
+
+    status_raw = str(m.get("status") or "").upper()
+    skor_yazi = f"{ev_skor} - {dep_skor}" if ev_skor is not None and dep_skor is not None else " - "
+    iy_skor_yazi = f"{iy_ev_skor} - {iy_dep_skor}" if iy_ev_skor is not None and iy_dep_skor is not None else " - "
 
     return {
-        "id": m.get("id"),
-        "kaynak": "football-data",
-        "lig_kodu": comp.get("code"),
-        "lig": comp.get("name"),
+        "id": m.get("id") or m.get("match_id"),
+        "kaynak": "pitchapi",
+        "lig_kodu": lig_kodu,
+        "lig": comp_name or lig_kodu,
         "tarih_tr": match_date_tr,
         "saat_tr": dt_tr.strftime("%H:%M"),
-        "tarih_saat_utc": utc_str,
+        "tarih_saat_utc": str(utc_str),
         "durum_kod": status_raw,
         "durum": STATUS_MAP.get(status_raw, status_raw),
-        "ev_id": home.get("id"),
-        "dep_id": away.get("id"),
-        "ev_sahibi": home.get("name"),
-        "deplasman": away.get("name"),
-        "ev_logo": home.get("crest"),
-        "dep_logo": away.get("crest"),
-        "hakem": extract_referee(m),
+        "ev_id": ev_id,
+        "dep_id": dep_id,
+        "ev_sahibi": ev_sahibi,
+        "deplasman": deplasman,
+        "ev_logo": ev_logo or m.get("home_logo"),
+        "dep_logo": dep_logo or m.get("away_logo"),
+        "hakem": m.get("referee"),
         "skor_yazi": skor_yazi,
-        "iy_skor_yazi": iy_skor_yazi,
+        "iy_skor_yaz": iy_skor_yazi,
         "skor": {
             "ev": ev_skor,
             "deplasman": dep_skor,
@@ -131,41 +148,63 @@ def format_match(m, target_date_str, prev_date_str):
         },
         "ev_istatistik": None,
         "dep_istatistik": None,
-        "puan_durumu": None,
     }
 
 
-def fetch_matches(target_date_str, prev_date_str, date_from, date_to):
-    if not FD_API_KEY:
-        print("UYARI: FOOTBALL_DATA_KEY ortam degiskeni bulunamadi.")
+def fetch_matches_for_date(date_str, headers):
+    url = f"{PITCHAPI_BASE_URL}/date/{date_str}"
+    resp = requests.get(url, headers=headers, params={"status": "all"}, timeout=20)
+    if resp.status_code != 200:
+        print(f"PitchAPI HTTP {resp.status_code} ({date_str}): {resp.text[:300]}")
+    resp.raise_for_status()
+    payload = resp.json()
+
+    if isinstance(payload, dict) and isinstance(payload.get("data"), dict):
+        raw_matches = payload["data"].get("matches") or []
+    elif isinstance(payload, dict) and isinstance(payload.get("data"), list):
+        raw_matches = payload["data"]
+    elif isinstance(payload, dict) and isinstance(payload.get("matches"), list):
+        raw_matches = payload["matches"]
+    elif isinstance(payload, list):
+        raw_matches = payload
+    else:
+        raw_matches = []
+
+    return raw_matches
+
+
+def fetch_matches(target_date_str, prev_date_str):
+    if not PITCHAPI_KEY:
+        print("UYARI: PITCHAPI_KEY ortam degiskeni bulunamadi.")
         return []
 
     headers = {
-        "X-Auth-Token": FD_API_KEY,
+        "X-API-KEY": PITCHAPI_KEY,
         "Accept": "application/json",
     }
-    params = {
-        "dateFrom": date_from,
-        "dateTo": date_to,
-        "competitions": ",".join(FD_COMPETITIONS),
-    }
 
-    url = f"{FD_BASE_URL}/matches"
-    try:
-        resp = requests.get(url, headers=headers, params=params, timeout=20)
-        if resp.status_code != 200:
-            print(f"Football-Data HTTP {resp.status_code}: {resp.text[:300]}")
-        resp.raise_for_status()
-        data = resp.json()
-    except requests.RequestException as e:
-        print(f"Football-Data API hatasi: {e}")
-        return None
-    except ValueError as e:
-        print(f"Football-Data JSON parse hatasi: {e}")
-        return None
+    all_raw = []
+    seen_ids = set()
+
+    for d_str in (prev_date_str, target_date_str):
+        try:
+            day_matches = fetch_matches_for_date(d_str, headers)
+            for item in day_matches:
+                if isinstance(item, dict):
+                    mid = item.get("id") or item.get("match_id")
+                    key = str(mid) if mid is not None else json.dumps(item, sort_keys=True, default=str)
+                    if key not in seen_ids:
+                        seen_ids.add(key)
+                        all_raw.append(item)
+        except requests.RequestException as e:
+            print(f"PitchAPI baglanti hatasi ({d_str}): {e}")
+            return None
+        except ValueError as e:
+            print(f"PitchAPI JSON parse hatasi ({d_str}): {e}")
+            return None
 
     matches = []
-    for raw_m in data.get("matches", []):
+    for raw_m in all_raw:
         item = format_match(raw_m, target_date_str, prev_date_str)
         if item:
             matches.append(item)
@@ -203,181 +242,19 @@ def preserve_finished_data(new_matches, existing_matches):
             m["durum"] = old_m.get("durum")
             m["skor"] = old_skor
             m["skor_yazi"] = old_m.get("skor_yazi")
-            m["iy_skor_yazi"] = old_m.get("iy_skor_yazi")
+            m["iy_skor_yaz"] = old_m.get("iy_skor_yaz")
 
         if not m.get("hakem") and old_m.get("hakem"):
             m["hakem"] = old_m["hakem"]
 
+        if not m.get("ev_istatistik") and old_m.get("ev_istatistik"):
+            m["ev_istatistik"] = old_m["ev_istatistik"]
+        if not m.get("dep_istatistik") and old_m.get("dep_istatistik"):
+            m["dep_istatistik"] = old_m["dep_istatistik"]
+
         merged.append(m)
 
     return merged
-
-
-def parse_competition_standings(comp_code, data):
-    comp_info = data.get("competition", {}) or {}
-    season_info = data.get("season", {}) or {}
-    standings_blocks = data.get("standings", []) or []
-
-    total_table = None
-    for block in standings_blocks:
-        if isinstance(block, dict) and block.get("type") == "TOTAL":
-            total_table = block.get("table", [])
-            break
-
-    if not total_table:
-        for block in standings_blocks:
-            if isinstance(block, dict) and isinstance(block.get("table"), list):
-                total_table = block.get("table", [])
-                break
-
-    rows = []
-    for entry in total_table or []:
-        if not isinstance(entry, dict):
-            continue
-        team = entry.get("team", {}) or {}
-        played = int(entry.get("playedGames") or 0)
-        won = int(entry.get("won") or 0)
-        draw = int(entry.get("draw") or 0)
-        lost = int(entry.get("lost") or 0)
-        gf = int(entry.get("goalsFor") or 0)
-        ga = int(entry.get("goalsAgainst") or 0)
-        gd = int(entry.get("goalDifference") if entry.get("goalDifference") is not None else (gf - ga))
-        pts = int(entry.get("points") or 0)
-
-        rows.append({
-            "sira": entry.get("position"),
-            "takim_id": team.get("id"),
-            "takim": team.get("name"),
-            "kisa_ad": team.get("tla") or team.get("shortName"),
-            "logo": team.get("crest"),
-            "oynanan": played,
-            "galibiyet": won,
-            "beraberlik": draw,
-            "maglubiyet": lost,
-            "atilan": gf,
-            "yenilen": ga,
-            "averaj": gd,
-            "puan": pts,
-            "atilan_ort": round(gf / played, 2) if played > 0 else 0.0,
-            "yenilen_ort": round(ga / played, 2) if played > 0 else 0.0,
-        })
-
-    return {
-        "lig_kodu": comp_info.get("code") or comp_code,
-        "lig": comp_info.get("name") or comp_code,
-        "sezon_baslangic": season_info.get("startDate"),
-        "sezon_bitis": season_info.get("endDate"),
-        "siralama": rows,
-    }
-
-
-def fetch_standings_for_competitions(comp_codes):
-    if not FD_API_KEY or not comp_codes:
-        return {}
-
-    headers = {
-        "X-Auth-Token": FD_API_KEY,
-        "Accept": "application/json",
-    }
-
-    standings_by_code = {}
-    unique_codes = [c for c in dict.fromkeys(comp_codes) if c]
-
-    for code in unique_codes:
-        url = f"{FD_BASE_URL}/competitions/{code}/standings"
-        try:
-            resp = requests.get(url, headers=headers, timeout=20)
-            if resp.status_code == 429:
-                time.sleep(2.0)
-                resp = requests.get(url, headers=headers, timeout=20)
-            resp.raise_for_status()
-            data = resp.json()
-            parsed = parse_competition_standings(code, data)
-            if parsed["siralama"]:
-                standings_by_code[code] = parsed
-                print(f"Puan durumu cekildi: {code} ({len(parsed['siralama'])} takim)")
-            else:
-                print(f"UYARI: {code} icin bos puan durumu dondu.")
-        except requests.RequestException as e:
-            print(f"Puan durumu API hatasi ({code}): {e}")
-        except ValueError as e:
-            print(f"Puan durumu JSON hatasi ({code}): {e}")
-
-    return standings_by_code
-
-
-def normalize_team_key(name):
-    return "".join(ch for ch in str(name or "").lower().strip() if ch.isalnum())
-
-
-def enrich_matches_with_standings(matches, standings_by_code):
-    if not matches or not standings_by_code:
-        return
-
-    lookup_by_comp = {}
-    for code, comp_data in standings_by_code.items():
-        by_id = {}
-        by_name = {}
-        for row in comp_data.get("siralama", []):
-            stat_obj = {
-                "sira": row["sira"],
-                "oynanan": row["oynanan"],
-                "galibiyet": row["galibiyet"],
-                "beraberlik": row["beraberlik"],
-                "maglubiyet": row["maglubiyet"],
-                "atilan": row["atilan"],
-                "yenilen": row["yenilen"],
-                "averaj": row["averaj"],
-                "puan": row["puan"],
-                "atilan_ort": row["atilan_ort"],
-                "yenilen_ort": row["yenilen_ort"],
-            }
-            if row.get("takim_id") is not None:
-                by_id[row["takim_id"]] = stat_obj
-            norm = normalize_team_key(row.get("takim"))
-            if norm:
-                by_name[norm] = stat_obj
-        lookup_by_comp[code] = (by_id, by_name)
-
-    for m in matches:
-        code = m.get("lig_kodu")
-        if code not in lookup_by_comp:
-            continue
-
-        m["puan_durumu"] = standings_by_code[code].get("siralama", [])
-        by_id, by_name = lookup_by_comp[code]
-
-        ev_stat = by_id.get(m.get("ev_id")) or by_name.get(normalize_team_key(m.get("ev_sahibi")))
-        dep_stat = by_id.get(m.get("dep_id")) or by_name.get(normalize_team_key(m.get("deplasman")))
-
-        if ev_stat:
-            m["ev_istatistik"] = ev_stat
-        if dep_stat:
-            m["dep_istatistik"] = dep_stat
-
-    matches[0]["tum_puan_durumlari"] = standings_by_code
-
-
-def extract_standings_map_from_matches(matches):
-    extracted = {}
-    for m in matches or []:
-        if not isinstance(m, dict):
-            continue
-        all_tables = m.get("tum_puan_durumlari")
-        if isinstance(all_tables, dict):
-            for code, st_data in all_tables.items():
-                if code and isinstance(st_data, dict) and isinstance(st_data.get("siralama"), list) and st_data["siralama"]:
-                    extracted[code] = st_data
-
-        code = m.get("lig_kodu")
-        table = m.get("puan_durumu")
-        if code and isinstance(table, list) and len(table) > 0 and code not in extracted:
-            extracted[code] = {
-                "lig_kodu": code,
-                "lig": m.get("lig") or code,
-                "siralama": table,
-            }
-    return extracted
 
 
 def load_existing_matches(filepath):
@@ -402,20 +279,17 @@ def save_matches(filepath, matches):
 
 def print_match_summary(matches):
     for m in matches:
-        ev_s = (m.get("ev_istatistik") or {}).get("sira")
-        dep_s = (m.get("dep_istatistik") or {}).get("sira")
-        sira_txt = f" [Sira: {ev_s or '-'} vs {dep_s or '-'}]" if (ev_s or dep_s) else ""
         print(
-            f"[{m['tarih_tr']} {m['saat_tr']}] ({m['lig_kodu']}) {m['ev_sahibi']} vs {m['deplasman']}{sira_txt} "
-            f"| Skor: {m['skor_yazi']} (IY: {m['iy_skor_yazi']}) | Hakem: {m['hakem'] or '-'} | Durum: {m['durum']}"
+            f"[{m['tarih_tr']} {m['saat_tr']}] ({m['lig_kodu'] or '-'}) {m['ev_sahibi']} vs {m['deplasman']} "
+            f"| Skor: {m['skor_yazi']} (IY: {m['iy_skor_yaz']}) | Durum: {m['durum']}"
         )
 
 
 def main():
-    target_date_str, prev_date_str, date_from, date_to = get_tr_window()
-    print(f"Football-Data cekimi basladi | Bugun (TR): {target_date_str} | Dun (TR): {prev_date_str} (Tum maclar)")
+    target_date_str, prev_date_str = get_tr_window()
+    print(f"PitchAPI cekimi basladi | Bugun (TR): {target_date_str} | Dun (TR): {prev_date_str}")
 
-    result = fetch_matches(target_date_str, prev_date_str, date_from, date_to)
+    result = fetch_matches(target_date_str, prev_date_str)
 
     if result is None:
         existing = load_existing_matches(OUTPUT_FILE)
@@ -424,25 +298,16 @@ def main():
 
     existing_matches = load_existing_matches(OUTPUT_FILE)
     result = preserve_finished_data(result, existing_matches)
-    existing_standings = extract_standings_map_from_matches(existing_matches)
-
-    fetched_standings = fetch_standings_for_competitions(FD_COMPETITIONS)
-
-    merged_standings = dict(existing_standings)
-    for code, st_data in fetched_standings.items():
-        merged_standings[code] = st_data
 
     print(f"Pencere icin toplam {len(result)} mac bulundu.")
     if result:
-        enrich_matches_with_standings(result, merged_standings)
         print_match_summary(result)
         save_matches(OUTPUT_FILE, result)
-        print(f"{OUTPUT_FILE} guncellendi ({len(result)} mac, {len(merged_standings)} lig puan durumu).")
+        print(f"{OUTPUT_FILE} guncellendi ({len(result)} mac).")
     else:
         if existing_matches:
-            enrich_matches_with_standings(existing_matches, merged_standings)
             save_matches(OUTPUT_FILE, existing_matches)
-            print(f"Yeni mac 0 geldi; mevcut {OUTPUT_FILE} korundu ve puan durumlari guncellendi.")
+            print(f"Yeni mac 0 geldi; mevcut {OUTPUT_FILE} korundu.")
         else:
             save_matches(OUTPUT_FILE, [])
             print(f"Mac yok; {OUTPUT_FILE} bos liste [] olarak kaydedildi.")
