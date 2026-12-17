@@ -12,11 +12,6 @@ TR_TZ = ZoneInfo("Europe/Istanbul")
 # İstersen lig filtreleme için kullanabilirsin; boş bırakırsan gelen tüm maçları alır
 TARGET_LEAGUES = []
 
-# Rate limit / istek kotasını korumak için üst sınırlar
-MAX_DETAIL_FETCHES = 40
-MAX_LIVE_FETCHES = 30
-MAX_LEAGUE_FORM_FETCHES = 20
-
 STATUS_MAP = {
     "SCHEDULED": "Baslamadi",
     "TIMED": "Baslamadi",
@@ -72,12 +67,12 @@ def _unwrap_list(payload):
         return payload
     if isinstance(payload, dict):
         if isinstance(payload.get("data"), dict):
-            for k in ("matches", "items", "results", "fixtures"):
+            for k in ("matches", "items", "results", "fixtures", "players", "lineups"):
                 if isinstance(payload["data"].get(k), list):
                     return payload["data"][k]
         if isinstance(payload.get("data"), list):
             return payload["data"]
-        for k in ("matches", "items", "results", "fixtures"):
+        for k in ("matches", "items", "results", "fixtures", "players", "lineups"):
             if isinstance(payload.get(k), list):
                 return payload[k]
     return []
@@ -264,6 +259,10 @@ def format_match(m, target_date_str, prev_date_str):
             "istatistik_ozet": None,
             "olay_sayisi": None,
             "gol_dakikalari": [],
+            "kadrolar": None,
+            "oyuncular": None,
+            "momentum": None,
+            "h2h": None,
         },
     }
 
@@ -272,11 +271,7 @@ def enrich_live_matches(matches, headers, now_tr):
     if not PITCHAPI_KEY or not matches:
         return
 
-    fetches = 0
     for m in matches:
-        if fetches >= MAX_LIVE_FETCHES:
-            break
-
         mid = m.get("id")
         if not mid:
             continue
@@ -285,7 +280,6 @@ def enrich_live_matches(matches, headers, now_tr):
         if code in FINISHED_CODES:
             continue
 
-        # Başlama saati gelmiş veya geçmiş maçları canlı endpoint ile kontrol et
         should_probe_live = code in LIVE_CODES
         if not should_probe_live and m.get("tarih_saat_utc"):
             try:
@@ -301,13 +295,11 @@ def enrich_live_matches(matches, headers, now_tr):
         if not should_probe_live:
             continue
 
-        fetches += 1
         live_payload = _safe_get_json(f"{PITCHAPI_BASE_URL}/matches/{mid}/live", headers)
         live_obj = _unwrap_dict(live_payload)
         if not live_obj:
             continue
 
-        # PitchAPI'de canlı pencere dışında live: false dönebiliyor
         if live_obj.get("live") is False and not live_obj.get("status"):
             continue
 
@@ -339,6 +331,15 @@ def enrich_live_matches(matches, headers, now_tr):
         minute_val = live_obj.get("minute") or live_obj.get("clock") or live_obj.get("elapsed")
         if minute_val is not None and m.get("durum") == "Canli":
             m["durum"] = f"Canli ({minute_val}')"
+
+        detay = m.get("detay") if isinstance(m.get("detay"), dict) else {}
+        for k_h in ("xg_home", "home_xg", "xg_ev"):
+            if live_obj.get(k_h) is not None and detay.get("xg_ev") is None:
+                detay["xg_ev"] = live_obj.get(k_h)
+        for k_a in ("xg_away", "away_xg", "xg_dep"):
+            if live_obj.get(k_a) is not None and detay.get("xg_dep") is None:
+                detay["xg_dep"] = live_obj.get(k_a)
+        m["detay"] = detay
 
 
 def _extract_xg_from_shots(shots_payload):
@@ -402,20 +403,26 @@ def _extract_events_summary(events_payload):
     return len(items), goal_minutes
 
 
+def _normalize_structured_payload(payload):
+    if payload is None:
+        return None
+    if isinstance(payload, dict):
+        return _unwrap_dict(payload)
+    if isinstance(payload, list):
+        return payload
+    return None
+
+
 def enrich_finished_match_details(matches, headers):
     if not PITCHAPI_KEY or not matches:
         return
 
-    fetches = 0
     for m in matches:
-        if fetches >= MAX_DETAIL_FETCHES:
-            break
         code = str(m.get("durum_kod") or "").upper()
         mid = m.get("id")
         if code not in DONE_MATCH_CODES or not mid:
             continue
 
-        fetches += 1
         stats_data = _safe_get_json(f"{PITCHAPI_BASE_URL}/matches/{mid}/stats", headers)
         shots_data = _safe_get_json(f"{PITCHAPI_BASE_URL}/matches/{mid}/shots", headers)
         events_data = _safe_get_json(f"{PITCHAPI_BASE_URL}/matches/{mid}/events", headers)
@@ -437,6 +444,49 @@ def enrich_finished_match_details(matches, headers):
         if ev_count is not None:
             detay["olay_sayisi"] = ev_count
             detay["gol_dakikalari"] = goal_minutes
+
+        m["detay"] = detay
+
+
+def enrich_extra_match_endpoints(matches, headers):
+    if not PITCHAPI_KEY or not matches:
+        return
+
+    for m in matches:
+        mid = m.get("id")
+        if not mid:
+            continue
+
+        code = str(m.get("durum_kod") or "").upper()
+        detay = m.get("detay") if isinstance(m.get("detay"), dict) else {}
+
+        # 1. Kadrolar (/matches/{id}/lineups)
+        if detay.get("kadrolar") is None:
+            raw_lineups = _safe_get_json(f"{PITCHAPI_BASE_URL}/matches/{mid}/lineups", headers)
+            norm_lineups = _normalize_structured_payload(raw_lineups)
+            if norm_lineups:
+                detay["kadrolar"] = norm_lineups
+
+        # 2. İkili Rekabet / H2H (/matches/{id}/h2h)
+        if detay.get("h2h") is None:
+            raw_h2h = _safe_get_json(f"{PITCHAPI_BASE_URL}/matches/{mid}/h2h", headers)
+            norm_h2h = _normalize_structured_payload(raw_h2h)
+            if norm_h2h:
+                detay["h2h"] = norm_h2h
+
+        # 3. Canlı veya bitmiş maçlarda Oyuncu İstatistikleri ve Momentum
+        if code in LIVE_CODES or code in DONE_MATCH_CODES:
+            if detay.get("oyuncular") is None:
+                raw_players = _safe_get_json(f"{PITCHAPI_BASE_URL}/matches/{mid}/players", headers)
+                norm_players = _normalize_structured_payload(raw_players)
+                if norm_players:
+                    detay["oyuncular"] = norm_players
+
+            if detay.get("momentum") is None:
+                raw_momentum = _safe_get_json(f"{PITCHAPI_BASE_URL}/matches/{mid}/momentum", headers)
+                norm_momentum = _normalize_structured_payload(raw_momentum)
+                if norm_momentum:
+                    detay["momentum"] = norm_momentum
 
         m["detay"] = detay
 
@@ -523,7 +573,7 @@ def enrich_team_stats_from_leagues(matches, headers, now_tr):
     season_str = get_season_str(now_tr)
     league_stats_map = {}
 
-    for lid in league_ids[:MAX_LEAGUE_FORM_FETCHES]:
+    for lid in league_ids:
         payload = _safe_get_json(
             f"{PITCHAPI_BASE_URL}/leagues/{lid}/matches",
             headers,
@@ -599,6 +649,7 @@ def fetch_matches(target_date_str, prev_date_str, now_tr):
     enrich_live_matches(matches, headers, now_tr)
     enrich_team_stats_from_leagues(matches, headers, now_tr)
     enrich_finished_match_details(matches, headers)
+    enrich_extra_match_endpoints(matches, headers)
 
     matches.sort(key=lambda x: (x["tarih_tr"], x["saat_tr"], x["lig_kodu"] or "", x["ev_sahibi"] or ""))
     return matches
