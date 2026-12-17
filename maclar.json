@@ -67838,10 +67838,10 @@
     "ev_logo": "https://cdn.pitchapi.dev/images/teams/12228cb5773ec6c93c9eb7254e861fd63bef3cee1c1445f3955f6121a9390549.webp",
     "dep_logo": "https://cdn.pitchapi.dev/images/teams/21ae31a0ab36ae16eb78d8584a2b5917bb390042d73b9c73df68a959f9d8a7b2.webp",
     "hakem": null,
-    "skor_yazi": "0 - 1",
+    "skor_yazi": "1 - 1",
     "iy_skor_yaz": "-",
     "skor": {
-      "ev": 0,
+      "ev": 1,
       "deplasman": 1,
       "iy_ev": null,
       "iy_deplasman": null
@@ -68264,8 +68264,8 @@
     "tarih_tr": "2026-12-17",
     "saat_tr": "23:00",
     "tarih_saat_utc": "2026-12-17T20:00:00Z",
-    "durum_kod": "STARTED",
-    "durum": "STARTED",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_id": "t_3t08JG",
     "dep_id": "t_3i7zAH",
     "ev_sahibi": "Ajax",
@@ -68273,11 +68273,11 @@
     "ev_logo": "https://cdn.pitchapi.dev/images/teams/e265a8f5006752e69686a6f26fb099ac54df3274764a7cb9955a8810b78a35a7.webp",
     "dep_logo": "https://cdn.pitchapi.dev/images/teams/20e0f7f9929f4ff5886dc12a076fc16c191d455f36be5c2f90d9fd83798d9f77.webp",
     "hakem": null,
-    "skor_yazi": "1 - 0",
+    "skor_yazi": "1 - 2",
     "iy_skor_yaz": "-",
     "skor": {
       "ev": 1,
-      "deplasman": 0,
+      "deplasman": 2,
       "iy_ev": null,
       "iy_deplasman": null
     },
@@ -68304,7 +68304,20 @@
       "xg_dep": null,
       "xgot_ev": null,
       "xgot_dep": null,
-      "istatistik_ozet": null,
+      "istatistik_ozet": {
+        "match_id": "m_39esVc",
+        "home_team": {
+          "id": "t_3t08JG",
+          "name": "Ajax",
+          "image_url": "https://cdn.pitchapi.dev/images/teams/e265a8f5006752e69686a6f26fb099ac54df3274764a7cb9955a8810b78a35a7.webp"
+        },
+        "away_team": {
+          "id": "t_3i7zAH",
+          "name": "Getafe",
+          "image_url": "https://cdn.pitchapi.dev/images/teams/20e0f7f9929f4ff5886dc12a076fc16c191d455f36be5c2f90d9fd83798d9f77.webp"
+        },
+        "periods": []
+      },
       "olay_sayisi": null,
       "gol_dakikalari": [],
       "kadrolar": {
@@ -68740,8 +68753,13 @@
           ]
         }
       },
-      "oyuncular": null,
-      "momentum": null,
+      "oyuncular": {
+        "data": []
+      },
+      "momentum": {
+        "match_id": "m_39esVc",
+        "points": []
+      },
       "h2h": {
         "match_id": "m_39esVc",
         "home_team": {
@@ -68771,8 +68789,8 @@
     "tarih_tr": "2026-12-17",
     "saat_tr": "23:00",
     "tarih_saat_utc": "2026-12-17T20:00:00Z",
-    "durum_kod": "STARTED",
-    "durum": "STARTED",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_id": "t_0r0zEG",
     "dep_id": "t_4WZCfY",
     "ev_sahibi": "Atalanta",
@@ -68780,10 +68798,10 @@
     "ev_logo": "https://cdn.pitchapi.dev/images/teams/108eb0aab69689251ffd6d722eff62fd754c93e39c20909a373b26464bbb38be.webp",
     "dep_logo": "https://cdn.pitchapi.dev/images/teams/e6cf27b3508d5b4aed006cd97522ba4d2782d29eae18492dd28f8707c974a612.webp",
     "hakem": null,
-    "skor_yazi": "3 - 0",
+    "skor_yazi": "4 - 0",
     "iy_skor_yaz": "-",
     "skor": {
-      "ev": 3,
+      "ev": 4,
       "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
@@ -68811,7 +68829,20 @@
       "xg_dep": null,
       "xgot_ev": null,
       "xgot_dep": null,
-      "istatistik_ozet": null,
+      "istatistik_ozet": {
+        "match_id": "m_14JQmV",
+        "home_team": {
+          "id": "t_0r0zEG",
+          "name": "Atalanta",
+          "image_url": "https://cdn.pitchapi.dev/images/teams/108eb0aab69689251ffd6d722eff62fd754c93e39c20909a373b26464bbb38be.webp"
+        },
+        "away_team": {
+          "id": "t_4WZCfY",
+          "name": "Mjällby",
+          "image_url": "https://cdn.pitchapi.dev/images/teams/e6cf27b3508d5b4aed006cd97522ba4d2782d29eae18492dd28f8707c974a612.webp"
+        },
+        "periods": []
+      },
       "olay_sayisi": null,
       "gol_dakikalari": [],
       "kadrolar": {
@@ -69265,8 +69296,13 @@
           ]
         }
       },
-      "oyuncular": null,
-      "momentum": null,
+      "oyuncular": {
+        "data": []
+      },
+      "momentum": {
+        "match_id": "m_14JQmV",
+        "points": []
+      },
       "h2h": {
         "match_id": "m_14JQmV",
         "home_team": {
@@ -69296,8 +69332,8 @@
     "tarih_tr": "2026-12-17",
     "saat_tr": "23:00",
     "tarih_saat_utc": "2026-12-17T20:00:00Z",
-    "durum_kod": "STARTED",
-    "durum": "STARTED",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_id": "t_4QzFe6",
     "dep_id": "t_0p5FnN",
     "ev_sahibi": "Borac Banja Luka",
@@ -69305,11 +69341,11 @@
     "ev_logo": "https://cdn.pitchapi.dev/images/teams/e068955df5b4864891e8cfb641c2d556e89b5973402e659ff8092d62e0191511.webp",
     "dep_logo": "https://cdn.pitchapi.dev/images/teams/1d1faf0d38dc3a420a5039c761eb42044c5ad79c474780b6a58043926a7ef476.webp",
     "hakem": null,
-    "skor_yazi": "0 - 4",
+    "skor_yazi": "0 - 6",
     "iy_skor_yaz": "-",
     "skor": {
       "ev": 0,
-      "deplasman": 4,
+      "deplasman": 6,
       "iy_ev": null,
       "iy_deplasman": null
     },
@@ -69336,7 +69372,20 @@
       "xg_dep": null,
       "xgot_ev": null,
       "xgot_dep": null,
-      "istatistik_ozet": null,
+      "istatistik_ozet": {
+        "match_id": "m_3aEYe1",
+        "home_team": {
+          "id": "t_4QzFe6",
+          "name": "Borac Banja Luka",
+          "image_url": "https://cdn.pitchapi.dev/images/teams/e068955df5b4864891e8cfb641c2d556e89b5973402e659ff8092d62e0191511.webp"
+        },
+        "away_team": {
+          "id": "t_0p5FnN",
+          "name": "Riga FC",
+          "image_url": "https://cdn.pitchapi.dev/images/teams/1d1faf0d38dc3a420a5039c761eb42044c5ad79c474780b6a58043926a7ef476.webp"
+        },
+        "periods": []
+      },
       "olay_sayisi": null,
       "gol_dakikalari": [],
       "kadrolar": {
@@ -69745,8 +69794,13 @@
           ]
         }
       },
-      "oyuncular": null,
-      "momentum": null,
+      "oyuncular": {
+        "data": []
+      },
+      "momentum": {
+        "match_id": "m_3aEYe1",
+        "points": []
+      },
       "h2h": {
         "match_id": "m_3aEYe1",
         "home_team": {
@@ -69776,8 +69830,8 @@
     "tarih_tr": "2026-12-17",
     "saat_tr": "23:00",
     "tarih_saat_utc": "2026-12-17T20:00:00Z",
-    "durum_kod": "STARTED",
-    "durum": "STARTED",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_id": "t_2kXart",
     "dep_id": "t_2ZXaNY",
     "ev_sahibi": "Braga",
@@ -69785,10 +69839,10 @@
     "ev_logo": "https://cdn.pitchapi.dev/images/teams/a1892ba6866568f9d93771bb12c20c59031589516013282509a934aff7d76672.webp",
     "dep_logo": "https://cdn.pitchapi.dev/images/teams/d751a7323c4983da0c6d38f5a232d18f3def26c0a2b1b7ac32bd97d0ac73b579.webp",
     "hakem": null,
-    "skor_yazi": "3 - 2",
+    "skor_yazi": "4 - 2",
     "iy_skor_yaz": "-",
     "skor": {
-      "ev": 3,
+      "ev": 4,
       "deplasman": 2,
       "iy_ev": null,
       "iy_deplasman": null
@@ -69816,7 +69870,20 @@
       "xg_dep": null,
       "xgot_ev": null,
       "xgot_dep": null,
-      "istatistik_ozet": null,
+      "istatistik_ozet": {
+        "match_id": "m_2PUl8O",
+        "home_team": {
+          "id": "t_2kXart",
+          "name": "Braga",
+          "image_url": "https://cdn.pitchapi.dev/images/teams/a1892ba6866568f9d93771bb12c20c59031589516013282509a934aff7d76672.webp"
+        },
+        "away_team": {
+          "id": "t_2ZXaNY",
+          "name": "Egnatia",
+          "image_url": "https://cdn.pitchapi.dev/images/teams/d751a7323c4983da0c6d38f5a232d18f3def26c0a2b1b7ac32bd97d0ac73b579.webp"
+        },
+        "periods": []
+      },
       "olay_sayisi": null,
       "gol_dakikalari": [],
       "kadrolar": {
@@ -70252,8 +70319,13 @@
           ]
         }
       },
-      "oyuncular": null,
-      "momentum": null,
+      "oyuncular": {
+        "data": []
+      },
+      "momentum": {
+        "match_id": "m_2PUl8O",
+        "points": []
+      },
       "h2h": {
         "match_id": "m_2PUl8O",
         "home_team": {
@@ -70283,8 +70355,8 @@
     "tarih_tr": "2026-12-17",
     "saat_tr": "23:00",
     "tarih_saat_utc": "2026-12-17T20:00:00Z",
-    "durum_kod": "STARTED",
-    "durum": "STARTED",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_id": "t_25skqc",
     "dep_id": "t_3yN3O4",
     "ev_sahibi": "CSKA Sofia",
@@ -70292,11 +70364,11 @@
     "ev_logo": "https://cdn.pitchapi.dev/images/teams/1f740b96a985b1143671a9fd6998f163c579109b7e63a830430999f68c2d6d74.webp",
     "dep_logo": "https://cdn.pitchapi.dev/images/teams/2f850bc0d6d9a970d19ebc0a9c539a3a3d2fb6db44907ef2236d59698ad55573.webp",
     "hakem": null,
-    "skor_yazi": "3 - 0",
+    "skor_yazi": "4 - 1",
     "iy_skor_yaz": "-",
     "skor": {
-      "ev": 3,
-      "deplasman": 0,
+      "ev": 4,
+      "deplasman": 1,
       "iy_ev": null,
       "iy_deplasman": null
     },
@@ -70323,7 +70395,20 @@
       "xg_dep": null,
       "xgot_ev": null,
       "xgot_dep": null,
-      "istatistik_ozet": null,
+      "istatistik_ozet": {
+        "match_id": "m_0fyAsg",
+        "home_team": {
+          "id": "t_25skqc",
+          "name": "CSKA Sofia",
+          "image_url": "https://cdn.pitchapi.dev/images/teams/1f740b96a985b1143671a9fd6998f163c579109b7e63a830430999f68c2d6d74.webp"
+        },
+        "away_team": {
+          "id": "t_3yN3O4",
+          "name": "Thun",
+          "image_url": "https://cdn.pitchapi.dev/images/teams/2f850bc0d6d9a970d19ebc0a9c539a3a3d2fb6db44907ef2236d59698ad55573.webp"
+        },
+        "periods": []
+      },
       "olay_sayisi": null,
       "gol_dakikalari": [],
       "kadrolar": {
@@ -70777,8 +70862,13 @@
           ]
         }
       },
-      "oyuncular": null,
-      "momentum": null,
+      "oyuncular": {
+        "data": []
+      },
+      "momentum": {
+        "match_id": "m_0fyAsg",
+        "points": []
+      },
       "h2h": {
         "match_id": "m_0fyAsg",
         "home_team": {
@@ -71324,8 +71414,8 @@
     "tarih_tr": "2026-12-17",
     "saat_tr": "23:00",
     "tarih_saat_utc": "2026-12-17T20:00:00Z",
-    "durum_kod": "STARTED",
-    "durum": "STARTED",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_id": "t_0Q0ym3",
     "dep_id": "t_0Gz1mu",
     "ev_sahibi": "FC Twente",
@@ -71364,7 +71454,20 @@
       "xg_dep": null,
       "xgot_ev": null,
       "xgot_dep": null,
-      "istatistik_ozet": null,
+      "istatistik_ozet": {
+        "match_id": "m_0gjxnR",
+        "home_team": {
+          "id": "t_0Q0ym3",
+          "name": "FC Twente",
+          "image_url": "https://cdn.pitchapi.dev/images/teams/176c1f7ea7417a3b7d16124a12efd9ca180b7d01ec06ce6db3445974491d8150.webp"
+        },
+        "away_team": {
+          "id": "t_0Gz1mu",
+          "name": "Kairat Almaty",
+          "image_url": "https://cdn.pitchapi.dev/images/teams/f0d69c9b71ba357d3343794f603a4b527372530291838dcc78a91e12b223d5b9.webp"
+        },
+        "periods": []
+      },
       "olay_sayisi": null,
       "gol_dakikalari": [],
       "kadrolar": {
@@ -71764,8 +71867,13 @@
           ]
         }
       },
-      "oyuncular": null,
-      "momentum": null,
+      "oyuncular": {
+        "data": []
+      },
+      "momentum": {
+        "match_id": "m_0gjxnR",
+        "points": []
+      },
       "h2h": {
         "match_id": "m_0gjxnR",
         "home_team": {
@@ -71795,8 +71903,8 @@
     "tarih_tr": "2026-12-17",
     "saat_tr": "23:00",
     "tarih_saat_utc": "2026-12-17T20:00:00Z",
-    "durum_kod": "STARTED",
-    "durum": "STARTED",
+    "durum_kod": "NOT_STARTED",
+    "durum": "Baslamadi",
     "ev_id": "t_4W9DaV",
     "dep_id": "t_3DwdkH",
     "ev_sahibi": "FK Crvena Zvezda",
@@ -71804,11 +71912,11 @@
     "ev_logo": "https://cdn.pitchapi.dev/images/teams/2a41ce07da3d58db1d4d634784f29d1301d833e7dcbe201bb0dc27ff67023d54.webp",
     "dep_logo": "https://cdn.pitchapi.dev/images/teams/e22d6f896b074be7d79409928d8be12324fd61557b8af5fd556f0a387093b0b8.webp",
     "hakem": null,
-    "skor_yazi": "1 - 1",
+    "skor_yazi": " - ",
     "iy_skor_yaz": "-",
     "skor": {
-      "ev": 1,
-      "deplasman": 1,
+      "ev": null,
+      "deplasman": null,
       "iy_ev": null,
       "iy_deplasman": null
     },
@@ -73796,10 +73904,10 @@
     "ev_logo": "https://cdn.pitchapi.dev/images/teams/94b8f0bb5f33323de0efa7e177fcc37458c049b68d7b7e1ef3517ff786be6898.webp",
     "dep_logo": "https://cdn.pitchapi.dev/images/teams/8067152a187f887d945a49328e498e1a80bb1f4e10ab287e09220a456307c3b6.webp",
     "hakem": null,
-    "skor_yazi": "0 - 0",
+    "skor_yazi": "1 - 0",
     "iy_skor_yaz": "-",
     "skor": {
-      "ev": 0,
+      "ev": 1,
       "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
@@ -74294,8 +74402,8 @@
     "tarih_tr": "2026-12-17",
     "saat_tr": "23:00",
     "tarih_saat_utc": "2026-12-17T20:00:00Z",
-    "durum_kod": "STARTED",
-    "durum": "STARTED",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_id": "t_1akMDV",
     "dep_id": "t_11R95l",
     "ev_sahibi": "Lugano",
@@ -74334,7 +74442,20 @@
       "xg_dep": null,
       "xgot_ev": null,
       "xgot_dep": null,
-      "istatistik_ozet": null,
+      "istatistik_ozet": {
+        "match_id": "m_0ReaBx",
+        "home_team": {
+          "id": "t_1akMDV",
+          "name": "Lugano",
+          "image_url": "https://cdn.pitchapi.dev/images/teams/49f1b7e24f25457ec6b04242a0846e6ac7fefc8918e3bcc6fb8cfc88d1ec539b.webp"
+        },
+        "away_team": {
+          "id": "t_11R95l",
+          "name": "St.Truiden",
+          "image_url": "https://cdn.pitchapi.dev/images/teams/dd6e3aa3a230e69a5b13c385696a5e357528a93e2c9ae68d88835e2cb5bfb9e9.webp"
+        },
+        "periods": []
+      },
       "olay_sayisi": null,
       "gol_dakikalari": [],
       "kadrolar": {
@@ -74761,8 +74882,13 @@
           ]
         }
       },
-      "oyuncular": null,
-      "momentum": null,
+      "oyuncular": {
+        "data": []
+      },
+      "momentum": {
+        "match_id": "m_0ReaBx",
+        "points": []
+      },
       "h2h": {
         "match_id": "m_0ReaBx",
         "home_team": {
@@ -74792,8 +74918,8 @@
     "tarih_tr": "2026-12-17",
     "saat_tr": "23:00",
     "tarih_saat_utc": "2026-12-17T20:00:00Z",
-    "durum_kod": "STARTED",
-    "durum": "STARTED",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_id": "t_13gLEF",
     "dep_id": "t_0xrE2R",
     "ev_sahibi": "Monaco",
@@ -74801,10 +74927,10 @@
     "ev_logo": "https://cdn.pitchapi.dev/images/teams/fc7189194b0929cc3fd7f474f626fb8ce6abafecff23857e50b3feb6fcfb5470.webp",
     "dep_logo": "https://cdn.pitchapi.dev/images/teams/fa896f45c30afc4baa86c98de6fa514a90b97f527714ccbfeef0b7fa000876a6.webp",
     "hakem": null,
-    "skor_yazi": "5 - 0",
+    "skor_yazi": "6 - 0",
     "iy_skor_yaz": "-",
     "skor": {
-      "ev": 5,
+      "ev": 6,
       "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
@@ -74832,7 +74958,20 @@
       "xg_dep": null,
       "xgot_ev": null,
       "xgot_dep": null,
-      "istatistik_ozet": null,
+      "istatistik_ozet": {
+        "match_id": "m_3UxMvy",
+        "home_team": {
+          "id": "t_13gLEF",
+          "name": "Monaco",
+          "image_url": "https://cdn.pitchapi.dev/images/teams/fc7189194b0929cc3fd7f474f626fb8ce6abafecff23857e50b3feb6fcfb5470.webp"
+        },
+        "away_team": {
+          "id": "t_0xrE2R",
+          "name": "Lincoln Red Imps FC",
+          "image_url": "https://cdn.pitchapi.dev/images/teams/fa896f45c30afc4baa86c98de6fa514a90b97f527714ccbfeef0b7fa000876a6.webp"
+        },
+        "periods": []
+      },
       "olay_sayisi": null,
       "gol_dakikalari": [],
       "kadrolar": {
@@ -75277,8 +75416,13 @@
           ]
         }
       },
-      "oyuncular": null,
-      "momentum": null,
+      "oyuncular": {
+        "data": []
+      },
+      "momentum": {
+        "match_id": "m_3UxMvy",
+        "points": []
+      },
       "h2h": {
         "match_id": "m_3UxMvy",
         "home_team": {
@@ -75308,8 +75452,8 @@
     "tarih_tr": "2026-12-17",
     "saat_tr": "23:00",
     "tarih_saat_utc": "2026-12-17T20:00:00Z",
-    "durum_kod": "NOT_STARTED",
-    "durum": "Baslamadi",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_id": "t_4L4qT5",
     "dep_id": "t_0dvYbV",
     "ev_sahibi": "Nordsjælland",
@@ -75317,11 +75461,11 @@
     "ev_logo": "https://cdn.pitchapi.dev/images/teams/bf018311d1f64adb4103d941f0c0a9f95462803516976cebf5077d817b53b03c.webp",
     "dep_logo": "https://cdn.pitchapi.dev/images/teams/9deb3200bbb2b53055d7554004f427f7316821d4047181acacdd8109c86034cb.webp",
     "hakem": null,
-    "skor_yazi": " - ",
+    "skor_yazi": "5 - 1",
     "iy_skor_yaz": "-",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 5,
+      "deplasman": 1,
       "iy_ev": null,
       "iy_deplasman": null
     },
@@ -75348,7 +75492,20 @@
       "xg_dep": null,
       "xgot_ev": null,
       "xgot_dep": null,
-      "istatistik_ozet": null,
+      "istatistik_ozet": {
+        "match_id": "m_04NdTF",
+        "home_team": {
+          "id": "t_4L4qT5",
+          "name": "Nordsjælland",
+          "image_url": "https://cdn.pitchapi.dev/images/teams/bf018311d1f64adb4103d941f0c0a9f95462803516976cebf5077d817b53b03c.webp"
+        },
+        "away_team": {
+          "id": "t_0dvYbV",
+          "name": "KuPS",
+          "image_url": "https://cdn.pitchapi.dev/images/teams/9deb3200bbb2b53055d7554004f427f7316821d4047181acacdd8109c86034cb.webp"
+        },
+        "periods": []
+      },
       "olay_sayisi": null,
       "gol_dakikalari": [],
       "kadrolar": {
@@ -75757,8 +75914,13 @@
           ]
         }
       },
-      "oyuncular": null,
-      "momentum": null,
+      "oyuncular": {
+        "data": []
+      },
+      "momentum": {
+        "match_id": "m_04NdTF",
+        "points": []
+      },
       "h2h": {
         "match_id": "m_04NdTF",
         "home_team": {
@@ -76259,8 +76421,8 @@
     "tarih_tr": "2026-12-17",
     "saat_tr": "23:00",
     "tarih_saat_utc": "2026-12-17T20:00:00Z",
-    "durum_kod": "STARTED",
-    "durum": "STARTED",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_id": "t_3ImeRW",
     "dep_id": "t_3eV7Ev",
     "ev_sahibi": "Panathinaikos",
@@ -76299,7 +76461,20 @@
       "xg_dep": null,
       "xgot_ev": null,
       "xgot_dep": null,
-      "istatistik_ozet": null,
+      "istatistik_ozet": {
+        "match_id": "m_1w9WZH",
+        "home_team": {
+          "id": "t_3ImeRW",
+          "name": "Panathinaikos",
+          "image_url": "https://cdn.pitchapi.dev/images/teams/24d7570c0b646bbc87b4785f4735644d036b2b87b8e948e904a4d7cec35107d9.webp"
+        },
+        "away_team": {
+          "id": "t_3eV7Ev",
+          "name": "Brighton & Hove Albion",
+          "image_url": "https://cdn.pitchapi.dev/images/teams/edc80a6849f7358a9c1656ab7a28be3d2ed9c1acfba36b4efca7dfea00bfb769.webp"
+        },
+        "periods": []
+      },
       "olay_sayisi": null,
       "gol_dakikalari": [],
       "kadrolar": {
@@ -76744,8 +76919,13 @@
           ]
         }
       },
-      "oyuncular": null,
-      "momentum": null,
+      "oyuncular": {
+        "data": []
+      },
+      "momentum": {
+        "match_id": "m_1w9WZH",
+        "points": []
+      },
       "h2h": {
         "match_id": "m_1w9WZH",
         "home_team": {
@@ -76775,8 +76955,8 @@
     "tarih_tr": "2026-12-17",
     "saat_tr": "23:00",
     "tarih_saat_utc": "2026-12-17T20:00:00Z",
-    "durum_kod": "STARTED",
-    "durum": "STARTED",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_id": "t_2SZyGH",
     "dep_id": "t_4eCFHQ",
     "ev_sahibi": "Universitatea Craiova",
@@ -76784,11 +76964,11 @@
     "ev_logo": "https://cdn.pitchapi.dev/images/teams/1aca3e1fd828a5320d34f4bbaac704ed0c894e9790cf0715583300de8a85740a.webp",
     "dep_logo": "https://cdn.pitchapi.dev/images/teams/02ded80ee9ef47cd6d66394fc3a8f3855f1e0c09908246bbbea039f9367b5dbe.webp",
     "hakem": null,
-    "skor_yazi": "0 - 2",
+    "skor_yazi": "0 - 3",
     "iy_skor_yaz": "-",
     "skor": {
       "ev": 0,
-      "deplasman": 2,
+      "deplasman": 3,
       "iy_ev": null,
       "iy_deplasman": null
     },
@@ -76815,7 +76995,20 @@
       "xg_dep": null,
       "xgot_ev": null,
       "xgot_dep": null,
-      "istatistik_ozet": null,
+      "istatistik_ozet": {
+        "match_id": "m_3m8EJu",
+        "home_team": {
+          "id": "t_2SZyGH",
+          "name": "Universitatea Craiova",
+          "image_url": "https://cdn.pitchapi.dev/images/teams/1aca3e1fd828a5320d34f4bbaac704ed0c894e9790cf0715583300de8a85740a.webp"
+        },
+        "away_team": {
+          "id": "t_4eCFHQ",
+          "name": "FC København",
+          "image_url": "https://cdn.pitchapi.dev/images/teams/02ded80ee9ef47cd6d66394fc3a8f3855f1e0c09908246bbbea039f9367b5dbe.webp"
+        },
+        "periods": []
+      },
       "olay_sayisi": null,
       "gol_dakikalari": [],
       "kadrolar": {
@@ -77233,8 +77426,13 @@
           ]
         }
       },
-      "oyuncular": null,
-      "momentum": null,
+      "oyuncular": {
+        "data": []
+      },
+      "momentum": {
+        "match_id": "m_3m8EJu",
+        "points": []
+      },
       "h2h": {
         "match_id": "m_3m8EJu",
         "home_team": {
