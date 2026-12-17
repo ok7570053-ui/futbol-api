@@ -211897,7 +211897,7 @@
           "image_url": "https://cdn.pitchapi.dev/images/teams/d47e7b278beb67c5f04ce1b99f51b028c057e9bc726556c5bdf3b9be5a7bf061.webp"
         },
         "home": {
-          "formation": "4-3-3",
+          "formation": "4-1-4-1",
           "confirmed": true,
           "lineup_type": "standard",
           "coach": {
@@ -211914,12 +211914,12 @@
               "pitch_y": 0.5
             },
             {
-              "player_id": "p_0DIE0b",
-              "name": "Lalremtluanga Fanai",
-              "shirt_number": "23",
+              "player_id": "p_4MWDEd",
+              "name": "Haobam Meetei",
+              "shirt_number": "18",
               "position_id": 32,
               "is_captain": false,
-              "pitch_x": 0.36,
+              "pitch_x": 0.29,
               "pitch_y": 0.88
             },
             {
@@ -211928,7 +211928,7 @@
               "shirt_number": "3",
               "position_id": 34,
               "is_captain": false,
-              "pitch_x": 0.36,
+              "pitch_x": 0.29,
               "pitch_y": 0.63
             },
             {
@@ -211937,7 +211937,7 @@
               "shirt_number": "4",
               "position_id": 36,
               "is_captain": false,
-              "pitch_x": 0.36,
+              "pitch_x": 0.29,
               "pitch_y": 0.38
             },
             {
@@ -211946,65 +211946,83 @@
               "shirt_number": "32",
               "position_id": 38,
               "is_captain": false,
-              "pitch_x": 0.36,
+              "pitch_x": 0.29,
               "pitch_y": 0.13
             },
             {
               "player_id": "p_0Qk8ss",
               "name": "Manuel De Iriondo",
               "shirt_number": "5",
-              "position_id": 73,
+              "position_id": 65,
               "is_captain": false,
-              "pitch_x": 0.61,
-              "pitch_y": 0.79
-            },
-            {
-              "player_id": "p_4MWDEd",
-              "name": "Haobam Meetei",
-              "shirt_number": "18",
-              "position_id": 75,
-              "is_captain": false,
-              "pitch_x": 0.61,
+              "pitch_x": 0.49,
               "pitch_y": 0.5
-            },
-            {
-              "player_id": "p_1YrNRA",
-              "name": "Vinith Venkatesh",
-              "shirt_number": "31",
-              "position_id": 77,
-              "is_captain": false,
-              "pitch_x": 0.61,
-              "pitch_y": 0.21
             },
             {
               "player_id": "p_04qZ6L",
               "name": "Ryan Williams",
               "shirt_number": "10",
-              "position_id": 103,
+              "position_id": 82,
               "is_captain": true,
-              "pitch_x": 0.87,
-              "pitch_y": 0.79
+              "pitch_x": 0.68,
+              "pitch_y": 0.88
             },
             {
-              "player_id": "p_2W1LqL",
-              "name": "Mihailo Perović",
-              "shirt_number": "9",
-              "position_id": 105,
+              "player_id": "p_0DIE0b",
+              "name": "Lalremtluanga Fanai",
+              "shirt_number": "23",
+              "position_id": 84,
               "is_captain": false,
-              "pitch_x": 0.87,
-              "pitch_y": 0.5
+              "pitch_x": 0.68,
+              "pitch_y": 0.63
+            },
+            {
+              "player_id": "p_1YrNRA",
+              "name": "Vinith Venkatesh",
+              "shirt_number": "31",
+              "position_id": 86,
+              "is_captain": false,
+              "pitch_x": 0.68,
+              "pitch_y": 0.38
             },
             {
               "player_id": "p_0fg6es",
               "name": "Borja Martínez",
               "shirt_number": "7",
-              "position_id": 107,
+              "position_id": 88,
               "is_captain": false,
-              "pitch_x": 0.87,
-              "pitch_y": 0.21
+              "pitch_x": 0.68,
+              "pitch_y": 0.13
+            },
+            {
+              "player_id": "p_2W1LqL",
+              "name": "Mihailo Perović",
+              "shirt_number": "9",
+              "position_id": 115,
+              "is_captain": false,
+              "pitch_x": 0.89,
+              "pitch_y": 0.5
             }
           ],
           "subs": [
+            {
+              "player_id": "p_4L5BeE",
+              "name": "Shivaldo Singh",
+              "shirt_number": "51",
+              "position_id": 2,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_30VG52",
+              "name": "Soham Varshneya",
+              "shirt_number": "14",
+              "position_id": 2,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
             {
               "player_id": "p_2QWKiP",
               "name": "Sahil Poonia",
@@ -212037,24 +212055,6 @@
               "name": "Sandro Embalo",
               "shirt_number": "6",
               "position_id": 1,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_4L5BeE",
-              "name": "Shivaldo Singh",
-              "shirt_number": "51",
-              "position_id": 2,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_30VG52",
-              "name": "Soham Varshneya",
-              "shirt_number": "14",
-              "position_id": 2,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
@@ -212198,19 +212198,19 @@
           ],
           "subs": [
             {
-              "player_id": "p_3hkB0J",
-              "name": "Gourab Shaw",
-              "shirt_number": "95",
-              "position_id": 0,
+              "player_id": "p_43CcJl",
+              "name": "Anwar Ali",
+              "shirt_number": "4",
+              "position_id": 1,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
             },
             {
-              "player_id": "p_43CcJl",
-              "name": "Anwar Ali",
-              "shirt_number": "4",
-              "position_id": 1,
+              "player_id": "p_3hkB0J",
+              "name": "Gourab Shaw",
+              "shirt_number": "95",
+              "position_id": 0,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
@@ -212321,11 +212321,11 @@
     "ev_logo": "https://cdn.pitchapi.dev/images/teams/4fffeacd11e9c6bc408e445d5c0d0463992c755a41ae62f41e976828a88c6cb3.webp",
     "dep_logo": "https://cdn.pitchapi.dev/images/teams/620329128ae54db44c84d77e2fff052492c55c521e71f6cfe003841768ad9e78.webp",
     "hakem": null,
-    "skor_yazi": "0 - 1",
+    "skor_yazi": "0 - 2",
     "iy_skor_yaz": "-",
     "skor": {
       "ev": 0,
-      "deplasman": 1,
+      "deplasman": 2,
       "iy_ev": null,
       "iy_deplasman": null
     },
@@ -212368,7 +212368,7 @@
           "image_url": "https://cdn.pitchapi.dev/images/teams/620329128ae54db44c84d77e2fff052492c55c521e71f6cfe003841768ad9e78.webp"
         },
         "home": {
-          "formation": "4-4-2",
+          "formation": "4-2-3-1",
           "confirmed": true,
           "lineup_type": "standard",
           "coach": {
@@ -212390,7 +212390,7 @@
               "shirt_number": "32",
               "position_id": 32,
               "is_captain": false,
-              "pitch_x": 0.36,
+              "pitch_x": 0.29,
               "pitch_y": 0.88
             },
             {
@@ -212399,7 +212399,7 @@
               "shirt_number": "67",
               "position_id": 34,
               "is_captain": false,
-              "pitch_x": 0.36,
+              "pitch_x": 0.29,
               "pitch_y": 0.63
             },
             {
@@ -212408,7 +212408,7 @@
               "shirt_number": "26",
               "position_id": 36,
               "is_captain": false,
-              "pitch_x": 0.36,
+              "pitch_x": 0.29,
               "pitch_y": 0.38
             },
             {
@@ -212417,62 +212417,62 @@
               "shirt_number": "23",
               "position_id": 38,
               "is_captain": false,
-              "pitch_x": 0.36,
+              "pitch_x": 0.29,
               "pitch_y": 0.13
-            },
-            {
-              "player_id": "p_1OxyS6",
-              "name": "Bernard Mensah",
-              "shirt_number": "43",
-              "position_id": 72,
-              "is_captain": false,
-              "pitch_x": 0.61,
-              "pitch_y": 0.88
             },
             {
               "player_id": "p_40rDNs",
               "name": "Kader Keïta",
               "shirt_number": "6",
-              "position_id": 74,
+              "position_id": 64,
               "is_captain": false,
-              "pitch_x": 0.61,
-              "pitch_y": 0.63
+              "pitch_x": 0.49,
+              "pitch_y": 0.7
             },
             {
               "player_id": "p_4ePaVH",
               "name": "Hussain Al Shurafaa",
               "shirt_number": "19",
-              "position_id": 76,
+              "position_id": 66,
               "is_captain": false,
-              "pitch_x": 0.61,
-              "pitch_y": 0.38
+              "pitch_x": 0.49,
+              "pitch_y": 0.3
             },
             {
               "player_id": "p_2gIJHg",
               "name": "Teddy Okou",
               "shirt_number": "10",
-              "position_id": 78,
+              "position_id": 83,
               "is_captain": false,
-              "pitch_x": 0.61,
-              "pitch_y": 0.13
+              "pitch_x": 0.68,
+              "pitch_y": 0.84
+            },
+            {
+              "player_id": "p_1OxyS6",
+              "name": "Bernard Mensah",
+              "shirt_number": "43",
+              "position_id": 85,
+              "is_captain": false,
+              "pitch_x": 0.68,
+              "pitch_y": 0.5
             },
             {
               "player_id": "p_43nF8u",
               "name": "Trezeguet",
               "shirt_number": "7",
-              "position_id": 104,
+              "position_id": 87,
               "is_captain": false,
-              "pitch_x": 0.87,
-              "pitch_y": 0.7
+              "pitch_x": 0.68,
+              "pitch_y": 0.16
             },
             {
               "player_id": "p_0GxYk2",
               "name": "Leandro Antunes",
               "shirt_number": "77",
-              "position_id": 106,
+              "position_id": 115,
               "is_captain": false,
               "pitch_x": 0.87,
-              "pitch_y": 0.3
+              "pitch_y": 0.5
             }
           ],
           "subs": [
