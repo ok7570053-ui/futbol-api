@@ -14,6 +14,7 @@ TARGET_LEAGUES = []
 
 # Rate limit / istek kotasını korumak için üst sınırlar
 MAX_DETAIL_FETCHES = 40
+MAX_LIVE_FETCHES = 30
 MAX_LEAGUE_FORM_FETCHES = 20
 
 STATUS_MAP = {
@@ -24,10 +25,14 @@ STATUS_MAP = {
     "NS": "Baslamadi",
     "LIVE": "Canli",
     "IN_PLAY": "Canli",
+    "IN_PROGRESS": "Canli",
     "1H": "Canli",
     "2H": "Canli",
+    "LIVE_1H": "Canli",
+    "LIVE_2H": "Canli",
     "PAUSED": "Devre Arasi",
     "HT": "Devre Arasi",
+    "HALFTIME": "Devre Arasi",
     "FINISHED": "Bitti",
     "PLAYED": "Bitti",
     "FT": "Bitti",
@@ -37,6 +42,7 @@ STATUS_MAP = {
     "CANCELLED": "Iptal",
 }
 
+LIVE_CODES = {"LIVE", "IN_PLAY", "IN_PROGRESS", "1H", "2H", "LIVE_1H", "LIVE_2H", "PAUSED", "HT", "HALFTIME"}
 FINISHED_CODES = {"FINISHED", "PLAYED", "FT", "ENDED", "AWARDED", "CANCELLED", "POSTPONED", "SUSPENDED"}
 DONE_MATCH_CODES = {"FINISHED", "PLAYED", "FT", "ENDED", "AWARDED"}
 
@@ -232,7 +238,7 @@ def format_match(m, target_date_str, prev_date_str):
         "saat_tr": dt_tr.strftime("%H:%M"),
         "tarih_saat_utc": str(utc_str),
         "durum_kod": status_raw,
-        "durum": STATUS_MAP.get(status_raw, status_raw),
+        "durum": STATUS_MAP.get(status_raw, status_raw or "Baslamadi"),
         "ev_id": ev_id,
         "dep_id": dep_id,
         "ev_sahibi": ev_sahibi,
@@ -260,6 +266,79 @@ def format_match(m, target_date_str, prev_date_str):
             "gol_dakikalari": [],
         },
     }
+
+
+def enrich_live_matches(matches, headers, now_tr):
+    if not PITCHAPI_KEY or not matches:
+        return
+
+    fetches = 0
+    for m in matches:
+        if fetches >= MAX_LIVE_FETCHES:
+            break
+
+        mid = m.get("id")
+        if not mid:
+            continue
+
+        code = str(m.get("durum_kod") or "").upper()
+        if code in FINISHED_CODES:
+            continue
+
+        # Başlama saati gelmiş veya geçmiş maçları canlı endpoint ile kontrol et
+        should_probe_live = code in LIVE_CODES
+        if not should_probe_live and m.get("tarih_saat_utc"):
+            try:
+                dt_utc = datetime.fromisoformat(str(m["tarih_saat_utc"]).replace("Z", "+00:00"))
+                if dt_utc.tzinfo is None:
+                    dt_utc = dt_utc.replace(tzinfo=ZoneInfo("UTC"))
+                dt_tr = dt_utc.astimezone(TR_TZ)
+                if dt_tr <= now_tr + timedelta(minutes=2) and (now_tr - dt_tr) <= timedelta(hours=3):
+                    should_probe_live = True
+            except ValueError:
+                pass
+
+        if not should_probe_live:
+            continue
+
+        fetches += 1
+        live_payload = _safe_get_json(f"{PITCHAPI_BASE_URL}/matches/{mid}/live", headers)
+        live_obj = _unwrap_dict(live_payload)
+        if not live_obj:
+            continue
+
+        # PitchAPI'de canlı pencere dışında live: false dönebiliyor
+        if live_obj.get("live") is False and not live_obj.get("status"):
+            continue
+
+        live_status = str(live_obj.get("status") or "").upper()
+        if live_status:
+            m["durum_kod"] = live_status
+            m["durum"] = STATUS_MAP.get(live_status, live_status)
+        elif live_obj.get("live") is True:
+            m["durum_kod"] = "LIVE"
+            m["durum"] = "Canli"
+
+        ev_s, dep_s, iy_ev_s, iy_dep_s = _extract_scores(live_obj)
+        skor = m.get("skor") or {}
+        if ev_s is not None:
+            skor["ev"] = ev_s
+        if dep_s is not None:
+            skor["deplasman"] = dep_s
+        if iy_ev_s is not None:
+            skor["iy_ev"] = iy_ev_s
+        if iy_dep_s is not None:
+            skor["iy_deplasman"] = iy_dep_s
+        m["skor"] = skor
+
+        if skor.get("ev") is not None and skor.get("deplasman") is not None:
+            m["skor_yazi"] = f"{skor['ev']} - {skor['deplasman']}"
+        if skor.get("iy_ev") is not None and skor.get("iy_deplasman") is not None:
+            m["iy_skor_yaz"] = f"{skor['iy_ev']} - {skor['iy_deplasman']}"
+
+        minute_val = live_obj.get("minute") or live_obj.get("clock") or live_obj.get("elapsed")
+        if minute_val is not None and m.get("durum") == "Canli":
+            m["durum"] = f"Canli ({minute_val}')"
 
 
 def _extract_xg_from_shots(shots_payload):
@@ -517,6 +596,7 @@ def fetch_matches(target_date_str, prev_date_str, now_tr):
         if item:
             matches.append(item)
 
+    enrich_live_matches(matches, headers, now_tr)
     enrich_team_stats_from_leagues(matches, headers, now_tr)
     enrich_finished_match_details(matches, headers)
 
@@ -596,6 +676,8 @@ def save_matches(filepath, matches):
 
 
 def print_match_summary(matches):
+    live_count = sum(1 for m in matches if str(m.get("durum") or "").lower().startswith("canli") or str(m.get("durum_kod") or "").upper() in LIVE_CODES)
+    print(f"Canli tespit edilen mac sayisi: {live_count}")
     for m in matches:
         ev_stat = m.get("ev_istatistik") or {}
         dep_stat = m.get("dep_istatistik") or {}
