@@ -239884,10 +239884,10 @@
     "ev_logo": "https://cdn.pitchapi.dev/images/teams/0999de5237d1713ce22f97e74dbbb54bdaa13101416866de9bdcea6ba08e4f75.webp",
     "dep_logo": "https://cdn.pitchapi.dev/images/teams/ae1729c2641b010e5efd0a2a8d3277a0db766beeff252a7c77d77405317d14eb.webp",
     "hakem": null,
-    "skor_yazi": "0 - 0",
+    "skor_yazi": "1 - 0",
     "iy_skor_yaz": "-",
     "skor": {
-      "ev": 0,
+      "ev": 1,
       "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
