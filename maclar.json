@@ -249581,10 +249581,10 @@
     "ev_logo": "https://cdn.pitchapi.dev/images/teams/029ac1a385240a5f92515fa0f6f70ddcd96f93cbfe7db1b03601fb6d5c56d3d5.webp",
     "dep_logo": "https://cdn.pitchapi.dev/images/teams/fd3bdf85190407a7f7bb4182d58a1240186a2b105c4af98b4278d48aadd119ff.webp",
     "hakem": null,
-    "skor_yazi": "0 - 1",
+    "skor_yazi": "1 - 1",
     "iy_skor_yaz": "-",
     "skor": {
-      "ev": 0,
+      "ev": 1,
       "deplasman": 1,
       "iy_ev": null,
       "iy_deplasman": null
@@ -250088,11 +250088,11 @@
     "ev_logo": "https://cdn.pitchapi.dev/images/teams/12228cb5773ec6c93c9eb7254e861fd63bef3cee1c1445f3955f6121a9390549.webp",
     "dep_logo": "https://cdn.pitchapi.dev/images/teams/21ae31a0ab36ae16eb78d8584a2b5917bb390042d73b9c73df68a959f9d8a7b2.webp",
     "hakem": null,
-    "skor_yazi": "0 - 0",
+    "skor_yazi": "0 - 1",
     "iy_skor_yaz": "-",
     "skor": {
       "ev": 0,
-      "deplasman": 0,
+      "deplasman": 1,
       "iy_ev": null,
       "iy_deplasman": null
     },
@@ -250523,10 +250523,10 @@
     "ev_logo": "https://cdn.pitchapi.dev/images/teams/e265a8f5006752e69686a6f26fb099ac54df3274764a7cb9955a8810b78a35a7.webp",
     "dep_logo": "https://cdn.pitchapi.dev/images/teams/20e0f7f9929f4ff5886dc12a076fc16c191d455f36be5c2f90d9fd83798d9f77.webp",
     "hakem": null,
-    "skor_yazi": "0 - 0",
+    "skor_yazi": "1 - 0",
     "iy_skor_yaz": "-",
     "skor": {
-      "ev": 0,
+      "ev": 1,
       "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
@@ -251039,10 +251039,10 @@
     "ev_logo": "https://cdn.pitchapi.dev/images/teams/108eb0aab69689251ffd6d722eff62fd754c93e39c20909a373b26464bbb38be.webp",
     "dep_logo": "https://cdn.pitchapi.dev/images/teams/e6cf27b3508d5b4aed006cd97522ba4d2782d29eae18492dd28f8707c974a612.webp",
     "hakem": null,
-    "skor_yazi": "1 - 0",
+    "skor_yazi": "3 - 0",
     "iy_skor_yaz": "-",
     "skor": {
-      "ev": 1,
+      "ev": 3,
       "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
@@ -252035,8 +252035,8 @@
     "tarih_tr": "2026-12-17",
     "saat_tr": "23:00",
     "tarih_saat_utc": "2026-12-17T20:00:00Z",
-    "durum_kod": "NOT_STARTED",
-    "durum": "Baslamadi",
+    "durum_kod": "STARTED",
+    "durum": "STARTED",
     "ev_id": "t_2kXart",
     "dep_id": "t_2ZXaNY",
     "ev_sahibi": "Braga",
@@ -252044,11 +252044,11 @@
     "ev_logo": "https://cdn.pitchapi.dev/images/teams/a1892ba6866568f9d93771bb12c20c59031589516013282509a934aff7d76672.webp",
     "dep_logo": "https://cdn.pitchapi.dev/images/teams/d751a7323c4983da0c6d38f5a232d18f3def26c0a2b1b7ac32bd97d0ac73b579.webp",
     "hakem": null,
-    "skor_yazi": " - ",
+    "skor_yazi": "2 - 2",
     "iy_skor_yaz": "-",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 2,
+      "deplasman": 2,
       "iy_ev": null,
       "iy_deplasman": null
     },
@@ -252551,10 +252551,10 @@
     "ev_logo": "https://cdn.pitchapi.dev/images/teams/1f740b96a985b1143671a9fd6998f163c579109b7e63a830430999f68c2d6d74.webp",
     "dep_logo": "https://cdn.pitchapi.dev/images/teams/2f850bc0d6d9a970d19ebc0a9c539a3a3d2fb6db44907ef2236d59698ad55573.webp",
     "hakem": null,
-    "skor_yazi": "0 - 0",
+    "skor_yazi": "1 - 0",
     "iy_skor_yaz": "-",
     "skor": {
-      "ev": 0,
+      "ev": 1,
       "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
@@ -254063,11 +254063,11 @@
     "ev_logo": "https://cdn.pitchapi.dev/images/teams/2a41ce07da3d58db1d4d634784f29d1301d833e7dcbe201bb0dc27ff67023d54.webp",
     "dep_logo": "https://cdn.pitchapi.dev/images/teams/e22d6f896b074be7d79409928d8be12324fd61557b8af5fd556f0a387093b0b8.webp",
     "hakem": null,
-    "skor_yazi": "0 - 0",
+    "skor_yazi": "0 - 1",
     "iy_skor_yaz": "-",
     "skor": {
       "ev": 0,
-      "deplasman": 0,
+      "deplasman": 1,
       "iy_ev": null,
       "iy_deplasman": null
     },
@@ -256562,10 +256562,10 @@
     "ev_logo": "https://cdn.pitchapi.dev/images/teams/49f1b7e24f25457ec6b04242a0846e6ac7fefc8918e3bcc6fb8cfc88d1ec539b.webp",
     "dep_logo": "https://cdn.pitchapi.dev/images/teams/dd6e3aa3a230e69a5b13c385696a5e357528a93e2c9ae68d88835e2cb5bfb9e9.webp",
     "hakem": null,
-    "skor_yazi": "0 - 0",
+    "skor_yazi": "2 - 0",
     "iy_skor_yaz": "-",
     "skor": {
-      "ev": 0,
+      "ev": 2,
       "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
@@ -257060,10 +257060,10 @@
     "ev_logo": "https://cdn.pitchapi.dev/images/teams/fc7189194b0929cc3fd7f474f626fb8ce6abafecff23857e50b3feb6fcfb5470.webp",
     "dep_logo": "https://cdn.pitchapi.dev/images/teams/fa896f45c30afc4baa86c98de6fa514a90b97f527714ccbfeef0b7fa000876a6.webp",
     "hakem": null,
-    "skor_yazi": "1 - 0",
+    "skor_yazi": "5 - 0",
     "iy_skor_yaz": "-",
     "skor": {
-      "ev": 1,
+      "ev": 5,
       "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
@@ -258527,11 +258527,11 @@
     "ev_logo": "https://cdn.pitchapi.dev/images/teams/24d7570c0b646bbc87b4785f4735644d036b2b87b8e948e904a4d7cec35107d9.webp",
     "dep_logo": "https://cdn.pitchapi.dev/images/teams/edc80a6849f7358a9c1656ab7a28be3d2ed9c1acfba36b4efca7dfea00bfb769.webp",
     "hakem": null,
-    "skor_yazi": "0 - 0",
+    "skor_yazi": "0 - 1",
     "iy_skor_yaz": "-",
     "skor": {
       "ev": 0,
-      "deplasman": 0,
+      "deplasman": 1,
       "iy_ev": null,
       "iy_deplasman": null
     },
@@ -259043,11 +259043,11 @@
     "ev_logo": "https://cdn.pitchapi.dev/images/teams/1aca3e1fd828a5320d34f4bbaac704ed0c894e9790cf0715583300de8a85740a.webp",
     "dep_logo": "https://cdn.pitchapi.dev/images/teams/02ded80ee9ef47cd6d66394fc3a8f3855f1e0c09908246bbbea039f9367b5dbe.webp",
     "hakem": null,
-    "skor_yazi": "0 - 0",
+    "skor_yazi": "0 - 1",
     "iy_skor_yaz": "-",
     "skor": {
       "ev": 0,
-      "deplasman": 0,
+      "deplasman": 1,
       "iy_ev": null,
       "iy_deplasman": null
     },
