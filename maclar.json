@@ -260701,14 +260701,14 @@
                   {
                     "title": "Expected goals (xG)",
                     "key": "expected_goals",
-                    "home": "2.02",
+                    "home": "1.89",
                     "away": "1.46",
                     "format_type": "double"
                   },
                   {
                     "title": "xG non-penalty",
                     "key": "expected_goals_non_penalty",
-                    "home": "2.02",
+                    "home": "1.89",
                     "away": "1.46",
                     "format_type": "double"
                   },
@@ -260729,7 +260729,7 @@
                   {
                     "title": "xG set play",
                     "key": "expected_goals_set_play",
-                    "home": "1.65",
+                    "home": "1.52",
                     "away": "0.27",
                     "format_type": "double"
                   }
@@ -260905,7 +260905,7 @@
                   {
                     "title": "Expected goals (xG)",
                     "key": "expected_goals",
-                    "home": "2.02",
+                    "home": "1.89",
                     "away": "1.46",
                     "format_type": "double"
                   },
@@ -261383,14 +261383,14 @@
                   {
                     "title": "Expected goals (xG)",
                     "key": "expected_goals",
-                    "home": "1.71",
+                    "home": "1.58",
                     "away": "1.01",
                     "format_type": "double"
                   },
                   {
                     "title": "xG non-penalty",
                     "key": "expected_goals_non_penalty",
-                    "home": "1.71",
+                    "home": "1.58",
                     "away": "1.01",
                     "format_type": "double"
                   },
@@ -261411,7 +261411,7 @@
                   {
                     "title": "xG set play",
                     "key": "expected_goals_set_play",
-                    "home": "1.38",
+                    "home": "1.25",
                     "away": "0.00",
                     "format_type": "double"
                   }
@@ -261587,7 +261587,7 @@
                   {
                     "title": "Expected goals (xG)",
                     "key": "expected_goals",
-                    "home": "1.71",
+                    "home": "1.58",
                     "away": "1.01",
                     "format_type": "double"
                   },
@@ -265012,7 +265012,7 @@
                     "key": "expected_goals",
                     "stat": {
                       "type": "double",
-                      "value": 0.42
+                      "value": 0.29
                     }
                   },
                   "Expected goals on target (xGOT)": {
@@ -265083,7 +265083,7 @@
                     "key": "xg_and_xa",
                     "stat": {
                       "type": "double",
-                      "value": 0.43
+                      "value": 0.3
                     }
                   }
                 },
@@ -265147,7 +265147,7 @@
                     "key": "expected_goals_non_penalty",
                     "stat": {
                       "type": "double",
-                      "value": 0.42
+                      "value": 0.29
                     }
                   }
                 },
@@ -271447,8 +271447,8 @@
     "tarih_tr": "2026-12-18",
     "saat_tr": "15:00",
     "tarih_saat_utc": "2026-12-18T12:00:00Z",
-    "durum_kod": "NOT_STARTED",
-    "durum": "Baslamadi",
+    "durum_kod": "STARTED",
+    "durum": "STARTED",
     "ev_id": "t_10kA2Z",
     "dep_id": "t_184em0",
     "ev_sahibi": "Hapoel Jerusalem",
@@ -271456,11 +271456,11 @@
     "ev_logo": "https://cdn.pitchapi.dev/images/teams/acc644eec561480e847a5349085ba050c74ba994217a255264d3f391ccd8105b.webp",
     "dep_logo": "https://cdn.pitchapi.dev/images/teams/7209300dbb5733d17f77ed73afd65482bc7d82d81c5bd9be2dc637d39e2a626d.webp",
     "hakem": null,
-    "skor_yazi": " - ",
+    "skor_yazi": "0 - 0",
     "iy_skor_yaz": "-",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 0,
+      "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
     },
@@ -271503,7 +271503,7 @@
           "image_url": "https://cdn.pitchapi.dev/images/teams/7209300dbb5733d17f77ed73afd65482bc7d82d81c5bd9be2dc637d39e2a626d.webp"
         },
         "home": {
-          "formation": "4-4-2",
+          "formation": "4-2-3-1",
           "confirmed": true,
           "coach": {
             "name": "Lior Zada"
@@ -271524,7 +271524,7 @@
               "shirt_number": "21",
               "position_id": 32,
               "is_captain": false,
-              "pitch_x": 0.36,
+              "pitch_x": 0.29,
               "pitch_y": 0.88
             },
             {
@@ -271533,17 +271533,17 @@
               "shirt_number": "20",
               "position_id": 38,
               "is_captain": false,
-              "pitch_x": 0.36,
+              "pitch_x": 0.29,
               "pitch_y": 0.13
             },
             {
               "player_id": "p_1VTxGb",
               "name": "Ilay Madmon",
               "shirt_number": "8",
-              "position_id": 74,
+              "position_id": 66,
               "is_captain": false,
-              "pitch_x": 0.61,
-              "pitch_y": 0.63
+              "pitch_x": 0.49,
+              "pitch_y": 0.3
             },
             {
               "player_id": "p_2RFVCK",
@@ -271551,7 +271551,7 @@
               "shirt_number": "3",
               "position_id": 34,
               "is_captain": true,
-              "pitch_x": 0.36,
+              "pitch_x": 0.29,
               "pitch_y": 0.63
             },
             {
@@ -271560,53 +271560,53 @@
               "shirt_number": "22",
               "position_id": 36,
               "is_captain": false,
-              "pitch_x": 0.36,
+              "pitch_x": 0.29,
               "pitch_y": 0.38
-            },
-            {
-              "player_id": "p_3sm9Xt",
-              "name": "Nadeem Warasneh",
-              "shirt_number": "19",
-              "position_id": 72,
-              "is_captain": false,
-              "pitch_x": 0.61,
-              "pitch_y": 0.88
-            },
-            {
-              "player_id": "p_1dqlBO",
-              "name": "Christ Joël Junior Tiéhi",
-              "shirt_number": "91",
-              "position_id": 76,
-              "is_captain": false,
-              "pitch_x": 0.61,
-              "pitch_y": 0.38
-            },
-            {
-              "player_id": "p_0Tkll9",
-              "name": "Vitalie Damaşcan",
-              "shirt_number": "10",
-              "position_id": 106,
-              "is_captain": false,
-              "pitch_x": 0.87,
-              "pitch_y": 0.3
             },
             {
               "player_id": "p_1j4eRs",
               "name": "Edward Chilufya Jr.",
               "shirt_number": "9",
-              "position_id": 104,
+              "position_id": 83,
+              "is_captain": false,
+              "pitch_x": 0.68,
+              "pitch_y": 0.84
+            },
+            {
+              "player_id": "p_1dqlBO",
+              "name": "Christ Joël Junior Tiéhi",
+              "shirt_number": "91",
+              "position_id": 64,
+              "is_captain": false,
+              "pitch_x": 0.49,
+              "pitch_y": 0.7
+            },
+            {
+              "player_id": "p_0Tkll9",
+              "name": "Vitalie Damaşcan",
+              "shirt_number": "10",
+              "position_id": 115,
               "is_captain": false,
               "pitch_x": 0.87,
-              "pitch_y": 0.7
+              "pitch_y": 0.5
+            },
+            {
+              "player_id": "p_3sm9Xt",
+              "name": "Nadeem Warasneh",
+              "shirt_number": "19",
+              "position_id": 85,
+              "is_captain": false,
+              "pitch_x": 0.68,
+              "pitch_y": 0.5
             },
             {
               "player_id": "p_4XtXfR",
               "name": "Sharani Zuberu",
               "shirt_number": "70",
-              "position_id": 78,
+              "position_id": 87,
               "is_captain": false,
-              "pitch_x": 0.61,
-              "pitch_y": 0.13
+              "pitch_x": 0.68,
+              "pitch_y": 0.16
             }
           ],
           "subs": [
@@ -271705,7 +271705,7 @@
               "name": "Omer Katz",
               "shirt_number": "1",
               "position_id": 11,
-              "is_captain": false,
+              "is_captain": true,
               "pitch_x": 0.1,
               "pitch_y": 0.5
             },
@@ -271750,7 +271750,7 @@
               "name": "Or Alon Israelov",
               "shirt_number": "20",
               "position_id": 36,
-              "is_captain": true,
+              "is_captain": false,
               "pitch_x": 0.29,
               "pitch_y": 0.38
             },
@@ -271868,7 +271868,7 @@
               "player_id": "p_38rXMR",
               "name": "Ariel Shamay",
               "shirt_number": "32",
-              "position_id": 0,
+              "position_id": 2,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
