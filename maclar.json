@@ -260597,8 +260597,8 @@
         },
         "home": {
           "formation": "4-2-3-1",
-          "confirmed": false,
-          "lineup_type": "lastStarting11",
+          "confirmed": true,
+          "lineup_type": "standard",
           "coach": {
             "name": "Patrick Kisnorbo"
           },
@@ -260667,18 +260667,18 @@
               "pitch_y": 0.3
             },
             {
-              "player_id": "p_3THIUT",
-              "name": "Al Hassan Touré",
-              "shirt_number": "35",
+              "player_id": "p_4efNiE",
+              "name": "Akol Akon",
+              "shirt_number": "7",
               "position_id": 83,
               "is_captain": false,
               "pitch_x": 0.68,
               "pitch_y": 0.84
             },
             {
-              "player_id": "p_4efNiE",
-              "name": "Akol Akon",
-              "shirt_number": "7",
+              "player_id": "p_3THIUT",
+              "name": "Al Hassan Touré",
+              "shirt_number": "35",
               "position_id": 85,
               "is_captain": false,
               "pitch_x": 0.68,
@@ -260723,6 +260723,15 @@
               "pitch_y": 0
             },
             {
+              "player_id": "p_2TL58S",
+              "name": "Takahiro Sekine",
+              "shirt_number": "14",
+              "position_id": 2,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
               "player_id": "p_3gbWNv",
               "name": "Joseph Lacey",
               "shirt_number": "29",
@@ -260736,15 +260745,6 @@
               "name": "Jake Hollman",
               "shirt_number": "15",
               "position_id": 2,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_3Pbtf7",
-              "name": "Mathias Macallister",
-              "shirt_number": "22",
-              "position_id": 3,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
@@ -260771,8 +260771,8 @@
         },
         "away": {
           "formation": "4-4-2",
-          "confirmed": false,
-          "lineup_type": "lastStarting11",
+          "confirmed": true,
+          "lineup_type": "standard",
           "coach": {
             "name": "Adam Griffiths"
           },
@@ -260787,18 +260787,18 @@
               "pitch_y": 0.5
             },
             {
-              "player_id": "p_0soN6C",
-              "name": "Tadiwanashe Kuzamba",
-              "shirt_number": "30",
+              "player_id": "p_1nFjTm",
+              "name": "Charbel Shamoon",
+              "shirt_number": "2",
               "position_id": 32,
               "is_captain": false,
               "pitch_x": 0.36,
               "pitch_y": 0.88
             },
             {
-              "player_id": "p_14JNwg",
-              "name": "Cher Deng",
-              "shirt_number": "18",
+              "player_id": "p_38EOdp",
+              "name": "Andriano Lebib",
+              "shirt_number": "24",
               "position_id": 34,
               "is_captain": false,
               "pitch_x": 0.36,
@@ -260814,18 +260814,18 @@
               "pitch_y": 0.38
             },
             {
-              "player_id": "p_1nFjTm",
-              "name": "Charbel Shamoon",
-              "shirt_number": "2",
+              "player_id": "p_0soN6C",
+              "name": "Tadiwanashe Kuzamba",
+              "shirt_number": "30",
               "position_id": 38,
               "is_captain": false,
               "pitch_x": 0.36,
               "pitch_y": 0.13
             },
             {
-              "player_id": "p_4SNalp",
-              "name": "Jaiden Kucharski",
-              "shirt_number": "9",
+              "player_id": "p_21ieHC",
+              "name": "Giovanni De Abreu",
+              "shirt_number": "39",
               "position_id": 72,
               "is_captain": false,
               "pitch_x": 0.61,
@@ -260841,18 +260841,18 @@
               "pitch_y": 0.63
             },
             {
-              "player_id": "p_21ieHC",
-              "name": "Giovanni De Abreu",
-              "shirt_number": "39",
+              "player_id": "p_1VykRZ",
+              "name": "William Freney",
+              "shirt_number": "27",
               "position_id": 76,
               "is_captain": false,
               "pitch_x": 0.61,
               "pitch_y": 0.38
             },
             {
-              "player_id": "p_1VykRZ",
-              "name": "William Freney",
-              "shirt_number": "27",
+              "player_id": "p_0ernAm",
+              "name": "Matthew Ellis",
+              "shirt_number": "21",
               "position_id": 78,
               "is_captain": false,
               "pitch_x": 0.61,
@@ -260888,18 +260888,9 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_0ernAm",
-              "name": "Matthew Ellis",
-              "shirt_number": "21",
-              "position_id": 1,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_38EOdp",
-              "name": "Andriano Lebib",
-              "shirt_number": "24",
+              "player_id": "p_3Mrnak",
+              "name": "Riley Foxe",
+              "shirt_number": "44",
               "position_id": 1,
               "is_captain": false,
               "pitch_x": 0,
@@ -260909,6 +260900,15 @@
               "player_id": "p_0I6Ivy",
               "name": "Henry Hore",
               "shirt_number": "13",
+              "position_id": 2,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_48uEZc",
+              "name": "Trent Ostler",
+              "shirt_number": "20",
               "position_id": 2,
               "is_captain": false,
               "pitch_x": 0,
