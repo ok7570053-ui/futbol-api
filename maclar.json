@@ -260549,11 +260549,11 @@
     "ev_logo": "https://cdn.pitchapi.dev/images/teams/02d8a2298d8e25b8af8557eb27d2e635193d0f975c08dfd84b2b1a85277a8d2e.webp",
     "dep_logo": "https://cdn.pitchapi.dev/images/teams/7e0a721c961c9fdbbfcd50219572562efa9de20c495dfde5f031eac0db72fe27.webp",
     "hakem": null,
-    "skor_yazi": "0 - 0",
+    "skor_yazi": "1 - 1",
     "iy_skor_yaz": "-",
     "skor": {
-      "ev": 0,
-      "deplasman": 0,
+      "ev": 1,
+      "deplasman": 1,
       "iy_ev": null,
       "iy_deplasman": null
     },
@@ -260705,45 +260705,9 @@
           ],
           "subs": [
             {
-              "player_id": "p_3eLvKD",
-              "name": "Gus Hoefsloot",
-              "shirt_number": "1",
-              "position_id": 0,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_1c8kwx",
-              "name": "James Overy",
-              "shirt_number": "2",
-              "position_id": 1,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
               "player_id": "p_2TL58S",
               "name": "Takahiro Sekine",
               "shirt_number": "14",
-              "position_id": 2,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_3gbWNv",
-              "name": "Joseph Lacey",
-              "shirt_number": "29",
-              "position_id": 2,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_3b4qLr",
-              "name": "Jake Hollman",
-              "shirt_number": "15",
               "position_id": 2,
               "is_captain": false,
               "pitch_x": 0,
@@ -260763,6 +260727,42 @@
               "name": "Tiago Quintal",
               "shirt_number": "20",
               "position_id": 3,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_3eLvKD",
+              "name": "Gus Hoefsloot",
+              "shirt_number": "1",
+              "position_id": 0,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_1c8kwx",
+              "name": "James Overy",
+              "shirt_number": "2",
+              "position_id": 1,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_3gbWNv",
+              "name": "Joseph Lacey",
+              "shirt_number": "29",
+              "position_id": 2,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_3b4qLr",
+              "name": "Jake Hollman",
+              "shirt_number": "15",
+              "position_id": 2,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
@@ -260879,6 +260879,24 @@
           ],
           "subs": [
             {
+              "player_id": "p_0I6Ivy",
+              "name": "Henry Hore",
+              "shirt_number": "13",
+              "position_id": 2,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_1H176A",
+              "name": "Stefan Colakovski",
+              "shirt_number": "7",
+              "position_id": 3,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
               "player_id": "p_3TyCc8",
               "name": "Matthew Sutton",
               "shirt_number": "1",
@@ -260897,28 +260915,10 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_0I6Ivy",
-              "name": "Henry Hore",
-              "shirt_number": "13",
-              "position_id": 2,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
               "player_id": "p_48uEZc",
               "name": "Trent Ostler",
               "shirt_number": "20",
               "position_id": 2,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_1H176A",
-              "name": "Stefan Colakovski",
-              "shirt_number": "7",
-              "position_id": 3,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
