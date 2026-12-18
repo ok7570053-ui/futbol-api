@@ -290039,8 +290039,8 @@
     "tarih_tr": "2026-12-18",
     "saat_tr": "17:45",
     "tarih_saat_utc": "2026-12-18T14:45:00Z",
-    "durum_kod": "STARTED",
-    "durum": "STARTED",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_id": "t_4YFW8w",
     "dep_id": "t_2JaVsB",
     "ev_sahibi": "Al-Taawoun",
@@ -290079,7 +290079,20 @@
       "xg_dep": null,
       "xgot_ev": null,
       "xgot_dep": null,
-      "istatistik_ozet": null,
+      "istatistik_ozet": {
+        "match_id": "m_1atic6",
+        "home_team": {
+          "id": "t_4YFW8w",
+          "name": "Al-Taawoun",
+          "image_url": "https://cdn.pitchapi.dev/images/teams/a1759471281a396a884c84eed7be37f8aeaf727c09da2f1254ddbdf74c014060.webp"
+        },
+        "away_team": {
+          "id": "t_2JaVsB",
+          "name": "Al-Faisaly",
+          "image_url": "https://cdn.pitchapi.dev/images/teams/cf4065557b08898b245ca42ef0a4e70a4f4c0b2486ee05851e2f6841045bf8c4.webp"
+        },
+        "periods": []
+      },
       "olay_sayisi": null,
       "gol_dakikalari": [],
       "kadrolar": {
@@ -290479,8 +290492,13 @@
           ]
         }
       },
-      "oyuncular": null,
-      "momentum": null,
+      "oyuncular": {
+        "data": []
+      },
+      "momentum": {
+        "match_id": "m_1atic6",
+        "points": []
+      },
       "h2h": {
         "match_id": "m_1atic6",
         "home_team": {
@@ -290510,8 +290528,8 @@
     "tarih_tr": "2026-12-18",
     "saat_tr": "18:00",
     "tarih_saat_utc": "2026-12-18T15:00:00Z",
-    "durum_kod": "STARTED",
-    "durum": "STARTED",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_id": "t_1Kvoa4",
     "dep_id": "t_1gO4GP",
     "ev_sahibi": "Farul Constanţa",
@@ -290519,10 +290537,10 @@
     "ev_logo": "https://cdn.pitchapi.dev/images/teams/df53218e94303fc05890f1b277b6cbbd360f77dad6c96d6b1592a3bda3bc321e.webp",
     "dep_logo": "https://cdn.pitchapi.dev/images/teams/93b010961cf1aedcdac62b2b91befb02fd500b1c87aac66cf846cb3da3e7514d.webp",
     "hakem": null,
-    "skor_yazi": "2 - 1",
+    "skor_yazi": "3 - 1",
     "iy_skor_yaz": "-",
     "skor": {
-      "ev": 2,
+      "ev": 3,
       "deplasman": 1,
       "iy_ev": null,
       "iy_deplasman": null
@@ -290550,7 +290568,20 @@
       "xg_dep": null,
       "xgot_ev": null,
       "xgot_dep": null,
-      "istatistik_ozet": null,
+      "istatistik_ozet": {
+        "match_id": "m_0DC2qE",
+        "home_team": {
+          "id": "t_1Kvoa4",
+          "name": "Farul Constanţa",
+          "image_url": "https://cdn.pitchapi.dev/images/teams/df53218e94303fc05890f1b277b6cbbd360f77dad6c96d6b1592a3bda3bc321e.webp"
+        },
+        "away_team": {
+          "id": "t_1gO4GP",
+          "name": "Argeș",
+          "image_url": "https://cdn.pitchapi.dev/images/teams/93b010961cf1aedcdac62b2b91befb02fd500b1c87aac66cf846cb3da3e7514d.webp"
+        },
+        "periods": []
+      },
       "olay_sayisi": null,
       "gol_dakikalari": [],
       "kadrolar": {
@@ -290975,8 +291006,13 @@
           ]
         }
       },
-      "oyuncular": null,
-      "momentum": null,
+      "oyuncular": {
+        "data": []
+      },
+      "momentum": {
+        "match_id": "m_0DC2qE",
+        "points": []
+      },
       "h2h": {
         "match_id": "m_0DC2qE",
         "home_team": {
@@ -292260,7 +292296,7 @@
               "name": "Tomislav Glumac",
               "shirt_number": "44",
               "position_id": 36,
-              "is_captain": false,
+              "is_captain": true,
               "pitch_x": 0.29,
               "pitch_y": 0.38
             },
