@@ -309245,20 +309245,20 @@
               "pitch_y": 0.88
             },
             {
-              "player_id": "p_0tPdSO",
-              "name": "Mehmet Yeşil",
-              "shirt_number": "21",
+              "player_id": "p_04kD4v",
+              "name": "Lumbardh Dellova",
+              "shirt_number": "5",
               "position_id": 34,
-              "is_captain": true,
+              "is_captain": false,
               "pitch_x": 0.29,
               "pitch_y": 0.63
             },
             {
-              "player_id": "p_04kD4v",
-              "name": "Lumbardh Dellova",
-              "shirt_number": "5",
+              "player_id": "p_0tPdSO",
+              "name": "Mehmet Yeşil",
+              "shirt_number": "21",
               "position_id": 36,
-              "is_captain": false,
+              "is_captain": true,
               "pitch_x": 0.29,
               "pitch_y": 0.38
             },
@@ -309290,18 +309290,18 @@
               "pitch_y": 0.3
             },
             {
-              "player_id": "p_1HTgNz",
-              "name": "Rayan Lutin",
-              "shirt_number": "93",
+              "player_id": "p_1Bcc7o",
+              "name": "Dia Saba",
+              "shirt_number": "91",
               "position_id": 83,
               "is_captain": false,
               "pitch_x": 0.68,
               "pitch_y": 0.84
             },
             {
-              "player_id": "p_1Bcc7o",
-              "name": "Dia Saba",
-              "shirt_number": "91",
+              "player_id": "p_1HTgNz",
+              "name": "Rayan Lutin",
+              "shirt_number": "93",
               "position_id": 85,
               "is_captain": false,
               "pitch_x": 0.68,
@@ -309328,6 +309328,15 @@
           ],
           "subs": [
             {
+              "player_id": "p_2sQ8Sb",
+              "name": "Amadou Cissé",
+              "shirt_number": "33",
+              "position_id": 1,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
               "player_id": "p_0cEXnV",
               "name": "Yakup Girişen",
               "shirt_number": "92",
@@ -309349,15 +309358,6 @@
               "player_id": "p_28rxeJ",
               "name": "Kahraman Demirtaş",
               "shirt_number": "47",
-              "position_id": 1,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_2sQ8Sb",
-              "name": "Amadou Cissé",
-              "shirt_number": "33",
               "position_id": 1,
               "is_captain": false,
               "pitch_x": 0,
@@ -309725,27 +309725,27 @@
               "pitch_y": 0.13
             },
             {
-              "player_id": "p_15cgFi",
-              "name": "Elson Mendes",
-              "shirt_number": "51",
+              "player_id": "p_04yzYR",
+              "name": "Andri Fannar Baldursson",
+              "shirt_number": "16",
               "position_id": 64,
               "is_captain": false,
               "pitch_x": 0.49,
               "pitch_y": 0.7
             },
             {
-              "player_id": "p_04yzYR",
-              "name": "Andri Fannar Baldursson",
-              "shirt_number": "16",
+              "player_id": "p_15cgFi",
+              "name": "Elson Mendes",
+              "shirt_number": "51",
               "position_id": 66,
               "is_captain": false,
               "pitch_x": 0.49,
               "pitch_y": 0.3
             },
             {
-              "player_id": "p_1ZBkKn",
-              "name": "Thiemoko Diarra",
-              "shirt_number": "11",
+              "player_id": "p_1gNwIk",
+              "name": "Marcus Rafferty",
+              "shirt_number": "19",
               "position_id": 83,
               "is_captain": false,
               "pitch_x": 0.68,
@@ -309761,9 +309761,9 @@
               "pitch_y": 0.5
             },
             {
-              "player_id": "p_1gNwIk",
-              "name": "Marcus Rafferty",
-              "shirt_number": "19",
+              "player_id": "p_1ZBkKn",
+              "name": "Thiemoko Diarra",
+              "shirt_number": "11",
               "position_id": 87,
               "is_captain": false,
               "pitch_x": 0.68,
@@ -309926,36 +309926,36 @@
               "pitch_y": 0.13
             },
             {
-              "player_id": "p_1WT81I",
-              "name": "N'Golo Kanté",
-              "shirt_number": "91",
+              "player_id": "p_1XvyWx",
+              "name": "Mattéo Guendouzi",
+              "shirt_number": "6",
               "position_id": 64,
               "is_captain": false,
               "pitch_x": 0.49,
               "pitch_y": 0.7
             },
             {
-              "player_id": "p_1XvyWx",
-              "name": "Mattéo Guendouzi",
-              "shirt_number": "6",
+              "player_id": "p_1WT81I",
+              "name": "N'Golo Kanté",
+              "shirt_number": "91",
               "position_id": 66,
               "is_captain": false,
               "pitch_x": 0.49,
               "pitch_y": 0.3
             },
             {
-              "player_id": "p_2ASvp8",
-              "name": "Mason Greenwood",
-              "shirt_number": "11",
+              "player_id": "p_3SVmRN",
+              "name": "İrfan Kahveci",
+              "shirt_number": "17",
               "position_id": 83,
               "is_captain": false,
               "pitch_x": 0.68,
               "pitch_y": 0.84
             },
             {
-              "player_id": "p_3SVmRN",
-              "name": "İrfan Kahveci",
-              "shirt_number": "17",
+              "player_id": "p_2ASvp8",
+              "name": "Mason Greenwood",
+              "shirt_number": "11",
               "position_id": 85,
               "is_captain": false,
               "pitch_x": 0.68,
@@ -310601,11 +310601,11 @@
     "ev_logo": "https://cdn.pitchapi.dev/images/teams/b270987d8e3d3d131ae84fe676fe3da0acde335d3e194a094be8691876b30b71.webp",
     "dep_logo": "https://cdn.pitchapi.dev/images/teams/56d5e8b4f7d73f30b87e3585cfb252b47054b27f42781cafc40a27f842f51157.webp",
     "hakem": null,
-    "skor_yazi": "0 - 1",
+    "skor_yazi": "0 - 2",
     "iy_skor_yaz": "-",
     "skor": {
       "ev": 0,
-      "deplasman": 1,
+      "deplasman": 2,
       "iy_ev": null,
       "iy_deplasman": null
     },
@@ -311012,7 +311012,7 @@
             {
               "player_id": "p_3p3mfT",
               "name": "Jona Ježić",
-              "shirt_number": "10",
+              "shirt_number": "48",
               "position_id": 2,
               "is_captain": false,
               "pitch_x": 0,
@@ -311106,11 +311106,11 @@
     "ev_logo": "https://cdn.pitchapi.dev/images/teams/097fc95a83112a7fa163b200006b2fdffd2823180101ff48cf116ec881a3d0f0.webp",
     "dep_logo": "https://cdn.pitchapi.dev/images/teams/a6553d42eb04063e4cdafc1a197c2cc6d7ab7c35a66ca26caeeba1a6391a4175.webp",
     "hakem": null,
-    "skor_yazi": "0 - 0",
+    "skor_yazi": "0 - 2",
     "iy_skor_yaz": "-",
     "skor": {
       "ev": 0,
-      "deplasman": 0,
+      "deplasman": 2,
       "iy_ev": null,
       "iy_deplasman": null
     },
@@ -311676,10 +311676,10 @@
     "ev_logo": "https://cdn.pitchapi.dev/images/teams/3fdce8bf4da967811c783cc4c4c8a0649e4527fc59fc5f9988c37af8abe94c2a.webp",
     "dep_logo": "https://cdn.pitchapi.dev/images/teams/ff429b3a4a19d6c92a9ff9d3f72781d8a97f317f2c17655a93676688d2557db8.webp",
     "hakem": null,
-    "skor_yazi": "0 - 0",
+    "skor_yazi": "1 - 0",
     "iy_skor_yaz": "-",
     "skor": {
-      "ev": 0,
+      "ev": 1,
       "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
@@ -311927,7 +311927,7 @@
               "name": "Jonas Krumrey",
               "shirt_number": "32",
               "position_id": 11,
-              "is_captain": true,
+              "is_captain": false,
               "pitch_x": 0.1,
               "pitch_y": 0.5
             },
@@ -311945,7 +311945,7 @@
               "name": "Jannik Müller",
               "shirt_number": "24",
               "position_id": 35,
-              "is_captain": false,
+              "is_captain": true,
               "pitch_x": 0.29,
               "pitch_y": 0.5
             },
@@ -311995,18 +311995,18 @@
               "pitch_y": 0.13
             },
             {
-              "player_id": "p_3V8GMX",
-              "name": "Ismail Badjie",
-              "shirt_number": "10",
+              "player_id": "p_4eZPdI",
+              "name": "Leon Opitz",
+              "shirt_number": "19",
               "position_id": 84,
               "is_captain": false,
               "pitch_x": 0.68,
               "pitch_y": 0.7
             },
             {
-              "player_id": "p_4eZPdI",
-              "name": "Leon Opitz",
-              "shirt_number": "19",
+              "player_id": "p_3V8GMX",
+              "name": "Ismail Badjie",
+              "shirt_number": "10",
               "position_id": 86,
               "is_captain": false,
               "pitch_x": 0.68,
@@ -312197,7 +312197,7 @@
               "name": "Marcel Lotka",
               "shirt_number": "1",
               "position_id": 11,
-              "is_captain": true,
+              "is_captain": false,
               "pitch_x": 0.1,
               "pitch_y": 0.5
             },
@@ -312233,7 +312233,7 @@
               "name": "Axel Borgmann",
               "shirt_number": "20",
               "position_id": 38,
-              "is_captain": false,
+              "is_captain": true,
               "pitch_x": 0.29,
               "pitch_y": 0.13
             },
@@ -312256,18 +312256,18 @@
               "pitch_y": 0.3
             },
             {
-              "player_id": "p_2NLAmT",
-              "name": "Justin Butler",
-              "shirt_number": "31",
+              "player_id": "p_0EwQR3",
+              "name": "Jannis Boziaris",
+              "shirt_number": "19",
               "position_id": 83,
               "is_captain": false,
               "pitch_x": 0.68,
               "pitch_y": 0.84
             },
             {
-              "player_id": "p_0EwQR3",
-              "name": "Jannis Boziaris",
-              "shirt_number": "19",
+              "player_id": "p_2NLAmT",
+              "name": "Justin Butler",
+              "shirt_number": "31",
               "position_id": 85,
               "is_captain": false,
               "pitch_x": 0.68,
@@ -312377,7 +312377,7 @@
           ]
         },
         "away": {
-          "formation": "4-5-1",
+          "formation": "4-1-4-1",
           "confirmed": true,
           "lineup_type": "standard",
           "coach": {
@@ -312389,7 +312389,7 @@
               "name": "Timon Weiner",
               "shirt_number": "1",
               "position_id": 11,
-              "is_captain": false,
+              "is_captain": true,
               "pitch_x": 0.1,
               "pitch_y": 0.5
             },
@@ -312399,7 +312399,7 @@
               "shirt_number": "23",
               "position_id": 32,
               "is_captain": false,
-              "pitch_x": 0.36,
+              "pitch_x": 0.29,
               "pitch_y": 0.88
             },
             {
@@ -312408,7 +312408,7 @@
               "shirt_number": "32",
               "position_id": 34,
               "is_captain": false,
-              "pitch_x": 0.36,
+              "pitch_x": 0.29,
               "pitch_y": 0.63
             },
             {
@@ -312417,7 +312417,7 @@
               "shirt_number": "5",
               "position_id": 36,
               "is_captain": false,
-              "pitch_x": 0.36,
+              "pitch_x": 0.29,
               "pitch_y": 0.38
             },
             {
@@ -312426,61 +312426,61 @@
               "shirt_number": "40",
               "position_id": 38,
               "is_captain": false,
-              "pitch_x": 0.36,
+              "pitch_x": 0.29,
               "pitch_y": 0.13
-            },
-            {
-              "player_id": "p_1JeMJu",
-              "name": "Gyan de Regt",
-              "shirt_number": "11",
-              "position_id": 71,
-              "is_captain": false,
-              "pitch_x": 0.61,
-              "pitch_y": 0.89
-            },
-            {
-              "player_id": "p_1WfS4Y",
-              "name": "Kasper Davidsen",
-              "shirt_number": "15",
-              "position_id": 73,
-              "is_captain": false,
-              "pitch_x": 0.61,
-              "pitch_y": 0.7
             },
             {
               "player_id": "p_1xp1q4",
               "name": "Sebastian Schonlau",
               "shirt_number": "4",
-              "position_id": 75,
+              "position_id": 65,
               "is_captain": false,
-              "pitch_x": 0.61,
+              "pitch_x": 0.49,
               "pitch_y": 0.5
+            },
+            {
+              "player_id": "p_1JeMJu",
+              "name": "Gyan de Regt",
+              "shirt_number": "11",
+              "position_id": 82,
+              "is_captain": false,
+              "pitch_x": 0.68,
+              "pitch_y": 0.88
+            },
+            {
+              "player_id": "p_1WfS4Y",
+              "name": "Kasper Davidsen",
+              "shirt_number": "15",
+              "position_id": 84,
+              "is_captain": false,
+              "pitch_x": 0.68,
+              "pitch_y": 0.63
             },
             {
               "player_id": "p_428h4Z",
               "name": "Guillermo Balzi",
               "shirt_number": "8",
-              "position_id": 77,
+              "position_id": 86,
               "is_captain": false,
-              "pitch_x": 0.61,
-              "pitch_y": 0.31
+              "pitch_x": 0.68,
+              "pitch_y": 0.38
             },
             {
               "player_id": "p_0D4uGR",
               "name": "Jonas Torrissen Therkelsen",
               "shirt_number": "10",
-              "position_id": 79,
+              "position_id": 88,
               "is_captain": false,
-              "pitch_x": 0.61,
-              "pitch_y": 0.11
+              "pitch_x": 0.68,
+              "pitch_y": 0.13
             },
             {
               "player_id": "p_1WwVJf",
               "name": "Phil Harres",
               "shirt_number": "19",
               "position_id": 115,
-              "is_captain": true,
-              "pitch_x": 0.87,
+              "is_captain": false,
+              "pitch_x": 0.89,
               "pitch_y": 0.5
             }
           ],
@@ -312600,8 +312600,8 @@
     "tarih_tr": "2026-12-18",
     "saat_tr": "21:00",
     "tarih_saat_utc": "2026-12-18T18:00:00Z",
-    "durum_kod": "NOT_STARTED",
-    "durum": "Baslamadi",
+    "durum_kod": "STARTED",
+    "durum": "STARTED",
     "ev_id": "t_11HeMJ",
     "dep_id": "t_3bSy8A",
     "ev_sahibi": "CFR Cluj",
@@ -312609,11 +312609,11 @@
     "ev_logo": "https://cdn.pitchapi.dev/images/teams/dc0a23e740f79c1dc06f4b7dcc141e90b5f5c49aa5b86a4046760d66f4ae5568.webp",
     "dep_logo": "https://cdn.pitchapi.dev/images/teams/9030daeacff2a6284feffa8c12cb8e38517bbad9dc6f084c2b8c8e4b1ce52db7.webp",
     "hakem": null,
-    "skor_yazi": " - ",
+    "skor_yazi": "0 - 0",
     "iy_skor_yaz": "-",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 0,
+      "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
     },
@@ -312717,18 +312717,18 @@
               "pitch_y": 0.79
             },
             {
-              "player_id": "p_1PACqC",
-              "name": "Ervin Omić",
-              "shirt_number": "18",
+              "player_id": "p_4bxbxW",
+              "name": "Alin Răzvan Fică",
+              "shirt_number": "8",
               "position_id": 73,
               "is_captain": false,
               "pitch_x": 0.61,
               "pitch_y": 0.7
             },
             {
-              "player_id": "p_4bxbxW",
-              "name": "Alin Răzvan Fică",
-              "shirt_number": "8",
+              "player_id": "p_1PACqC",
+              "name": "Ervin Omić",
+              "shirt_number": "18",
               "position_id": 77,
               "is_captain": false,
               "pitch_x": 0.61,
@@ -313114,8 +313114,8 @@
     "tarih_tr": "2026-12-18",
     "saat_tr": "21:00",
     "tarih_saat_utc": "2026-12-18T18:00:00Z",
-    "durum_kod": "NOT_STARTED",
-    "durum": "Baslamadi",
+    "durum_kod": "STARTED",
+    "durum": "STARTED",
     "ev_id": "t_1h1kpN",
     "dep_id": "t_2dfYko",
     "ev_sahibi": "Viktoria Köln",
@@ -313123,11 +313123,11 @@
     "ev_logo": "https://cdn.pitchapi.dev/images/teams/924207aa4c8211741a04988b5f1f12088cc14ec6f50a8be6aebea68ed004a40c.webp",
     "dep_logo": "https://cdn.pitchapi.dev/images/teams/a5692a5f4d456d12c6a1b61a37004b6c43bbc142cf17b59ba9eee32effada5c8.webp",
     "hakem": null,
-    "skor_yazi": " - ",
+    "skor_yazi": "0 - 0",
     "iy_skor_yaz": "-",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 0,
+      "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
     },
@@ -313208,7 +313208,7 @@
               "name": "Christoph Greger",
               "shirt_number": "15",
               "position_id": 37,
-              "is_captain": false,
+              "is_captain": true,
               "pitch_x": 0.36,
               "pitch_y": 0.21
             },
@@ -313364,7 +313364,7 @@
           "formation": "4-2-2-2",
           "confirmed": true,
           "coach": {
-            "name": "Rui Tomás Faustino Pinto da Mota"
+            "name": "Asif Šarić"
           },
           "starters": [
             {
@@ -313381,7 +313381,7 @@
               "name": "Lukas Klünter",
               "shirt_number": "24",
               "position_id": 32,
-              "is_captain": false,
+              "is_captain": true,
               "pitch_x": 0.29,
               "pitch_y": 0.88
             },
@@ -313395,9 +313395,9 @@
               "pitch_y": 0.13
             },
             {
-              "player_id": "p_1qy8DN",
-              "name": "Julian Rieckmann",
-              "shirt_number": "21",
+              "player_id": "p_2kAuSw",
+              "name": "Maximilian Thalhammer",
+              "shirt_number": "8",
               "position_id": 64,
               "is_captain": false,
               "pitch_x": 0.49,
@@ -313431,9 +313431,9 @@
               "pitch_y": 0.84
             },
             {
-              "player_id": "p_2kAuSw",
-              "name": "Maximilian Thalhammer",
-              "shirt_number": "8",
+              "player_id": "p_1qy8DN",
+              "name": "Julian Rieckmann",
+              "shirt_number": "21",
               "position_id": 66,
               "is_captain": false,
               "pitch_x": 0.49,
@@ -313449,18 +313449,18 @@
               "pitch_y": 0.3
             },
             {
-              "player_id": "p_1JtXxT",
-              "name": "Lovis Frederik Bierschenk",
-              "shirt_number": "7",
+              "player_id": "p_1OWSBM",
+              "name": "Vincent Thill",
+              "shirt_number": "12",
               "position_id": 104,
               "is_captain": false,
               "pitch_x": 0.87,
               "pitch_y": 0.7
             },
             {
-              "player_id": "p_1OWSBM",
-              "name": "Vincent Thill",
-              "shirt_number": "12",
+              "player_id": "p_1JtXxT",
+              "name": "Lovis Frederik Bierschenk",
+              "shirt_number": "7",
               "position_id": 88,
               "is_captain": false,
               "pitch_x": 0.68,
@@ -315979,9 +315979,8 @@
           "image_url": "https://cdn.pitchapi.dev/images/teams/dc80b6ebb9e58c3cb061395ee21db0d04a8204827a5bf9ad039d6e4ac7ef2592.webp"
         },
         "home": {
-          "formation": "4-3-2-1",
-          "confirmed": false,
-          "lineup_type": "lastStarting11",
+          "formation": "4-3-3",
+          "confirmed": true,
           "coach": {
             "name": "Thomas Duivenvoorden"
           },
@@ -316001,7 +316000,7 @@
               "shirt_number": "2",
               "position_id": 32,
               "is_captain": false,
-              "pitch_x": 0.29,
+              "pitch_x": 0.36,
               "pitch_y": 0.88
             },
             {
@@ -316010,16 +316009,16 @@
               "shirt_number": "5",
               "position_id": 38,
               "is_captain": false,
-              "pitch_x": 0.29,
+              "pitch_x": 0.36,
               "pitch_y": 0.13
             },
             {
               "player_id": "p_0vec86",
               "name": "Clint Leemans",
               "shirt_number": "6",
-              "position_id": 65,
+              "position_id": 75,
               "is_captain": true,
-              "pitch_x": 0.49,
+              "pitch_x": 0.61,
               "pitch_y": 0.5
             },
             {
@@ -316028,41 +316027,41 @@
               "shirt_number": "3",
               "position_id": 34,
               "is_captain": false,
-              "pitch_x": 0.29,
+              "pitch_x": 0.36,
               "pitch_y": 0.63
             },
             {
-              "player_id": "p_2YPc6d",
-              "name": "Thomas Petrus Johannes Kok",
-              "shirt_number": "15",
+              "player_id": "p_4NO4Jf",
+              "name": "Joran Hardeman",
+              "shirt_number": "4",
               "position_id": 36,
               "is_captain": false,
-              "pitch_x": 0.29,
+              "pitch_x": 0.36,
               "pitch_y": 0.38
-            },
-            {
-              "player_id": "p_1DVJgL",
-              "name": "Mark Diemers",
-              "shirt_number": "23",
-              "position_id": 67,
-              "is_captain": false,
-              "pitch_x": 0.49,
-              "pitch_y": 0.21
             },
             {
               "player_id": "p_1hOR1f",
               "name": "Donny Warmerdam",
               "shirt_number": "8",
-              "position_id": 63,
+              "position_id": 73,
               "is_captain": false,
-              "pitch_x": 0.49,
+              "pitch_x": 0.61,
               "pitch_y": 0.79
             },
             {
-              "player_id": "p_3qu44q",
-              "name": "Julian Kania",
-              "shirt_number": "9",
-              "position_id": 115,
+              "player_id": "p_2YPc6d",
+              "name": "Thomas Petrus Johannes Kok",
+              "shirt_number": "15",
+              "position_id": 77,
+              "is_captain": false,
+              "pitch_x": 0.61,
+              "pitch_y": 0.21
+            },
+            {
+              "player_id": "p_1DVJgL",
+              "name": "Mark Diemers",
+              "shirt_number": "23",
+              "position_id": 105,
               "is_captain": false,
               "pitch_x": 0.87,
               "pitch_y": 0.5
@@ -316071,19 +316070,19 @@
               "player_id": "p_3dSg7o",
               "name": "Bjorn van Zijl",
               "shirt_number": "7",
-              "position_id": 84,
+              "position_id": 103,
               "is_captain": false,
-              "pitch_x": 0.68,
-              "pitch_y": 0.7
+              "pitch_x": 0.87,
+              "pitch_y": 0.79
             },
             {
               "player_id": "p_2r4LfC",
               "name": "Nolan Martens",
               "shirt_number": "16",
-              "position_id": 86,
+              "position_id": 107,
               "is_captain": false,
-              "pitch_x": 0.68,
-              "pitch_y": 0.3
+              "pitch_x": 0.87,
+              "pitch_y": 0.21
             }
           ],
           "subs": [
@@ -316115,10 +316114,10 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_4NO4Jf",
-              "name": "Joran Hardeman",
-              "shirt_number": "4",
-              "position_id": 1,
+              "player_id": "p_32nZeF",
+              "name": "Gabriele Finocchiaro",
+              "shirt_number": "20",
+              "position_id": 2,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
@@ -316133,9 +316132,9 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_3Zb93B",
-              "name": "Nathan Charles Kaninda",
-              "shirt_number": "17",
+              "player_id": "p_3qu44q",
+              "name": "Julian Kania",
+              "shirt_number": "9",
               "position_id": 3,
               "is_captain": false,
               "pitch_x": 0,
@@ -316151,19 +316150,19 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_3pLcfv",
-              "name": "Kaya Symons",
-              "shirt_number": "21",
+              "player_id": "p_3o2L2g",
+              "name": "Mark Pabai",
+              "shirt_number": "25",
               "position_id": 1,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
             },
             {
-              "player_id": "p_2JwxEx",
-              "name": "Jorn Triep",
-              "shirt_number": "28",
-              "position_id": 2,
+              "player_id": "p_3pLcfv",
+              "name": "Kaya Symons",
+              "shirt_number": "21",
+              "position_id": 1,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
@@ -316180,9 +316179,8 @@
           ]
         },
         "away": {
-          "formation": "4-3-3",
-          "confirmed": false,
-          "lineup_type": "lastStarting11",
+          "formation": "4-2-3-1",
+          "confirmed": true,
           "coach": {
             "name": "Vincent Heilmann"
           },
@@ -316202,7 +316200,7 @@
               "shirt_number": "15",
               "position_id": 32,
               "is_captain": false,
-              "pitch_x": 0.36,
+              "pitch_x": 0.29,
               "pitch_y": 0.88
             },
             {
@@ -316211,25 +316209,25 @@
               "shirt_number": "25",
               "position_id": 38,
               "is_captain": false,
-              "pitch_x": 0.36,
+              "pitch_x": 0.29,
               "pitch_y": 0.13
             },
             {
-              "player_id": "p_2e07jb",
-              "name": "Tristan van Gilst",
-              "shirt_number": "17",
-              "position_id": 75,
+              "player_id": "p_0BIBYd",
+              "name": "Sem Scheperman",
+              "shirt_number": "32",
+              "position_id": 66,
               "is_captain": false,
-              "pitch_x": 0.61,
-              "pitch_y": 0.5
+              "pitch_x": 0.49,
+              "pitch_y": 0.3
             },
             {
               "player_id": "p_1VWCWU",
               "name": "Damon Mirani",
               "shirt_number": "4",
               "position_id": 34,
-              "is_captain": false,
-              "pitch_x": 0.36,
+              "is_captain": true,
+              "pitch_x": 0.29,
               "pitch_y": 0.63
             },
             {
@@ -316238,53 +316236,53 @@
               "shirt_number": "14",
               "position_id": 36,
               "is_captain": false,
-              "pitch_x": 0.36,
+              "pitch_x": 0.29,
               "pitch_y": 0.38
-            },
-            {
-              "player_id": "p_26ymjp",
-              "name": "Djevencio Djovairo Henry van der Kust",
-              "shirt_number": "5",
-              "position_id": 73,
-              "is_captain": false,
-              "pitch_x": 0.61,
-              "pitch_y": 0.79
-            },
-            {
-              "player_id": "p_0BIBYd",
-              "name": "Sem Scheperman",
-              "shirt_number": "32",
-              "position_id": 77,
-              "is_captain": true,
-              "pitch_x": 0.61,
-              "pitch_y": 0.21
-            },
-            {
-              "player_id": "p_2C5ob2",
-              "name": "Jean-Paul Pierre Emmanuel Marc N'djoli",
-              "shirt_number": "27",
-              "position_id": 105,
-              "is_captain": false,
-              "pitch_x": 0.87,
-              "pitch_y": 0.5
             },
             {
               "player_id": "p_3dlQKT",
               "name": "Chafik Abbas",
               "shirt_number": "7",
-              "position_id": 103,
+              "position_id": 83,
+              "is_captain": false,
+              "pitch_x": 0.68,
+              "pitch_y": 0.84
+            },
+            {
+              "player_id": "p_26ymjp",
+              "name": "Djevencio Djovairo Henry van der Kust",
+              "shirt_number": "5",
+              "position_id": 64,
+              "is_captain": false,
+              "pitch_x": 0.49,
+              "pitch_y": 0.7
+            },
+            {
+              "player_id": "p_2C5ob2",
+              "name": "Jean-Paul Pierre Emmanuel Marc N'djoli",
+              "shirt_number": "27",
+              "position_id": 115,
               "is_captain": false,
               "pitch_x": 0.87,
-              "pitch_y": 0.79
+              "pitch_y": 0.5
+            },
+            {
+              "player_id": "p_2e07jb",
+              "name": "Tristan van Gilst",
+              "shirt_number": "17",
+              "position_id": 85,
+              "is_captain": false,
+              "pitch_x": 0.68,
+              "pitch_y": 0.5
             },
             {
               "player_id": "p_1jV91t",
               "name": "Max Hauswirth",
               "shirt_number": "18",
-              "position_id": 107,
+              "position_id": 87,
               "is_captain": false,
-              "pitch_x": 0.87,
-              "pitch_y": 0.21
+              "pitch_x": 0.68,
+              "pitch_y": 0.16
             }
           ],
           "subs": [
@@ -316343,6 +316341,15 @@
               "pitch_y": 0
             },
             {
+              "player_id": "p_4GuNj9",
+              "name": "Mimeirhel Obispo Benita",
+              "shirt_number": "2",
+              "position_id": 1,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
               "player_id": "p_0e2Wdg",
               "name": "Vincent George Poppler",
               "shirt_number": "9",
@@ -316352,9 +316359,9 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_0FYoK6",
-              "name": "David Tomić",
-              "shirt_number": "6",
+              "player_id": "p_3K4joL",
+              "name": "Jeff Jason Reine-Adélaïde",
+              "shirt_number": "11",
               "position_id": 2,
               "is_captain": false,
               "pitch_x": 0,
@@ -316383,15 +316390,6 @@
               "name": "Daniël van Kaam",
               "shirt_number": "26",
               "position_id": 2,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_2WBqX2",
-              "name": "Diego van Oorschot",
-              "shirt_number": "30",
-              "position_id": 3,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
@@ -316486,9 +316484,8 @@
           "image_url": "https://cdn.pitchapi.dev/images/teams/1e7b3bb946842a8625f4680efb68757ad230f2b7ca91746f4e723af9f726ea5d.webp"
         },
         "home": {
-          "formation": "3-4-2-1",
-          "confirmed": false,
-          "lineup_type": "lastStarting11",
+          "formation": "4-2-3-1",
+          "confirmed": true,
           "coach": {
             "name": "Paul Nuijten"
           },
@@ -316503,94 +316500,94 @@
               "pitch_y": 0.5
             },
             {
-              "player_id": "p_1J4WYR",
-              "name": "George Jurre van Aken",
-              "shirt_number": "22",
-              "position_id": 62,
-              "is_captain": false,
-              "pitch_x": 0.49,
-              "pitch_y": 0.88
-            },
-            {
-              "player_id": "p_3wuEGJ",
-              "name": "Béni Christophe Mpanzu",
-              "shirt_number": "5",
-              "position_id": 68,
-              "is_captain": false,
-              "pitch_x": 0.49,
-              "pitch_y": 0.13
-            },
-            {
-              "player_id": "p_42SS2J",
-              "name": "Stan Henderikx",
-              "shirt_number": "3",
-              "position_id": 37,
+              "player_id": "p_1G5vwH",
+              "name": "Robin van Asten",
+              "shirt_number": "18",
+              "position_id": 32,
               "is_captain": false,
               "pitch_x": 0.29,
-              "pitch_y": 0.21
+              "pitch_y": 0.88
             },
             {
               "player_id": "p_0IAF6v",
               "name": "Björn Bryan Hardley",
               "shirt_number": "44",
-              "position_id": 35,
+              "position_id": 38,
               "is_captain": false,
               "pitch_x": 0.29,
-              "pitch_y": 0.5
+              "pitch_y": 0.13
+            },
+            {
+              "player_id": "p_2RWu4B",
+              "name": "Lorenzo Riccio",
+              "shirt_number": "6",
+              "position_id": 66,
+              "is_captain": false,
+              "pitch_x": 0.49,
+              "pitch_y": 0.3
             },
             {
               "player_id": "p_3kViM8",
               "name": "Jaden Pinas",
               "shirt_number": "4",
-              "position_id": 33,
+              "position_id": 34,
               "is_captain": true,
               "pitch_x": 0.29,
-              "pitch_y": 0.79
+              "pitch_y": 0.63
             },
             {
-              "player_id": "p_4Go5aV",
-              "name": "Adil Lechkar",
-              "shirt_number": "2",
-              "position_id": 64,
+              "player_id": "p_42SS2J",
+              "name": "Stan Henderikx",
+              "shirt_number": "3",
+              "position_id": 36,
               "is_captain": false,
-              "pitch_x": 0.49,
-              "pitch_y": 0.63
+              "pitch_x": 0.29,
+              "pitch_y": 0.38
+            },
+            {
+              "player_id": "p_3zKgVT",
+              "name": "Nick Venema",
+              "shirt_number": "7",
+              "position_id": 83,
+              "is_captain": false,
+              "pitch_x": 0.68,
+              "pitch_y": 0.84
             },
             {
               "player_id": "p_4gYPmh",
               "name": "Senne Vugts",
               "shirt_number": "8",
-              "position_id": 66,
+              "position_id": 64,
               "is_captain": false,
               "pitch_x": 0.49,
-              "pitch_y": 0.38
+              "pitch_y": 0.7
             },
             {
-              "player_id": "p_3r6nKV",
-              "name": "Dario Šits",
-              "shirt_number": "77",
-              "position_id": 105,
+              "player_id": "p_3cDOmZ",
+              "name": "Nicolás David Rossi Marachlian",
+              "shirt_number": "11",
+              "position_id": 115,
               "is_captain": false,
               "pitch_x": 0.87,
               "pitch_y": 0.5
             },
             {
-              "player_id": "p_1G5vwH",
-              "name": "Robin van Asten",
-              "shirt_number": "18",
-              "position_id": 84,
+              "player_id": "p_3Er9mE",
+              "name": "Martin Vetkal",
+              "shirt_number": "21",
+              "position_id": 85,
               "is_captain": false,
               "pitch_x": 0.68,
-              "pitch_y": 0.7
+              "pitch_y": 0.5
             },
             {
               "player_id": "p_4J30qZ",
               "name": "Ayoub Ouarghi",
               "shirt_number": "10",
-              "position_id": 86,
+              "position_id": 87,
               "is_captain": false,
               "pitch_x": 0.68,
-              "pitch_y": 0.3
+              "pitch_y": 0.16
             }
           ],
           "subs": [
@@ -316608,6 +316605,15 @@
               "name": "Tim Coremans",
               "shirt_number": "28",
               "position_id": 0,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_21uRih",
+              "name": "Lucas Gardenier",
+              "shirt_number": "51",
+              "position_id": 1,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
@@ -316649,24 +316655,6 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_3cDOmZ",
-              "name": "Nicolás David Rossi Marachlian",
-              "shirt_number": "11",
-              "position_id": 2,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_3zKgVT",
-              "name": "Nick Venema",
-              "shirt_number": "7",
-              "position_id": 3,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
               "player_id": "p_0O6iIP",
               "name": "Lucas Woudenberg",
               "shirt_number": "23",
@@ -316683,115 +316671,123 @@
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
+            },
+            {
+              "player_id": "p_1J4WYR",
+              "name": "George Jurre van Aken",
+              "shirt_number": "22",
+              "position_id": 1,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
             }
           ]
         },
         "away": {
-          "formation": "4-3-3",
-          "confirmed": false,
-          "lineup_type": "lastStarting11",
+          "formation": "3-3-3-1",
+          "confirmed": true,
           "coach": {
-            "name": "Bart Schreuder"
+            "name": "Fouzi Mesaoudi"
           },
           "starters": [
             {
               "player_id": "p_0QkpHf",
               "name": "Pepijn van de Merbel",
               "shirt_number": "1",
-              "position_id": 11,
+              "position_id": 0,
               "is_captain": false,
-              "pitch_x": 0.1,
-              "pitch_y": 0.5
+              "pitch_x": 0,
+              "pitch_y": 0
             },
             {
-              "player_id": "p_3nYpp6",
-              "name": "Sheddy Ezzeldin Daldom Hamad Barglan",
-              "shirt_number": "2",
-              "position_id": 32,
+              "player_id": "p_3NGoQF",
+              "name": "Emian-Johar Elias Semedo",
+              "shirt_number": "17",
+              "position_id": 2,
               "is_captain": false,
-              "pitch_x": 0.36,
-              "pitch_y": 0.88
-            },
-            {
-              "player_id": "p_0B4Wye",
-              "name": "Stan Maas",
-              "shirt_number": "3",
-              "position_id": 38,
-              "is_captain": false,
-              "pitch_x": 0.36,
-              "pitch_y": 0.13
-            },
-            {
-              "player_id": "p_0UVfQ6",
-              "name": "Hessel Eikelboom",
-              "shirt_number": "18",
-              "position_id": 75,
-              "is_captain": false,
-              "pitch_x": 0.61,
-              "pitch_y": 0.5
-            },
-            {
-              "player_id": "p_4Vp9Pc",
-              "name": "Jeffry Fortes",
-              "shirt_number": "22",
-              "position_id": 34,
-              "is_captain": true,
-              "pitch_x": 0.36,
-              "pitch_y": 0.63
-            },
-            {
-              "player_id": "p_1E25J2",
-              "name": "Mees Laros",
-              "shirt_number": "33",
-              "position_id": 36,
-              "is_captain": false,
-              "pitch_x": 0.36,
-              "pitch_y": 0.38
-            },
-            {
-              "player_id": "p_2Y4bzf",
-              "name": "Boris van Schuppen",
-              "shirt_number": "35",
-              "position_id": 73,
-              "is_captain": false,
-              "pitch_x": 0.61,
-              "pitch_y": 0.79
+              "pitch_x": 0,
+              "pitch_y": 0
             },
             {
               "player_id": "p_0pyk1q",
               "name": "Devon Findell De Corte",
               "shirt_number": "10",
-              "position_id": 77,
+              "position_id": 2,
               "is_captain": false,
-              "pitch_x": 0.61,
-              "pitch_y": 0.21
+              "pitch_x": 0,
+              "pitch_y": 0
             },
             {
-              "player_id": "p_20sO6I",
-              "name": "Sebastian Hugo Karlsson Grach",
-              "shirt_number": "9",
-              "position_id": 105,
+              "player_id": "p_1E25J2",
+              "name": "Mees Laros",
+              "shirt_number": "33",
+              "position_id": 1,
               "is_captain": false,
-              "pitch_x": 0.87,
-              "pitch_y": 0.5
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_0B4Wye",
+              "name": "Stan Maas",
+              "shirt_number": "3",
+              "position_id": 1,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_4Vp9Pc",
+              "name": "Jeffry Fortes",
+              "shirt_number": "22",
+              "position_id": 1,
+              "is_captain": true,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_2Y4bzf",
+              "name": "Boris van Schuppen",
+              "shirt_number": "35",
+              "position_id": 2,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_0UVfQ6",
+              "name": "Hessel Eikelboom",
+              "shirt_number": "18",
+              "position_id": 2,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
             },
             {
               "player_id": "p_0IMUUN",
               "name": "Kévin Monzialo Bokolo",
               "shirt_number": "8",
-              "position_id": 103,
+              "position_id": 3,
               "is_captain": false,
-              "pitch_x": 0.87,
-              "pitch_y": 0.79
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_2O36b2",
+              "name": "Jack Winston de Vries",
+              "shirt_number": "11",
+              "position_id": 2,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
             },
             {
               "player_id": "p_2lLmDs",
               "name": "Ilias Boumassaoudi",
               "shirt_number": "40",
-              "position_id": 107,
+              "position_id": 2,
               "is_captain": false,
-              "pitch_x": 0.87,
-              "pitch_y": 0.21
+              "pitch_x": 0,
+              "pitch_y": 0
             }
           ],
           "subs": [
@@ -316814,10 +316810,28 @@
               "pitch_y": 0
             },
             {
+              "player_id": "p_2jMGef",
+              "name": "Giovanni Hessels",
+              "shirt_number": "55",
+              "position_id": 2,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
               "player_id": "p_2Rfgf1",
               "name": "Lorenzo Hoffman",
               "shirt_number": "27",
               "position_id": 3,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_1BaDw8",
+              "name": "Levi Moniharapon",
+              "shirt_number": "56",
+              "position_id": 2,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
@@ -316835,24 +316849,6 @@
               "player_id": "p_3Kqsbt",
               "name": "Hamza Ouzinebe",
               "shirt_number": "37",
-              "position_id": 2,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_3NGoQF",
-              "name": "Emian-Johar Elias Semedo",
-              "shirt_number": "17",
-              "position_id": 3,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_10a40T",
-              "name": "Bohao Wang",
-              "shirt_number": "16",
               "position_id": 2,
               "is_captain": false,
               "pitch_x": 0,
@@ -316877,9 +316873,9 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_2O36b2",
-              "name": "Jack Winston de Vries",
-              "shirt_number": "11",
+              "player_id": "p_3xSGKd",
+              "name": "Sufyan van Daalen",
+              "shirt_number": "39",
               "position_id": 2,
               "is_captain": false,
               "pitch_x": 0,
@@ -316984,9 +316980,8 @@
           "image_url": "https://cdn.pitchapi.dev/images/teams/570030d263fe278a902bae99f28cc3e49c9bcbc4a335de43655b1c87804d8145.webp"
         },
         "home": {
-          "formation": "5-4-1",
-          "confirmed": false,
-          "lineup_type": "lastStarting11",
+          "formation": "4-2-3-1",
+          "confirmed": true,
           "coach": {
             "name": "Jeroen Burghout"
           },
@@ -317004,64 +316999,64 @@
               "player_id": "p_1OZEQW",
               "name": "Déron Yarret Payne",
               "shirt_number": "12",
-              "position_id": 51,
+              "position_id": 32,
               "is_captain": false,
-              "pitch_x": 0.37,
-              "pitch_y": 0.89
+              "pitch_x": 0.29,
+              "pitch_y": 0.88
             },
             {
               "player_id": "p_02etOg",
               "name": "Precious Joel Uche-Chukwu Ugwu",
               "shirt_number": "2",
-              "position_id": 59,
+              "position_id": 38,
               "is_captain": false,
-              "pitch_x": 0.37,
-              "pitch_y": 0.11
+              "pitch_x": 0.29,
+              "pitch_y": 0.13
             },
             {
-              "player_id": "p_0fMQSQ",
-              "name": "Erik Hendrikus Jozef Schouten",
-              "shirt_number": "4",
-              "position_id": 37,
+              "player_id": "p_4FDsCV",
+              "name": "Nordin Bukala",
+              "shirt_number": "18",
+              "position_id": 66,
               "is_captain": false,
-              "pitch_x": 0.36,
-              "pitch_y": 0.31
+              "pitch_x": 0.49,
+              "pitch_y": 0.3
             },
             {
               "player_id": "p_38gKVn",
               "name": "Mawouna Kodjo Amevor",
               "shirt_number": "3",
-              "position_id": 35,
+              "position_id": 34,
               "is_captain": false,
-              "pitch_x": 0.36,
-              "pitch_y": 0.5
+              "pitch_x": 0.29,
+              "pitch_y": 0.63
             },
             {
-              "player_id": "p_3ET7WQ",
-              "name": "Alex Plat",
-              "shirt_number": "6",
-              "position_id": 33,
+              "player_id": "p_0fMQSQ",
+              "name": "Erik Hendrikus Jozef Schouten",
+              "shirt_number": "4",
+              "position_id": 36,
               "is_captain": false,
-              "pitch_x": 0.36,
-              "pitch_y": 0.7
+              "pitch_x": 0.29,
+              "pitch_y": 0.38
             },
             {
               "player_id": "p_3RdOAK",
               "name": "Nick Doodeman",
               "shirt_number": "7",
-              "position_id": 72,
+              "position_id": 83,
               "is_captain": false,
-              "pitch_x": 0.61,
-              "pitch_y": 0.88
+              "pitch_x": 0.68,
+              "pitch_y": 0.84
             },
             {
-              "player_id": "p_0eML8i",
-              "name": "Daan Huisman",
-              "shirt_number": "8",
-              "position_id": 74,
+              "player_id": "p_3ET7WQ",
+              "name": "Alex Plat",
+              "shirt_number": "6",
+              "position_id": 64,
               "is_captain": false,
-              "pitch_x": 0.61,
-              "pitch_y": 0.63
+              "pitch_x": 0.49,
+              "pitch_y": 0.7
             },
             {
               "player_id": "p_4Ic1gk",
@@ -317073,22 +317068,22 @@
               "pitch_y": 0.5
             },
             {
-              "player_id": "p_4FDsCV",
-              "name": "Nordin Bukala",
-              "shirt_number": "18",
-              "position_id": 76,
-              "is_captain": false,
-              "pitch_x": 0.61,
-              "pitch_y": 0.38
-            },
-            {
               "player_id": "p_18zBOd",
               "name": "Reuven Niemeijer",
               "shirt_number": "10",
-              "position_id": 78,
+              "position_id": 85,
               "is_captain": false,
-              "pitch_x": 0.61,
-              "pitch_y": 0.13
+              "pitch_x": 0.68,
+              "pitch_y": 0.5
+            },
+            {
+              "player_id": "p_44HUU4",
+              "name": "Mika van der Horst",
+              "shirt_number": "46",
+              "position_id": 87,
+              "is_captain": false,
+              "pitch_x": 0.68,
+              "pitch_y": 0.16
             }
           ],
           "subs": [
@@ -317147,15 +317142,6 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_0KYjqa",
-              "name": "Serigne Abdou Lahat Deme",
-              "shirt_number": "14",
-              "position_id": 3,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
               "player_id": "p_1PrKsB",
               "name": "Kayden Santana Wolff",
               "shirt_number": "11",
@@ -317190,22 +317176,12 @@
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
-            },
-            {
-              "player_id": "p_44HUU4",
-              "name": "Mika van der Horst",
-              "shirt_number": "46",
-              "position_id": 2,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
             }
           ]
         },
         "away": {
           "formation": "4-2-3-1",
-          "confirmed": false,
-          "lineup_type": "lastStarting11",
+          "confirmed": true,
           "coach": {
             "name": "Menno van Dam"
           },
@@ -317220,9 +317196,9 @@
               "pitch_y": 0.5
             },
             {
-              "player_id": "p_06HKBg",
-              "name": "Christian Ærbo Østergaard",
-              "shirt_number": "4",
+              "player_id": "p_1ATYTP",
+              "name": "Joshua Ebitonmo Mukeh",
+              "shirt_number": "2",
               "position_id": 32,
               "is_captain": false,
               "pitch_x": 0.29,
@@ -317247,9 +317223,9 @@
               "pitch_y": 0.3
             },
             {
-              "player_id": "p_4N7uZb",
-              "name": "Rodney Nkele Kongolo",
-              "shirt_number": "25",
+              "player_id": "p_06HKBg",
+              "name": "Christian Ærbo Østergaard",
+              "shirt_number": "4",
               "position_id": 34,
               "is_captain": false,
               "pitch_x": 0.29,
@@ -317265,9 +317241,9 @@
               "pitch_y": 0.38
             },
             {
-              "player_id": "p_09MWF2",
-              "name": "Stan van Manen",
-              "shirt_number": "14",
+              "player_id": "p_4N7uZb",
+              "name": "Rodney Nkele Kongolo",
+              "shirt_number": "25",
               "position_id": 83,
               "is_captain": false,
               "pitch_x": 0.68,
@@ -317283,18 +317259,18 @@
               "pitch_y": 0.7
             },
             {
-              "player_id": "p_1xS7zq",
-              "name": "Jack Cooper-Love",
-              "shirt_number": "9",
+              "player_id": "p_4Yy5zH",
+              "name": "Chiel Dirk-Jan Sunder",
+              "shirt_number": "15",
               "position_id": 115,
               "is_captain": false,
               "pitch_x": 0.87,
               "pitch_y": 0.5
             },
             {
-              "player_id": "p_2N8mZ5",
-              "name": "Freddy Quispel",
-              "shirt_number": "12",
+              "player_id": "p_3Px7BS",
+              "name": "Mustafa Abdullatif",
+              "shirt_number": "10",
               "position_id": 85,
               "is_captain": false,
               "pitch_x": 0.68,
@@ -317312,15 +317288,6 @@
           ],
           "subs": [
             {
-              "player_id": "p_3Px7BS",
-              "name": "Mustafa Abdullatif",
-              "shirt_number": "10",
-              "position_id": 2,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
               "player_id": "p_4Wd2oE",
               "name": "Vincent Carus",
               "shirt_number": "18",
@@ -317330,10 +317297,10 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_1ATYTP",
-              "name": "Joshua Ebitonmo Mukeh",
-              "shirt_number": "2",
-              "position_id": 1,
+              "player_id": "p_1MUzV1",
+              "name": "Adam Claridge Jensen",
+              "shirt_number": "19",
+              "position_id": 2,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
@@ -317357,6 +317324,15 @@
               "pitch_y": 0
             },
             {
+              "player_id": "p_0xfKTQ",
+              "name": "Huub Kerkdijk",
+              "shirt_number": "6",
+              "position_id": 2,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
               "player_id": "p_4P3Hyg",
               "name": "Daan Lambers",
               "shirt_number": "23",
@@ -317366,8 +317342,35 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_2lnMyo",
-              "name": "Kevin Norder",
+              "player_id": "p_22EBIn",
+              "name": "Peter Quispel",
+              "shirt_number": "20",
+              "position_id": 2,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_0Nrll8",
+              "name": "Safyan Touré",
+              "shirt_number": "29",
+              "position_id": 3,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_0t2LCM",
+              "name": "David Voûte",
+              "shirt_number": "5",
+              "position_id": 3,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_4P14Iu",
+              "name": "Aaron Wanki",
               "shirt_number": "38",
               "position_id": 0,
               "is_captain": false,
@@ -317375,19 +317378,10 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_4Yy5zH",
-              "name": "Chiel Dirk-Jan Sunder",
-              "shirt_number": "15",
+              "player_id": "p_4CpiPe",
+              "name": "Raff ten Voorde",
+              "shirt_number": "8",
               "position_id": 2,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_3QTb8D",
-              "name": "Sybrand Veldhuis",
-              "shirt_number": "40",
-              "position_id": 3,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
@@ -317482,9 +317476,8 @@
           "image_url": "https://cdn.pitchapi.dev/images/teams/c8b35fa337cf63f714aa9ca6ee49d22922676fba5aea9fdb1a474fda73af31c9.webp"
         },
         "home": {
-          "formation": "4-2-3-1",
-          "confirmed": false,
-          "lineup_type": "lastStarting11",
+          "formation": "4-4-2",
+          "confirmed": true,
           "coach": {
             "name": "Frédéric Frans"
           },
@@ -317504,7 +317497,7 @@
               "shirt_number": "3",
               "position_id": 32,
               "is_captain": false,
-              "pitch_x": 0.29,
+              "pitch_x": 0.36,
               "pitch_y": 0.88
             },
             {
@@ -317513,17 +317506,17 @@
               "shirt_number": "17",
               "position_id": 38,
               "is_captain": false,
-              "pitch_x": 0.29,
+              "pitch_x": 0.36,
               "pitch_y": 0.13
             },
             {
-              "player_id": "p_0K0XOi",
-              "name": "Xander Jan Van der Velde",
-              "shirt_number": "44",
-              "position_id": 66,
+              "player_id": "p_3ToGLt",
+              "name": "Michel-Simon Ludwig",
+              "shirt_number": "6",
+              "position_id": 74,
               "is_captain": false,
-              "pitch_x": 0.49,
-              "pitch_y": 0.3
+              "pitch_x": 0.61,
+              "pitch_y": 0.63
             },
             {
               "player_id": "p_43OV2k",
@@ -317531,7 +317524,7 @@
               "shirt_number": "4",
               "position_id": 34,
               "is_captain": true,
-              "pitch_x": 0.29,
+              "pitch_x": 0.36,
               "pitch_y": 0.63
             },
             {
@@ -317540,65 +317533,56 @@
               "shirt_number": "14",
               "position_id": 36,
               "is_captain": false,
-              "pitch_x": 0.29,
+              "pitch_x": 0.36,
               "pitch_y": 0.38
             },
             {
               "player_id": "p_38Cyg8",
               "name": "Joep van der Sluijs",
               "shirt_number": "7",
-              "position_id": 83,
+              "position_id": 72,
               "is_captain": false,
-              "pitch_x": 0.68,
-              "pitch_y": 0.84
+              "pitch_x": 0.61,
+              "pitch_y": 0.88
             },
             {
-              "player_id": "p_3ToGLt",
-              "name": "Michel-Simon Ludwig",
-              "shirt_number": "6",
-              "position_id": 64,
+              "player_id": "p_0K0XOi",
+              "name": "Xander Jan Van der Velde",
+              "shirt_number": "44",
+              "position_id": 76,
               "is_captain": false,
-              "pitch_x": 0.49,
-              "pitch_y": 0.7
-            },
-            {
-              "player_id": "p_35qwmA",
-              "name": "Labinot Bajrami",
-              "shirt_number": "9",
-              "position_id": 115,
-              "is_captain": false,
-              "pitch_x": 0.87,
-              "pitch_y": 0.5
-            },
-            {
-              "player_id": "p_2939PM",
-              "name": "Helgi Fróði Ingason",
-              "shirt_number": "19",
-              "position_id": 85,
-              "is_captain": false,
-              "pitch_x": 0.68,
-              "pitch_y": 0.5
+              "pitch_x": 0.61,
+              "pitch_y": 0.38
             },
             {
               "player_id": "p_19HPmz",
               "name": "Tarik Essakkati",
               "shirt_number": "34",
-              "position_id": 87,
+              "position_id": 106,
               "is_captain": false,
-              "pitch_x": 0.68,
-              "pitch_y": 0.16
+              "pitch_x": 0.87,
+              "pitch_y": 0.3
+            },
+            {
+              "player_id": "p_35qwmA",
+              "name": "Labinot Bajrami",
+              "shirt_number": "9",
+              "position_id": 104,
+              "is_captain": false,
+              "pitch_x": 0.87,
+              "pitch_y": 0.7
+            },
+            {
+              "player_id": "p_2939PM",
+              "name": "Helgi Fróði Ingason",
+              "shirt_number": "19",
+              "position_id": 78,
+              "is_captain": false,
+              "pitch_x": 0.61,
+              "pitch_y": 0.13
             }
           ],
           "subs": [
-            {
-              "player_id": "p_1RvVdB",
-              "name": "Alen Dizdarević",
-              "shirt_number": "22",
-              "position_id": 2,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
             {
               "player_id": "p_32FGsa",
               "name": "Kiton Boteti Ekoli",
@@ -317701,9 +317685,8 @@
           ]
         },
         "away": {
-          "formation": "4-4-2",
-          "confirmed": false,
-          "lineup_type": "lastStarting11",
+          "formation": "4-2-3-1",
+          "confirmed": true,
           "coach": {
             "name": "Frank Peereboom"
           },
@@ -317723,7 +317706,7 @@
               "shirt_number": "2",
               "position_id": 32,
               "is_captain": false,
-              "pitch_x": 0.36,
+              "pitch_x": 0.29,
               "pitch_y": 0.88
             },
             {
@@ -317732,25 +317715,25 @@
               "shirt_number": "5",
               "position_id": 38,
               "is_captain": false,
-              "pitch_x": 0.36,
+              "pitch_x": 0.29,
               "pitch_y": 0.13
             },
             {
-              "player_id": "p_2yo1RQ",
-              "name": "Rio Robbemond",
-              "shirt_number": "6",
-              "position_id": 74,
+              "player_id": "p_4c0RWL",
+              "name": "Kiani Inge",
+              "shirt_number": "11",
+              "position_id": 66,
               "is_captain": false,
-              "pitch_x": 0.61,
-              "pitch_y": 0.63
+              "pitch_x": 0.49,
+              "pitch_y": 0.3
             },
             {
-              "player_id": "p_3cajoK",
-              "name": "Andrea Natali",
+              "player_id": "p_0wTAD9",
+              "name": "Mathijs Menu",
               "shirt_number": "3",
               "position_id": 34,
               "is_captain": false,
-              "pitch_x": 0.36,
+              "pitch_x": 0.29,
               "pitch_y": 0.63
             },
             {
@@ -317759,70 +317742,61 @@
               "shirt_number": "4",
               "position_id": 36,
               "is_captain": false,
-              "pitch_x": 0.36,
+              "pitch_x": 0.29,
               "pitch_y": 0.38
             },
             {
-              "player_id": "p_3jIaCI",
-              "name": "Bohdan Budko",
+              "player_id": "p_2EG4RC",
+              "name": "Jasper Hartog",
               "shirt_number": "7",
-              "position_id": 72,
+              "position_id": 83,
               "is_captain": false,
-              "pitch_x": 0.61,
-              "pitch_y": 0.88
+              "pitch_x": 0.68,
+              "pitch_y": 0.84
             },
             {
-              "player_id": "p_3HPraj",
-              "name": "Julian Miles Oerip",
-              "shirt_number": "8",
-              "position_id": 76,
-              "is_captain": true,
-              "pitch_x": 0.61,
-              "pitch_y": 0.38
+              "player_id": "p_40ZICc",
+              "name": "Enoch Mayele Kiemba Mastoras",
+              "shirt_number": "6",
+              "position_id": 64,
+              "is_captain": false,
+              "pitch_x": 0.49,
+              "pitch_y": 0.7
             },
             {
               "player_id": "p_2GIKAi",
               "name": "Yoël van den Ban",
               "shirt_number": "9",
-              "position_id": 106,
+              "position_id": 115,
               "is_captain": false,
               "pitch_x": 0.87,
-              "pitch_y": 0.3
+              "pitch_y": 0.5
             },
             {
-              "player_id": "p_2DGknp",
-              "name": "Hessel de Wit",
+              "player_id": "p_3HPraj",
+              "name": "Julian Miles Oerip",
               "shirt_number": "10",
-              "position_id": 104,
-              "is_captain": false,
-              "pitch_x": 0.87,
-              "pitch_y": 0.7
+              "position_id": 85,
+              "is_captain": true,
+              "pitch_x": 0.68,
+              "pitch_y": 0.5
             },
             {
-              "player_id": "p_4c0RWL",
-              "name": "Kiani Inge",
-              "shirt_number": "11",
-              "position_id": 78,
+              "player_id": "p_4afIgN",
+              "name": "Frej Elkjær Andersen",
+              "shirt_number": "8",
+              "position_id": 87,
               "is_captain": false,
-              "pitch_x": 0.61,
-              "pitch_y": 0.13
+              "pitch_x": 0.68,
+              "pitch_y": 0.16
             }
           ],
           "subs": [
             {
-              "player_id": "p_4afIgN",
-              "name": "Frej Elkjær Andersen",
+              "player_id": "p_3csI93",
+              "name": "Jeremiah Esajas",
               "shirt_number": "15",
               "position_id": 1,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_22Vrey",
-              "name": "Nick Homan",
-              "shirt_number": "23",
-              "position_id": 0,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
@@ -317837,19 +317811,10 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_4DyKLH",
-              "name": "Rick Luijer",
-              "shirt_number": "18",
-              "position_id": 2,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_0wTAD9",
-              "name": "Mathijs Menu",
+              "player_id": "p_0hFhUM",
+              "name": "Adam Ouaziz",
               "shirt_number": "14",
-              "position_id": 1,
+              "position_id": 2,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
@@ -317859,6 +317824,15 @@
               "name": "Melle Roede",
               "shirt_number": "17",
               "position_id": 2,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_0KZeUc",
+              "name": "Jur Schipper",
+              "shirt_number": "23",
+              "position_id": 0,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
@@ -317886,6 +317860,15 @@
               "name": "Iain de Jongh",
               "shirt_number": "19",
               "position_id": 1,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_1IuHQB",
+              "name": "Senna van Elst",
+              "shirt_number": "18",
+              "position_id": 3,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
@@ -318488,8 +318471,7 @@
         },
         "home": {
           "formation": "4-2-3-1",
-          "confirmed": false,
-          "lineup_type": "lastStarting11",
+          "confirmed": true,
           "coach": {
             "name": "Rick Kruys"
           },
@@ -318522,9 +318504,9 @@
               "pitch_y": 0.13
             },
             {
-              "player_id": "p_3lXW20",
-              "name": "Kamal Deen Sowah",
-              "shirt_number": "14",
+              "player_id": "p_3wwLWo",
+              "name": "Jannes Van Hecke",
+              "shirt_number": "78",
               "position_id": 66,
               "is_captain": false,
               "pitch_x": 0.49,
@@ -318549,9 +318531,9 @@
               "pitch_y": 0.38
             },
             {
-              "player_id": "p_3wwLWo",
-              "name": "Jannes Van Hecke",
-              "shirt_number": "78",
+              "player_id": "p_3lXW20",
+              "name": "Kamal Deen Sowah",
+              "shirt_number": "14",
               "position_id": 83,
               "is_captain": false,
               "pitch_x": 0.68,
@@ -318641,19 +318623,19 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_2XvRq3",
-              "name": "Thomas Goos",
-              "shirt_number": "44",
-              "position_id": 0,
+              "player_id": "p_2bShbr",
+              "name": "Leo Greiml",
+              "shirt_number": "4",
+              "position_id": 1,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
             },
             {
-              "player_id": "p_2bShbr",
-              "name": "Leo Greiml",
-              "shirt_number": "4",
-              "position_id": 1,
+              "player_id": "p_28xGHI",
+              "name": "Roy Kortsmit",
+              "shirt_number": "23",
+              "position_id": 0,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
@@ -318707,8 +318689,7 @@
         },
         "away": {
           "formation": "3-4-2-1",
-          "confirmed": false,
-          "lineup_type": "lastStarting11",
+          "confirmed": true,
           "coach": {
             "name": "Rob Penders"
           },
@@ -318833,15 +318814,6 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_1finOL",
-              "name": "Jérôme Déom",
-              "shirt_number": "24",
-              "position_id": 2,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
               "player_id": "p_38rd7h",
               "name": "Rayan Khoums",
               "shirt_number": "22",
@@ -318855,6 +318827,15 @@
               "name": "Nadir Maoujoudi",
               "shirt_number": "32",
               "position_id": 2,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_0Tw1NI",
+              "name": "Bram Marsman",
+              "shirt_number": "25",
+              "position_id": 1,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
@@ -318914,10 +318895,10 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_1x9BmI",
-              "name": "Keanu van Mieghem",
-              "shirt_number": "27",
-              "position_id": 2,
+              "player_id": "p_2iQKKX",
+              "name": "Xander van den Berg",
+              "shirt_number": "14",
+              "position_id": 1,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
@@ -319013,8 +318994,7 @@
         },
         "home": {
           "formation": "4-2-3-1",
-          "confirmed": false,
-          "lineup_type": "lastStarting11",
+          "confirmed": true,
           "coach": {
             "name": "Stijn Schaars"
           },
@@ -319038,8 +319018,8 @@
               "pitch_y": 0.88
             },
             {
-              "player_id": "p_4Ob8uo",
-              "name": "Madi Monamay Nsosemo",
+              "player_id": "p_3y6xac",
+              "name": "Jorvimar Martina",
               "shirt_number": "5",
               "position_id": 38,
               "is_captain": false,
@@ -319047,8 +319027,8 @@
               "pitch_y": 0.13
             },
             {
-              "player_id": "p_006qYQ",
-              "name": "Shuryjano Cornecion",
+              "player_id": "p_0FjDDd",
+              "name": "Souleymane Lamine Sidibé",
               "shirt_number": "8",
               "position_id": 66,
               "is_captain": false,
@@ -319065,8 +319045,8 @@
               "pitch_y": 0.63
             },
             {
-              "player_id": "p_4WC3xG",
-              "name": "Fabian Merién",
+              "player_id": "p_4Ob8uo",
+              "name": "Madi Monamay Nsosemo",
               "shirt_number": "4",
               "position_id": 36,
               "is_captain": true,
@@ -319074,9 +319054,9 @@
               "pitch_y": 0.38
             },
             {
-              "player_id": "p_0GNrQw",
-              "name": "Samuel Chukwuebuka Dumbili",
-              "shirt_number": "7",
+              "player_id": "p_0DJWg7",
+              "name": "Jairo Jaden Beerens",
+              "shirt_number": "11",
               "position_id": 83,
               "is_captain": false,
               "pitch_x": 0.68,
@@ -319092,8 +319072,8 @@
               "pitch_y": 0.7
             },
             {
-              "player_id": "p_4MsmJA",
-              "name": "Austyn Monet Jones",
+              "player_id": "p_0Guztw",
+              "name": "Mikkel Bro Hansen",
               "shirt_number": "9",
               "position_id": 115,
               "is_captain": false,
@@ -319101,8 +319081,8 @@
               "pitch_y": 0.5
             },
             {
-              "player_id": "p_0Guztw",
-              "name": "Mikkel Bro Hansen",
+              "player_id": "p_19fpIX",
+              "name": "Jim Koller",
               "shirt_number": "10",
               "position_id": 85,
               "is_captain": false,
@@ -319112,7 +319092,7 @@
             {
               "player_id": "p_3lqBPp",
               "name": "Fabio Kluit",
-              "shirt_number": "11",
+              "shirt_number": "7",
               "position_id": 87,
               "is_captain": false,
               "pitch_x": 0.68,
@@ -319121,26 +319101,8 @@
           ],
           "subs": [
             {
-              "player_id": "p_0DJWg7",
-              "name": "Jairo Jaden Beerens",
-              "shirt_number": "17",
-              "position_id": 3,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
               "player_id": "p_1sSOG2",
               "name": "Lyfe Cheylan Oldenstam",
-              "shirt_number": "15",
-              "position_id": 1,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_3HpXhm",
-              "name": "Sébas Ditmer",
               "shirt_number": "18",
               "position_id": 1,
               "is_captain": false,
@@ -319148,10 +319110,37 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_19fpIX",
-              "name": "Jim Koller",
-              "shirt_number": "19",
+              "player_id": "p_0GNrQw",
+              "name": "Samuel Chukwuebuka Dumbili",
+              "shirt_number": "17",
+              "position_id": 3,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_4S96pA",
+              "name": "Philip Holseter-Karlsen",
+              "shirt_number": "20",
               "position_id": 2,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_4MsmJA",
+              "name": "Austyn Monet Jones",
+              "shirt_number": "19",
+              "position_id": 3,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_0yAHer",
+              "name": "Brent Jonkers",
+              "shirt_number": "22",
+              "position_id": 1,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
@@ -319186,7 +319175,16 @@
             {
               "player_id": "p_4f5ycz",
               "name": "William Brady McCabe Ostrander",
-              "shirt_number": "20",
+              "shirt_number": "21",
+              "position_id": 3,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_2UcOhw",
+              "name": "Gino Verhulst",
+              "shirt_number": "15",
               "position_id": 3,
               "is_captain": false,
               "pitch_x": 0,
@@ -319195,9 +319193,8 @@
           ]
         },
         "away": {
-          "formation": "4-3-3",
-          "confirmed": false,
-          "lineup_type": "lastStarting11",
+          "formation": "4-4-2",
+          "confirmed": true,
           "coach": {
             "name": "Jan Poortvliet"
           },
@@ -319212,11 +319209,11 @@
               "pitch_y": 0.5
             },
             {
-              "player_id": "p_3LrT1u",
-              "name": "Clint Essers",
-              "shirt_number": "22",
+              "player_id": "p_0703nV",
+              "name": "Luc Netten",
+              "shirt_number": "17",
               "position_id": 32,
-              "is_captain": true,
+              "is_captain": false,
               "pitch_x": 0.36,
               "pitch_y": 0.88
             },
@@ -319230,20 +319227,20 @@
               "pitch_y": 0.13
             },
             {
-              "player_id": "p_3xuDcj",
-              "name": "Vicente Andrés Felipe Federico Besuijen",
-              "shirt_number": "77",
-              "position_id": 75,
+              "player_id": "p_4FZ2cC",
+              "name": "Guus Beaumont",
+              "shirt_number": "6",
+              "position_id": 74,
               "is_captain": false,
               "pitch_x": 0.61,
-              "pitch_y": 0.5
+              "pitch_y": 0.63
             },
             {
               "player_id": "p_4ApSYL",
               "name": "Owen Renfrum",
               "shirt_number": "44",
               "position_id": 34,
-              "is_captain": false,
+              "is_captain": true,
               "pitch_x": 0.36,
               "pitch_y": 0.63
             },
@@ -319257,49 +319254,49 @@
               "pitch_y": 0.38
             },
             {
-              "player_id": "p_0p9NAU",
-              "name": "Niek Munsters",
-              "shirt_number": "14",
-              "position_id": 73,
+              "player_id": "p_1JKJeJ",
+              "name": "Rayan Buifrahi",
+              "shirt_number": "28",
+              "position_id": 72,
               "is_captain": false,
               "pitch_x": 0.61,
-              "pitch_y": 0.79
+              "pitch_y": 0.88
             },
             {
-              "player_id": "p_3OhsQd",
-              "name": "Xander Blomme",
-              "shirt_number": "8",
-              "position_id": 77,
+              "player_id": "p_1ygkWK",
+              "name": "Antonio Baždarić",
+              "shirt_number": "18",
+              "position_id": 76,
               "is_captain": false,
               "pitch_x": 0.61,
-              "pitch_y": 0.21
+              "pitch_y": 0.38
+            },
+            {
+              "player_id": "p_1VHZ4k",
+              "name": "Siegert Baartmans",
+              "shirt_number": "19",
+              "position_id": 106,
+              "is_captain": false,
+              "pitch_x": 0.87,
+              "pitch_y": 0.3
             },
             {
               "player_id": "p_0O2XXn",
               "name": "Mika de Jonge",
               "shirt_number": "11",
-              "position_id": 105,
+              "position_id": 104,
               "is_captain": false,
               "pitch_x": 0.87,
-              "pitch_y": 0.5
+              "pitch_y": 0.7
             },
             {
-              "player_id": "p_1JKJeJ",
-              "name": "Rayan Buifrahi",
-              "shirt_number": "28",
-              "position_id": 103,
+              "player_id": "p_3xuDcj",
+              "name": "Vicente Andrés Felipe Federico Besuijen",
+              "shirt_number": "77",
+              "position_id": 78,
               "is_captain": false,
-              "pitch_x": 0.87,
-              "pitch_y": 0.79
-            },
-            {
-              "player_id": "p_3B4pOD",
-              "name": "Tyrese Simons",
-              "shirt_number": "2",
-              "position_id": 107,
-              "is_captain": false,
-              "pitch_x": 0.87,
-              "pitch_y": 0.21
+              "pitch_x": 0.61,
+              "pitch_y": 0.13
             }
           ],
           "subs": [
@@ -319313,27 +319310,9 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_1VHZ4k",
-              "name": "Siegert Baartmans",
-              "shirt_number": "19",
-              "position_id": 3,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_1ygkWK",
-              "name": "Antonio Baždarić",
-              "shirt_number": "18",
-              "position_id": 2,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_4FZ2cC",
-              "name": "Guus Beaumont",
-              "shirt_number": "6",
+              "player_id": "p_3OhsQd",
+              "name": "Xander Blomme",
+              "shirt_number": "8",
               "position_id": 2,
               "is_captain": false,
               "pitch_x": 0,
@@ -319358,10 +319337,28 @@
               "pitch_y": 0
             },
             {
+              "player_id": "p_4O3HtF",
+              "name": "Hugo Deenen",
+              "shirt_number": "7",
+              "position_id": 3,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
               "player_id": "p_368bVy",
               "name": "Emre Eksi",
               "shirt_number": "27",
               "position_id": 3,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_3LrT1u",
+              "name": "Clint Essers",
+              "shirt_number": "22",
+              "position_id": 1,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
@@ -319376,6 +319373,24 @@
               "pitch_y": 0
             },
             {
+              "player_id": "p_33dSmh",
+              "name": "Niek Janssen",
+              "shirt_number": "31",
+              "position_id": 0,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_0p9NAU",
+              "name": "Niek Munsters",
+              "shirt_number": "14",
+              "position_id": 2,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
               "player_id": "p_2TFaWS",
               "name": "Lasse Møldrup Abildgaard",
               "shirt_number": "10",
@@ -319385,28 +319400,10 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_0703nV",
-              "name": "Luc Netten",
-              "shirt_number": "17",
+              "player_id": "p_3B4pOD",
+              "name": "Tyrese Simons",
+              "shirt_number": "2",
               "position_id": 1,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_2IDPyS",
-              "name": "Akin Ozcan",
-              "shirt_number": "21",
-              "position_id": 3,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_21mkZ4",
-              "name": "Vince van der Bas",
-              "shirt_number": "31",
-              "position_id": 0,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
@@ -319502,8 +319499,7 @@
         },
         "home": {
           "formation": "4-2-3-1",
-          "confirmed": false,
-          "lineup_type": "lastStarting11",
+          "confirmed": true,
           "coach": {
             "name": "Adrie Bogers"
           },
@@ -319518,9 +319514,9 @@
               "pitch_y": 0.5
             },
             {
-              "player_id": "p_3Cp79R",
-              "name": "Navajo Marcelino Bakboord",
-              "shirt_number": "25",
+              "player_id": "p_3C28Yk",
+              "name": "Faissal Al Mazyani",
+              "shirt_number": "33",
               "position_id": 32,
               "is_captain": false,
               "pitch_x": 0.29,
@@ -319545,20 +319541,20 @@
               "pitch_y": 0.3
             },
             {
-              "player_id": "p_011tJ0",
-              "name": "Liam Joel van Gelderen",
-              "shirt_number": "4",
+              "player_id": "p_1jY5YB",
+              "name": "Sven van der Plas",
+              "shirt_number": "3",
               "position_id": 34,
-              "is_captain": true,
+              "is_captain": false,
               "pitch_x": 0.29,
               "pitch_y": 0.63
             },
             {
-              "player_id": "p_1jY5YB",
-              "name": "Sven van der Plas",
-              "shirt_number": "3",
+              "player_id": "p_011tJ0",
+              "name": "Liam Joel van Gelderen",
+              "shirt_number": "4",
               "position_id": 36,
-              "is_captain": false,
+              "is_captain": true,
               "pitch_x": 0.29,
               "pitch_y": 0.38
             },
@@ -319590,9 +319586,9 @@
               "pitch_y": 0.5
             },
             {
-              "player_id": "p_4TLqgE",
-              "name": "Jochem Nap",
-              "shirt_number": "8",
+              "player_id": "p_4CQF5K",
+              "name": "Thijs van Leeuwen",
+              "shirt_number": "10",
               "position_id": 85,
               "is_captain": false,
               "pitch_x": 0.68,
@@ -319609,24 +319605,6 @@
             }
           ],
           "subs": [
-            {
-              "player_id": "p_3C28Yk",
-              "name": "Faissal Al Mazyani",
-              "shirt_number": "33",
-              "position_id": 1,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_4akdu4",
-              "name": "Azzeddine Dkidak",
-              "shirt_number": "24",
-              "position_id": 2,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
             {
               "player_id": "p_2hWeOh",
               "name": "Nazjir Held",
@@ -319655,6 +319633,15 @@
               "pitch_y": 0
             },
             {
+              "player_id": "p_4TLqgE",
+              "name": "Jochem Nap",
+              "shirt_number": "8",
+              "position_id": 2,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
               "player_id": "p_00E7Or",
               "name": "Keyan Anderson Pereira Varela",
               "shirt_number": "20",
@@ -319668,6 +319655,15 @@
               "name": "Mark Spenkelink",
               "shirt_number": "16",
               "position_id": 0,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_2fLMYo",
+              "name": "Jordy Adriana Jozefina de Wijs",
+              "shirt_number": "30",
+              "position_id": 1,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
@@ -319694,15 +319690,14 @@
         },
         "away": {
           "formation": "4-3-3",
-          "confirmed": false,
-          "lineup_type": "lastStarting11",
+          "confirmed": true,
           "coach": {
             "name": "Carlos García Badías"
           },
           "starters": [
             {
-              "player_id": "p_1WxyaZ",
-              "name": "Charlie Terence Setford",
+              "player_id": "p_2us4B6",
+              "name": "Joeri Jesse Heerkens",
               "shirt_number": "1",
               "position_id": 11,
               "is_captain": false,
@@ -319710,11 +319705,11 @@
               "pitch_y": 0.5
             },
             {
-              "player_id": "p_3fiwLU",
-              "name": "Avery Appiah",
+              "player_id": "p_2TwHKP",
+              "name": "Ryan van de Pavert",
               "shirt_number": "2",
               "position_id": 32,
-              "is_captain": true,
+              "is_captain": false,
               "pitch_x": 0.36,
               "pitch_y": 0.88
             },
@@ -319728,11 +319723,11 @@
               "pitch_y": 0.13
             },
             {
-              "player_id": "p_3WN8uo",
-              "name": "Mark Thomas Willem Verkuijl",
+              "player_id": "p_10Hznm",
+              "name": "Tijn Peters",
               "shirt_number": "6",
               "position_id": 75,
-              "is_captain": false,
+              "is_captain": true,
               "pitch_x": 0.61,
               "pitch_y": 0.5
             },
@@ -319764,8 +319759,8 @@
               "pitch_y": 0.79
             },
             {
-              "player_id": "p_10Hznm",
-              "name": "Tijn Peters",
+              "player_id": "p_3hLAk5",
+              "name": "Levi Acheampong",
               "shirt_number": "8",
               "position_id": 77,
               "is_captain": false,
@@ -319773,8 +319768,8 @@
               "pitch_y": 0.21
             },
             {
-              "player_id": "p_3hLAk5",
-              "name": "Levi Acheampong",
+              "player_id": "p_1V0JOC",
+              "name": "Diego Pugno",
               "shirt_number": "9",
               "position_id": 105,
               "is_captain": false,
@@ -319782,8 +319777,8 @@
               "pitch_y": 0.5
             },
             {
-              "player_id": "p_23J9RR",
-              "name": "Jan Jakub Faberski",
+              "player_id": "p_1Szlag",
+              "name": "Leo Salazar Hinojosa",
               "shirt_number": "7",
               "position_id": 103,
               "is_captain": false,
@@ -319804,7 +319799,16 @@
             {
               "player_id": "p_0yO4Zt",
               "name": "Jahyendrow Amour",
-              "shirt_number": "18",
+              "shirt_number": "19",
+              "position_id": 1,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_3fiwLU",
+              "name": "Avery Appiah",
+              "shirt_number": "16",
               "position_id": 1,
               "is_captain": false,
               "pitch_x": 0,
@@ -319813,7 +319817,7 @@
             {
               "player_id": "p_3MSfPJ",
               "name": "Luuk Beekman",
-              "shirt_number": "16",
+              "shirt_number": "18",
               "position_id": 1,
               "is_captain": false,
               "pitch_x": 0,
@@ -319822,7 +319826,7 @@
             {
               "player_id": "p_0GYcTj",
               "name": "Abdoulaye Camara",
-              "shirt_number": "19",
+              "shirt_number": "21",
               "position_id": 2,
               "is_captain": false,
               "pitch_x": 0,
@@ -319847,15 +319851,6 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_0XPKcu",
-              "name": "Nafairon Landvreugd",
-              "shirt_number": "22",
-              "position_id": 3,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
               "player_id": "p_3eD7jB",
               "name": "Luca Messori",
               "shirt_number": "25",
@@ -319865,10 +319860,10 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_1Szlag",
-              "name": "Leo Salazar Hinojosa",
-              "shirt_number": "23",
-              "position_id": 2,
+              "player_id": "p_1PH1le",
+              "name": "Anass Moumane",
+              "shirt_number": "22",
+              "position_id": 3,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
@@ -319876,7 +319871,7 @@
             {
               "player_id": "p_1fsnNi",
               "name": "Jeshurun Simeon",
-              "shirt_number": "21",
+              "shirt_number": "23",
               "position_id": 3,
               "is_captain": false,
               "pitch_x": 0,
@@ -320498,8 +320493,7 @@
         },
         "home": {
           "formation": "4-3-3",
-          "confirmed": false,
-          "lineup_type": "lastStarting11",
+          "confirmed": true,
           "coach": {
             "name": "Porimet Lötscher"
           },
@@ -320514,63 +320508,63 @@
               "pitch_y": 0.5
             },
             {
-              "player_id": "p_2MzBjp",
-              "name": "Marcin Tom Dickenmann",
-              "shirt_number": "29",
+              "player_id": "p_4JENDy",
+              "name": "Eliah Jordan",
+              "shirt_number": "23",
               "position_id": 32,
               "is_captain": false,
               "pitch_x": 0.36,
               "pitch_y": 0.88
             },
             {
-              "player_id": "p_3ec0jc",
-              "name": "Ramon Francesco Guzzo",
-              "shirt_number": "3",
+              "player_id": "p_3MWyfo",
+              "name": "Berdan Senyurt",
+              "shirt_number": "42",
               "position_id": 38,
               "is_captain": false,
               "pitch_x": 0.36,
               "pitch_y": 0.13
             },
             {
-              "player_id": "p_2ZeGcq",
-              "name": "Jasper van der Werff",
-              "shirt_number": "21",
+              "player_id": "p_09wTou",
+              "name": "Damjan Coric",
+              "shirt_number": "28",
               "position_id": 75,
               "is_captain": false,
               "pitch_x": 0.61,
               "pitch_y": 0.5
             },
             {
-              "player_id": "p_3vpqEb",
-              "name": "Serge Noah Müller",
-              "shirt_number": "15",
+              "player_id": "p_2cjCaF",
+              "name": "Marco Thaler",
+              "shirt_number": "2",
               "position_id": 34,
-              "is_captain": false,
+              "is_captain": true,
               "pitch_x": 0.36,
               "pitch_y": 0.63
             },
             {
-              "player_id": "p_2cjCaF",
-              "name": "Marco Thaler",
-              "shirt_number": "2",
+              "player_id": "p_3ec0jc",
+              "name": "Ramon Francesco Guzzo",
+              "shirt_number": "3",
               "position_id": 36,
-              "is_captain": true,
+              "is_captain": false,
               "pitch_x": 0.36,
               "pitch_y": 0.38
             },
             {
-              "player_id": "p_0vCwOH",
-              "name": "Victor Camille Petit-Viretti",
-              "shirt_number": "31",
+              "player_id": "p_2hinIK",
+              "name": "Alessandro Bizzarri",
+              "shirt_number": "16",
               "position_id": 73,
               "is_captain": false,
               "pitch_x": 0.61,
               "pitch_y": 0.79
             },
             {
-              "player_id": "p_09wTou",
-              "name": "Damjan Coric",
-              "shirt_number": "28",
+              "player_id": "p_1OvTaN",
+              "name": "Kastrijot Ndau",
+              "shirt_number": "20",
               "position_id": 77,
               "is_captain": false,
               "pitch_x": 0.61,
@@ -320586,9 +320580,9 @@
               "pitch_y": 0.5
             },
             {
-              "player_id": "p_4DtPpW",
-              "name": "Guillaume Ronan Furrer",
-              "shirt_number": "17",
+              "player_id": "p_1uEjX9",
+              "name": "Henri Yann Jordie Koide",
+              "shirt_number": "11",
               "position_id": 103,
               "is_captain": false,
               "pitch_x": 0.87,
@@ -320606,18 +320600,27 @@
           ],
           "subs": [
             {
-              "player_id": "p_3VYA4W",
-              "name": "Alexis Adelin Beka Beka",
-              "shirt_number": "80",
+              "player_id": "p_0fBfNR",
+              "name": "David Acquah",
+              "shirt_number": "5",
+              "position_id": 1,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_47SnH6",
+              "name": "Izer Aliu",
+              "shirt_number": "6",
               "position_id": 2,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
             },
             {
-              "player_id": "p_2hinIK",
-              "name": "Alessandro Bizzarri",
-              "shirt_number": "16",
+              "player_id": "p_3VYA4W",
+              "name": "Alexis Adelin Beka Beka",
+              "shirt_number": "80",
               "position_id": 2,
               "is_captain": false,
               "pitch_x": 0,
@@ -320628,6 +320631,15 @@
               "name": "Melvin Frei",
               "shirt_number": "38",
               "position_id": 0,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_4DtPpW",
+              "name": "Guillaume Ronan Furrer",
+              "shirt_number": "17",
+              "position_id": 3,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
@@ -320651,37 +320663,19 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_4JENDy",
-              "name": "Eliah Jordan",
-              "shirt_number": "23",
+              "player_id": "p_0vCwOH",
+              "name": "Victor Camille Petit-Viretti",
+              "shirt_number": "31",
               "position_id": 1,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
             },
             {
-              "player_id": "p_1uEjX9",
-              "name": "Henri Yann Jordie Koide",
-              "shirt_number": "11",
-              "position_id": 3,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_1OvTaN",
-              "name": "Kastrijot Ndau",
-              "shirt_number": "20",
+              "player_id": "p_1rTKjy",
+              "name": "Zidan Tairi",
+              "shirt_number": "44",
               "position_id": 2,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_3MWyfo",
-              "name": "Berdan Senyurt",
-              "shirt_number": "42",
-              "position_id": 1,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
@@ -320690,8 +320684,7 @@
         },
         "away": {
           "formation": "4-2-3-1",
-          "confirmed": false,
-          "lineup_type": "lastStarting11",
+          "confirmed": true,
           "coach": {
             "name": "Patrick Rahmen"
           },
@@ -320706,9 +320699,9 @@
               "pitch_y": 0.5
             },
             {
-              "player_id": "p_4f48y9",
-              "name": "Severin Ottiger",
-              "shirt_number": "21",
+              "player_id": "p_0keTx4",
+              "name": "Ledjan Sahitaj",
+              "shirt_number": "26",
               "position_id": 32,
               "is_captain": false,
               "pitch_x": 0.29,
@@ -320724,9 +320717,9 @@
               "pitch_y": 0.13
             },
             {
-              "player_id": "p_3BvZqB",
-              "name": "Luca Zuffi",
-              "shirt_number": "7",
+              "player_id": "p_4B1PBY",
+              "name": "Yannis Benaiah Jayden Odin",
+              "shirt_number": "19",
               "position_id": 66,
               "is_captain": false,
               "pitch_x": 0.49,
@@ -320751,9 +320744,9 @@
               "pitch_y": 0.38
             },
             {
-              "player_id": "p_15xJo2",
-              "name": "Théo Golliard",
-              "shirt_number": "8",
+              "player_id": "p_2Ki07C",
+              "name": "Fabian Daniel Rohner",
+              "shirt_number": "27",
               "position_id": 83,
               "is_captain": false,
               "pitch_x": 0.68,
@@ -320778,18 +320771,18 @@
               "pitch_y": 0.5
             },
             {
-              "player_id": "p_4B1PBY",
-              "name": "Yannis Benaiah Jayden Odin",
-              "shirt_number": "19",
+              "player_id": "p_15xJo2",
+              "name": "Théo Golliard",
+              "shirt_number": "8",
               "position_id": 85,
               "is_captain": false,
               "pitch_x": 0.68,
               "pitch_y": 0.5
             },
             {
-              "player_id": "p_210hOM",
-              "name": "Emilio Giuseppe Kehrer",
-              "shirt_number": "11",
+              "player_id": "p_3xeQzG",
+              "name": "Elias Maluvunu",
+              "shirt_number": "37",
               "position_id": 87,
               "is_captain": false,
               "pitch_x": 0.68,
@@ -320834,6 +320827,15 @@
               "pitch_y": 0
             },
             {
+              "player_id": "p_1kgTZP",
+              "name": "Giuliano Foro",
+              "shirt_number": "70",
+              "position_id": 2,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
               "player_id": "p_05f5BE",
               "name": "Markus Kuster",
               "shirt_number": "1",
@@ -320843,27 +320845,9 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_3xeQzG",
-              "name": "Elias Maluvunu",
-              "shirt_number": "37",
-              "position_id": 2,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_2Ki07C",
-              "name": "Fabian Daniel Rohner",
-              "shirt_number": "27",
-              "position_id": 2,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_0keTx4",
-              "name": "Ledjan Sahitaj",
-              "shirt_number": "26",
+              "player_id": "p_1WldoE",
+              "name": "Tobias Chibuzo Okafor Onyekosor",
+              "shirt_number": "40",
               "position_id": 1,
               "is_captain": false,
               "pitch_x": 0,
