@@ -329347,10 +329347,10 @@
     "ev_logo": "https://cdn.pitchapi.dev/images/teams/df0e3f588a02d715b111562ddc56a10d4c07a7b0e0d9161152360e6cba09b909.webp",
     "dep_logo": "https://cdn.pitchapi.dev/images/teams/18119c7da10b570a650d96163aedaf232db70feeb46fe0b6166065657100a4c1.webp",
     "hakem": null,
-    "skor_yazi": "0 - 0",
+    "skor_yazi": "1 - 0",
     "iy_skor_yaz": "-",
     "skor": {
-      "ev": 0,
+      "ev": 1,
       "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
@@ -329809,8 +329809,8 @@
     "tarih_tr": "2026-12-19",
     "saat_tr": "07:00",
     "tarih_saat_utc": "2026-12-19T04:00:00Z",
-    "durum_kod": "NOT_STARTED",
-    "durum": "Baslamadi",
+    "durum_kod": "STARTED",
+    "durum": "STARTED",
     "ev_id": "t_25A1QK",
     "dep_id": "t_4gLxod",
     "ev_sahibi": "JEF United Chiba",
@@ -329818,11 +329818,11 @@
     "ev_logo": "https://cdn.pitchapi.dev/images/teams/b335ff892f763c6306c346fa015678bc966436ffdd49db0bcd5aa6a5304d1268.webp",
     "dep_logo": "https://cdn.pitchapi.dev/images/teams/692e6c878909c25c9805ba10f5856295bccc448cdbf6c3df5dfd42db58d345fe.webp",
     "hakem": null,
-    "skor_yazi": " - ",
+    "skor_yazi": "0 - 0",
     "iy_skor_yaz": "-",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 0,
+      "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
     },
@@ -329918,36 +329918,36 @@
               "pitch_y": 0.13
             },
             {
-              "player_id": "p_1imMFH",
-              "name": "Makoto Himeno",
-              "shirt_number": "37",
+              "player_id": "p_0YRKnv",
+              "name": "Takumi Tsukui",
+              "shirt_number": "8",
               "position_id": 72,
               "is_captain": false,
               "pitch_x": 0.61,
               "pitch_y": 0.88
             },
             {
-              "player_id": "p_3J5uBf",
-              "name": "Eduardo",
-              "shirt_number": "6",
+              "player_id": "p_2703mf",
+              "name": "Takuya Yasui",
+              "shirt_number": "41",
               "position_id": 74,
               "is_captain": false,
               "pitch_x": 0.61,
               "pitch_y": 0.63
             },
             {
-              "player_id": "p_2703mf",
-              "name": "Takuya Yasui",
-              "shirt_number": "41",
+              "player_id": "p_3J5uBf",
+              "name": "Eduardo",
+              "shirt_number": "6",
               "position_id": 76,
               "is_captain": false,
               "pitch_x": 0.61,
               "pitch_y": 0.38
             },
             {
-              "player_id": "p_0YRKnv",
-              "name": "Takumi Tsukui",
-              "shirt_number": "8",
+              "player_id": "p_1imMFH",
+              "name": "Makoto Himeno",
+              "shirt_number": "37",
               "position_id": 78,
               "is_captain": false,
               "pitch_x": 0.61,
@@ -330146,18 +330146,18 @@
               "pitch_y": 0.13
             },
             {
-              "player_id": "p_1mlbFr",
-              "name": "Yota Komi",
-              "shirt_number": "41",
+              "player_id": "p_1GE5JT",
+              "name": "Satoki Uejo",
+              "shirt_number": "7",
               "position_id": 104,
               "is_captain": false,
               "pitch_x": 0.87,
               "pitch_y": 0.7
             },
             {
-              "player_id": "p_1GE5JT",
-              "name": "Satoki Uejo",
-              "shirt_number": "7",
+              "player_id": "p_1mlbFr",
+              "name": "Yota Komi",
+              "shirt_number": "41",
               "position_id": 106,
               "is_captain": false,
               "pitch_x": 0.87,
@@ -330239,7 +330239,7 @@
             },
             {
               "player_id": "p_3g5SiT",
-              "name": "",
+              "name": "Raia Hayashi",
               "shirt_number": "37",
               "position_id": 0,
               "is_captain": false,
@@ -330280,8 +330280,8 @@
     "tarih_tr": "2026-12-19",
     "saat_tr": "07:00",
     "tarih_saat_utc": "2026-12-19T04:00:00Z",
-    "durum_kod": "NOT_STARTED",
-    "durum": "Baslamadi",
+    "durum_kod": "STARTED",
+    "durum": "STARTED",
     "ev_id": "t_3lBlnh",
     "dep_id": "t_2fx2NT",
     "ev_sahibi": "Kyoto Sanga FC",
@@ -330289,11 +330289,11 @@
     "ev_logo": "https://cdn.pitchapi.dev/images/teams/f6f22a291c2c45a447da60b35d4a05e96d27845fce841e44141412ff3491d823.webp",
     "dep_logo": "https://cdn.pitchapi.dev/images/teams/593bad4c81f93182a2721fab888521ef3ff9357a015eb1b582735ceae4569b64.webp",
     "hakem": null,
-    "skor_yazi": " - ",
+    "skor_yazi": "0 - 0",
     "iy_skor_yaz": "-",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 0,
+      "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
     },
@@ -330337,8 +330337,8 @@
         },
         "home": {
           "formation": "3-4-2-1",
-          "confirmed": false,
-          "lineup_type": "lastStarting11",
+          "confirmed": true,
+          "lineup_type": "standard",
           "coach": {
             "name": "Ranko Popović"
           },
@@ -330362,38 +330362,38 @@
               "pitch_y": 0.79
             },
             {
-              "player_id": "p_4bPP2W",
-              "name": "Yoshinori Suzuki",
-              "shirt_number": "50",
+              "player_id": "p_0CGxKk",
+              "name": "Yusuke Ishida",
+              "shirt_number": "40",
               "position_id": 35,
               "is_captain": false,
               "pitch_x": 0.29,
               "pitch_y": 0.5
             },
             {
-              "player_id": "p_35m91o",
-              "name": "Takaaki Shichi",
-              "shirt_number": "62",
+              "player_id": "p_3lPNNt",
+              "name": "Kodai Nagata",
+              "shirt_number": "15",
               "position_id": 37,
               "is_captain": false,
               "pitch_x": 0.29,
               "pitch_y": 0.21
             },
             {
-              "player_id": "p_1VXYns",
-              "name": "Yoon Sung-Jun",
-              "shirt_number": "25",
+              "player_id": "p_2LePP4",
+              "name": "Temma Matsuda",
+              "shirt_number": "18",
               "position_id": 62,
               "is_captain": false,
               "pitch_x": 0.49,
               "pitch_y": 0.88
             },
             {
-              "player_id": "p_2W4Kdf",
-              "name": "Shimpei Fukuoka",
-              "shirt_number": "10",
+              "player_id": "p_01iQvt",
+              "name": "Hiroto Morooka",
+              "shirt_number": "24",
               "position_id": 64,
-              "is_captain": true,
+              "is_captain": false,
               "pitch_x": 0.49,
               "pitch_y": 0.63
             },
@@ -330402,23 +330402,23 @@
               "name": "João Pedro",
               "shirt_number": "6",
               "position_id": 66,
-              "is_captain": false,
+              "is_captain": true,
               "pitch_x": 0.49,
               "pitch_y": 0.38
             },
             {
-              "player_id": "p_0Qp0us",
-              "name": "Kyo Sato",
-              "shirt_number": "44",
+              "player_id": "p_35m91o",
+              "name": "Takaaki Shichi",
+              "shirt_number": "62",
               "position_id": 68,
               "is_captain": false,
               "pitch_x": 0.49,
               "pitch_y": 0.13
             },
             {
-              "player_id": "p_33l72Z",
-              "name": "Ryuma Nakano",
-              "shirt_number": "48",
+              "player_id": "p_1VQdXw",
+              "name": "Maceió",
+              "shirt_number": "38",
               "position_id": 84,
               "is_captain": false,
               "pitch_x": 0.68,
@@ -330434,9 +330434,9 @@
               "pitch_y": 0.3
             },
             {
-              "player_id": "p_47S4rr",
-              "name": "Alex Negueba",
-              "shirt_number": "17",
+              "player_id": "p_1tKFri",
+              "name": "Takumi Kato",
+              "shirt_number": "23",
               "position_id": 105,
               "is_captain": false,
               "pitch_x": 0.87,
@@ -330454,15 +330454,6 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_0CGxKk",
-              "name": "Yusuke Ishida",
-              "shirt_number": "40",
-              "position_id": 1,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
               "player_id": "p_2ML3Cu",
               "name": "Masaya Okugawa",
               "shirt_number": "7",
@@ -330472,18 +330463,36 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_01iQvt",
-              "name": "Hiroto Morooka",
-              "shirt_number": "24",
+              "player_id": "p_0ZOZGx",
+              "name": "Taiyo Hiraoka",
+              "shirt_number": "16",
               "position_id": 2,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
             },
             {
-              "player_id": "p_2LePP4",
-              "name": "Temma Matsuda",
-              "shirt_number": "18",
+              "player_id": "p_0Qp0us",
+              "name": "Kyo Sato",
+              "shirt_number": "44",
+              "position_id": 2,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_1VXYns",
+              "name": "Yoon Sung-Jun",
+              "shirt_number": "25",
+              "position_id": 2,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_2W4Kdf",
+              "name": "Shimpei Fukuoka",
+              "shirt_number": "10",
               "position_id": 2,
               "is_captain": false,
               "pitch_x": 0,
@@ -330499,27 +330508,18 @@
               "pitch_y": 0
             },
             {
+              "player_id": "p_2RaUr7",
+              "name": "Rafael Elias",
+              "shirt_number": "9",
+              "position_id": 3,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
               "player_id": "p_2IY7cH",
               "name": "Shun Nagasawa",
               "shirt_number": "93",
-              "position_id": 3,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_1tKFri",
-              "name": "Takumi Kato",
-              "shirt_number": "23",
-              "position_id": 3,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_1VQdXw",
-              "name": "Maceió",
-              "shirt_number": "38",
               "position_id": 3,
               "is_captain": false,
               "pitch_x": 0,
@@ -330529,8 +330529,8 @@
         },
         "away": {
           "formation": "3-4-2-1",
-          "confirmed": false,
-          "lineup_type": "lastStarting11",
+          "confirmed": true,
+          "lineup_type": "standard",
           "coach": {
             "name": "Takashi Kiyama"
           },
@@ -330572,9 +330572,9 @@
               "pitch_y": 0.21
             },
             {
-              "player_id": "p_0as32u",
-              "name": "Kosuke Shirai",
-              "shirt_number": "51",
+              "player_id": "p_38AHLH",
+              "name": "Rui Sueyoshi",
+              "shirt_number": "17",
               "position_id": 62,
               "is_captain": false,
               "pitch_x": 0.49,
@@ -330599,9 +330599,9 @@
               "pitch_y": 0.38
             },
             {
-              "player_id": "p_38AHLH",
-              "name": "Rui Sueyoshi",
-              "shirt_number": "17",
+              "player_id": "p_0as32u",
+              "name": "Kosuke Shirai",
+              "shirt_number": "51",
               "position_id": 68,
               "is_captain": false,
               "pitch_x": 0.49,
@@ -330626,9 +330626,9 @@
               "pitch_y": 0.3
             },
             {
-              "player_id": "p_4X6KTz",
-              "name": "Noah Kenshin Browne",
-              "shirt_number": "79",
+              "player_id": "p_12C5cD",
+              "name": "Lucão",
+              "shirt_number": "99",
               "position_id": 105,
               "is_captain": false,
               "pitch_x": 0.87,
@@ -330655,10 +330655,10 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_2kxEMn",
-              "name": "Towa Yamane",
-              "shirt_number": "88",
-              "position_id": 2,
+              "player_id": "p_0dGcmI",
+              "name": "Yota Fujii",
+              "shirt_number": "55",
+              "position_id": 1,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
@@ -330691,6 +330691,15 @@
               "pitch_y": 0
             },
             {
+              "player_id": "p_41k6Y7",
+              "name": "Léo Gaúcho",
+              "shirt_number": "9",
+              "position_id": 3,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
               "player_id": "p_3y6uFw",
               "name": "Ryoga Sato",
               "shirt_number": "19",
@@ -330703,15 +330712,6 @@
               "player_id": "p_0xhoy4",
               "name": "Na Sang-Ho",
               "shirt_number": "10",
-              "position_id": 3,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_12C5cD",
-              "name": "Lucão",
-              "shirt_number": "99",
               "position_id": 3,
               "is_captain": false,
               "pitch_x": 0,
@@ -330751,8 +330751,8 @@
     "tarih_tr": "2026-12-19",
     "saat_tr": "07:00",
     "tarih_saat_utc": "2026-12-19T04:00:00Z",
-    "durum_kod": "NOT_STARTED",
-    "durum": "Baslamadi",
+    "durum_kod": "STARTED",
+    "durum": "STARTED",
     "ev_id": "t_3hHFSY",
     "dep_id": "t_4EZ9gr",
     "ev_sahibi": "Wellington Phoenix",
@@ -330760,11 +330760,11 @@
     "ev_logo": "https://cdn.pitchapi.dev/images/teams/5446fc7b20f89216e5d0928a6f9ca69c2553c41536843b7f0c323d03d68a0409.webp",
     "dep_logo": "https://cdn.pitchapi.dev/images/teams/04e0098af196df7c609f803efcc850f656651fa5005715eb89b647b1f77c05cc.webp",
     "hakem": null,
-    "skor_yazi": " - ",
+    "skor_yazi": "0 - 1",
     "iy_skor_yaz": "-",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 0,
+      "deplasman": 1,
       "iy_ev": null,
       "iy_deplasman": null
     },
@@ -330985,7 +330985,7 @@
           "confirmed": true,
           "lineup_type": "standard",
           "coach": {
-            "name": "Pedro Moreira"
+            "name": "Luke Casserly"
           },
           "starters": [
             {
@@ -330998,27 +330998,27 @@
               "pitch_y": 0.5
             },
             {
+              "player_id": "p_0WOMWD",
+              "name": "Callan Elliot",
+              "shirt_number": "17",
+              "position_id": 32,
+              "is_captain": false,
+              "pitch_x": 0.36,
+              "pitch_y": 0.88
+            },
+            {
               "player_id": "p_2PTDtb",
               "name": "Hiroki Sakai",
               "shirt_number": "2",
-              "position_id": 32,
+              "position_id": 34,
               "is_captain": true,
               "pitch_x": 0.36,
-              "pitch_y": 0.88
+              "pitch_y": 0.63
             },
             {
               "player_id": "p_30qkDp",
               "name": "Ronan Wynne",
               "shirt_number": "23",
-              "position_id": 34,
-              "is_captain": false,
-              "pitch_x": 0.36,
-              "pitch_y": 0.63
-            },
-            {
-              "player_id": "p_0WOMWD",
-              "name": "Callan Elliot",
-              "shirt_number": "17",
               "position_id": 36,
               "is_captain": false,
               "pitch_x": 0.36,
@@ -331043,18 +331043,18 @@
               "pitch_y": 0.88
             },
             {
-              "player_id": "p_3wOvU3",
-              "name": "Cameron Howieson",
-              "shirt_number": "7",
+              "player_id": "p_4IkQeG",
+              "name": "Lachlan Bayliss",
+              "shirt_number": "10",
               "position_id": 74,
               "is_captain": false,
               "pitch_x": 0.61,
               "pitch_y": 0.63
             },
             {
-              "player_id": "p_4IkQeG",
-              "name": "Lachlan Bayliss",
-              "shirt_number": "10",
+              "player_id": "p_3wOvU3",
+              "name": "Cameron Howieson",
+              "shirt_number": "7",
               "position_id": 76,
               "is_captain": false,
               "pitch_x": 0.61,
