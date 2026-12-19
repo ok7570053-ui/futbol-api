@@ -329866,8 +329866,8 @@
         },
         "home": {
           "formation": "4-4-2",
-          "confirmed": false,
-          "lineup_type": "lastStarting11",
+          "confirmed": true,
+          "lineup_type": "standard",
           "coach": {
             "name": "Yoshiyuki Kobayashi"
           },
@@ -330058,10 +330058,10 @@
         },
         "away": {
           "formation": "4-4-2",
-          "confirmed": false,
-          "lineup_type": "lastStarting11",
+          "confirmed": true,
+          "lineup_type": "standard",
           "coach": {
-            "name": "Pablo Machín"
+            "name": "Yasuaki Oshima"
           },
           "starters": [
             {
@@ -330101,9 +330101,9 @@
               "pitch_y": 0.38
             },
             {
-              "player_id": "p_0l1qyT",
-              "name": "Javier Hernández",
-              "shirt_number": "15",
+              "player_id": "p_4KmP1a",
+              "name": "Ayumu Ohata",
+              "shirt_number": "66",
               "position_id": 38,
               "is_captain": false,
               "pitch_x": 0.36,
@@ -330146,18 +330146,18 @@
               "pitch_y": 0.13
             },
             {
-              "player_id": "p_1GE5JT",
-              "name": "Satoki Uejo",
-              "shirt_number": "7",
+              "player_id": "p_1mlbFr",
+              "name": "Yota Komi",
+              "shirt_number": "41",
               "position_id": 104,
               "is_captain": false,
               "pitch_x": 0.87,
               "pitch_y": 0.7
             },
             {
-              "player_id": "p_1mlbFr",
-              "name": "Yota Komi",
-              "shirt_number": "41",
+              "player_id": "p_1GE5JT",
+              "name": "Satoki Uejo",
+              "shirt_number": "7",
               "position_id": 106,
               "is_captain": false,
               "pitch_x": 0.87,
@@ -330165,6 +330165,15 @@
             }
           ],
           "subs": [
+            {
+              "player_id": "p_0JWMHm",
+              "name": "Go Kambayashi",
+              "shirt_number": "1",
+              "position_id": 0,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
             {
               "player_id": "p_3xWFTN",
               "name": "Ken Isibor",
@@ -330184,9 +330193,9 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_3RcbSL",
-              "name": "Kyohei Noborizato",
-              "shirt_number": "6",
+              "player_id": "p_0l1qyT",
+              "name": "Javier Hernández",
+              "shirt_number": "15",
               "position_id": 1,
               "is_captain": false,
               "pitch_x": 0,
@@ -330211,10 +330220,28 @@
               "pitch_y": 0
             },
             {
+              "player_id": "p_01BtIs",
+              "name": "Teppei Shiojiri",
+              "shirt_number": "42",
+              "position_id": 2,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
               "player_id": "p_404w57",
               "name": "Yumeki Yokoyama",
               "shirt_number": "14",
               "position_id": 2,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_3g5SiT",
+              "name": "",
+              "shirt_number": "37",
+              "position_id": 0,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
@@ -330781,8 +330808,8 @@
         },
         "home": {
           "formation": "4-4-2",
-          "confirmed": false,
-          "lineup_type": "lastStarting11",
+          "confirmed": true,
+          "lineup_type": "standard",
           "coach": {
             "name": "Chris Greenacre"
           },
@@ -330898,18 +330925,18 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_3qhuha",
-              "name": "Isaac Robert Hughes",
-              "shirt_number": "15",
+              "player_id": "p_1ayxyq",
+              "name": "Walter Scott",
+              "shirt_number": "5",
               "position_id": 1,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
             },
             {
-              "player_id": "p_1ayxyq",
-              "name": "Walter Scott",
-              "shirt_number": "5",
+              "player_id": "p_3QJ8QX",
+              "name": "Dylan Gardiner",
+              "shirt_number": "34",
               "position_id": 1,
               "is_captain": false,
               "pitch_x": 0,
@@ -330954,9 +330981,9 @@
           ]
         },
         "away": {
-          "formation": "4-2-3-1",
-          "confirmed": false,
-          "lineup_type": "lastStarting11",
+          "formation": "4-4-2",
+          "confirmed": true,
+          "lineup_type": "standard",
           "coach": {
             "name": "Pedro Moreira"
           },
@@ -330976,7 +331003,7 @@
               "shirt_number": "2",
               "position_id": 32,
               "is_captain": true,
-              "pitch_x": 0.29,
+              "pitch_x": 0.36,
               "pitch_y": 0.88
             },
             {
@@ -330985,16 +331012,16 @@
               "shirt_number": "23",
               "position_id": 34,
               "is_captain": false,
-              "pitch_x": 0.29,
+              "pitch_x": 0.36,
               "pitch_y": 0.63
             },
             {
-              "player_id": "p_4Ot6LX",
-              "name": "Nando Pijnaker",
-              "shirt_number": "4",
+              "player_id": "p_0WOMWD",
+              "name": "Callan Elliot",
+              "shirt_number": "17",
               "position_id": 36,
               "is_captain": false,
-              "pitch_x": 0.29,
+              "pitch_x": 0.36,
               "pitch_y": 0.38
             },
             {
@@ -331003,62 +331030,62 @@
               "shirt_number": "15",
               "position_id": 38,
               "is_captain": false,
-              "pitch_x": 0.29,
+              "pitch_x": 0.36,
               "pitch_y": 0.13
-            },
-            {
-              "player_id": "p_4RuY3b",
-              "name": "Luis Gallegos",
-              "shirt_number": "8",
-              "position_id": 64,
-              "is_captain": false,
-              "pitch_x": 0.49,
-              "pitch_y": 0.7
-            },
-            {
-              "player_id": "p_47TENS",
-              "name": "Daniel Normann",
-              "shirt_number": "16",
-              "position_id": 66,
-              "is_captain": false,
-              "pitch_x": 0.49,
-              "pitch_y": 0.3
-            },
-            {
-              "player_id": "p_2UBBqH",
-              "name": "Logan Rogerson",
-              "shirt_number": "27",
-              "position_id": 83,
-              "is_captain": false,
-              "pitch_x": 0.68,
-              "pitch_y": 0.84
-            },
-            {
-              "player_id": "p_4IkQeG",
-              "name": "Lachlan Bayliss",
-              "shirt_number": "10",
-              "position_id": 85,
-              "is_captain": false,
-              "pitch_x": 0.68,
-              "pitch_y": 0.5
             },
             {
               "player_id": "p_1PKE4d",
               "name": "Lachlan Brook",
               "shirt_number": "77",
-              "position_id": 87,
+              "position_id": 72,
               "is_captain": false,
-              "pitch_x": 0.68,
-              "pitch_y": 0.16
+              "pitch_x": 0.61,
+              "pitch_y": 0.88
+            },
+            {
+              "player_id": "p_3wOvU3",
+              "name": "Cameron Howieson",
+              "shirt_number": "7",
+              "position_id": 74,
+              "is_captain": false,
+              "pitch_x": 0.61,
+              "pitch_y": 0.63
+            },
+            {
+              "player_id": "p_4IkQeG",
+              "name": "Lachlan Bayliss",
+              "shirt_number": "10",
+              "position_id": 76,
+              "is_captain": false,
+              "pitch_x": 0.61,
+              "pitch_y": 0.38
+            },
+            {
+              "player_id": "p_4RuY3b",
+              "name": "Luis Gallegos",
+              "shirt_number": "8",
+              "position_id": 78,
+              "is_captain": false,
+              "pitch_x": 0.61,
+              "pitch_y": 0.13
+            },
+            {
+              "player_id": "p_3A3kHe",
+              "name": "Jonty Bidois",
+              "shirt_number": "35",
+              "position_id": 104,
+              "is_captain": false,
+              "pitch_x": 0.87,
+              "pitch_y": 0.7
             },
             {
               "player_id": "p_1L61A3",
               "name": "Sam Cosgrove",
               "shirt_number": "9",
-              "position_id": 115,
+              "position_id": 106,
               "is_captain": false,
               "pitch_x": 0.87,
-              "pitch_y": 0.5
+              "pitch_y": 0.3
             }
           ],
           "subs": [
@@ -331072,10 +331099,10 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_0WOMWD",
-              "name": "Callan Elliot",
-              "shirt_number": "17",
-              "position_id": 1,
+              "player_id": "p_40dKQ6",
+              "name": "William Gross",
+              "shirt_number": "52",
+              "position_id": 2,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
@@ -331090,9 +331117,9 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_3wOvU3",
-              "name": "Cameron Howieson",
-              "shirt_number": "7",
+              "player_id": "p_47TENS",
+              "name": "Daniel Normann",
+              "shirt_number": "16",
               "position_id": 2,
               "is_captain": false,
               "pitch_x": 0,
@@ -331108,18 +331135,18 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_36vGyP",
-              "name": "Aaron Cartwright",
-              "shirt_number": "24",
+              "player_id": "p_2UBBqH",
+              "name": "Logan Rogerson",
+              "shirt_number": "27",
               "position_id": 3,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
             },
             {
-              "player_id": "p_3A3kHe",
-              "name": "Jonty Bidois",
-              "shirt_number": "35",
+              "player_id": "p_36vGyP",
+              "name": "Aaron Cartwright",
+              "shirt_number": "24",
               "position_id": 3,
               "is_captain": false,
               "pitch_x": 0,
