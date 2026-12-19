@@ -465941,8 +465941,7 @@
         },
         "home": {
           "formation": "4-1-4-1",
-          "confirmed": false,
-          "lineup_type": "lastStarting11",
+          "confirmed": true,
           "coach": {
             "name": "Selçuk Şahin"
           },
@@ -465975,9 +465974,9 @@
               "pitch_y": 0.13
             },
             {
-              "player_id": "p_4Pkxze",
-              "name": "Jin-Ho Jo",
-              "shirt_number": "6",
+              "player_id": "p_4DIX5G",
+              "name": "Mamadou Cissokho",
+              "shirt_number": "34",
               "position_id": 65,
               "is_captain": false,
               "pitch_x": 0.49,
@@ -466038,9 +466037,9 @@
               "pitch_y": 0.38
             },
             {
-              "player_id": "p_2GRfFQ",
-              "name": "David Kaiki Flores da Silva",
-              "shirt_number": "15",
+              "player_id": "p_1S6jgh",
+              "name": "Mickaël Christophe Biron",
+              "shirt_number": "7",
               "position_id": 88,
               "is_captain": false,
               "pitch_x": 0.68,
@@ -466058,10 +466057,10 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_1S6jgh",
-              "name": "Mickaël Christophe Biron",
-              "shirt_number": "7",
-              "position_id": 3,
+              "player_id": "p_2TLBPk",
+              "name": "Emirhan Aydoğan",
+              "shirt_number": "5",
+              "position_id": 2,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
@@ -466076,10 +466075,10 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_4DIX5G",
-              "name": "Mamadou Cissokho",
-              "shirt_number": "34",
-              "position_id": 2,
+              "player_id": "p_2GRfFQ",
+              "name": "David Kaiki Flores da Silva",
+              "shirt_number": "15",
+              "position_id": 3,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
@@ -466142,8 +466141,7 @@
         },
         "away": {
           "formation": "4-1-4-1",
-          "confirmed": false,
-          "lineup_type": "lastStarting11",
+          "confirmed": true,
           "coach": {
             "name": "Osman Özköylü"
           },
@@ -466158,18 +466156,18 @@
               "pitch_y": 0.5
             },
             {
-              "player_id": "p_38Ul7X",
-              "name": "Bünyamin Balcı",
-              "shirt_number": "7",
+              "player_id": "p_2XqpxE",
+              "name": "Mert Yılmaz",
+              "shirt_number": "27",
               "position_id": 32,
               "is_captain": false,
               "pitch_x": 0.29,
               "pitch_y": 0.88
             },
             {
-              "player_id": "p_0bvnQA",
-              "name": "Samet Karakoç",
-              "shirt_number": "19",
+              "player_id": "p_4SKCsf",
+              "name": "Güray Vural",
+              "shirt_number": "11",
               "position_id": 38,
               "is_captain": false,
               "pitch_x": 0.29,
@@ -466185,18 +466183,18 @@
               "pitch_y": 0.5
             },
             {
-              "player_id": "p_08cuGC",
-              "name": "Veysel Sarı",
-              "shirt_number": "89",
+              "player_id": "p_2FfKuT",
+              "name": "Francis Beny Nzaba",
+              "shirt_number": "15",
               "position_id": 34,
-              "is_captain": true,
+              "is_captain": false,
               "pitch_x": 0.29,
               "pitch_y": 0.63
             },
             {
-              "player_id": "p_35A3Q9",
-              "name": "Ensar Buğra Tivsiz",
-              "shirt_number": "4",
+              "player_id": "p_0bvnQA",
+              "name": "Samet Karakoç",
+              "shirt_number": "19",
               "position_id": 36,
               "is_captain": false,
               "pitch_x": 0.29,
@@ -466221,9 +466219,9 @@
               "pitch_y": 0.63
             },
             {
-              "player_id": "p_3O1O3M",
-              "name": "Nuno Miguel da Costa Jóia",
-              "shirt_number": "9",
+              "player_id": "p_2vHzrz",
+              "name": "Ahmet Sağat",
+              "shirt_number": "23",
               "position_id": 115,
               "is_captain": false,
               "pitch_x": 0.89,
@@ -466239,11 +466237,11 @@
               "pitch_y": 0.38
             },
             {
-              "player_id": "p_4SKCsf",
-              "name": "Güray Vural",
-              "shirt_number": "11",
+              "player_id": "p_38Ul7X",
+              "name": "Bünyamin Balcı",
+              "shirt_number": "7",
               "position_id": 88,
-              "is_captain": false,
+              "is_captain": true,
               "pitch_x": 0.68,
               "pitch_y": 0.13
             }
@@ -466295,15 +466293,6 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_2vHzrz",
-              "name": "Ahmet Sağat",
-              "shirt_number": "23",
-              "position_id": 3,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
               "player_id": "p_3jpfkp",
               "name": "Abdullah Yiğiter",
               "shirt_number": "21",
@@ -466313,9 +466302,9 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_2XqpxE",
-              "name": "Mert Yılmaz",
-              "shirt_number": "27",
+              "player_id": "p_2m7jkY",
+              "name": "Ramazan Özçelik",
+              "shirt_number": "26",
               "position_id": 1,
               "is_captain": false,
               "pitch_x": 0,
@@ -466335,6 +466324,15 @@
               "name": "Hasan Yakub İlçin",
               "shirt_number": "20",
               "position_id": 2,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_1EPwVA",
+              "name": "Ege İzmirli",
+              "shirt_number": "98",
+              "position_id": 1,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
