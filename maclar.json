@@ -464969,8 +464969,8 @@
     "tarih_tr": "2026-12-19",
     "saat_tr": "11:40",
     "tarih_saat_utc": "2026-12-19T08:40:00Z",
-    "durum_kod": "STARTED",
-    "durum": "STARTED",
+    "durum_kod": "FINISHED",
+    "durum": "Bitti",
     "ev_id": "t_00yBVj",
     "dep_id": "t_3pYDFI",
     "ev_sahibi": "Melbourne City FC",
@@ -465009,7 +465009,20 @@
       "xg_dep": null,
       "xgot_ev": null,
       "xgot_dep": null,
-      "istatistik_ozet": null,
+      "istatistik_ozet": {
+        "match_id": "m_0LWpco",
+        "home_team": {
+          "id": "t_00yBVj",
+          "name": "Melbourne City FC",
+          "image_url": "https://cdn.pitchapi.dev/images/teams/b34998e009eea9a8775fcf2c1207456884ca0fd89955b336440a19ab54548423.webp"
+        },
+        "away_team": {
+          "id": "t_3pYDFI",
+          "name": "Melbourne Victory",
+          "image_url": "https://cdn.pitchapi.dev/images/teams/74b21305ae3bf872fef93ad2afa719f1bb488c900615bd3ded8ced324f6e0fb6.webp"
+        },
+        "periods": []
+      },
       "olay_sayisi": null,
       "gol_dakikalari": [],
       "kadrolar": {
@@ -465373,8 +465386,13 @@
           ]
         }
       },
-      "oyuncular": null,
-      "momentum": null,
+      "oyuncular": {
+        "data": []
+      },
+      "momentum": {
+        "match_id": "m_0LWpco",
+        "points": []
+      },
       "h2h": {
         "match_id": "m_0LWpco",
         "home_team": {
@@ -465404,8 +465422,8 @@
     "tarih_tr": "2026-12-19",
     "saat_tr": "13:30",
     "tarih_saat_utc": "2026-12-19T10:30:00Z",
-    "durum_kod": "NOT_STARTED",
-    "durum": "Baslamadi",
+    "durum_kod": "STARTED",
+    "durum": "STARTED",
     "ev_id": "t_1O0f4S",
     "dep_id": "t_2KgWmI",
     "ev_sahibi": "Konyaspor",
@@ -465413,11 +465431,11 @@
     "ev_logo": "https://cdn.pitchapi.dev/images/teams/ee5a431c29ca59961a9763692efcb06d1877a1cb3bf0da9374dfbd4e0fe85373.webp",
     "dep_logo": "https://cdn.pitchapi.dev/images/teams/bc483907473710ca6067269f54f2dfa8be5d9c683338a29a7b85b7a0f01cfa2f.webp",
     "hakem": null,
-    "skor_yazi": " - ",
+    "skor_yazi": "0 - 0",
     "iy_skor_yaz": "-",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 0,
+      "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
     },
@@ -465893,8 +465911,8 @@
     "tarih_tr": "2026-12-19",
     "saat_tr": "13:30",
     "tarih_saat_utc": "2026-12-19T10:30:00Z",
-    "durum_kod": "NOT_STARTED",
-    "durum": "Baslamadi",
+    "durum_kod": "STARTED",
+    "durum": "STARTED",
     "ev_id": "t_1eIBsD",
     "dep_id": "t_2xrSfW",
     "ev_sahibi": "Batman Petrolspor",
@@ -465902,11 +465920,11 @@
     "ev_logo": "https://cdn.pitchapi.dev/images/teams/c3fe228589aa2fb5cac762216e68f4688bf5de264ac9766f1ce66b63e1d7b35b.webp",
     "dep_logo": "https://cdn.pitchapi.dev/images/teams/3f3b83c396d8b132a10d2b1224d295391ba93dec8e5eba61d61dfc465310c5b1.webp",
     "hakem": null,
-    "skor_yazi": " - ",
+    "skor_yazi": "0 - 0",
     "iy_skor_yaz": "-",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 0,
+      "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
     },
@@ -466169,7 +466187,7 @@
               "name": "Bünyamin Balcı",
               "shirt_number": "7",
               "position_id": 32,
-              "is_captain": true,
+              "is_captain": false,
               "pitch_x": 0.29,
               "pitch_y": 0.88
             },
@@ -466178,7 +466196,7 @@
               "name": "Güray Vural",
               "shirt_number": "11",
               "position_id": 38,
-              "is_captain": false,
+              "is_captain": true,
               "pitch_x": 0.29,
               "pitch_y": 0.13
             },
@@ -466962,34 +466980,33 @@
         },
         "home": {
           "formation": "4-4-2",
-          "confirmed": false,
-          "lineup_type": "lastStarting11",
+          "confirmed": true,
           "coach": {
             "name": "Ovidiu Nicuşor Burcă"
           },
           "starters": [
             {
-              "player_id": "p_3TcMXT",
-              "name": "David Beniamin Lazar",
-              "shirt_number": "91",
+              "player_id": "p_4UFswH",
+              "name": "Szilárd Gyenge",
+              "shirt_number": "33",
               "position_id": 11,
               "is_captain": false,
               "pitch_x": 0.1,
               "pitch_y": 0.5
             },
             {
-              "player_id": "p_304bdZ",
-              "name": "Gustavo Cascardo de Assis",
-              "shirt_number": "2",
+              "player_id": "p_4FvvRD",
+              "name": "Fábio André Freitas Vianna",
+              "shirt_number": "3",
               "position_id": 32,
               "is_captain": false,
               "pitch_x": 0.36,
               "pitch_y": 0.88
             },
             {
-              "player_id": "p_4FvvRD",
-              "name": "Fábio André Freitas Vianna",
-              "shirt_number": "3",
+              "player_id": "p_01Aw1y",
+              "name": "Bogdan Ilie Vătăjelu",
+              "shirt_number": "5",
               "position_id": 38,
               "is_captain": false,
               "pitch_x": 0.36,
@@ -467005,63 +467022,63 @@
               "pitch_y": 0.63
             },
             {
-              "player_id": "p_0cGjqt",
-              "name": "Daniel-Alexandru Vîrtej",
-              "shirt_number": "82",
+              "player_id": "p_31J9z9",
+              "name": "Alin Dobrosavlevici",
+              "shirt_number": "21",
               "position_id": 34,
               "is_captain": false,
               "pitch_x": 0.36,
               "pitch_y": 0.63
             },
             {
-              "player_id": "p_1yeVhX",
-              "name": "Setigui Guillaume Karamoko",
-              "shirt_number": "4",
+              "player_id": "p_0cGjqt",
+              "name": "Daniel-Alexandru Vîrtej",
+              "shirt_number": "82",
               "position_id": 36,
               "is_captain": false,
               "pitch_x": 0.36,
               "pitch_y": 0.38
             },
             {
-              "player_id": "p_0d12n0",
-              "name": "Hunor Szabolcs Batzula",
-              "shirt_number": "23",
+              "player_id": "p_4ZRcuU",
+              "name": "Robert Mihai Silaghi",
+              "shirt_number": "7",
               "position_id": 72,
               "is_captain": false,
               "pitch_x": 0.61,
               "pitch_y": 0.88
             },
             {
-              "player_id": "p_03rokM",
-              "name": "Victor Daguin",
-              "shirt_number": "28",
+              "player_id": "p_040joP",
+              "name": "Doru Cristian Andrei",
+              "shirt_number": "17",
               "position_id": 76,
               "is_captain": false,
               "pitch_x": 0.61,
               "pitch_y": 0.38
             },
             {
-              "player_id": "p_2MrSMX",
-              "name": "Ignacio Heras García",
-              "shirt_number": "20",
+              "player_id": "p_3n46XF",
+              "name": "Moses Dramwi Mawa",
+              "shirt_number": "14",
               "position_id": 106,
               "is_captain": false,
               "pitch_x": 0.87,
               "pitch_y": 0.3
             },
             {
-              "player_id": "p_040joP",
-              "name": "Doru Cristian Andrei",
-              "shirt_number": "17",
+              "player_id": "p_2MrSMX",
+              "name": "Ignacio Heras García",
+              "shirt_number": "20",
               "position_id": 104,
               "is_captain": false,
               "pitch_x": 0.87,
               "pitch_y": 0.7
             },
             {
-              "player_id": "p_3sijiu",
-              "name": "Dimitri Joseph Oberlin Mfomo",
-              "shirt_number": "11",
+              "player_id": "p_0d12n0",
+              "name": "Hunor Szabolcs Batzula",
+              "shirt_number": "23",
               "position_id": 78,
               "is_captain": false,
               "pitch_x": 0.61,
@@ -467069,6 +467086,15 @@
             }
           ],
           "subs": [
+            {
+              "player_id": "p_4URZVL",
+              "name": "Boris Cmiljanić",
+              "shirt_number": "9",
+              "position_id": 3,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
             {
               "player_id": "p_0AwZPh",
               "name": "Raul Daniel Cîmpean",
@@ -467079,27 +467105,18 @@
               "pitch_y": 0
             },
             {
+              "player_id": "p_03rokM",
+              "name": "Victor Daguin",
+              "shirt_number": "28",
+              "position_id": 2,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
               "player_id": "p_2jeBon",
               "name": "Carl Davordzie",
               "shirt_number": "88",
-              "position_id": 3,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_31J9z9",
-              "name": "Alin Dobrosavlevici",
-              "shirt_number": "21",
-              "position_id": 1,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_3n46XF",
-              "name": "Moses Dramwi Mawa",
-              "shirt_number": "14",
               "position_id": 3,
               "is_captain": false,
               "pitch_x": 0,
@@ -467115,19 +467132,37 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_4UFswH",
-              "name": "Szilárd Gyenge",
-              "shirt_number": "33",
+              "player_id": "p_1yeVhX",
+              "name": "Setigui Guillaume Karamoko",
+              "shirt_number": "4",
+              "position_id": 1,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_3TcMXT",
+              "name": "David Beniamin Lazar",
+              "shirt_number": "91",
               "position_id": 0,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
             },
             {
-              "player_id": "p_4QCbkm",
-              "name": "Bogdan Florin Oteliță",
-              "shirt_number": "25",
-              "position_id": 1,
+              "player_id": "p_1z6MuU",
+              "name": "Ákos Nistor",
+              "shirt_number": "30",
+              "position_id": 2,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_3sijiu",
+              "name": "Dimitri Joseph Oberlin Mfomo",
+              "shirt_number": "11",
+              "position_id": 3,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
@@ -467140,31 +467175,12 @@
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
-            },
-            {
-              "player_id": "p_4ZRcuU",
-              "name": "Robert Mihai Silaghi",
-              "shirt_number": "7",
-              "position_id": 2,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_01Aw1y",
-              "name": "Bogdan Ilie Vătăjelu",
-              "shirt_number": "5",
-              "position_id": 1,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
             }
           ]
         },
         "away": {
-          "formation": "4-2-3-1",
-          "confirmed": false,
-          "lineup_type": "lastStarting11",
+          "formation": "4-1-4-1",
+          "confirmed": true,
           "coach": {
             "name": "Dumitru Valentin Suciu"
           },
@@ -467197,20 +467213,20 @@
               "pitch_y": 0.13
             },
             {
+              "player_id": "p_1h754A",
+              "name": "Szilárd Vereș",
+              "shirt_number": "8",
+              "position_id": 65,
+              "is_captain": false,
+              "pitch_x": 0.49,
+              "pitch_y": 0.5
+            },
+            {
               "player_id": "p_1zoDVI",
               "name": "Attila Csürös",
               "shirt_number": "13",
-              "position_id": 66,
-              "is_captain": true,
-              "pitch_x": 0.49,
-              "pitch_y": 0.3
-            },
-            {
-              "player_id": "p_4crsgX",
-              "name": "János Krisztián Hegedűs",
-              "shirt_number": "24",
               "position_id": 34,
-              "is_captain": false,
+              "is_captain": true,
               "pitch_x": 0.29,
               "pitch_y": 0.63
             },
@@ -467227,19 +467243,19 @@
               "player_id": "p_40WaT9",
               "name": "Gabriel Araújo Lima",
               "shirt_number": "20",
-              "position_id": 83,
+              "position_id": 82,
               "is_captain": false,
               "pitch_x": 0.68,
-              "pitch_y": 0.84
+              "pitch_y": 0.88
             },
             {
-              "player_id": "p_1h754A",
-              "name": "Szilárd Vereș",
-              "shirt_number": "8",
-              "position_id": 64,
+              "player_id": "p_1hc2ZQ",
+              "name": "Soufiane Jebari Jebari",
+              "shirt_number": "10",
+              "position_id": 84,
               "is_captain": false,
-              "pitch_x": 0.49,
-              "pitch_y": 0.7
+              "pitch_x": 0.68,
+              "pitch_y": 0.63
             },
             {
               "player_id": "p_1ASIgj",
@@ -467247,26 +467263,26 @@
               "shirt_number": "27",
               "position_id": 115,
               "is_captain": false,
-              "pitch_x": 0.87,
-              "pitch_y": 0.5
-            },
-            {
-              "player_id": "p_1hc2ZQ",
-              "name": "Soufiane Jebari Jebari",
-              "shirt_number": "10",
-              "position_id": 85,
-              "is_captain": false,
-              "pitch_x": 0.68,
+              "pitch_x": 0.89,
               "pitch_y": 0.5
             },
             {
               "player_id": "p_2L9VGf",
               "name": "Szabolcs Nyitra",
               "shirt_number": "90",
-              "position_id": 87,
+              "position_id": 86,
               "is_captain": false,
               "pitch_x": 0.68,
-              "pitch_y": 0.16
+              "pitch_y": 0.38
+            },
+            {
+              "player_id": "p_2oeWf9",
+              "name": "Albert Tivadar Stahl",
+              "shirt_number": "77",
+              "position_id": 88,
+              "is_captain": false,
+              "pitch_x": 0.68,
+              "pitch_y": 0.13
             }
           ],
           "subs": [
@@ -467284,6 +467300,15 @@
               "name": "Ádám Czékus",
               "shirt_number": "17",
               "position_id": 3,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_2uIYtk",
+              "name": "Zsombor Deáky",
+              "shirt_number": "1",
+              "position_id": 0,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
@@ -467334,19 +467359,10 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_2oeWf9",
-              "name": "Albert Tivadar Stahl",
-              "shirt_number": "77",
-              "position_id": 2,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_4amx9R",
-              "name": "Mátyás Tajti",
-              "shirt_number": "18",
-              "position_id": 2,
+              "player_id": "p_1ntjaq",
+              "name": "György Papp",
+              "shirt_number": "5",
+              "position_id": 1,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
@@ -467468,9 +467484,8 @@
           "image_url": "https://cdn.pitchapi.dev/images/teams/567d139455f32e861aebbb6bdfb3a5c4303ccd832625d1316b92550b44ebe157.webp"
         },
         "home": {
-          "formation": "3-4-2-1",
-          "confirmed": false,
-          "lineup_type": "lastStarting11",
+          "formation": "4-2-3-1",
+          "confirmed": true,
           "coach": {
             "name": "Alen Peternac"
           },
@@ -467480,7 +467495,7 @@
               "name": "Lovre Rogić",
               "shirt_number": "95",
               "position_id": 11,
-              "is_captain": true,
+              "is_captain": false,
               "pitch_x": 0.1,
               "pitch_y": 0.5
             },
@@ -467488,55 +467503,19 @@
               "player_id": "p_4EFcEY",
               "name": "Bruno Unušić",
               "shirt_number": "2",
-              "position_id": 62,
+              "position_id": 32,
               "is_captain": false,
-              "pitch_x": 0.49,
+              "pitch_x": 0.29,
               "pitch_y": 0.88
             },
             {
-              "player_id": "p_4JkyWc",
-              "name": "Ante Sušak",
-              "shirt_number": "21",
-              "position_id": 68,
+              "player_id": "p_4ZbMLL",
+              "name": "Vedran Celjak",
+              "shirt_number": "4",
+              "position_id": 38,
               "is_captain": false,
-              "pitch_x": 0.49,
+              "pitch_x": 0.29,
               "pitch_y": 0.13
-            },
-            {
-              "player_id": "p_345zHD",
-              "name": "Slavko Bralić",
-              "shirt_number": "29",
-              "position_id": 37,
-              "is_captain": false,
-              "pitch_x": 0.29,
-              "pitch_y": 0.21
-            },
-            {
-              "player_id": "p_3B4UFU",
-              "name": "Marko Stolnik",
-              "shirt_number": "5",
-              "position_id": 35,
-              "is_captain": false,
-              "pitch_x": 0.29,
-              "pitch_y": 0.5
-            },
-            {
-              "player_id": "p_3aeoZg",
-              "name": "Filip Taraba",
-              "shirt_number": "44",
-              "position_id": 33,
-              "is_captain": false,
-              "pitch_x": 0.29,
-              "pitch_y": 0.79
-            },
-            {
-              "player_id": "p_39MWIW",
-              "name": "Ivan Đorić",
-              "shirt_number": "24",
-              "position_id": 64,
-              "is_captain": false,
-              "pitch_x": 0.49,
-              "pitch_y": 0.63
             },
             {
               "player_id": "p_0mlmsl",
@@ -467545,34 +467524,70 @@
               "position_id": 66,
               "is_captain": false,
               "pitch_x": 0.49,
+              "pitch_y": 0.3
+            },
+            {
+              "player_id": "p_3B4UFU",
+              "name": "Marko Stolnik",
+              "shirt_number": "5",
+              "position_id": 34,
+              "is_captain": false,
+              "pitch_x": 0.29,
+              "pitch_y": 0.63
+            },
+            {
+              "player_id": "p_345zHD",
+              "name": "Slavko Bralić",
+              "shirt_number": "29",
+              "position_id": 36,
+              "is_captain": false,
+              "pitch_x": 0.29,
               "pitch_y": 0.38
             },
             {
-              "player_id": "p_3lykI3",
-              "name": "Antenor Junior Fernándes da Silva Vitoria",
-              "shirt_number": "78",
-              "position_id": 105,
+              "player_id": "p_2dceBC",
+              "name": "Xavier Cabrita Fernandes",
+              "shirt_number": "28",
+              "position_id": 83,
               "is_captain": false,
-              "pitch_x": 0.87,
-              "pitch_y": 0.5
+              "pitch_x": 0.68,
+              "pitch_y": 0.84
+            },
+            {
+              "player_id": "p_39MWIW",
+              "name": "Ivan Đorić",
+              "shirt_number": "24",
+              "position_id": 64,
+              "is_captain": false,
+              "pitch_x": 0.49,
+              "pitch_y": 0.7
             },
             {
               "player_id": "p_2cX8cB",
               "name": "Cherno Saho",
               "shirt_number": "19",
-              "position_id": 84,
+              "position_id": 115,
               "is_captain": false,
-              "pitch_x": 0.68,
-              "pitch_y": 0.7
+              "pitch_x": 0.87,
+              "pitch_y": 0.5
             },
             {
-              "player_id": "p_40Wldt",
-              "name": "Saad El Haddad",
-              "shirt_number": "88",
-              "position_id": 86,
+              "player_id": "p_3lykI3",
+              "name": "Antenor Junior Fernándes da Silva Vitoria",
+              "shirt_number": "78",
+              "position_id": 85,
               "is_captain": false,
               "pitch_x": 0.68,
-              "pitch_y": 0.3
+              "pitch_y": 0.5
+            },
+            {
+              "player_id": "p_48XJID",
+              "name": "Ivan Žutić",
+              "shirt_number": "26",
+              "position_id": 87,
+              "is_captain": true,
+              "pitch_x": 0.68,
+              "pitch_y": 0.16
             }
           ],
           "subs": [
@@ -467586,28 +467601,19 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_2dceBC",
-              "name": "Xavier Cabrita Fernandes",
-              "shirt_number": "28",
-              "position_id": 2,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_4ZbMLL",
-              "name": "Vedran Celjak",
-              "shirt_number": "4",
-              "position_id": 1,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
               "player_id": "p_41ltQ2",
               "name": "Cheick Tidiane Diabaté",
               "shirt_number": "61",
               "position_id": 2,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_0sUkzt",
+              "name": "Stipe Duvnjak",
+              "shirt_number": "32",
+              "position_id": 0,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
@@ -467631,15 +467637,6 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_1ftxAN",
-              "name": "Gabriel Jerečić",
-              "shirt_number": "16",
-              "position_id": 1,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
               "player_id": "p_3TRUlA",
               "name": "Toni Kolega",
               "shirt_number": "14",
@@ -467658,18 +467655,18 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_3YYjpb",
-              "name": "Josip Radman",
-              "shirt_number": "13",
-              "position_id": 2,
+              "player_id": "p_4JkyWc",
+              "name": "Ante Sušak",
+              "shirt_number": "21",
+              "position_id": 1,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
             },
             {
-              "player_id": "p_48XJID",
-              "name": "Ivan Žutić",
-              "shirt_number": "26",
+              "player_id": "p_3aeoZg",
+              "name": "Filip Taraba",
+              "shirt_number": "44",
               "position_id": 1,
               "is_captain": false,
               "pitch_x": 0,
@@ -467679,8 +467676,7 @@
         },
         "away": {
           "formation": "3-4-2-1",
-          "confirmed": false,
-          "lineup_type": "lastStarting11",
+          "confirmed": true,
           "coach": {
             "name": "Damir Krznar"
           },
@@ -467713,9 +467709,9 @@
               "pitch_y": 0.13
             },
             {
-              "player_id": "p_2Vb94A",
-              "name": "Dušan Stevanović",
-              "shirt_number": "15",
+              "player_id": "p_3V9cHL",
+              "name": "Hadji Issa Moustapha",
+              "shirt_number": "21",
               "position_id": 37,
               "is_captain": false,
               "pitch_x": 0.29,
@@ -467731,9 +467727,9 @@
               "pitch_y": 0.5
             },
             {
-              "player_id": "p_3V9cHL",
-              "name": "Hadji Issa Moustapha",
-              "shirt_number": "21",
+              "player_id": "p_2Vb94A",
+              "name": "Dušan Stevanović",
+              "shirt_number": "15",
               "position_id": 33,
               "is_captain": false,
               "pitch_x": 0.29,
@@ -467758,27 +467754,27 @@
               "pitch_y": 0.38
             },
             {
-              "player_id": "p_4MX7sf",
-              "name": "Fran Brodić",
-              "shirt_number": "10",
+              "player_id": "p_4g0p9H",
+              "name": "Patrik Mijić",
+              "shirt_number": "9",
               "position_id": 105,
               "is_captain": false,
               "pitch_x": 0.87,
               "pitch_y": 0.5
             },
             {
-              "player_id": "p_0px587",
-              "name": "Juraj Frigan",
-              "shirt_number": "66",
+              "player_id": "p_4f2G8e",
+              "name": "Luka Vrzić",
+              "shirt_number": "20",
               "position_id": 84,
               "is_captain": false,
               "pitch_x": 0.68,
               "pitch_y": 0.7
             },
             {
-              "player_id": "p_4f2G8e",
-              "name": "Luka Vrzić",
-              "shirt_number": "20",
+              "player_id": "p_0fMQSM",
+              "name": "Jakov Pranjić",
+              "shirt_number": "8",
               "position_id": 86,
               "is_captain": false,
               "pitch_x": 0.68,
@@ -467805,19 +467801,28 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_298WGm",
-              "name": "Ivan Cvijanović",
-              "shirt_number": "34",
+              "player_id": "p_3fRR8n",
+              "name": "Luka Drčelić",
+              "shirt_number": "3",
               "position_id": 1,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
             },
             {
-              "player_id": "p_0bjD8F",
-              "name": "Gonçalo Faria Costa",
-              "shirt_number": "5",
-              "position_id": 1,
+              "player_id": "p_0LtEpd",
+              "name": "Fran Dzepina-Bajic",
+              "shirt_number": "19",
+              "position_id": 0,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_0px587",
+              "name": "Juraj Frigan",
+              "shirt_number": "66",
+              "position_id": 2,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
@@ -467850,19 +467855,28 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_4g0p9H",
-              "name": "Patrik Mijić",
-              "shirt_number": "9",
-              "position_id": 3,
+              "player_id": "p_1yjE6u",
+              "name": "Ivano Miskovic",
+              "shirt_number": "16",
+              "position_id": 0,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
             },
             {
-              "player_id": "p_0fMQSM",
-              "name": "Jakov Pranjić",
-              "shirt_number": "8",
-              "position_id": 3,
+              "player_id": "p_3PtkPX",
+              "name": "Stefan Perić",
+              "shirt_number": "45",
+              "position_id": 1,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_4X4L0w",
+              "name": "Tomislav Prgomet",
+              "shirt_number": "67",
+              "position_id": 2,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
@@ -467872,15 +467886,6 @@
               "name": "Darijan Radelić Žarkov",
               "shirt_number": "30",
               "position_id": 0,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_0wGFBA",
-              "name": "Kevin Čustović",
-              "shirt_number": "4",
-              "position_id": 2,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
