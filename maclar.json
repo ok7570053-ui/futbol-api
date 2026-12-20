@@ -506149,8 +506149,8 @@
     "tarih_tr": "2026-12-19",
     "saat_tr": "17:00",
     "tarih_saat_utc": "2026-12-19T14:00:00Z",
-    "durum_kod": "NOT_STARTED",
-    "durum": "Baslamadi",
+    "durum_kod": "POSTPONED",
+    "durum": "Ertelendi",
     "ev_id": "t_3ve04n",
     "dep_id": "t_40hOWg",
     "ev_sahibi": "LR Vicenza",
@@ -1027479,477 +1027479,6 @@
     }
   },
   {
-    "id": "m_1fTHjR",
-    "kaynak": "pitchapi",
-    "lig_id": "l_1Kknkl",
-    "lig_kodu": "l_1Kknkl",
-    "lig": "Premier Soccer League",
-    "tarih_tr": "2026-12-19",
-    "saat_tr": "19:00",
-    "tarih_saat_utc": "2026-12-19T16:00:00Z",
-    "durum_kod": "NOT_STARTED",
-    "durum": "Baslamadi",
-    "ev_id": "t_045IWe",
-    "dep_id": "t_2Go3Qj",
-    "ev_sahibi": "AmaZulu FC",
-    "deplasman": "Kruger United",
-    "ev_logo": "https://cdn.pitchapi.dev/images/teams/bcf34570284774c31e829ed9a0db8224b948ab044fed060f210ea718b76c37ed.webp",
-    "dep_logo": "https://cdn.pitchapi.dev/images/teams/db1bd845bef2364ad7fca402c5cdab1d1d31c15e0ad1ebdddb98d9d87e292e10.webp",
-    "hakem": null,
-    "skor_yazi": " - ",
-    "iy_skor_yaz": "-",
-    "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
-    },
-    "ev_istatistik": {
-      "oynanan": 12,
-      "atilan": 16,
-      "yenilen": 9,
-      "atilan_ort": 1.33,
-      "yenilen_ort": 0.75,
-      "puan": 29,
-      "form_son5": "GGBGG"
-    },
-    "dep_istatistik": {
-      "oynanan": 12,
-      "atilan": 9,
-      "yenilen": 22,
-      "atilan_ort": 0.75,
-      "yenilen_ort": 1.83,
-      "puan": 11,
-      "form_son5": "GGMMB"
-    },
-    "detay": {
-      "xg_ev": null,
-      "xg_dep": null,
-      "xgot_ev": null,
-      "xgot_dep": null,
-      "istatistik_ozet": null,
-      "olay_sayisi": null,
-      "gol_dakikalari": [],
-      "kadrolar": {
-        "match_id": "m_1fTHjR",
-        "home_team": {
-          "id": "t_045IWe",
-          "name": "AmaZulu FC",
-          "image_url": "https://cdn.pitchapi.dev/images/teams/bcf34570284774c31e829ed9a0db8224b948ab044fed060f210ea718b76c37ed.webp"
-        },
-        "away_team": {
-          "id": "t_2Go3Qj",
-          "name": "Kruger United",
-          "image_url": "https://cdn.pitchapi.dev/images/teams/db1bd845bef2364ad7fca402c5cdab1d1d31c15e0ad1ebdddb98d9d87e292e10.webp"
-        },
-        "home": {
-          "formation": "4-4-2",
-          "confirmed": true,
-          "lineup_type": "standard",
-          "coach": {
-            "name": "Arthur Zwane"
-          },
-          "starters": [
-            {
-              "player_id": "p_1ZCxsI",
-              "name": "Olwethu Mzimela",
-              "shirt_number": "1",
-              "position_id": 11,
-              "is_captain": false,
-              "pitch_x": 0.1,
-              "pitch_y": 0.5
-            },
-            {
-              "player_id": "p_0SaH2N",
-              "name": "Sandile Mthethwa",
-              "shirt_number": "42",
-              "position_id": 32,
-              "is_captain": false,
-              "pitch_x": 0.36,
-              "pitch_y": 0.88
-            },
-            {
-              "player_id": "p_0R34LI",
-              "name": "Taariq Fielies",
-              "shirt_number": "12",
-              "position_id": 34,
-              "is_captain": false,
-              "pitch_x": 0.36,
-              "pitch_y": 0.63
-            },
-            {
-              "player_id": "p_3wOj32",
-              "name": "Welwin Riaan Hanamub",
-              "shirt_number": "4",
-              "position_id": 36,
-              "is_captain": true,
-              "pitch_x": 0.36,
-              "pitch_y": 0.38
-            },
-            {
-              "player_id": "p_40nVK8",
-              "name": "Omega Mdaka",
-              "shirt_number": "3",
-              "position_id": 38,
-              "is_captain": false,
-              "pitch_x": 0.36,
-              "pitch_y": 0.13
-            },
-            {
-              "player_id": "p_2z7tJW",
-              "name": "Nkosikhona Radebe",
-              "shirt_number": "14",
-              "position_id": 72,
-              "is_captain": false,
-              "pitch_x": 0.61,
-              "pitch_y": 0.88
-            },
-            {
-              "player_id": "p_3XD3Hb",
-              "name": "Siphesihle Maduna",
-              "shirt_number": "10",
-              "position_id": 74,
-              "is_captain": false,
-              "pitch_x": 0.61,
-              "pitch_y": 0.63
-            },
-            {
-              "player_id": "p_0i7FyD",
-              "name": "Siyanda Hlangabeza",
-              "shirt_number": "6",
-              "position_id": 76,
-              "is_captain": false,
-              "pitch_x": 0.61,
-              "pitch_y": 0.38
-            },
-            {
-              "player_id": "p_3Nspx4",
-              "name": "Mlondi Mbanjwa",
-              "shirt_number": "15",
-              "position_id": 78,
-              "is_captain": false,
-              "pitch_x": 0.61,
-              "pitch_y": 0.13
-            },
-            {
-              "player_id": "p_1aPDTG",
-              "name": "Athini Maqokola",
-              "shirt_number": "2",
-              "position_id": 104,
-              "is_captain": false,
-              "pitch_x": 0.87,
-              "pitch_y": 0.7
-            },
-            {
-              "player_id": "p_3AXJQw",
-              "name": "Thapelo Matlhoko",
-              "shirt_number": "21",
-              "position_id": 106,
-              "is_captain": false,
-              "pitch_x": 0.87,
-              "pitch_y": 0.3
-            }
-          ],
-          "subs": [
-            {
-              "player_id": "p_32fvzY",
-              "name": "Faveur Kouassi",
-              "shirt_number": "24",
-              "position_id": 0,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_1oJGkc",
-              "name": "Keegan Allan",
-              "shirt_number": "5",
-              "position_id": 1,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_49uGrm",
-              "name": "Ahoutou Zouzou",
-              "shirt_number": "34",
-              "position_id": 1,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_4S7OXM",
-              "name": "Keenan Phillips",
-              "shirt_number": "33",
-              "position_id": 1,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_4G8ZI7",
-              "name": "Siphamandla Zikhali",
-              "shirt_number": "19",
-              "position_id": 2,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_4CNhwp",
-              "name": "Khomotjo Lekoloane",
-              "shirt_number": "8",
-              "position_id": 2,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_2xXhWu",
-              "name": "Langelihle Mhlongo",
-              "shirt_number": "50",
-              "position_id": 2,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_1dC0fH",
-              "name": "Bayanda Thabede",
-              "shirt_number": "22",
-              "position_id": 3,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_05D0rA",
-              "name": "Moses Shumah",
-              "shirt_number": "45",
-              "position_id": 3,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            }
-          ]
-        },
-        "away": {
-          "formation": "4-3-1-2",
-          "confirmed": true,
-          "lineup_type": "standard",
-          "coach": {
-            "name": "Abraham Mongoya"
-          },
-          "starters": [
-            {
-              "player_id": "p_2XvbzA",
-              "name": "Philasande Manqele",
-              "shirt_number": "48",
-              "position_id": 11,
-              "is_captain": false,
-              "pitch_x": 0.1,
-              "pitch_y": 0.5
-            },
-            {
-              "player_id": "p_4IG3wn",
-              "name": "Boitumelo Malatjie",
-              "shirt_number": "12",
-              "position_id": 32,
-              "is_captain": false,
-              "pitch_x": 0.29,
-              "pitch_y": 0.88
-            },
-            {
-              "player_id": "p_3h5eEw",
-              "name": "Kwanda Mngonyama",
-              "shirt_number": "45",
-              "position_id": 34,
-              "is_captain": false,
-              "pitch_x": 0.29,
-              "pitch_y": 0.63
-            },
-            {
-              "player_id": "p_0HKLhT",
-              "name": "Katlego Mohamme",
-              "shirt_number": "26",
-              "position_id": 36,
-              "is_captain": false,
-              "pitch_x": 0.29,
-              "pitch_y": 0.38
-            },
-            {
-              "player_id": "p_0ra4M1",
-              "name": "Asekho Tiwani",
-              "shirt_number": "27",
-              "position_id": 38,
-              "is_captain": false,
-              "pitch_x": 0.29,
-              "pitch_y": 0.13
-            },
-            {
-              "player_id": "p_2VlPT2",
-              "name": "Motsie Matima",
-              "shirt_number": "35",
-              "position_id": 63,
-              "is_captain": false,
-              "pitch_x": 0.49,
-              "pitch_y": 0.79
-            },
-            {
-              "player_id": "p_3RPSr6",
-              "name": "Ayabulela Konqobe",
-              "shirt_number": "55",
-              "position_id": 65,
-              "is_captain": true,
-              "pitch_x": 0.49,
-              "pitch_y": 0.5
-            },
-            {
-              "player_id": "p_3AlGeA",
-              "name": "Shane Saralina",
-              "shirt_number": "3",
-              "position_id": 67,
-              "is_captain": false,
-              "pitch_x": 0.49,
-              "pitch_y": 0.21
-            },
-            {
-              "player_id": "p_0BDvb7",
-              "name": "Celimpilo Ngema",
-              "shirt_number": "20",
-              "position_id": 85,
-              "is_captain": false,
-              "pitch_x": 0.68,
-              "pitch_y": 0.5
-            },
-            {
-              "player_id": "p_0V6gzv",
-              "name": "Mlungisi Zwane",
-              "shirt_number": "7",
-              "position_id": 104,
-              "is_captain": false,
-              "pitch_x": 0.87,
-              "pitch_y": 0.7
-            },
-            {
-              "player_id": "p_3w6lIq",
-              "name": "Wonderboy Makhubu",
-              "shirt_number": "9",
-              "position_id": 106,
-              "is_captain": false,
-              "pitch_x": 0.87,
-              "pitch_y": 0.3
-            }
-          ],
-          "subs": [
-            {
-              "player_id": "p_4CwTI4",
-              "name": "Marcel Dandjinou",
-              "shirt_number": "16",
-              "position_id": 0,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_4KHlng",
-              "name": "Thulane Ndlela",
-              "shirt_number": "5",
-              "position_id": 1,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_31igWv",
-              "name": "Sibusiso Fakude",
-              "shirt_number": "29",
-              "position_id": 1,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_1djm4L",
-              "name": "Langelihle Ndlovu",
-              "shirt_number": "24",
-              "position_id": 1,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_1YM1aQ",
-              "name": "Lesedi Kapinga",
-              "shirt_number": "74",
-              "position_id": 2,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_4VM9tx",
-              "name": "Khetukuthula Ndlovu",
-              "shirt_number": "22",
-              "position_id": 2,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_112jPL",
-              "name": "Nkosinathi Thwala",
-              "shirt_number": "28",
-              "position_id": 2,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_14ZPu8",
-              "name": "Mancoba Zwane",
-              "shirt_number": "30",
-              "position_id": 2,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_3RlKqV",
-              "name": "Ntsako Makhubela",
-              "shirt_number": "10",
-              "position_id": 3,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            }
-          ]
-        }
-      },
-      "oyuncular": null,
-      "momentum": null,
-      "h2h": {
-        "match_id": "m_1fTHjR",
-        "home_team": {
-          "id": "t_045IWe",
-          "name": "AmaZulu FC",
-          "image_url": "https://cdn.pitchapi.dev/images/teams/bcf34570284774c31e829ed9a0db8224b948ab044fed060f210ea718b76c37ed.webp"
-        },
-        "away_team": {
-          "id": "t_2Go3Qj",
-          "name": "Kruger United",
-          "image_url": "https://cdn.pitchapi.dev/images/teams/db1bd845bef2364ad7fca402c5cdab1d1d31c15e0ad1ebdddb98d9d87e292e10.webp"
-        },
-        "home_wins": 0,
-        "draws": 0,
-        "away_wins": 0,
-        "total_matches": 0,
-        "recent_matches": []
-      }
-    }
-  },
-  {
     "id": "m_3EM9Km",
     "kaynak": "pitchapi",
     "lig_id": "l_0jy5yE",
@@ -1328248,8 +1327777,8 @@
     "tarih_tr": "2026-12-20",
     "saat_tr": "11:00",
     "tarih_saat_utc": "2026-12-20T08:00:00Z",
-    "durum_kod": "NOT_STARTED",
-    "durum": "Baslamadi",
+    "durum_kod": "STARTED",
+    "durum": "STARTED",
     "ev_id": "t_0B1RYi",
     "dep_id": "t_4Y0MzA",
     "ev_sahibi": "Adelaide United",
@@ -1328257,11 +1327786,11 @@
     "ev_logo": "https://cdn.pitchapi.dev/images/teams/73afdf4a1700fbece857532339d02297bc8eeeefc97d497df058d50645ce2f4f.webp",
     "dep_logo": "https://cdn.pitchapi.dev/images/teams/ffd608ac59bd0945c365731cef6951bb5e69d587701fa5e542d65281c269b256.webp",
     "hakem": null,
-    "skor_yazi": " - ",
+    "skor_yazi": "0 - 1",
     "iy_skor_yaz": "-",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 0,
+      "deplasman": 1,
       "iy_ev": null,
       "iy_deplasman": null
     },
@@ -1328305,8 +1327834,8 @@
         },
         "home": {
           "formation": "4-3-3",
-          "confirmed": false,
-          "lineup_type": "lastStarting11",
+          "confirmed": true,
+          "lineup_type": "standard",
           "coach": {
             "name": "Airton Andrioli"
           },
@@ -1328334,7 +1327863,7 @@
               "name": "Bart Vriends",
               "shirt_number": "3",
               "position_id": 34,
-              "is_captain": true,
+              "is_captain": false,
               "pitch_x": 0.36,
               "pitch_y": 0.63
             },
@@ -1328357,18 +1327886,18 @@
               "pitch_y": 0.13
             },
             {
-              "player_id": "p_2WPFr8",
-              "name": "Luke Đuzel",
-              "shirt_number": "23",
+              "player_id": "p_3g80xY",
+              "name": "Joey Garuccio",
+              "shirt_number": "65",
               "position_id": 73,
               "is_captain": false,
               "pitch_x": 0.61,
               "pitch_y": 0.79
             },
             {
-              "player_id": "p_3g80xY",
-              "name": "Joey Garuccio",
-              "shirt_number": "65",
+              "player_id": "p_3yrPbT",
+              "name": "Anselmo",
+              "shirt_number": "87",
               "position_id": 75,
               "is_captain": false,
               "pitch_x": 0.61,
@@ -1328393,20 +1327922,20 @@
               "pitch_y": 0.79
             },
             {
-              "player_id": "p_3pSAIS",
-              "name": "Brody Burkitt",
-              "shirt_number": "35",
+              "player_id": "p_489eI7",
+              "name": "Juan Muñiz",
+              "shirt_number": "10",
               "position_id": 105,
               "is_captain": false,
               "pitch_x": 0.87,
               "pitch_y": 0.5
             },
             {
-              "player_id": "p_1Uqo7z",
-              "name": "Jonny Yull",
-              "shirt_number": "12",
+              "player_id": "p_2mltId",
+              "name": "Craig Goodwin",
+              "shirt_number": "11",
               "position_id": 107,
-              "is_captain": false,
+              "is_captain": true,
               "pitch_x": 0.87,
               "pitch_y": 0.21
             }
@@ -1328431,9 +1327960,9 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_3yrPbT",
-              "name": "Anselmo",
-              "shirt_number": "87",
+              "player_id": "p_2WPFr8",
+              "name": "Luke Đuzel",
+              "shirt_number": "23",
               "position_id": 2,
               "is_captain": false,
               "pitch_x": 0,
@@ -1328449,27 +1327978,27 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_489eI7",
-              "name": "Juan Muñiz",
-              "shirt_number": "10",
+              "player_id": "p_1Uqo7z",
+              "name": "Jonny Yull",
+              "shirt_number": "12",
               "position_id": 2,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
             },
             {
-              "player_id": "p_2mltId",
-              "name": "Craig Goodwin",
-              "shirt_number": "11",
+              "player_id": "p_2CXZcY",
+              "name": "Ajak Riak",
+              "shirt_number": "99",
               "position_id": 3,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
             },
             {
-              "player_id": "p_0khwTL",
-              "name": "Jacob Brazete",
-              "shirt_number": "21",
+              "player_id": "p_1dQoGf",
+              "name": "Amlani Tatu",
+              "shirt_number": "19",
               "position_id": 3,
               "is_captain": false,
               "pitch_x": 0,
@@ -1328478,9 +1328007,9 @@
           ]
         },
         "away": {
-          "formation": "4-1-4-1",
-          "confirmed": false,
-          "lineup_type": "lastStarting11",
+          "formation": "4-2-3-1",
+          "confirmed": true,
+          "lineup_type": "standard",
           "coach": {
             "name": "Mark Milligan"
           },
@@ -1328513,9 +1328042,9 @@
               "pitch_y": 0.63
             },
             {
-              "player_id": "p_18IRhU",
-              "name": "Thomas Aquilina",
-              "shirt_number": "39",
+              "player_id": "p_03lVas",
+              "name": "Alexander Grant",
+              "shirt_number": "2",
               "position_id": 36,
               "is_captain": false,
               "pitch_x": 0.29,
@@ -1328531,61 +1328060,70 @@
               "pitch_y": 0.13
             },
             {
+              "player_id": "p_43VN6G",
+              "name": "Zane Schreiber",
+              "shirt_number": "6",
+              "position_id": 64,
+              "is_captain": false,
+              "pitch_x": 0.49,
+              "pitch_y": 0.7
+            },
+            {
               "player_id": "p_4Jg4f7",
               "name": "Max Burgess",
               "shirt_number": "14",
-              "position_id": 65,
+              "position_id": 66,
               "is_captain": true,
               "pitch_x": 0.49,
-              "pitch_y": 0.5
+              "pitch_y": 0.3
             },
             {
               "player_id": "p_3IpfYY",
               "name": "Joe Lolley",
               "shirt_number": "11",
-              "position_id": 82,
+              "position_id": 83,
               "is_captain": false,
               "pitch_x": 0.68,
-              "pitch_y": 0.88
-            },
-            {
-              "player_id": "p_43VN6G",
-              "name": "Zane Schreiber",
-              "shirt_number": "6",
-              "position_id": 84,
-              "is_captain": false,
-              "pitch_x": 0.68,
-              "pitch_y": 0.63
+              "pitch_y": 0.84
             },
             {
               "player_id": "p_0P0mct",
               "name": "Alex Badolato",
               "shirt_number": "19",
-              "position_id": 86,
+              "position_id": 85,
               "is_captain": false,
               "pitch_x": 0.68,
-              "pitch_y": 0.38
+              "pitch_y": 0.5
             },
             {
               "player_id": "p_2Aajsd",
               "name": "Xavier Bertoncello",
               "shirt_number": "43",
-              "position_id": 88,
+              "position_id": 87,
               "is_captain": false,
               "pitch_x": 0.68,
-              "pitch_y": 0.13
+              "pitch_y": 0.16
             },
             {
-              "player_id": "p_1v8XUe",
-              "name": "Patrick Wood",
-              "shirt_number": "8",
+              "player_id": "p_1cNjy0",
+              "name": "Nikolaos Vergos",
+              "shirt_number": "9",
               "position_id": 115,
               "is_captain": false,
-              "pitch_x": 0.89,
+              "pitch_x": 0.87,
               "pitch_y": 0.5
             }
           ],
           "subs": [
+            {
+              "player_id": "p_4gSKkR",
+              "name": "Julian Recchia",
+              "shirt_number": "27",
+              "position_id": 2,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
             {
               "player_id": "p_0PJsrD",
               "name": "Jordan Baylis",
@@ -1328596,9 +1328134,9 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_03lVas",
-              "name": "Alexander Grant",
-              "shirt_number": "2",
+              "player_id": "p_49fvO8",
+              "name": "Max Cooper",
+              "shirt_number": "42",
               "position_id": 1,
               "is_captain": false,
               "pitch_x": 0,
@@ -1328623,27 +1328161,18 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_3kmyCs",
-              "name": "Will Dobson",
-              "shirt_number": "28",
-              "position_id": 2,
+              "player_id": "p_4Ed6Dr",
+              "name": "Ethan Debono",
+              "shirt_number": "17",
+              "position_id": 3,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
             },
             {
-              "player_id": "p_4gSKkR",
-              "name": "Julian Recchia",
-              "shirt_number": "27",
-              "position_id": 2,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_1cNjy0",
-              "name": "Nikolaos Vergos",
-              "shirt_number": "9",
+              "player_id": "p_1v8XUe",
+              "name": "Patrick Wood",
+              "shirt_number": "8",
               "position_id": 3,
               "is_captain": false,
               "pitch_x": 0,
@@ -1328665,6 +1328194,477 @@
           "id": "t_4Y0MzA",
           "name": "Newcastle Jets",
           "image_url": "https://cdn.pitchapi.dev/images/teams/ffd608ac59bd0945c365731cef6951bb5e69d587701fa5e542d65281c269b256.webp"
+        },
+        "home_wins": 0,
+        "draws": 0,
+        "away_wins": 0,
+        "total_matches": 0,
+        "recent_matches": []
+      }
+    }
+  },
+  {
+    "id": "m_1fTHjR",
+    "kaynak": "pitchapi",
+    "lig_id": "l_1Kknkl",
+    "lig_kodu": "l_1Kknkl",
+    "lig": "Premier Soccer League",
+    "tarih_tr": "2026-12-20",
+    "saat_tr": "12:00",
+    "tarih_saat_utc": "2026-12-20T09:00:00Z",
+    "durum_kod": "STARTED",
+    "durum": "STARTED",
+    "ev_id": "t_045IWe",
+    "dep_id": "t_2Go3Qj",
+    "ev_sahibi": "AmaZulu FC",
+    "deplasman": "Kruger United",
+    "ev_logo": "https://cdn.pitchapi.dev/images/teams/bcf34570284774c31e829ed9a0db8224b948ab044fed060f210ea718b76c37ed.webp",
+    "dep_logo": "https://cdn.pitchapi.dev/images/teams/db1bd845bef2364ad7fca402c5cdab1d1d31c15e0ad1ebdddb98d9d87e292e10.webp",
+    "hakem": null,
+    "skor_yazi": "1 - 0",
+    "iy_skor_yaz": "-",
+    "skor": {
+      "ev": 1,
+      "deplasman": 0,
+      "iy_ev": null,
+      "iy_deplasman": null
+    },
+    "ev_istatistik": {
+      "oynanan": 12,
+      "atilan": 16,
+      "yenilen": 9,
+      "atilan_ort": 1.33,
+      "yenilen_ort": 0.75,
+      "puan": 29,
+      "form_son5": "GGBGG"
+    },
+    "dep_istatistik": {
+      "oynanan": 12,
+      "atilan": 9,
+      "yenilen": 22,
+      "atilan_ort": 0.75,
+      "yenilen_ort": 1.83,
+      "puan": 11,
+      "form_son5": "GGMMB"
+    },
+    "detay": {
+      "xg_ev": null,
+      "xg_dep": null,
+      "xgot_ev": null,
+      "xgot_dep": null,
+      "istatistik_ozet": null,
+      "olay_sayisi": null,
+      "gol_dakikalari": [],
+      "kadrolar": {
+        "match_id": "m_1fTHjR",
+        "home_team": {
+          "id": "t_045IWe",
+          "name": "AmaZulu FC",
+          "image_url": "https://cdn.pitchapi.dev/images/teams/bcf34570284774c31e829ed9a0db8224b948ab044fed060f210ea718b76c37ed.webp"
+        },
+        "away_team": {
+          "id": "t_2Go3Qj",
+          "name": "Kruger United",
+          "image_url": "https://cdn.pitchapi.dev/images/teams/db1bd845bef2364ad7fca402c5cdab1d1d31c15e0ad1ebdddb98d9d87e292e10.webp"
+        },
+        "home": {
+          "formation": "4-4-2",
+          "confirmed": true,
+          "lineup_type": "standard",
+          "coach": {
+            "name": "Arthur Zwane"
+          },
+          "starters": [
+            {
+              "player_id": "p_1ZCxsI",
+              "name": "Olwethu Mzimela",
+              "shirt_number": "1",
+              "position_id": 11,
+              "is_captain": false,
+              "pitch_x": 0.1,
+              "pitch_y": 0.5
+            },
+            {
+              "player_id": "p_2z7tJW",
+              "name": "Nkosikhona Radebe",
+              "shirt_number": "14",
+              "position_id": 32,
+              "is_captain": false,
+              "pitch_x": 0.36,
+              "pitch_y": 0.88
+            },
+            {
+              "player_id": "p_0SaH2N",
+              "name": "Sandile Mthethwa",
+              "shirt_number": "42",
+              "position_id": 34,
+              "is_captain": false,
+              "pitch_x": 0.36,
+              "pitch_y": 0.63
+            },
+            {
+              "player_id": "p_0R34LI",
+              "name": "Taariq Fielies",
+              "shirt_number": "12",
+              "position_id": 36,
+              "is_captain": false,
+              "pitch_x": 0.36,
+              "pitch_y": 0.38
+            },
+            {
+              "player_id": "p_3wOj32",
+              "name": "Welwin Riaan Hanamub",
+              "shirt_number": "4",
+              "position_id": 38,
+              "is_captain": true,
+              "pitch_x": 0.36,
+              "pitch_y": 0.13
+            },
+            {
+              "player_id": "p_3Nspx4",
+              "name": "Mlondi Mbanjwa",
+              "shirt_number": "15",
+              "position_id": 72,
+              "is_captain": false,
+              "pitch_x": 0.61,
+              "pitch_y": 0.88
+            },
+            {
+              "player_id": "p_3XD3Hb",
+              "name": "Siphesihle Maduna",
+              "shirt_number": "10",
+              "position_id": 74,
+              "is_captain": false,
+              "pitch_x": 0.61,
+              "pitch_y": 0.63
+            },
+            {
+              "player_id": "p_0i7FyD",
+              "name": "Siyanda Hlangabeza",
+              "shirt_number": "6",
+              "position_id": 76,
+              "is_captain": false,
+              "pitch_x": 0.61,
+              "pitch_y": 0.38
+            },
+            {
+              "player_id": "p_40nVK8",
+              "name": "Omega Mdaka",
+              "shirt_number": "3",
+              "position_id": 78,
+              "is_captain": false,
+              "pitch_x": 0.61,
+              "pitch_y": 0.13
+            },
+            {
+              "player_id": "p_3AXJQw",
+              "name": "Thapelo Matlhoko",
+              "shirt_number": "21",
+              "position_id": 104,
+              "is_captain": false,
+              "pitch_x": 0.87,
+              "pitch_y": 0.7
+            },
+            {
+              "player_id": "p_1aPDTG",
+              "name": "Athini Maqokola",
+              "shirt_number": "2",
+              "position_id": 106,
+              "is_captain": false,
+              "pitch_x": 0.87,
+              "pitch_y": 0.3
+            }
+          ],
+          "subs": [
+            {
+              "player_id": "p_32fvzY",
+              "name": "Faveur Kouassi",
+              "shirt_number": "24",
+              "position_id": 0,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_1oJGkc",
+              "name": "Keegan Allan",
+              "shirt_number": "5",
+              "position_id": 1,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_49uGrm",
+              "name": "Ahoutou Zouzou",
+              "shirt_number": "34",
+              "position_id": 1,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_4S7OXM",
+              "name": "Keenan Phillips",
+              "shirt_number": "33",
+              "position_id": 1,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_4G8ZI7",
+              "name": "Siphamandla Zikhali",
+              "shirt_number": "19",
+              "position_id": 2,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_4CNhwp",
+              "name": "Khomotjo Lekoloane",
+              "shirt_number": "8",
+              "position_id": 2,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_2xXhWu",
+              "name": "Langelihle Mhlongo",
+              "shirt_number": "50",
+              "position_id": 2,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_1dC0fH",
+              "name": "Bayanda Thabede",
+              "shirt_number": "22",
+              "position_id": 3,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_05D0rA",
+              "name": "Moses Shumah",
+              "shirt_number": "45",
+              "position_id": 3,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            }
+          ]
+        },
+        "away": {
+          "formation": "4-3-1-2",
+          "confirmed": true,
+          "lineup_type": "standard",
+          "coach": {
+            "name": "Abraham Mongoya"
+          },
+          "starters": [
+            {
+              "player_id": "p_2XvbzA",
+              "name": "Philasande Manqele",
+              "shirt_number": "48",
+              "position_id": 11,
+              "is_captain": false,
+              "pitch_x": 0.1,
+              "pitch_y": 0.5
+            },
+            {
+              "player_id": "p_4IG3wn",
+              "name": "Boitumelo Malatjie",
+              "shirt_number": "12",
+              "position_id": 32,
+              "is_captain": false,
+              "pitch_x": 0.29,
+              "pitch_y": 0.88
+            },
+            {
+              "player_id": "p_3h5eEw",
+              "name": "Kwanda Mngonyama",
+              "shirt_number": "45",
+              "position_id": 34,
+              "is_captain": false,
+              "pitch_x": 0.29,
+              "pitch_y": 0.63
+            },
+            {
+              "player_id": "p_0HKLhT",
+              "name": "Katlego Mohamme",
+              "shirt_number": "26",
+              "position_id": 36,
+              "is_captain": false,
+              "pitch_x": 0.29,
+              "pitch_y": 0.38
+            },
+            {
+              "player_id": "p_0ra4M1",
+              "name": "Asekho Tiwani",
+              "shirt_number": "27",
+              "position_id": 38,
+              "is_captain": false,
+              "pitch_x": 0.29,
+              "pitch_y": 0.13
+            },
+            {
+              "player_id": "p_2VlPT2",
+              "name": "Motsie Matima",
+              "shirt_number": "35",
+              "position_id": 63,
+              "is_captain": false,
+              "pitch_x": 0.49,
+              "pitch_y": 0.79
+            },
+            {
+              "player_id": "p_3RPSr6",
+              "name": "Ayabulela Konqobe",
+              "shirt_number": "55",
+              "position_id": 65,
+              "is_captain": true,
+              "pitch_x": 0.49,
+              "pitch_y": 0.5
+            },
+            {
+              "player_id": "p_3AlGeA",
+              "name": "Shane Saralina",
+              "shirt_number": "3",
+              "position_id": 67,
+              "is_captain": false,
+              "pitch_x": 0.49,
+              "pitch_y": 0.21
+            },
+            {
+              "player_id": "p_0BDvb7",
+              "name": "Celimpilo Ngema",
+              "shirt_number": "20",
+              "position_id": 85,
+              "is_captain": false,
+              "pitch_x": 0.68,
+              "pitch_y": 0.5
+            },
+            {
+              "player_id": "p_0V6gzv",
+              "name": "Mlungisi Zwane",
+              "shirt_number": "7",
+              "position_id": 104,
+              "is_captain": false,
+              "pitch_x": 0.87,
+              "pitch_y": 0.7
+            },
+            {
+              "player_id": "p_3w6lIq",
+              "name": "Wonderboy Makhubu",
+              "shirt_number": "9",
+              "position_id": 106,
+              "is_captain": false,
+              "pitch_x": 0.87,
+              "pitch_y": 0.3
+            }
+          ],
+          "subs": [
+            {
+              "player_id": "p_4CwTI4",
+              "name": "Marcel Dandjinou",
+              "shirt_number": "16",
+              "position_id": 0,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_4KHlng",
+              "name": "Thulane Ndlela",
+              "shirt_number": "5",
+              "position_id": 1,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_31igWv",
+              "name": "Sibusiso Fakude",
+              "shirt_number": "29",
+              "position_id": 1,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_1djm4L",
+              "name": "Langelihle Ndlovu",
+              "shirt_number": "24",
+              "position_id": 1,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_1YM1aQ",
+              "name": "Lesedi Kapinga",
+              "shirt_number": "74",
+              "position_id": 2,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_4VM9tx",
+              "name": "Khetukuthula Ndlovu",
+              "shirt_number": "22",
+              "position_id": 2,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_112jPL",
+              "name": "Nkosinathi Thwala",
+              "shirt_number": "28",
+              "position_id": 2,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_14ZPu8",
+              "name": "Mancoba Zwane",
+              "shirt_number": "30",
+              "position_id": 2,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            },
+            {
+              "player_id": "p_3RlKqV",
+              "name": "Ntsako Makhubela",
+              "shirt_number": "10",
+              "position_id": 3,
+              "is_captain": false,
+              "pitch_x": 0,
+              "pitch_y": 0
+            }
+          ]
+        }
+      },
+      "oyuncular": null,
+      "momentum": null,
+      "h2h": {
+        "match_id": "m_1fTHjR",
+        "home_team": {
+          "id": "t_045IWe",
+          "name": "AmaZulu FC",
+          "image_url": "https://cdn.pitchapi.dev/images/teams/bcf34570284774c31e829ed9a0db8224b948ab044fed060f210ea718b76c37ed.webp"
+        },
+        "away_team": {
+          "id": "t_2Go3Qj",
+          "name": "Kruger United",
+          "image_url": "https://cdn.pitchapi.dev/images/teams/db1bd845bef2364ad7fca402c5cdab1d1d31c15e0ad1ebdddb98d9d87e292e10.webp"
         },
         "home_wins": 0,
         "draws": 0,
