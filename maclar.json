@@ -163608,8 +163608,8 @@
     "tarih_tr": "2026-12-22",
     "saat_tr": "14:00",
     "tarih_saat_utc": "2026-12-22T11:00:00Z",
-    "durum_kod": "NOT_STARTED",
-    "durum": "Baslamadi",
+    "durum_kod": "STARTED",
+    "durum": "STARTED",
     "ev_id": "t_0fOfsu",
     "dep_id": "t_1BrhMT",
     "ev_sahibi": "Rayong FC",
@@ -163617,11 +163617,11 @@
     "ev_logo": "https://cdn.pitchapi.dev/images/teams/5536a8055dd4f1ad615210b32e046bc270cfa444bc42653bfbba7f66607770eb.webp",
     "dep_logo": "https://cdn.pitchapi.dev/images/teams/4b0888747fa21b4a312bead44ff5467831b5801905ffc0b7231616340576f727.webp",
     "hakem": null,
-    "skor_yazi": " - ",
+    "skor_yazi": "1 - 0",
     "iy_skor_yaz": "-",
     "skor": {
-      "ev": null,
-      "deplasman": null,
+      "ev": 1,
+      "deplasman": 0,
       "iy_ev": null,
       "iy_deplasman": null
     },
@@ -163665,8 +163665,8 @@
         },
         "home": {
           "formation": "4-3-3",
-          "confirmed": false,
-          "lineup_type": "lastStarting11",
+          "confirmed": true,
+          "lineup_type": "standard",
           "coach": {
             "name": "Aktaporn Chalitaporn"
           },
@@ -163699,11 +163699,11 @@
               "pitch_y": 0.63
             },
             {
-              "player_id": "p_2kdqQP",
-              "name": "Hiromichi Katano",
-              "shirt_number": "4",
+              "player_id": "p_4b1wBm",
+              "name": "Mayron",
+              "shirt_number": "37",
               "position_id": 36,
-              "is_captain": true,
+              "is_captain": false,
               "pitch_x": 0.36,
               "pitch_y": 0.38
             },
@@ -163717,54 +163717,54 @@
               "pitch_y": 0.13
             },
             {
-              "player_id": "p_3w51Kc",
-              "name": "Bruno Leite",
-              "shirt_number": "17",
+              "player_id": "p_3pQk6Z",
+              "name": "Natcha Promsomboon",
+              "shirt_number": "8",
               "position_id": 73,
               "is_captain": false,
               "pitch_x": 0.61,
               "pitch_y": 0.79
             },
             {
-              "player_id": "p_4VBJ2e",
-              "name": "Patipanchai Phothep",
-              "shirt_number": "79",
+              "player_id": "p_0EVTLC",
+              "name": "João Afonso",
+              "shirt_number": "6",
               "position_id": 75,
-              "is_captain": false,
+              "is_captain": true,
               "pitch_x": 0.61,
               "pitch_y": 0.5
             },
             {
-              "player_id": "p_1847rP",
-              "name": "Peerapat Kaminthong",
-              "shirt_number": "11",
+              "player_id": "p_3w51Kc",
+              "name": "Bruno Leite",
+              "shirt_number": "17",
               "position_id": 77,
               "is_captain": false,
               "pitch_x": 0.61,
               "pitch_y": 0.21
             },
             {
-              "player_id": "p_356jDf",
-              "name": "Chayanan Pombuppha",
-              "shirt_number": "22",
+              "player_id": "p_2lJS1c",
+              "name": "João Felipe",
+              "shirt_number": "98",
               "position_id": 103,
               "is_captain": false,
               "pitch_x": 0.87,
               "pitch_y": 0.79
             },
             {
-              "player_id": "p_0PmdMh",
-              "name": "Renan Gorne",
-              "shirt_number": "26",
+              "player_id": "p_4cILSN",
+              "name": "Matee Sarakum",
+              "shirt_number": "7",
               "position_id": 105,
               "is_captain": false,
               "pitch_x": 0.87,
               "pitch_y": 0.5
             },
             {
-              "player_id": "p_2lJS1c",
-              "name": "João Felipe",
-              "shirt_number": "98",
+              "player_id": "p_356jDf",
+              "name": "Chayanan Pombuppha",
+              "shirt_number": "22",
               "position_id": 107,
               "is_captain": false,
               "pitch_x": 0.87,
@@ -163800,19 +163800,19 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_4b1wBm",
-              "name": "Mayron",
-              "shirt_number": "37",
+              "player_id": "p_0AQ8kD",
+              "name": "Noppol Kerdkeaw",
+              "shirt_number": "2",
               "position_id": 1,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
             },
             {
-              "player_id": "p_0AQ8kD",
-              "name": "Noppol Kerdkeaw",
-              "shirt_number": "2",
-              "position_id": 1,
+              "player_id": "p_4VBJ2e",
+              "name": "Patipanchai Phothep",
+              "shirt_number": "79",
+              "position_id": 2,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
@@ -163836,9 +163836,9 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_4cILSN",
-              "name": "Matee Sarakum",
-              "shirt_number": "7",
+              "player_id": "p_0PmdMh",
+              "name": "Renan Gorne",
+              "shirt_number": "26",
               "position_id": 3,
               "is_captain": false,
               "pitch_x": 0,
@@ -163884,8 +163884,8 @@
         },
         "away": {
           "formation": "4-2-3-1",
-          "confirmed": false,
-          "lineup_type": "lastStarting11",
+          "confirmed": true,
+          "lineup_type": "standard",
           "coach": {
             "name": "Saratoon Singnan"
           },
@@ -163954,9 +163954,9 @@
               "pitch_y": 0.3
             },
             {
-              "player_id": "p_3XIHky",
-              "name": "Mahamadou Doucouré",
-              "shirt_number": "93",
+              "player_id": "p_0CmHDm",
+              "name": "Denis Darbellay",
+              "shirt_number": "2",
               "position_id": 83,
               "is_captain": false,
               "pitch_x": 0.68,
@@ -164010,15 +164010,6 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_0CmHDm",
-              "name": "Denis Darbellay",
-              "shirt_number": "2",
-              "position_id": 1,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
               "player_id": "p_2Owwex",
               "name": "Arthit Buangam",
               "shirt_number": "67",
@@ -164064,15 +164055,6 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_45YCar",
-              "name": "Phattharapong Phengchaem",
-              "shirt_number": "11",
-              "position_id": 2,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
               "player_id": "p_4OaoUa",
               "name": "Hikaru Matsui",
               "shirt_number": "8",
@@ -164082,19 +164064,19 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_0gZEy8",
-              "name": "Deyvison",
-              "shirt_number": "10",
+              "player_id": "p_3XIHky",
+              "name": "Mahamadou Doucouré",
+              "shirt_number": "93",
               "position_id": 3,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
             },
             {
-              "player_id": "p_3g5SiT",
-              "name": "Kritidet Nanthawong",
-              "shirt_number": "55",
-              "position_id": 1,
+              "player_id": "p_0gZEy8",
+              "name": "Deyvison",
+              "shirt_number": "10",
+              "position_id": 3,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
@@ -164660,9 +164642,9 @@
           "image_url": "https://cdn.pitchapi.dev/images/teams/081c9b65af4bb079687967911bc4342ef833252c21cc2afc4e9de8b7447c088e.webp"
         },
         "home": {
-          "formation": "4-2-3-1",
-          "confirmed": false,
-          "lineup_type": "lastStarting11",
+          "formation": "4-4-2",
+          "confirmed": true,
+          "lineup_type": "standard",
           "coach": {
             "name": "Danny Invincibile"
           },
@@ -164682,16 +164664,16 @@
               "shirt_number": "27",
               "position_id": 32,
               "is_captain": false,
-              "pitch_x": 0.29,
+              "pitch_x": 0.36,
               "pitch_y": 0.88
             },
             {
-              "player_id": "p_3ZvlrR",
-              "name": "Suphan Thongsong",
-              "shirt_number": "26",
+              "player_id": "p_1WdJZ0",
+              "name": "Kritsada Nontharat",
+              "shirt_number": "35",
               "position_id": 34,
               "is_captain": false,
-              "pitch_x": 0.29,
+              "pitch_x": 0.36,
               "pitch_y": 0.63
             },
             {
@@ -164700,7 +164682,7 @@
               "shirt_number": "3",
               "position_id": 36,
               "is_captain": true,
-              "pitch_x": 0.29,
+              "pitch_x": 0.36,
               "pitch_y": 0.38
             },
             {
@@ -164709,62 +164691,62 @@
               "shirt_number": "23",
               "position_id": 38,
               "is_captain": false,
-              "pitch_x": 0.29,
+              "pitch_x": 0.36,
               "pitch_y": 0.13
             },
             {
-              "player_id": "p_4RvGFv",
-              "name": "Pokkhao Anan",
-              "shirt_number": "39",
-              "position_id": 64,
+              "player_id": "p_0WYJBv",
+              "name": "Yonatan Cohen",
+              "shirt_number": "18",
+              "position_id": 72,
               "is_captain": false,
-              "pitch_x": 0.49,
-              "pitch_y": 0.7
-            },
-            {
-              "player_id": "p_1lh1JT",
-              "name": "Weerathep Pomphan",
-              "shirt_number": "4",
-              "position_id": 66,
-              "is_captain": false,
-              "pitch_x": 0.49,
-              "pitch_y": 0.3
-            },
-            {
-              "player_id": "p_1lnmES",
-              "name": "Picha Autra",
-              "shirt_number": "37",
-              "position_id": 83,
-              "is_captain": false,
-              "pitch_x": 0.68,
-              "pitch_y": 0.84
+              "pitch_x": 0.61,
+              "pitch_y": 0.88
             },
             {
               "player_id": "p_3QzqxB",
               "name": "Anthony Cáceres",
               "shirt_number": "21",
-              "position_id": 85,
+              "position_id": 74,
               "is_captain": false,
-              "pitch_x": 0.68,
-              "pitch_y": 0.5
+              "pitch_x": 0.61,
+              "pitch_y": 0.63
             },
             {
-              "player_id": "p_1R9EZ7",
-              "name": "Willian Popp",
-              "shirt_number": "19",
-              "position_id": 87,
+              "player_id": "p_4RvGFv",
+              "name": "Pokkhao Anan",
+              "shirt_number": "39",
+              "position_id": 76,
               "is_captain": false,
-              "pitch_x": 0.68,
-              "pitch_y": 0.16
+              "pitch_x": 0.61,
+              "pitch_y": 0.38
+            },
+            {
+              "player_id": "p_1lnmES",
+              "name": "Picha Autra",
+              "shirt_number": "37",
+              "position_id": 78,
+              "is_captain": false,
+              "pitch_x": 0.61,
+              "pitch_y": 0.13
             },
             {
               "player_id": "p_1OjZgK",
               "name": "Muhsen Al Ghassani",
               "shirt_number": "11",
-              "position_id": 115,
+              "position_id": 104,
               "is_captain": false,
               "pitch_x": 0.87,
-              "pitch_y": 0.5
+              "pitch_y": 0.7
+            },
+            {
+              "player_id": "p_2prKvX",
+              "name": "Kakana Khamyok",
+              "shirt_number": "7",
+              "position_id": 106,
+              "is_captain": false,
+              "pitch_x": 0.87,
+              "pitch_y": 0.3
             }
           ],
           "subs": [
@@ -164787,27 +164769,18 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_0Pu36d",
-              "name": "Surachai Booncharee",
-              "shirt_number": "43",
+              "player_id": "p_3ZvlrR",
+              "name": "Suphan Thongsong",
+              "shirt_number": "26",
               "position_id": 1,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
             },
             {
-              "player_id": "p_1WdJZ0",
-              "name": "Kritsada Nontharat",
-              "shirt_number": "35",
-              "position_id": 1,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_4ZA6Wk",
-              "name": "Wichan Inaram",
-              "shirt_number": "22",
+              "player_id": "p_0gj5C1",
+              "name": "Wanchai Jarunongkran",
+              "shirt_number": "24",
               "position_id": 1,
               "is_captain": false,
               "pitch_x": 0,
@@ -164832,18 +164805,18 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_26r3xH",
-              "name": "Felipe Santos",
-              "shirt_number": "97",
+              "player_id": "p_1lh1JT",
+              "name": "Weerathep Pomphan",
+              "shirt_number": "4",
               "position_id": 2,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
             },
             {
-              "player_id": "p_2prKvX",
-              "name": "Kakana Khamyok",
-              "shirt_number": "7",
+              "player_id": "p_26r3xH",
+              "name": "Felipe Santos",
+              "shirt_number": "97",
               "position_id": 2,
               "is_captain": false,
               "pitch_x": 0,
@@ -164866,22 +164839,13 @@
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
-            },
-            {
-              "player_id": "p_0WYJBv",
-              "name": "Yonatan Cohen",
-              "shirt_number": "18",
-              "position_id": 3,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
             }
           ]
         },
         "away": {
           "formation": "4-4-2",
-          "confirmed": false,
-          "lineup_type": "lastStarting11",
+          "confirmed": true,
+          "lineup_type": "standard",
           "coach": {
             "name": "Worawut Wangsawad"
           },
@@ -164896,9 +164860,9 @@
               "pitch_y": 0.5
             },
             {
-              "player_id": "p_34UR8K",
-              "name": "Zé Ricardo",
-              "shirt_number": "33",
+              "player_id": "p_3wFSuO",
+              "name": "Pattarapon Suksakit",
+              "shirt_number": "15",
               "position_id": 32,
               "is_captain": false,
               "pitch_x": 0.36,
@@ -164914,9 +164878,9 @@
               "pitch_y": 0.63
             },
             {
-              "player_id": "p_3Ett2A",
-              "name": "Marco Ballini",
-              "shirt_number": "5",
+              "player_id": "p_3ZaDfz",
+              "name": "Hélio",
+              "shirt_number": "28",
               "position_id": 36,
               "is_captain": false,
               "pitch_x": 0.36,
@@ -164941,9 +164905,9 @@
               "pitch_y": 0.88
             },
             {
-              "player_id": "p_0ojIbB",
-              "name": "Harhys Stewart",
-              "shirt_number": "9",
+              "player_id": "p_3AcRPb",
+              "name": "Wanderson Papaterra",
+              "shirt_number": "8",
               "position_id": 74,
               "is_captain": false,
               "pitch_x": 0.61,
@@ -164997,37 +164961,28 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_3wFSuO",
-              "name": "Pattarapon Suksakit",
-              "shirt_number": "15",
+              "player_id": "p_2YcB4z",
+              "name": "Adithep Phuangphaka",
+              "shirt_number": "39",
               "position_id": 1,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
             },
             {
-              "player_id": "p_44Hcux",
-              "name": "Piyaphon Phanichakul",
-              "shirt_number": "4",
+              "player_id": "p_34UR8K",
+              "name": "Zé Ricardo",
+              "shirt_number": "33",
               "position_id": 1,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
             },
             {
-              "player_id": "p_2dIyJz",
-              "name": "Thanasak Srisai",
-              "shirt_number": "3",
+              "player_id": "p_3Ett2A",
+              "name": "Marco Ballini",
+              "shirt_number": "5",
               "position_id": 1,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_1cIYiY",
-              "name": "Thakdanai Jaihan",
-              "shirt_number": "20",
-              "position_id": 2,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
@@ -165042,18 +164997,9 @@
               "pitch_y": 0
             },
             {
-              "player_id": "p_1OPUqR",
-              "name": "Rachata Tongdonpum",
-              "shirt_number": "47",
-              "position_id": 2,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_4EpUjO",
-              "name": "Gionata Verzura",
-              "shirt_number": "17",
+              "player_id": "p_0ojIbB",
+              "name": "Harhys Stewart",
+              "shirt_number": "9",
               "position_id": 2,
               "is_captain": false,
               "pitch_x": 0,
@@ -165073,15 +165019,6 @@
               "name": "Sansern Limwatthana",
               "shirt_number": "80",
               "position_id": 2,
-              "is_captain": false,
-              "pitch_x": 0,
-              "pitch_y": 0
-            },
-            {
-              "player_id": "p_1AbYWJ",
-              "name": "Thapoppon Butkaew",
-              "shirt_number": "22",
-              "position_id": 3,
               "is_captain": false,
               "pitch_x": 0,
               "pitch_y": 0
@@ -165952,7 +165889,7 @@
               "pitch_y": 0.3
             },
             {
-              "player_id": "p_3g5SiT",
+              "player_id": "p_2Mwjw6",
               "name": "Saif Al Qareh",
               "shirt_number": "29",
               "position_id": 83,
@@ -169273,7 +169210,7 @@
               "pitch_y": 0.88
             },
             {
-              "player_id": "p_3g5SiT",
+              "player_id": "p_16eBVl",
               "name": "Mohamed El Kott",
               "shirt_number": "14",
               "position_id": 74,
