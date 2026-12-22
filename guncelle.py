@@ -1,7 +1,8 @@
-from collections import Counter
+from collections import Counter, deque
 import json
 import os
 import re
+import time
 import unicodedata
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
@@ -19,6 +20,13 @@ TARGET_LEAGUES = []
 DEFAULT_STANDINGS_LEAGUES = [203, 39, 140, 135, 78, 61, 2, 3]
 STANDINGS_MAX_AGE_HOURS = float(os.environ.get("STANDINGS_MAX_AGE_HOURS", "6"))
 APISPORTS_SEASON = int(os.environ.get("APISPORTS_SEASON", "2026"))
+
+MAX_REQ_PER_MIN = int(os.environ.get("MAX_REQ_PER_MIN", "240"))
+MIN_REQ_INTERVAL = float(os.environ.get("MIN_REQ_INTERVAL", "0.15"))
+ENABLE_PLAYERS = os.environ.get("ENABLE_PLAYERS", "1").lower() in {"1", "true", "yes"}
+
+_REQ_TIMESTAMPS = deque()
+_LAST_REQ_AT = 0.0
 
 STATUS_MAP = {
     "TBD": "Baslamadi",
@@ -108,27 +116,75 @@ def _headers():
     }
 
 
+def _wait_for_rate_slot():
+    global _LAST_REQ_AT
+    now = time.monotonic()
+
+    gap = now - _LAST_REQ_AT
+    if gap < MIN_REQ_INTERVAL:
+        time.sleep(MIN_REQ_INTERVAL - gap)
+
+    now = time.monotonic()
+    while _REQ_TIMESTAMPS and (now - _REQ_TIMESTAMPS[0]) >= 60.0:
+        _REQ_TIMESTAMPS.popleft()
+
+    if len(_REQ_TIMESTAMPS) >= MAX_REQ_PER_MIN:
+        sleep_for = 60.0 - (now - _REQ_TIMESTAMPS[0]) + 0.5
+        if sleep_for > 0:
+            print(f"[PACE] Dakikalik limit kovasi dolu, {sleep_for:.1f}s bekleniyor...")
+            time.sleep(sleep_for)
+            now = time.monotonic()
+            while _REQ_TIMESTAMPS and (now - _REQ_TIMESTAMPS[0]) >= 60.0:
+                _REQ_TIMESTAMPS.popleft()
+
+    ts = time.monotonic()
+    _REQ_TIMESTAMPS.append(ts)
+    _LAST_REQ_AT = ts
+
+
 def _safe_get_response(path, params=None):
     if not APISPORTS_KEY:
         return None
-    try:
-        resp = requests.get(
-            f"{APISPORTS_BASE_URL}{path}",
-            headers=_headers(),
-            params=params,
-            timeout=25,
-        )
-        if resp.status_code != 200:
-            print(f"[WARN] API-Sports HTTP {resp.status_code} ({path}): {resp.text[:250]}")
-            return None
-        payload = resp.json()
-        errors = payload.get("errors")
-        if errors:
-            print(f"[WARN] API-Sports errors ({path}): {errors}")
-        return payload.get("response") or []
-    except (requests.RequestException, ValueError) as exc:
-        print(f"[WARN] API-Sports hata ({path}): {exc}")
-        return None
+
+    max_retries = 4
+    for attempt in range(max_retries):
+        _wait_for_rate_slot()
+        try:
+            resp = requests.get(
+                f"{APISPORTS_BASE_URL}{path}",
+                headers=_headers(),
+                params=params,
+                timeout=25,
+            )
+
+            if resp.status_code == 429:
+                retry_after = resp.headers.get("Retry-After")
+                try:
+                    wait_sec = max(10.0, float(retry_after)) if retry_after else 20.0 * (attempt + 1)
+                except ValueError:
+                    wait_sec = 20.0 * (attempt + 1)
+                print(f"[RATE] 429 ({path}) -> {wait_sec:.0f}s bekleniyor ({attempt + 1}/{max_retries})")
+                time.sleep(wait_sec)
+                continue
+
+            if resp.status_code != 200:
+                print(f"[WARN] API-Sports HTTP {resp.status_code} ({path}): {resp.text[:250]}")
+                return None
+
+            payload = resp.json()
+            errors = payload.get("errors")
+            if isinstance(errors, dict) and errors:
+                print(f"[WARN] API-Sports errors ({path}): {errors}")
+                if "rateLimit" in errors:
+                    time.sleep(20.0 * (attempt + 1))
+                    continue
+
+            return payload.get("response") or []
+        except (requests.RequestException, ValueError) as exc:
+            print(f"[WARN] API-Sports hata ({path}): {exc}")
+            time.sleep(3.0 * (attempt + 1))
+
+    return None
 
 
 def build_stats_payload(stat_rows):
@@ -379,9 +435,12 @@ def enrich_matches_from_apisports(matches, existing_by_id, standings_map):
                 detay["olay_sayisi"] = ev_count
                 detay["gol_dakikalari"] = goal_minutes
 
-            players_rows = _safe_get_response("/fixtures/players", {"fixture": fid})
-            if players_rows:
-                detay["oyuncular"] = players_rows
+            if ENABLE_PLAYERS and code in LIVE_CODES:
+                players_rows = _safe_get_response("/fixtures/players", {"fixture": fid})
+                if players_rows:
+                    detay["oyuncular"] = players_rows
+            elif old_detay.get("oyuncular") is not None:
+                detay["oyuncular"] = old_detay["oyuncular"]
 
         if old_detay.get("kadrolar") is not None:
             detay["kadrolar"] = old_detay["kadrolar"]
