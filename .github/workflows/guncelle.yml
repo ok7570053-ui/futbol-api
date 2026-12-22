@@ -1,19 +1,18 @@
-name: Maclari Guncelle
+name: Guncelle
 
 on:
   schedule:
-    - cron: "* * * * *"
+    - cron: "*/15 * * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  guncelle:
+  sync:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Depoyu cek
+      - name: Repo cek
         uses: actions/checkout@v4
 
       - name: Python kur
@@ -21,24 +20,24 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Bagimliliklari yukle
-        run: |
-          python -m pip install --upgrade pip
-          pip install requests
+      - name: Bagimliliklari kur
+        run: python -m pip install --upgrade pip requests
 
-      - name: Maclari guncelle
+      - name: Guncelle
         env:
-          PITCHAPI_KEY: ${{ secrets.PITCHAPI_KEY }}
+          APISPORTS_KEY: ${{ secrets.APISPORTS_KEY }}
+          FORCE_STANDINGS: ${{ github.event_name == 'workflow_dispatch' }}
+          STANDINGS_MAX_AGE_HOURS: "6"
         run: python guncelle.py
 
-      - name: Degisiklikleri kaydet
+      - name: Degisiklik varsa pushla
         run: |
-          git config --local user.email "action@github.com"
-          git config --local user.name "GitHub Action"
-          git add maclar.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add maclar.json standings.json
           if ! git diff --staged --quiet; then
-            git commit -m "chore: maclar.json guncellendi"
+            git commit -m "sync: maclar & standings (api-sports)"
             git push
           else
-            echo "Degisiklik yok, commit atlandi."
+            echo "Degisiklik yok, push atlandi."
           fi
