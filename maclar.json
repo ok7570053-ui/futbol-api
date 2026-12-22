@@ -69733,26 +69733,7 @@
       "istatistik_ozet": null,
       "istatistik_ham": null,
       "olay_sayisi": 13,
-      "gol_dakikalari": [
-        {
-          "dakika": 7,
-          "uzatma": null,
-          "takim": "Ümraniyespor",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 26,
-          "uzatma": null,
-          "takim": "Konyaspor",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 70,
-          "uzatma": null,
-          "takim": "Konyaspor",
-          "tur": "Penalty"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": null,
       "oyuncular": null,
       "sakatliklar": null,
@@ -69800,20 +69781,7 @@
       "istatistik_ozet": null,
       "istatistik_ham": null,
       "olay_sayisi": 17,
-      "gol_dakikalari": [
-        {
-          "dakika": 35,
-          "uzatma": null,
-          "takim": "Persik Kediri",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 72,
-          "uzatma": null,
-          "takim": "Persik Kediri",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": null,
       "oyuncular": null,
       "sakatliklar": null,
@@ -69861,38 +69829,7 @@
       "istatistik_ozet": null,
       "istatistik_ham": null,
       "olay_sayisi": 13,
-      "gol_dakikalari": [
-        {
-          "dakika": 3,
-          "uzatma": null,
-          "takim": "Persija",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 45,
-          "uzatma": 2,
-          "takim": "Persija",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 63,
-          "uzatma": null,
-          "takim": "Persijap",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 70,
-          "uzatma": null,
-          "takim": "Persija",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 90,
-          "uzatma": 1,
-          "takim": "Persija",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": null,
       "oyuncular": null,
       "sakatliklar": null,
@@ -70138,14 +70075,7 @@
         ]
       },
       "olay_sayisi": 16,
-      "gol_dakikalari": [
-        {
-          "dakika": 89,
-          "uzatma": null,
-          "takim": "Chiangrai United",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": [
         {
           "team": {
@@ -73244,38 +73174,7 @@
       "istatistik_ozet": null,
       "istatistik_ham": null,
       "olay_sayisi": 17,
-      "gol_dakikalari": [
-        {
-          "dakika": 3,
-          "uzatma": null,
-          "takim": "Al Zulfi",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 17,
-          "uzatma": null,
-          "takim": "Al Zulfi",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 44,
-          "uzatma": null,
-          "takim": "Al Okhdood",
-          "tur": "Penalty"
-        },
-        {
-          "dakika": 84,
-          "uzatma": null,
-          "takim": "Al Zulfi",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 87,
-          "uzatma": null,
-          "takim": "Al Okhdood",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": null,
       "oyuncular": null,
       "sakatliklar": null,
@@ -73323,26 +73222,7 @@
       "istatistik_ozet": null,
       "istatistik_ham": null,
       "olay_sayisi": 14,
-      "gol_dakikalari": [
-        {
-          "dakika": 11,
-          "uzatma": null,
-          "takim": "Al-Raed",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 62,
-          "uzatma": null,
-          "takim": "Al Jandal",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 90,
-          "uzatma": 6,
-          "takim": "Al-Raed",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": null,
       "oyuncular": null,
       "sakatliklar": null,
@@ -73390,20 +73270,7 @@
       "istatistik_ozet": null,
       "istatistik_ham": null,
       "olay_sayisi": 2,
-      "gol_dakikalari": [
-        {
-          "dakika": 21,
-          "uzatma": null,
-          "takim": "Smail",
-          "tur": "Missed Penalty"
-        },
-        {
-          "dakika": 53,
-          "uzatma": null,
-          "takim": "Smail",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": null,
       "oyuncular": null,
       "sakatliklar": null,
@@ -73640,74 +73507,7 @@
       "istatistik_ozet": null,
       "istatistik_ham": null,
       "olay_sayisi": 11,
-      "gol_dakikalari": [
-        {
-          "dakika": 17,
-          "uzatma": null,
-          "takim": "Wigan Athletic U21",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 22,
-          "uzatma": null,
-          "takim": "Bolton Wanderers Res.",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 33,
-          "uzatma": null,
-          "takim": "Bolton Wanderers Res.",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 40,
-          "uzatma": null,
-          "takim": "Wigan Athletic U21",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 60,
-          "uzatma": null,
-          "takim": "Wigan Athletic U21",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 66,
-          "uzatma": null,
-          "takim": "Wigan Athletic U21",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 69,
-          "uzatma": null,
-          "takim": "Wigan Athletic U21",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 77,
-          "uzatma": null,
-          "takim": "Bolton Wanderers Res.",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 84,
-          "uzatma": null,
-          "takim": "Bolton Wanderers Res.",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 88,
-          "uzatma": null,
-          "takim": "Bolton Wanderers Res.",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 90,
-          "uzatma": 3,
-          "takim": "Bolton Wanderers Res.",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": null,
       "oyuncular": null,
       "sakatliklar": null,
@@ -73755,20 +73555,7 @@
       "istatistik_ozet": null,
       "istatistik_ham": null,
       "olay_sayisi": 2,
-      "gol_dakikalari": [
-        {
-          "dakika": 27,
-          "uzatma": null,
-          "takim": "Huddersfield Town U21",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 36,
-          "uzatma": null,
-          "takim": "Huddersfield Town U21",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": null,
       "oyuncular": null,
       "sakatliklar": null,
@@ -73816,26 +73603,7 @@
       "istatistik_ozet": null,
       "istatistik_ham": null,
       "olay_sayisi": 3,
-      "gol_dakikalari": [
-        {
-          "dakika": 16,
-          "uzatma": null,
-          "takim": "Sheffield Wednesday U21",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 77,
-          "uzatma": null,
-          "takim": "Peterborough United U21",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 86,
-          "uzatma": null,
-          "takim": "Peterborough United U21",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": null,
       "oyuncular": null,
       "sakatliklar": null,
@@ -74123,26 +73891,7 @@
       "istatistik_ozet": null,
       "istatistik_ham": null,
       "olay_sayisi": 17,
-      "gol_dakikalari": [
-        {
-          "dakika": 8,
-          "uzatma": null,
-          "takim": "ES Tunis",
-          "tur": "Penalty"
-        },
-        {
-          "dakika": 45,
-          "uzatma": 1,
-          "takim": "ES Tunis",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 77,
-          "uzatma": null,
-          "takim": "ES Tunis",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": null,
       "oyuncular": null,
       "sakatliklar": null,
@@ -74190,26 +73939,7 @@
       "istatistik_ozet": null,
       "istatistik_ham": null,
       "olay_sayisi": 3,
-      "gol_dakikalari": [
-        {
-          "dakika": 40,
-          "uzatma": null,
-          "takim": "Jendouba Sport",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 45,
-          "uzatma": null,
-          "takim": "Jendouba Sport",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 83,
-          "uzatma": null,
-          "takim": "Jendouba Sport",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": null,
       "oyuncular": null,
       "sakatliklar": null,
@@ -74257,26 +73987,7 @@
       "istatistik_ozet": null,
       "istatistik_ham": null,
       "olay_sayisi": 4,
-      "gol_dakikalari": [
-        {
-          "dakika": 8,
-          "uzatma": null,
-          "takim": "Olympique du Kef",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 24,
-          "uzatma": null,
-          "takim": "Olympique du Kef",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 71,
-          "uzatma": null,
-          "takim": "Kalaâ Sport",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": null,
       "oyuncular": null,
       "sakatliklar": null,
@@ -74324,14 +74035,7 @@
       "istatistik_ozet": null,
       "istatistik_ham": null,
       "olay_sayisi": 1,
-      "gol_dakikalari": [
-        {
-          "dakika": 80,
-          "uzatma": null,
-          "takim": "Korba",
-          "tur": "Penalty"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": null,
       "oyuncular": null,
       "sakatliklar": null,
@@ -74475,20 +74179,7 @@
       "istatistik_ozet": null,
       "istatistik_ham": null,
       "olay_sayisi": 2,
-      "gol_dakikalari": [
-        {
-          "dakika": 2,
-          "uzatma": null,
-          "takim": "Stade Gabesien",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 90,
-          "uzatma": 6,
-          "takim": "JS Kairouanaise",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": null,
       "oyuncular": null,
       "sakatliklar": null,
@@ -74536,26 +74227,7 @@
       "istatistik_ozet": null,
       "istatistik_ham": null,
       "olay_sayisi": 3,
-      "gol_dakikalari": [
-        {
-          "dakika": 13,
-          "uzatma": null,
-          "takim": "Express",
-          "tur": "Penalty"
-        },
-        {
-          "dakika": 16,
-          "uzatma": null,
-          "takim": "Maroons",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 53,
-          "uzatma": null,
-          "takim": "Maroons",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": null,
       "oyuncular": null,
       "sakatliklar": null,
@@ -74603,14 +74275,7 @@
       "istatistik_ozet": null,
       "istatistik_ham": null,
       "olay_sayisi": 2,
-      "gol_dakikalari": [
-        {
-          "dakika": 62,
-          "uzatma": null,
-          "takim": "Mbarara City",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": null,
       "oyuncular": null,
       "sakatliklar": null,
@@ -74658,14 +74323,7 @@
       "istatistik_ozet": null,
       "istatistik_ham": null,
       "olay_sayisi": 1,
-      "gol_dakikalari": [
-        {
-          "dakika": 87,
-          "uzatma": null,
-          "takim": "URA",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": null,
       "oyuncular": null,
       "sakatliklar": null,
@@ -74713,44 +74371,7 @@
       "istatistik_ozet": null,
       "istatistik_ham": null,
       "olay_sayisi": 6,
-      "gol_dakikalari": [
-        {
-          "dakika": 9,
-          "uzatma": null,
-          "takim": "Dhofar",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 21,
-          "uzatma": null,
-          "takim": "Dhofar",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 34,
-          "uzatma": null,
-          "takim": "Bahla",
-          "tur": "Penalty"
-        },
-        {
-          "dakika": 48,
-          "uzatma": null,
-          "takim": "Bahla",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 67,
-          "uzatma": null,
-          "takim": "Bahla",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 76,
-          "uzatma": null,
-          "takim": "Dhofar",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": null,
       "oyuncular": null,
       "sakatliklar": null,
@@ -74798,56 +74419,7 @@
       "istatistik_ozet": null,
       "istatistik_ham": null,
       "olay_sayisi": 23,
-      "gol_dakikalari": [
-        {
-          "dakika": 9,
-          "uzatma": null,
-          "takim": "Kasımpaşa",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 49,
-          "uzatma": null,
-          "takim": "Kasımpaşa",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 54,
-          "uzatma": null,
-          "takim": "Kasımpaşa",
-          "tur": "Own Goal"
-        },
-        {
-          "dakika": 69,
-          "uzatma": null,
-          "takim": "Kasımpaşa",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 72,
-          "uzatma": null,
-          "takim": "Yeşilyurt Belediyespor",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 86,
-          "uzatma": null,
-          "takim": "Yeşilyurt Belediyespor",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 87,
-          "uzatma": null,
-          "takim": "Yeşilyurt Belediyespor",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 90,
-          "uzatma": 4,
-          "takim": "Kasımpaşa",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": null,
       "oyuncular": null,
       "sakatliklar": null,
@@ -75117,26 +74689,7 @@
         ]
       },
       "olay_sayisi": 16,
-      "gol_dakikalari": [
-        {
-          "dakika": 7,
-          "uzatma": null,
-          "takim": "Goa",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 45,
-          "uzatma": 4,
-          "takim": "Goa",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 51,
-          "uzatma": null,
-          "takim": "ATK Mohun Bagan",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": [
         {
           "team": {
@@ -78328,26 +77881,7 @@
       "istatistik_ozet": null,
       "istatistik_ham": null,
       "olay_sayisi": 13,
-      "gol_dakikalari": [
-        {
-          "dakika": 54,
-          "uzatma": null,
-          "takim": "Sumqayıt",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 83,
-          "uzatma": null,
-          "takim": "Sumqayıt",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 90,
-          "uzatma": null,
-          "takim": "Kapaz",
-          "tur": "Missed Penalty"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": null,
       "oyuncular": null,
       "sakatliklar": null,
@@ -81768,26 +81302,7 @@
         ]
       },
       "olay_sayisi": 18,
-      "gol_dakikalari": [
-        {
-          "dakika": 57,
-          "uzatma": null,
-          "takim": "Enppi",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 78,
-          "uzatma": null,
-          "takim": "Asyut Petrol",
-          "tur": "Own Goal"
-        },
-        {
-          "dakika": 87,
-          "uzatma": null,
-          "takim": "Enppi",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": [
         {
           "team": {
@@ -84813,26 +84328,7 @@
       "istatistik_ozet": null,
       "istatistik_ham": null,
       "olay_sayisi": 3,
-      "gol_dakikalari": [
-        {
-          "dakika": 5,
-          "uzatma": null,
-          "takim": "Vizela U23",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 12,
-          "uzatma": null,
-          "takim": "Estoril U23",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 29,
-          "uzatma": null,
-          "takim": "Estoril U23",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": null,
       "oyuncular": null,
       "sakatliklar": null,
@@ -84928,50 +84424,7 @@
       "istatistik_ozet": null,
       "istatistik_ham": null,
       "olay_sayisi": 8,
-      "gol_dakikalari": [
-        {
-          "dakika": 9,
-          "uzatma": null,
-          "takim": "Sporting CP U23",
-          "tur": "Penalty"
-        },
-        {
-          "dakika": 20,
-          "uzatma": null,
-          "takim": "Felgueiras U23",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 22,
-          "uzatma": null,
-          "takim": "Sporting CP U23",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 24,
-          "uzatma": null,
-          "takim": "Felgueiras U23",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 44,
-          "uzatma": null,
-          "takim": "Sporting CP U23",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 68,
-          "uzatma": null,
-          "takim": "Felgueiras U23",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 75,
-          "uzatma": null,
-          "takim": "Felgueiras U23",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": null,
       "oyuncular": null,
       "sakatliklar": null,
@@ -85019,26 +84472,7 @@
       "istatistik_ozet": null,
       "istatistik_ham": null,
       "olay_sayisi": 3,
-      "gol_dakikalari": [
-        {
-          "dakika": 56,
-          "uzatma": null,
-          "takim": "Gil Vicente U23",
-          "tur": "Penalty"
-        },
-        {
-          "dakika": 65,
-          "uzatma": null,
-          "takim": "Benfica U23",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 89,
-          "uzatma": null,
-          "takim": "Benfica U23",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": null,
       "oyuncular": null,
       "sakatliklar": null,
@@ -85086,38 +84520,7 @@
       "istatistik_ozet": null,
       "istatistik_ham": null,
       "olay_sayisi": 5,
-      "gol_dakikalari": [
-        {
-          "dakika": 29,
-          "uzatma": null,
-          "takim": "Moreirense U23",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 44,
-          "uzatma": null,
-          "takim": "Moreirense U23",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 85,
-          "uzatma": null,
-          "takim": "Moreirense U23",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 89,
-          "uzatma": null,
-          "takim": "União Leiria U23",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 90,
-          "uzatma": 1,
-          "takim": "União Leiria U23",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": null,
       "oyuncular": null,
       "sakatliklar": null,
@@ -85165,14 +84568,7 @@
       "istatistik_ozet": null,
       "istatistik_ham": null,
       "olay_sayisi": 1,
-      "gol_dakikalari": [
-        {
-          "dakika": 35,
-          "uzatma": null,
-          "takim": "Santa Clara U23",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": null,
       "oyuncular": null,
       "sakatliklar": null,
@@ -85220,44 +84616,7 @@
       "istatistik_ozet": null,
       "istatistik_ham": null,
       "olay_sayisi": 7,
-      "gol_dakikalari": [
-        {
-          "dakika": 37,
-          "uzatma": null,
-          "takim": "Torreense U23",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 45,
-          "uzatma": null,
-          "takim": "Torreense U23",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 86,
-          "uzatma": null,
-          "takim": "Torreense U23",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 89,
-          "uzatma": null,
-          "takim": "Marítimo U23",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 90,
-          "uzatma": 5,
-          "takim": "Torreense U23",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 90,
-          "uzatma": 8,
-          "takim": "Torreense U23",
-          "tur": "Missed Penalty"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": null,
       "oyuncular": null,
       "sakatliklar": null,
@@ -85305,32 +84664,7 @@
       "istatistik_ozet": null,
       "istatistik_ham": null,
       "olay_sayisi": 19,
-      "gol_dakikalari": [
-        {
-          "dakika": 23,
-          "uzatma": null,
-          "takim": "Adana 01 FK",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 49,
-          "uzatma": null,
-          "takim": "Amed",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 70,
-          "uzatma": null,
-          "takim": "Amed",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 90,
-          "uzatma": 2,
-          "takim": "Amed",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": null,
       "oyuncular": null,
       "sakatliklar": null,
@@ -85378,26 +84712,7 @@
       "istatistik_ozet": null,
       "istatistik_ham": null,
       "olay_sayisi": 15,
-      "gol_dakikalari": [
-        {
-          "dakika": 26,
-          "uzatma": null,
-          "takim": "Jeddah Club",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 79,
-          "uzatma": null,
-          "takim": "Al Anwar",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 89,
-          "uzatma": null,
-          "takim": "Jeddah Club",
-          "tur": "Penalty"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": null,
       "oyuncular": null,
       "sakatliklar": null,
@@ -85445,20 +84760,7 @@
       "istatistik_ozet": null,
       "istatistik_ham": null,
       "olay_sayisi": 2,
-      "gol_dakikalari": [
-        {
-          "dakika": 12,
-          "uzatma": null,
-          "takim": "Al Seeb",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 66,
-          "uzatma": null,
-          "takim": "Al Seeb",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": null,
       "oyuncular": null,
       "sakatliklar": null,
@@ -85506,20 +84808,7 @@
       "istatistik_ozet": null,
       "istatistik_ham": null,
       "olay_sayisi": 23,
-      "gol_dakikalari": [
-        {
-          "dakika": 40,
-          "uzatma": null,
-          "takim": "Başakşehir",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 49,
-          "uzatma": null,
-          "takim": "Başakşehir",
-          "tur": "Penalty"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": null,
       "oyuncular": null,
       "sakatliklar": null,
@@ -85567,38 +84856,7 @@
       "istatistik_ozet": null,
       "istatistik_ham": null,
       "olay_sayisi": 5,
-      "gol_dakikalari": [
-        {
-          "dakika": 43,
-          "uzatma": null,
-          "takim": "AC Douane",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 62,
-          "uzatma": null,
-          "takim": "AC Douane",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 64,
-          "uzatma": null,
-          "takim": "Armée",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 73,
-          "uzatma": null,
-          "takim": "Armée",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 90,
-          "uzatma": 1,
-          "takim": "AC Douane",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": null,
       "oyuncular": null,
       "sakatliklar": null,
@@ -85646,20 +84904,7 @@
       "istatistik_ozet": null,
       "istatistik_ham": null,
       "olay_sayisi": 2,
-      "gol_dakikalari": [
-        {
-          "dakika": 44,
-          "uzatma": null,
-          "takim": "Al Ittihad",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 90,
-          "uzatma": 4,
-          "takim": "Al Ittihad",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": null,
       "oyuncular": null,
       "sakatliklar": null,
@@ -85755,50 +85000,7 @@
       "istatistik_ozet": null,
       "istatistik_ham": null,
       "olay_sayisi": 20,
-      "gol_dakikalari": [
-        {
-          "dakika": 5,
-          "uzatma": null,
-          "takim": "Fenerbahçe",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 25,
-          "uzatma": null,
-          "takim": "24 Erzincanspor",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 31,
-          "uzatma": null,
-          "takim": "Fenerbahçe",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 40,
-          "uzatma": null,
-          "takim": "Fenerbahçe",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 47,
-          "uzatma": null,
-          "takim": "Fenerbahçe",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 57,
-          "uzatma": null,
-          "takim": "Fenerbahçe",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 68,
-          "uzatma": null,
-          "takim": "Fenerbahçe",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": null,
       "oyuncular": null,
       "sakatliklar": null,
@@ -86056,20 +85258,7 @@
         ]
       },
       "olay_sayisi": 15,
-      "gol_dakikalari": [
-        {
-          "dakika": 48,
-          "uzatma": null,
-          "takim": "El Mokawloon",
-          "tur": "Own Goal"
-        },
-        {
-          "dakika": 75,
-          "uzatma": null,
-          "takim": "Ghazl El Mehalla",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": [
         {
           "team": {
@@ -89220,32 +88409,7 @@
         ]
       },
       "olay_sayisi": 19,
-      "gol_dakikalari": [
-        {
-          "dakika": 20,
-          "uzatma": null,
-          "takim": "National Bank of Egypt",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 75,
-          "uzatma": null,
-          "takim": "National Bank of Egypt",
-          "tur": "Penalty"
-        },
-        {
-          "dakika": 85,
-          "uzatma": null,
-          "takim": "Olympic El Qanah",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 90,
-          "uzatma": 1,
-          "takim": "Olympic El Qanah",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": [
         {
           "team": {
@@ -92385,26 +91549,7 @@
         ]
       },
       "olay_sayisi": 18,
-      "gol_dakikalari": [
-        {
-          "dakika": 69,
-          "uzatma": null,
-          "takim": "FC Porto B",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 71,
-          "uzatma": null,
-          "takim": "Sporting CP B",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 90,
-          "uzatma": 4,
-          "takim": "Sporting CP B",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": [
         {
           "team": {
@@ -92924,8 +92069,8 @@
     "saat_tr": "21:45",
     "tarih_saat_utc": "2026-12-22T21:45:00+03:00",
     "durum_kod": "2H",
-    "durum": "Canli (70')",
-    "dakika": 70,
+    "durum": "Canli (86')",
+    "dakika": 86,
     "ev_id": 217,
     "dep_id": 238,
     "ev_sahibi": "SC Braga",
@@ -92933,10 +92078,10 @@
     "ev_logo": "https://media.api-sports.io/football/teams/217.png",
     "dep_logo": "https://media.api-sports.io/football/teams/238.png",
     "hakem": "Joao Goncalves",
-    "skor_yazi": "1 - 1",
+    "skor_yazi": "2 - 1",
     "iy_skor_yaz": "1 - 0",
     "skor": {
-      "ev": 1,
+      "ev": 2,
       "deplasman": 1,
       "iy_ev": 1,
       "iy_deplasman": 0
@@ -93161,20 +92306,7 @@
         ]
       },
       "olay_sayisi": 5,
-      "gol_dakikalari": [
-        {
-          "dakika": 44,
-          "uzatma": null,
-          "takim": "SC Braga",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 69,
-          "uzatma": null,
-          "takim": "Academico Viseu",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": [
         {
           "team": {
@@ -96682,8 +95814,8 @@
     "saat_tr": "22:00",
     "tarih_saat_utc": "2026-12-22T22:00:00+03:00",
     "durum_kod": "2H",
-    "durum": "Canli (48')",
-    "dakika": 48,
+    "durum": "Canli (64')",
+    "dakika": 64,
     "ev_id": 904,
     "dep_id": 918,
     "ev_sahibi": "CR Belouizdad",
@@ -96691,10 +95823,10 @@
     "ev_logo": "https://media.api-sports.io/football/teams/904.png",
     "dep_logo": "https://media.api-sports.io/football/teams/918.png",
     "hakem": null,
-    "skor_yazi": "0 - 1",
+    "skor_yazi": "1 - 1",
     "iy_skor_yaz": "0 - 0",
     "skor": {
-      "ev": 0,
+      "ev": 1,
       "deplasman": 1,
       "iy_ev": 0,
       "iy_deplasman": 0
@@ -96709,14 +95841,7 @@
       "istatistik_ozet": null,
       "istatistik_ham": null,
       "olay_sayisi": 2,
-      "gol_dakikalari": [
-        {
-          "dakika": 46,
-          "uzatma": null,
-          "takim": "JS Kabylie",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": [
         {
           "team": {
@@ -97485,8 +96610,8 @@
     "saat_tr": "22:00",
     "tarih_saat_utc": "2026-12-22T22:00:00+03:00",
     "durum_kod": "2H",
-    "durum": "Canli (55')",
-    "dakika": 55,
+    "durum": "Canli (71')",
+    "dakika": 71,
     "ev_id": 1369,
     "dep_id": 46,
     "ev_sahibi": "Barnet",
@@ -97494,11 +96619,11 @@
     "ev_logo": "https://media.api-sports.io/football/teams/1369.png",
     "dep_logo": "https://media.api-sports.io/football/teams/46.png",
     "hakem": "Abigail Byrne",
-    "skor_yazi": "1 - 3",
+    "skor_yazi": "1 - 5",
     "iy_skor_yaz": "0 - 2",
     "skor": {
       "ev": 1,
-      "deplasman": 3,
+      "deplasman": 5,
       "iy_ev": 0,
       "iy_deplasman": 2
     },
@@ -97722,38 +96847,7 @@
         ]
       },
       "olay_sayisi": 9,
-      "gol_dakikalari": [
-        {
-          "dakika": 19,
-          "uzatma": null,
-          "takim": "Leicester",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 38,
-          "uzatma": null,
-          "takim": "Leicester",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 46,
-          "uzatma": null,
-          "takim": "Barnet",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 50,
-          "uzatma": null,
-          "takim": "Leicester",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 55,
-          "uzatma": null,
-          "takim": "Leicester",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": [
         {
           "team": {
@@ -100458,8 +99552,8 @@
     "saat_tr": "22:00",
     "tarih_saat_utc": "2026-12-22T22:00:00+03:00",
     "durum_kod": "2H",
-    "durum": "Canli (55')",
-    "dakika": 55,
+    "durum": "Canli (71')",
+    "dakika": 71,
     "ev_id": 20082,
     "dep_id": 11911,
     "ev_sahibi": "Charlton Athletic U21",
@@ -100467,11 +99561,11 @@
     "ev_logo": "https://media.api-sports.io/football/teams/20082.png",
     "dep_logo": "https://media.api-sports.io/football/teams/11911.png",
     "hakem": null,
-    "skor_yazi": "0 - 0",
+    "skor_yazi": "0 - 1",
     "iy_skor_yaz": "0 - 0",
     "skor": {
       "ev": 0,
-      "deplasman": 0,
+      "deplasman": 1,
       "iy_ev": 0,
       "iy_deplasman": 0
     },
@@ -100484,8 +99578,15 @@
       "xgot_dep": null,
       "istatistik_ozet": null,
       "istatistik_ham": null,
-      "olay_sayisi": null,
-      "gol_dakikalari": [],
+      "olay_sayisi": 1,
+      "gol_dakikalari": [
+        {
+          "dakika": 63,
+          "uzatma": null,
+          "takim": "Stoke City U21",
+          "tur": "Normal Goal"
+        }
+      ],
       "kadrolar": null,
       "oyuncular": null,
       "sakatliklar": null,
@@ -100647,8 +99748,8 @@
     "saat_tr": "22:00",
     "tarih_saat_utc": "2026-12-22T22:00:00+03:00",
     "durum_kod": "2H",
-    "durum": "Canli (51')",
-    "dakika": 51,
+    "durum": "Canli (67')",
+    "dakika": 67,
     "ev_id": 1359,
     "dep_id": 17000,
     "ev_sahibi": "Luton",
@@ -100656,10 +99757,10 @@
     "ev_logo": "https://media.api-sports.io/football/teams/1359.png",
     "dep_logo": "https://media.api-sports.io/football/teams/17000.png",
     "hakem": "Isaac Searle",
-    "skor_yazi": "2 - 0",
+    "skor_yazi": "4 - 0",
     "iy_skor_yaz": "2 - 0",
     "skor": {
-      "ev": 2,
+      "ev": 4,
       "deplasman": 0,
       "iy_ev": 2,
       "iy_deplasman": 0
@@ -100884,20 +99985,7 @@
         ]
       },
       "olay_sayisi": 6,
-      "gol_dakikalari": [
-        {
-          "dakika": 18,
-          "uzatma": null,
-          "takim": "Luton",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 21,
-          "uzatma": null,
-          "takim": "Luton",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": [
         {
           "team": {
@@ -103674,8 +102762,8 @@
     "saat_tr": "22:00",
     "tarih_saat_utc": "2026-12-22T22:00:00+03:00",
     "durum_kod": "2H",
-    "durum": "Canli (55')",
-    "dakika": 55,
+    "durum": "Canli (71')",
+    "dakika": 71,
     "ev_id": 1376,
     "dep_id": 1356,
     "ev_sahibi": "Notts County",
@@ -103899,20 +102987,7 @@
         ]
       },
       "olay_sayisi": 5,
-      "gol_dakikalari": [
-        {
-          "dakika": 32,
-          "uzatma": null,
-          "takim": "Notts County",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 50,
-          "uzatma": null,
-          "takim": "Blackpool",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": [
         {
           "team": {
@@ -106611,8 +105686,8 @@
     "saat_tr": "22:00",
     "tarih_saat_utc": "2026-12-22T22:00:00+03:00",
     "durum_kod": "2H",
-    "durum": "Canli (55')",
-    "dakika": 55,
+    "durum": "Canli (71')",
+    "dakika": 71,
     "ev_id": 7203,
     "dep_id": 20095,
     "ev_sahibi": "West Ham United U21",
@@ -106638,14 +105713,7 @@
       "istatistik_ozet": null,
       "istatistik_ham": null,
       "olay_sayisi": 1,
-      "gol_dakikalari": [
-        {
-          "dakika": 4,
-          "uzatma": null,
-          "takim": "West Ham United U21",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": null,
       "oyuncular": null,
       "sakatliklar": null,
@@ -106807,8 +105875,8 @@
     "saat_tr": "22:00",
     "tarih_saat_utc": "2026-12-22T22:00:00+03:00",
     "durum_kod": "2H",
-    "durum": "Canli (54')",
-    "dakika": 54,
+    "durum": "Canli (70')",
+    "dakika": 70,
     "ev_id": 1358,
     "dep_id": 7189,
     "ev_sahibi": "Wycombe",
@@ -106816,11 +105884,11 @@
     "ev_logo": "https://media.api-sports.io/football/teams/1358.png",
     "dep_logo": "https://media.api-sports.io/football/teams/7189.png",
     "hakem": "Heaslip Emily",
-    "skor_yazi": "3 - 0",
+    "skor_yazi": "3 - 1",
     "iy_skor_yaz": "3 - 0",
     "skor": {
       "ev": 3,
-      "deplasman": 0,
+      "deplasman": 1,
       "iy_ev": 3,
       "iy_deplasman": 0
     },
@@ -107044,26 +106112,7 @@
         ]
       },
       "olay_sayisi": 4,
-      "gol_dakikalari": [
-        {
-          "dakika": 18,
-          "uzatma": null,
-          "takim": "Wycombe",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 43,
-          "uzatma": null,
-          "takim": "Wycombe",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 45,
-          "uzatma": 1,
-          "takim": "Wycombe",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": [
         {
           "team": {
@@ -109841,8 +108890,8 @@
     "saat_tr": "22:45",
     "tarih_saat_utc": "2026-12-22T22:45:00+03:00",
     "durum_kod": "1H",
-    "durum": "Canli (27')",
-    "dakika": 27,
+    "durum": "Canli (43')",
+    "dakika": 43,
     "ev_id": 1374,
     "dep_id": 1373,
     "ev_sahibi": "Mansfield Town",
@@ -109850,12 +108899,12 @@
     "ev_logo": "https://media.api-sports.io/football/teams/1374.png",
     "dep_logo": "https://media.api-sports.io/football/teams/1373.png",
     "hakem": "Ben Toner",
-    "skor_yazi": "0 - 0",
-    "iy_skor_yaz": "0 - 0",
+    "skor_yazi": "1 - 0",
+    "iy_skor_yaz": "1 - 0",
     "skor": {
-      "ev": 0,
+      "ev": 1,
       "deplasman": 0,
-      "iy_ev": 0,
+      "iy_ev": 1,
       "iy_deplasman": 0
     },
     "ev_istatistik": null,
@@ -110078,14 +109127,7 @@
         ]
       },
       "olay_sayisi": 1,
-      "gol_dakikalari": [
-        {
-          "dakika": 30,
-          "uzatma": null,
-          "takim": "Mansfield Town",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": [
         {
           "team": {
@@ -113564,8 +112606,8 @@
     "saat_tr": "22:45",
     "tarih_saat_utc": "2026-12-22T22:45:00+03:00",
     "durum_kod": "1H",
-    "durum": "Canli (23')",
-    "dakika": 23,
+    "durum": "Canli (39')",
+    "dakika": 39,
     "ev_id": 4711,
     "dep_id": 7226,
     "ev_sahibi": "Taunton Town",
@@ -113573,13 +112615,13 @@
     "ev_logo": "https://media.api-sports.io/football/teams/4711.png",
     "dep_logo": "https://media.api-sports.io/football/teams/7226.png",
     "hakem": null,
-    "skor_yazi": "0 - 0",
-    "iy_skor_yaz": "0 - 0",
+    "skor_yazi": "0 - 1",
+    "iy_skor_yaz": "0 - 1",
     "skor": {
       "ev": 0,
-      "deplasman": 0,
+      "deplasman": 1,
       "iy_ev": 0,
-      "iy_deplasman": 0
+      "iy_deplasman": 1
     },
     "ev_istatistik": null,
     "dep_istatistik": null,
@@ -114362,8 +113404,8 @@
     "saat_tr": "22:45",
     "tarih_saat_utc": "2026-12-22T22:45:00+03:00",
     "durum_kod": "1H",
-    "durum": "Canli (24')",
-    "dakika": 24,
+    "durum": "Canli (40')",
+    "dakika": 40,
     "ev_id": 356,
     "dep_id": 2194,
     "ev_sahibi": "Caernarfon Town",
@@ -114389,26 +113431,7 @@
       "istatistik_ozet": null,
       "istatistik_ham": null,
       "olay_sayisi": 5,
-      "gol_dakikalari": [
-        {
-          "dakika": 18,
-          "uzatma": null,
-          "takim": "Caernarfon Town",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 49,
-          "uzatma": null,
-          "takim": "Haverfordwest County AFC",
-          "tur": "Normal Goal"
-        },
-        {
-          "dakika": 53,
-          "uzatma": null,
-          "takim": "Haverfordwest County AFC",
-          "tur": "Normal Goal"
-        }
-      ],
+      "gol_dakikalari": [],
       "kadrolar": [
         {
           "team": {
@@ -115141,8 +114164,8 @@
     "saat_tr": "23:00",
     "tarih_saat_utc": "2026-12-22T23:00:00+03:00",
     "durum_kod": "1H",
-    "durum": "Canli (9')",
-    "dakika": 9,
+    "durum": "Canli (25')",
+    "dakika": 25,
     "ev_id": 505,
     "dep_id": 487,
     "ev_sahibi": "Inter",
