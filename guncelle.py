@@ -1,3 +1,4 @@
+from collections import Counter
 import json
 import os
 import re
@@ -118,7 +119,7 @@ def _safe_get_response(path, params=None):
             timeout=25,
         )
         if resp.status_code != 200:
-            print(f"[WARN] API-Sports HTTP {resp.status_code} ({path}): {resp.text[:200]}")
+            print(f"[WARN] API-Sports HTTP {resp.status_code} ({path}): {resp.text[:250]}")
             return None
         payload = resp.json()
         errors = payload.get("errors")
@@ -153,9 +154,6 @@ def build_stats_payload(stat_rows):
     xg_dep = (ozet.get("expected_goals") or {}).get("deplasman")
     if xg_dep is None:
         xg_dep = (ozet.get("xg") or {}).get("deplasman")
-
-    xgot_ev = (ozet.get("goals_prevented") or {}).get("ev")
-    xgot_dep = (ozet.get("goals_prevented") or {}).get("deplasman")
 
     ham = {
         "ev": home_stats,
@@ -208,7 +206,7 @@ def fetch_odds_internal(fixture_id):
     }
 
 
-def format_fixture(item, target_date_str, prev_date_str):
+def format_fixture(item, target_date_str, prev_date_str, forced_day=None):
     if not isinstance(item, dict):
         return None
     fixture = item.get("fixture") or {}
@@ -233,7 +231,7 @@ def format_fixture(item, target_date_str, prev_date_str):
     if not should_include_match(dt_tr, target_date_str, prev_date_str):
         return None
 
-    match_date_tr = dt_tr.strftime("%Y-%m-%d")
+    match_date_tr = forced_day or dt_tr.strftime("%Y-%m-%d")
 
     comp_id = league.get("id")
     comp_name = league.get("name")
@@ -363,7 +361,6 @@ def enrich_matches_from_apisports(matches, existing_by_id, standings_map):
 
         code = str(m.get("durum_kod") or "").upper()
 
-        # 1. İstatistikler + xG + olaylar (sadece canlı veya bitmiş maçlarda)
         if code in STATS_ELIGIBLE_CODES:
             stat_rows = _safe_get_response("/fixtures/statistics", {"fixture": fid})
             ozet, ham, xg_ev, xg_dep = build_stats_payload(stat_rows)
@@ -386,7 +383,6 @@ def enrich_matches_from_apisports(matches, existing_by_id, standings_map):
             if players_rows:
                 detay["oyuncular"] = players_rows
 
-        # 2. Kadrolar (yoksa ve maç başladıysa/yakınsa)
         if old_detay.get("kadrolar") is not None:
             detay["kadrolar"] = old_detay["kadrolar"]
         elif code in STATS_ELIGIBLE_CODES:
@@ -394,7 +390,6 @@ def enrich_matches_from_apisports(matches, existing_by_id, standings_map):
             if lineups_rows:
                 detay["kadrolar"] = lineups_rows
 
-        # 3. Sakatlık / cezalılar (yoksa çek)
         if old_detay.get("sakatliklar") is not None:
             detay["sakatliklar"] = old_detay["sakatliklar"]
         elif code == "NS" or code in LIVE_CODES:
@@ -402,7 +397,6 @@ def enrich_matches_from_apisports(matches, existing_by_id, standings_map):
             if inj_rows:
                 detay["sakatliklar"] = inj_rows
 
-        # 4. İç tahmin/Monte Carlo motoru için oranlar (UI'da gösterilmez)
         if old_detay.get("oranlar") is not None:
             detay["oranlar"] = old_detay["oranlar"]
         elif code == "NS":
@@ -410,7 +404,6 @@ def enrich_matches_from_apisports(matches, existing_by_id, standings_map):
             if odds_payload:
                 detay["oranlar"] = odds_payload
 
-        # 5. H2H (yoksa ve ev/dep ID varsa)
         if old_detay.get("h2h") is not None:
             detay["h2h"] = old_detay["h2h"]
         elif m.get("ev_id") and m.get("dep_id") and code in {"NS"} | LIVE_CODES:
@@ -510,31 +503,31 @@ def fetch_matches(target_date_str, prev_date_str, now_tr, existing_by_id, standi
         print("UYARI: APISPORTS_KEY ortam degiskeni bulunamadi.")
         return []
 
-    all_raw = []
+    matches = []
     seen_ids = set()
     any_success = False
 
     for d_str in (prev_date_str, target_date_str):
         day_fixtures = _safe_get_response("/fixtures", {"date": d_str, "timezone": "Europe/Istanbul"})
+        raw_count = 0 if day_fixtures is None else len(day_fixtures)
+        print(f"[DEBUG] {d_str} -> {raw_count} raw fixture")
         if day_fixtures is None:
             continue
         any_success = True
         for item in day_fixtures:
-            if isinstance(item, dict):
-                fid = (item.get("fixture") or {}).get("id")
-                key = str(fid) if fid is not None else json.dumps(item, sort_keys=True, default=str)
-                if key not in seen_ids:
-                    seen_ids.add(key)
-                    all_raw.append(item)
+            if not isinstance(item, dict):
+                continue
+            fid = (item.get("fixture") or {}).get("id")
+            key = str(fid) if fid is not None else json.dumps(item, sort_keys=True, default=str)
+            if key in seen_ids:
+                continue
+            seen_ids.add(key)
+            formatted = format_fixture(item, target_date_str, prev_date_str, forced_day=d_str)
+            if formatted:
+                matches.append(formatted)
 
     if not any_success:
         return None
-
-    matches = []
-    for raw_m in all_raw:
-        item = format_fixture(raw_m, target_date_str, prev_date_str)
-        if item:
-            matches.append(item)
 
     enrich_matches_from_apisports(matches, existing_by_id, standings_map)
     matches.sort(key=lambda x: (x["tarih_tr"], x["saat_tr"], str(x["lig_kodu"] or ""), x["ev_sahibi"] or ""))
@@ -618,6 +611,7 @@ def print_match_summary(matches):
         if str(m.get("durum") or "").lower().startswith("canli")
         or str(m.get("durum_kod") or "").upper() in LIVE_CODES
     )
+    print("Tarih dagilimi:", dict(Counter(m.get("tarih_tr") for m in matches)))
     print(f"Canli tespit edilen mac sayisi: {live_count}")
     for m in matches[:25]:
         ev_stat = m.get("ev_istatistik") or {}
