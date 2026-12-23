@@ -12,6 +12,9 @@ APISPORTS_KEY = os.environ.get("APISPORTS_KEY", "").strip()
 APISPORTS_BASE_URL = "https://v3.football.api-sports.io"
 OUTPUT_FILE = "maclar.json"
 STANDINGS_FILE = "standings.json"
+FORM_CACHE_FILE = "form_cache.json"
+FORM_CACHE_TTL_HOURS = float(os.environ.get("FORM_CACHE_TTL_HOURS", "12"))
+RETENTION_DAYS = int(os.environ.get("RETENTION_DAYS", "3"))
 TR_TZ = ZoneInfo("Europe/Istanbul")
 
 # İstersen lig filtreleme için kullanabilirsin; boş bırakırsan gelen tüm maçları alır
@@ -104,8 +107,9 @@ def get_tr_window():
 
 
 def get_season_year(dt_tr):
-    if os.environ.get("APISPORTS_SEASON"):
-        return APISPORTS_SEASON
+    raw_env = os.environ.get("APISPORTS_SEASON", "").strip()
+    if raw_env.isdigit():
+        return int(raw_env)
     return dt_tr.year if dt_tr.month >= 7 else dt_tr.year - 1
 
 
@@ -220,8 +224,49 @@ def _has_valid_players(players):
 def _normalize_form_str(val):
     if not val:
         return ""
-    s = re.sub(r"[^WDLGBM]", "", str(val).upper())
+    trans = str.maketrans({"W": "G", "D": "B", "L": "M"})
+    s = re.sub(r"[^WDLGBM]", "", str(val).upper().translate(trans))
     return s[-5:]
+
+
+def load_form_cache(filepath=FORM_CACHE_FILE):
+    if not os.path.exists(filepath):
+        return {}
+    try:
+        with open(filepath, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        if not isinstance(data, dict):
+            return {}
+        now_ts = datetime.now(timezone.utc).timestamp()
+        max_age_sec = FORM_CACHE_TTL_HOURS * 3600.0
+        cleaned = {}
+        for k, v in data.items():
+            if isinstance(v, dict):
+                ts = v.get("ts", 0)
+                val = _normalize_form_str(v.get("form"))
+                if val and (now_ts - float(ts or 0)) <= max_age_sec:
+                    cleaned[str(k)] = val
+            elif isinstance(v, str):
+                val = _normalize_form_str(v)
+                if val:
+                    cleaned[str(k)] = val
+        return cleaned
+    except Exception:
+        return {}
+
+
+def save_form_cache(form_cache, filepath=FORM_CACHE_FILE):
+    try:
+        now_ts = datetime.now(timezone.utc).timestamp()
+        payload = {
+            str(k): {"form": _normalize_form_str(v), "ts": now_ts}
+            for k, v in (form_cache or {}).items()
+            if _normalize_form_str(v)
+        }
+        with open(filepath, "w", encoding="utf-8") as f:
+            json.dump(payload, f, ensure_ascii=False, indent=2)
+    except Exception as exc:
+        print(f"[WARN] {filepath} kaydedilemedi: {exc}")
 
 
 def fetch_team_last5_form(team_id, form_cache):
@@ -266,11 +311,11 @@ def fetch_team_last5_form(team_id, form_cache):
             continue
 
         if team_g > opp_g:
-            chars.append("W")
+            chars.append("G")
         elif team_g < opp_g:
-            chars.append("L")
+            chars.append("M")
         else:
-            chars.append("D")
+            chars.append("B")
 
     form_str = "".join(chars[-5:])
     form_cache[tid_str] = form_str
@@ -497,11 +542,10 @@ def _apply_team_form(match, side_key, stat_key, team_id, old_stat, form_cache, f
 
     if ENABLE_TEAM_FORM and team_id:
         tid_str = str(team_id)
-        if tid_str in form_cache:
+        if tid_str in form_cache and form_cache[tid_str]:
             team_form = form_cache[tid_str]
-            if team_form:
-                source = "fixtures_last5"
-        elif form_calls_ref[0] < MAX_TEAM_FORM_PER_RUN:
+            source = "fixtures_last5_cache"
+        elif not standings_form and form_calls_ref[0] < MAX_TEAM_FORM_PER_RUN:
             form_calls_ref[0] += 1
             team_form = fetch_team_last5_form(tid_str, form_cache)
             if team_form:
@@ -529,7 +573,7 @@ def enrich_matches_from_apisports(matches, existing_by_id, standings_map):
 
     team_stats_lookup = compute_team_stats_from_standings(standings_map)
     player_backfill_used = 0
-    form_cache = {}
+    form_cache = load_form_cache(FORM_CACHE_FILE)
     form_calls_ref = [0]
 
     for m in matches:
@@ -575,18 +619,32 @@ def enrich_matches_from_apisports(matches, existing_by_id, standings_map):
             ozet, ham, xg_ev, xg_dep = build_stats_payload(stat_rows)
             if ozet is not None:
                 detay["istatistik_ozet"] = ozet
+            elif old_detay.get("istatistik_ozet") is not None:
+                detay["istatistik_ozet"] = old_detay["istatistik_ozet"]
+
             if ham is not None:
                 detay["istatistik_ham"] = ham
+            elif old_detay.get("istatistik_ham") is not None:
+                detay["istatistik_ham"] = old_detay["istatistik_ham"]
+
             if xg_ev is not None:
                 detay["xg_ev"] = xg_ev
+            elif old_detay.get("xg_ev") is not None:
+                detay["xg_ev"] = old_detay["xg_ev"]
+
             if xg_dep is not None:
                 detay["xg_dep"] = xg_dep
+            elif old_detay.get("xg_dep") is not None:
+                detay["xg_dep"] = old_detay["xg_dep"]
 
             events_rows = _safe_get_response("/fixtures/events", {"fixture": fid})
             ev_count, goal_minutes = extract_goal_minutes(events_rows)
             if ev_count is not None:
                 detay["olay_sayisi"] = ev_count
                 detay["gol_dakikalari"] = goal_minutes
+            elif old_detay.get("olay_sayisi") is not None:
+                detay["olay_sayisi"] = old_detay["olay_sayisi"]
+                detay["gol_dakikalari"] = old_detay.get("gol_dakikalari") or []
 
             old_players = old_detay.get("oyuncular")
             if ENABLE_PLAYERS:
@@ -644,6 +702,8 @@ def enrich_matches_from_apisports(matches, existing_by_id, standings_map):
 
         m["detay"] = detay
 
+    save_form_cache(form_cache, FORM_CACHE_FILE)
+
 
 def should_sync_standings(filepath=STANDINGS_FILE):
     if os.environ.get("FORCE_STANDINGS", "").lower() in {"1", "true", "yes"}:
@@ -653,7 +713,7 @@ def should_sync_standings(filepath=STANDINGS_FILE):
     try:
         with open(filepath, "r", encoding="utf-8") as f:
             data = json.load(f)
-        updated_at = (data.get("updated_at") or data.get("güncellendi")) if isinstance(data, dict) else None
+        updated_at = data.get("updated_at") if isinstance(data, dict) else None
         if updated_at:
             dt = datetime.fromisoformat(str(updated_at).replace("Z", "+00:00"))
             if dt.tzinfo is None:
@@ -697,7 +757,10 @@ def sync_standings(now_tr):
         rows_out = []
         if resp:
             groups = ((resp[0].get("league") or {}).get("standings")) or []
-            table = groups[0] if groups else []
+            table = []
+            for grp in groups:
+                if isinstance(grp, list) and len(grp) > len(table):
+                    table = grp
             for r in table:
                 team = r.get("team") or {}
                 all_s = r.get("all") or {}
@@ -771,9 +834,14 @@ def preserve_finished_data(new_matches, existing_matches):
     if not existing_matches:
         return new_matches
 
+    cutoff_date = (datetime.now(TR_TZ) - timedelta(days=RETENTION_DAYS)).strftime("%Y-%m-%d")
+
     by_id = {}
     for old_m in existing_matches:
         if isinstance(old_m, dict) and old_m.get("id") is not None:
+            old_date = str(old_m.get("tarih_tr") or "")
+            if old_date and old_date < cutoff_date:
+                continue
             by_id[str(old_m["id"])] = old_m
 
     merged = []
