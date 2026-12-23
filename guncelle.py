@@ -24,6 +24,10 @@ APISPORTS_SEASON = int(os.environ.get("APISPORTS_SEASON", "2026"))
 MAX_REQ_PER_MIN = int(os.environ.get("MAX_REQ_PER_MIN", "240"))
 MIN_REQ_INTERVAL = float(os.environ.get("MIN_REQ_INTERVAL", "0.15"))
 ENABLE_PLAYERS = os.environ.get("ENABLE_PLAYERS", "1").lower() in {"1", "true", "yes"}
+MAX_PLAYER_BACKFILL_PER_RUN = int(os.environ.get("MAX_PLAYER_BACKFILL_PER_RUN", "120"))
+
+ENABLE_TEAM_FORM = os.environ.get("ENABLE_TEAM_FORM", "1").lower() in {"1", "true", "yes"}
+MAX_TEAM_FORM_PER_RUN = int(os.environ.get("MAX_TEAM_FORM_PER_RUN", "180"))
 
 _REQ_TIMESTAMPS = deque()
 _LAST_REQ_AT = 0.0
@@ -185,6 +189,92 @@ def _safe_get_response(path, params=None):
             time.sleep(3.0 * (attempt + 1))
 
     return None
+
+
+def _has_valid_lineups(lineups):
+    if isinstance(lineups, list) and len(lineups) >= 2:
+        for entry in lineups:
+            if isinstance(entry, dict):
+                start_xi = entry.get("startXI") or entry.get("starters")
+                if isinstance(start_xi, list) and len(start_xi) > 0:
+                    return True
+        return False
+    if isinstance(lineups, dict):
+        for side in ("home", "away"):
+            block = lineups.get(side)
+            if isinstance(block, dict):
+                starters = block.get("starters") or block.get("startXI")
+                if isinstance(starters, list) and len(starters) > 0:
+                    return True
+    return False
+
+
+def _has_valid_players(players):
+    if isinstance(players, list) and len(players) > 0:
+        return True
+    if isinstance(players, dict) and len(players) > 0:
+        return True
+    return False
+
+
+def _normalize_form_str(val):
+    if not val:
+        return ""
+    s = re.sub(r"[^WDLGBM]", "", str(val).upper())
+    return s[-5:]
+
+
+def fetch_team_last5_form(team_id, form_cache):
+    tid_str = str(team_id or "").strip()
+    if not tid_str:
+        return ""
+    if tid_str in form_cache:
+        return form_cache[tid_str]
+
+    rows = _safe_get_response(
+        "/fixtures",
+        {
+            "team": tid_str,
+            "last": 5,
+            "status": "FT-AET-PEN-AWD-WO",
+        },
+    )
+    if not rows:
+        form_cache[tid_str] = ""
+        return ""
+
+    chars = []
+    for item in rows:
+        if not isinstance(item, dict):
+            continue
+        teams = item.get("teams") or {}
+        goals = item.get("goals") or {}
+        home = teams.get("home") or {}
+        away = teams.get("away") or {}
+        h_id = str(home.get("id") or "")
+        a_id = str(away.get("id") or "")
+        h_goals = goals.get("home")
+        a_goals = goals.get("away")
+        if h_goals is None or a_goals is None:
+            continue
+
+        if h_id == tid_str:
+            team_g, opp_g = h_goals, a_goals
+        elif a_id == tid_str:
+            team_g, opp_g = a_goals, h_goals
+        else:
+            continue
+
+        if team_g > opp_g:
+            chars.append("W")
+        elif team_g < opp_g:
+            chars.append("L")
+        else:
+            chars.append("D")
+
+    form_str = "".join(chars[-5:])
+    form_cache[tid_str] = form_str
+    return form_str
 
 
 def build_stats_payload(stat_rows):
@@ -359,6 +449,7 @@ def format_fixture(item, target_date_str, prev_date_str, forced_day=None):
             "istatistik_ham": None,
             "olay_sayisi": None,
             "gol_dakikalari": [],
+            "form_son5": {"ev": "", "deplasman": ""},
             "kadrolar": None,
             "oyuncular": None,
             "sakatliklar": None,
@@ -372,14 +463,18 @@ def format_fixture(item, target_date_str, prev_date_str, forced_day=None):
 def compute_team_stats_from_standings(standings_map):
     summary = {}
     for lid_str, rows in (standings_map or {}).items():
+        if not isinstance(rows, list):
+            continue
         for r in rows:
+            if not isinstance(r, dict):
+                continue
             tid = r.get("team_id")
             if tid is None:
                 continue
             played = r.get("played") or 0
             gf = r.get("goals_for") or 0
             ga = r.get("goals_against") or 0
-            summary[(lid_str, str(tid))] = {
+            summary[(str(lid_str), str(tid))] = {
                 "sira": r.get("rank"),
                 "oynanan": played,
                 "atilan": gf,
@@ -387,9 +482,45 @@ def compute_team_stats_from_standings(standings_map):
                 "atilan_ort": round(gf / played, 2) if played else None,
                 "yenilen_ort": round(ga / played, 2) if played else None,
                 "puan": r.get("points"),
-                "form_son5": r.get("form"),
+                "form_son5": _normalize_form_str(r.get("form")),
             }
     return summary
+
+
+def _apply_team_form(match, side_key, stat_key, team_id, old_stat, form_cache, form_calls_ref):
+    stat = dict(match.get(stat_key) or {})
+    old_form = _normalize_form_str((old_stat or {}).get("form_son5"))
+    standings_form = _normalize_form_str(stat.get("form_son5"))
+
+    team_form = ""
+    source = stat.get("form_kaynak") or ""
+
+    if ENABLE_TEAM_FORM and team_id:
+        tid_str = str(team_id)
+        if tid_str in form_cache:
+            team_form = form_cache[tid_str]
+            if team_form:
+                source = "fixtures_last5"
+        elif form_calls_ref[0] < MAX_TEAM_FORM_PER_RUN:
+            form_calls_ref[0] += 1
+            team_form = fetch_team_last5_form(tid_str, form_cache)
+            if team_form:
+                source = "fixtures_last5"
+
+    final_form = team_form or standings_form or old_form
+    if not source and final_form:
+        source = "standings" if standings_form else "cache"
+
+    if final_form:
+        stat["form_son5"] = final_form
+        stat["form_kaynak"] = source
+        match[stat_key] = stat
+
+    detay = match.setdefault("detay", {})
+    form_obj = detay.get("form_son5") if isinstance(detay.get("form_son5"), dict) else {"ev": "", "deplasman": ""}
+    form_obj[side_key] = final_form or ""
+    detay["form_son5"] = form_obj
+    return final_form or ""
 
 
 def enrich_matches_from_apisports(matches, existing_by_id, standings_map):
@@ -397,6 +528,9 @@ def enrich_matches_from_apisports(matches, existing_by_id, standings_map):
         return
 
     team_stats_lookup = compute_team_stats_from_standings(standings_map)
+    player_backfill_used = 0
+    form_cache = {}
+    form_calls_ref = [0]
 
     for m in matches:
         fid = m.get("id")
@@ -411,9 +545,28 @@ def enrich_matches_from_apisports(matches, existing_by_id, standings_map):
         ev_key = (lid_str, str(m.get("ev_id") or ""))
         dep_key = (lid_str, str(m.get("dep_id") or ""))
         if ev_key in team_stats_lookup:
-            m["ev_istatistik"] = team_stats_lookup[ev_key]
+            m["ev_istatistik"] = dict(team_stats_lookup[ev_key])
         if dep_key in team_stats_lookup:
-            m["dep_istatistik"] = team_stats_lookup[dep_key]
+            m["dep_istatistik"] = dict(team_stats_lookup[dep_key])
+
+        _apply_team_form(
+            m,
+            "ev",
+            "ev_istatistik",
+            m.get("ev_id"),
+            old_m.get("ev_istatistik"),
+            form_cache,
+            form_calls_ref,
+        )
+        _apply_team_form(
+            m,
+            "deplasman",
+            "dep_istatistik",
+            m.get("dep_id"),
+            old_m.get("dep_istatistik"),
+            form_cache,
+            form_calls_ref,
+        )
 
         code = str(m.get("durum_kod") or "").upper()
 
@@ -435,19 +588,35 @@ def enrich_matches_from_apisports(matches, existing_by_id, standings_map):
                 detay["olay_sayisi"] = ev_count
                 detay["gol_dakikalari"] = goal_minutes
 
-            if ENABLE_PLAYERS and code in LIVE_CODES:
-                players_rows = _safe_get_response("/fixtures/players", {"fixture": fid})
-                if players_rows:
-                    detay["oyuncular"] = players_rows
-            elif old_detay.get("oyuncular") is not None:
-                detay["oyuncular"] = old_detay["oyuncular"]
+            old_players = old_detay.get("oyuncular")
+            if ENABLE_PLAYERS:
+                if code in LIVE_CODES:
+                    players_rows = _safe_get_response("/fixtures/players", {"fixture": fid})
+                    if _has_valid_players(players_rows):
+                        detay["oyuncular"] = players_rows
+                    elif _has_valid_players(old_players):
+                        detay["oyuncular"] = old_players
+                elif _has_valid_players(old_players):
+                    detay["oyuncular"] = old_players
+                elif code in DONE_MATCH_CODES and player_backfill_used < MAX_PLAYER_BACKFILL_PER_RUN:
+                    player_backfill_used += 1
+                    players_rows = _safe_get_response("/fixtures/players", {"fixture": fid})
+                    if _has_valid_players(players_rows):
+                        detay["oyuncular"] = players_rows
+            elif _has_valid_players(old_players):
+                detay["oyuncular"] = old_players
 
-        if old_detay.get("kadrolar") is not None:
-            detay["kadrolar"] = old_detay["kadrolar"]
+        old_lineups = old_detay.get("kadrolar")
+        if _has_valid_lineups(old_lineups):
+            detay["kadrolar"] = old_lineups
         elif code in STATS_ELIGIBLE_CODES:
             lineups_rows = _safe_get_response("/fixtures/lineups", {"fixture": fid})
-            if lineups_rows:
+            if _has_valid_lineups(lineups_rows):
                 detay["kadrolar"] = lineups_rows
+            elif lineups_rows:
+                detay["kadrolar"] = lineups_rows
+            elif old_lineups:
+                detay["kadrolar"] = old_lineups
 
         if old_detay.get("sakatliklar") is not None:
             detay["sakatliklar"] = old_detay["sakatliklar"]
@@ -484,9 +653,11 @@ def should_sync_standings(filepath=STANDINGS_FILE):
     try:
         with open(filepath, "r", encoding="utf-8") as f:
             data = json.load(f)
-        updated_at = data.get("updated_at") if isinstance(data, dict) else None
+        updated_at = (data.get("updated_at") or data.get("güncellendi")) if isinstance(data, dict) else None
         if updated_at:
             dt = datetime.fromisoformat(str(updated_at).replace("Z", "+00:00"))
+            if dt.tzinfo is None:
+                dt = dt.replace(tzinfo=timezone.utc)
             age_hours = (datetime.now(timezone.utc) - dt).total_seconds() / 3600.0
             return age_hours >= STANDINGS_MAX_AGE_HOURS
     except Exception:
@@ -501,8 +672,11 @@ def load_standings_map(filepath=STANDINGS_FILE):
     try:
         with open(filepath, "r", encoding="utf-8") as f:
             data = json.load(f)
-        if isinstance(data, dict) and isinstance(data.get("leagues"), dict):
-            return data["leagues"]
+        if isinstance(data, dict):
+            if isinstance(data.get("leagues"), dict):
+                return data["leagues"]
+            if isinstance(data.get("ligler"), dict):
+                return data["ligler"]
     except Exception:
         pass
     return {}
@@ -627,15 +801,33 @@ def preserve_finished_data(new_matches, existing_matches):
         if not m.get("hakem") and old_m.get("hakem"):
             m["hakem"] = old_m["hakem"]
 
-        if not m.get("ev_istatistik") and old_m.get("ev_istatistik"):
-            m["ev_istatistik"] = old_m["ev_istatistik"]
-        if not m.get("dep_istatistik") and old_m.get("dep_istatistik"):
-            m["dep_istatistik"] = old_m["dep_istatistik"]
+        for stat_key in ("ev_istatistik", "dep_istatistik"):
+            new_stat = m.get(stat_key)
+            old_stat = old_m.get(stat_key)
+            if not new_stat and old_stat:
+                m[stat_key] = old_stat
+            elif isinstance(new_stat, dict) and isinstance(old_stat, dict):
+                if not new_stat.get("form_son5") and old_stat.get("form_son5"):
+                    new_stat["form_son5"] = old_stat["form_son5"]
+                m[stat_key] = new_stat
 
         old_detay = old_m.get("detay") if isinstance(old_m.get("detay"), dict) else {}
         new_detay = m.get("detay") if isinstance(m.get("detay"), dict) else {}
         for k, v in old_detay.items():
-            if new_detay.get(k) is None and v is not None:
+            if k == "kadrolar":
+                if not _has_valid_lineups(new_detay.get("kadrolar")) and _has_valid_lineups(v):
+                    new_detay[k] = v
+            elif k == "oyuncular":
+                if not _has_valid_players(new_detay.get("oyuncular")) and _has_valid_players(v):
+                    new_detay[k] = v
+            elif k == "form_son5":
+                nf = new_detay.get("form_son5") if isinstance(new_detay.get("form_son5"), dict) else {}
+                of = v if isinstance(v, dict) else {}
+                new_detay["form_son5"] = {
+                    "ev": nf.get("ev") or of.get("ev") or "",
+                    "deplasman": nf.get("deplasman") or of.get("deplasman") or "",
+                }
+            elif new_detay.get(k) is None and v is not None:
                 new_detay[k] = v
         m["detay"] = new_detay
 
@@ -677,7 +869,10 @@ def print_match_summary(matches):
         dep_stat = m.get("dep_istatistik") or {}
         stat_info = ""
         if ev_stat or dep_stat:
-            stat_info = f" | Ort: {ev_stat.get('atilan_ort', '-')} - {dep_stat.get('atilan_ort', '-')}"
+            stat_info = (
+                f" | Ort: {ev_stat.get('atilan_ort', '-')} - {dep_stat.get('atilan_ort', '-')}"
+                f" | Form: {ev_stat.get('form_son5') or '-'} / {dep_stat.get('form_son5') or '-'}"
+            )
         print(
             f"[{m['tarih_tr']} {m['saat_tr']}] ({m['lig_kodu'] or '-'}) {m['ev_sahibi']} vs {m['deplasman']} "
             f"| Skor: {m['skor_yazi']} (IY: {m['iy_skor_yaz']}) | Durum: {m['durum']}{stat_info}"
