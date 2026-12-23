@@ -60866,6 +60866,125 @@
     }
   },
   {
+    "id": 1658925,
+    "kaynak": "apisports",
+    "anahtar": "2026-12-23|atletico san luis|cds tampico madero",
+    "lig_id": 667,
+    "lig_kodu": "World",
+    "lig": "Friendlies Clubs",
+    "sezon": 2026,
+    "tarih_tr": "2026-12-23",
+    "saat_tr": "20:00",
+    "tarih_saat_utc": "2026-12-23T20:00:00+03:00",
+    "durum_kod": "FT",
+    "durum": "Bitti",
+    "dakika": 90,
+    "ev_id": 2314,
+    "dep_id": 19905,
+    "ev_sahibi": "Atletico San Luis",
+    "deplasman": "CDS Tampico Madero",
+    "ev_logo": "https://media.api-sports.io/football/teams/2314.png",
+    "dep_logo": "https://media.api-sports.io/football/teams/19905.png",
+    "hakem": null,
+    "skor_yazi": "1 - 1",
+    "iy_skor_yaz": "-",
+    "skor": {
+      "ev": 1,
+      "deplasman": 1,
+      "iy_ev": null,
+      "iy_deplasman": null
+    },
+    "ev_istatistik": {
+      "form_son5": "BMBMM",
+      "form_kaynak": "fixtures_last5"
+    },
+    "dep_istatistik": {
+      "form_son5": "BMMGB",
+      "form_kaynak": "fixtures_last5"
+    },
+    "detay": {
+      "xg_ev": null,
+      "xg_dep": null,
+      "xgot_ev": null,
+      "xgot_dep": null,
+      "istatistik_ozet": null,
+      "istatistik_ham": null,
+      "olay_sayisi": null,
+      "gol_dakikalari": [],
+      "form_son5": {
+        "ev": "BMBMM",
+        "deplasman": "BMMGB"
+      },
+      "kadrolar": {
+        "status": "unavailable",
+        "source": "provider_missing"
+      },
+      "oyuncular": null,
+      "sakatliklar": null,
+      "momentum": null,
+      "h2h": null,
+      "oranlar": null
+    }
+  },
+  {
+    "id": 1658926,
+    "kaynak": "apisports",
+    "anahtar": "2026-12-23|puebla|necaxa",
+    "lig_id": 667,
+    "lig_kodu": "World",
+    "lig": "Friendlies Clubs",
+    "sezon": 2026,
+    "tarih_tr": "2026-12-23",
+    "saat_tr": "20:00",
+    "tarih_saat_utc": "2026-12-23T20:00:00+03:00",
+    "durum_kod": "FT",
+    "durum": "Bitti",
+    "dakika": 90,
+    "ev_id": 2291,
+    "dep_id": 2288,
+    "ev_sahibi": "Puebla",
+    "deplasman": "Necaxa",
+    "ev_logo": "https://media.api-sports.io/football/teams/2291.png",
+    "dep_logo": "https://media.api-sports.io/football/teams/2288.png",
+    "hakem": null,
+    "skor_yazi": "4 - 5",
+    "iy_skor_yaz": "-",
+    "skor": {
+      "ev": 4,
+      "deplasman": 5,
+      "iy_ev": null,
+      "iy_deplasman": null
+    },
+    "ev_istatistik": {
+      "form_son5": "MGBGM",
+      "form_kaynak": "fixtures_last5"
+    },
+    "dep_istatistik": null,
+    "detay": {
+      "xg_ev": null,
+      "xg_dep": null,
+      "xgot_ev": null,
+      "xgot_dep": null,
+      "istatistik_ozet": null,
+      "istatistik_ham": null,
+      "olay_sayisi": null,
+      "gol_dakikalari": [],
+      "form_son5": {
+        "ev": "MGBGM",
+        "deplasman": ""
+      },
+      "kadrolar": {
+        "status": "unavailable",
+        "source": "provider_missing"
+      },
+      "oyuncular": null,
+      "sakatliklar": null,
+      "momentum": null,
+      "h2h": null,
+      "oranlar": null
+    }
+  },
+  {
     "id": 1590129,
     "kaynak": "apisports",
     "anahtar": "2026-12-23|vllaznia shkoder|vora",
@@ -60896,11 +61015,11 @@
     },
     "ev_istatistik": {
       "form_son5": "GBBMM",
-      "form_kaynak": "fixtures_last5"
+      "form_kaynak": "cache"
     },
     "dep_istatistik": {
       "form_son5": "MGMMB",
-      "form_kaynak": "fixtures_last5"
+      "form_kaynak": "cache"
     },
     "detay": {
       "xg_ev": null,
@@ -61373,7 +61492,7 @@
     },
     "ev_istatistik": {
       "form_son5": "MMMMM",
-      "form_kaynak": "fixtures_last5"
+      "form_kaynak": "cache"
     },
     "dep_istatistik": null,
     "detay": {
@@ -65788,7 +65907,7 @@
           }
         ]
       },
-      "olay_sayisi": 19,
+      "olay_sayisi": 20,
       "gol_dakikalari": [
         {
           "dakika": 37,
@@ -75155,6 +75274,61 @@
     }
   },
   {
+    "id": 1659602,
+    "kaynak": "apisports",
+    "anahtar": "2026-12-23|santos laguna|cruz azul hidalgo",
+    "lig_id": 667,
+    "lig_kodu": "World",
+    "lig": "Friendlies Clubs",
+    "sezon": 2026,
+    "tarih_tr": "2026-12-23",
+    "saat_tr": "21:00",
+    "tarih_saat_utc": "2026-12-23T21:00:00+03:00",
+    "durum_kod": "FT",
+    "durum": "Bitti",
+    "dakika": 90,
+    "ev_id": 2285,
+    "dep_id": 15928,
+    "ev_sahibi": "Santos Laguna",
+    "deplasman": "Cruz Azul Hidalgo",
+    "ev_logo": "https://media.api-sports.io/football/teams/2285.png",
+    "dep_logo": "https://media.api-sports.io/football/teams/15928.png",
+    "hakem": null,
+    "skor_yazi": "2 - 2",
+    "iy_skor_yaz": "-",
+    "skor": {
+      "ev": 2,
+      "deplasman": 2,
+      "iy_ev": null,
+      "iy_deplasman": null
+    },
+    "ev_istatistik": null,
+    "dep_istatistik": null,
+    "detay": {
+      "xg_ev": null,
+      "xg_dep": null,
+      "xgot_ev": null,
+      "xgot_dep": null,
+      "istatistik_ozet": null,
+      "istatistik_ham": null,
+      "olay_sayisi": null,
+      "gol_dakikalari": [],
+      "form_son5": {
+        "ev": "",
+        "deplasman": ""
+      },
+      "kadrolar": {
+        "status": "unavailable",
+        "source": "provider_missing"
+      },
+      "oyuncular": null,
+      "sakatliklar": null,
+      "momentum": null,
+      "h2h": null,
+      "oranlar": null
+    }
+  },
+  {
     "id": 1659601,
     "kaynak": "apisports",
     "anahtar": "2026-12-23|botafogo pb|qfc",
@@ -75343,9 +75517,9 @@
     "tarih_tr": "2026-12-23",
     "saat_tr": "22:30",
     "tarih_saat_utc": "2026-12-23T22:30:00+03:00",
-    "durum_kod": "2H",
-    "durum": "Canli (79')",
-    "dakika": 79,
+    "durum_kod": "FT",
+    "durum": "Bitti",
+    "dakika": 90,
     "ev_id": 4249,
     "dep_id": 903,
     "ev_sahibi": "Arbroath",
@@ -75353,11 +75527,11 @@
     "ev_logo": "https://media.api-sports.io/football/teams/4249.png",
     "dep_logo": "https://media.api-sports.io/football/teams/903.png",
     "hakem": "D. McFarlane",
-    "skor_yazi": "0 - 0",
+    "skor_yazi": "0 - 1",
     "iy_skor_yaz": "0 - 0",
     "skor": {
       "ev": 0,
-      "deplasman": 0,
+      "deplasman": 1,
       "iy_ev": 0,
       "iy_deplasman": 0
     },
@@ -75370,8 +75544,15 @@
       "xgot_dep": null,
       "istatistik_ozet": null,
       "istatistik_ham": null,
-      "olay_sayisi": 8,
-      "gol_dakikalari": [],
+      "olay_sayisi": 13,
+      "gol_dakikalari": [
+        {
+          "dakika": 85,
+          "uzatma": null,
+          "takim": "Inverness CT",
+          "tur": "Penalty"
+        }
+      ],
       "form_son5": {
         "ev": "",
         "deplasman": ""
@@ -75932,9 +76113,9 @@
     "tarih_tr": "2026-12-23",
     "saat_tr": "22:45",
     "tarih_saat_utc": "2026-12-23T22:45:00+03:00",
-    "durum_kod": "2H",
-    "durum": "Canli (65')",
-    "dakika": 65,
+    "durum_kod": "FT",
+    "durum": "Bitti",
+    "dakika": 90,
     "ev_id": 1391,
     "dep_id": 6764,
     "ev_sahibi": "Alloa Athletic",
@@ -75959,7 +76140,7 @@
       "xgot_dep": null,
       "istatistik_ozet": null,
       "istatistik_ham": null,
-      "olay_sayisi": 5,
+      "olay_sayisi": 15,
       "gol_dakikalari": [
         {
           "dakika": 18,
@@ -76405,9 +76586,9 @@
     "tarih_tr": "2026-12-23",
     "saat_tr": "22:45",
     "tarih_saat_utc": "2026-12-23T22:45:00+03:00",
-    "durum_kod": "2H",
-    "durum": "Canli (62')",
-    "dakika": 62,
+    "durum_kod": "FT",
+    "durum": "Bitti",
+    "dakika": 90,
     "ev_id": 1387,
     "dep_id": 1383,
     "ev_sahibi": "Ayr Utd",
@@ -76415,10 +76596,10 @@
     "ev_logo": "https://media.api-sports.io/football/teams/1387.png",
     "dep_logo": "https://media.api-sports.io/football/teams/1383.png",
     "hakem": "C. Scott",
-    "skor_yazi": "0 - 0",
+    "skor_yazi": "1 - 0",
     "iy_skor_yaz": "0 - 0",
     "skor": {
-      "ev": 0,
+      "ev": 1,
       "deplasman": 0,
       "iy_ev": 0,
       "iy_deplasman": 0
@@ -76432,8 +76613,15 @@
       "xgot_dep": null,
       "istatistik_ozet": null,
       "istatistik_ham": null,
-      "olay_sayisi": 6,
-      "gol_dakikalari": [],
+      "olay_sayisi": 17,
+      "gol_dakikalari": [
+        {
+          "dakika": 83,
+          "uzatma": null,
+          "takim": "Ayr Utd",
+          "tur": "Normal Goal"
+        }
+      ],
       "form_son5": {
         "ev": "",
         "deplasman": ""
@@ -76871,9 +77059,9 @@
     "tarih_tr": "2026-12-23",
     "saat_tr": "22:45",
     "tarih_saat_utc": "2026-12-23T22:45:00+03:00",
-    "durum_kod": "2H",
-    "durum": "Canli (63')",
-    "dakika": 63,
+    "durum_kod": "FT",
+    "durum": "Bitti",
+    "dakika": 90,
     "ev_id": 6767,
     "dep_id": 4250,
     "ev_sahibi": "Elgin City",
@@ -76881,11 +77069,11 @@
     "ev_logo": "https://media.api-sports.io/football/teams/6767.png",
     "dep_logo": "https://media.api-sports.io/football/teams/4250.png",
     "hakem": null,
-    "skor_yazi": "0 - 3",
+    "skor_yazi": "0 - 4",
     "iy_skor_yaz": "0 - 2",
     "skor": {
       "ev": 0,
-      "deplasman": 3,
+      "deplasman": 4,
       "iy_ev": 0,
       "iy_deplasman": 2
     },
@@ -76898,7 +77086,7 @@
       "xgot_dep": null,
       "istatistik_ozet": null,
       "istatistik_ham": null,
-      "olay_sayisi": 5,
+      "olay_sayisi": 13,
       "gol_dakikalari": [
         {
           "dakika": 20,
@@ -76914,6 +77102,12 @@
         },
         {
           "dakika": 54,
+          "uzatma": null,
+          "takim": "Forfar Athletic",
+          "tur": "Normal Goal"
+        },
+        {
+          "dakika": 70,
           "uzatma": null,
           "takim": "Forfar Athletic",
           "tur": "Normal Goal"
@@ -78033,9 +78227,9 @@
     "tarih_tr": "2026-12-23",
     "saat_tr": "22:45",
     "tarih_saat_utc": "2026-12-23T22:45:00+03:00",
-    "durum_kod": "2H",
-    "durum": "Canli (64')",
-    "dakika": 64,
+    "durum_kod": "FT",
+    "durum": "Bitti",
+    "dakika": 90,
     "ev_id": 902,
     "dep_id": 4251,
     "ev_sahibi": "Ross County",
@@ -78060,7 +78254,7 @@
       "xgot_dep": null,
       "istatistik_ozet": null,
       "istatistik_ham": null,
-      "olay_sayisi": 5,
+      "olay_sayisi": 14,
       "gol_dakikalari": [],
       "form_son5": {
         "ev": "",
@@ -78507,9 +78701,9 @@
     "tarih_tr": "2026-12-23",
     "saat_tr": "22:45",
     "tarih_saat_utc": "2026-12-23T22:45:00+03:00",
-    "durum_kod": "2H",
-    "durum": "Canli (63')",
-    "dakika": 63,
+    "durum_kod": "FT",
+    "durum": "Bitti",
+    "dakika": 90,
     "ev_id": 6785,
     "dep_id": 6757,
     "ev_sahibi": "Stranraer",
@@ -78534,7 +78728,7 @@
       "xgot_dep": null,
       "istatistik_ozet": null,
       "istatistik_ham": null,
-      "olay_sayisi": 9,
+      "olay_sayisi": 16,
       "gol_dakikalari": [
         {
           "dakika": 4,
@@ -79010,9 +79204,9 @@
     "tarih_tr": "2026-12-23",
     "saat_tr": "23:00",
     "tarih_saat_utc": "2026-12-23T23:00:00+03:00",
-    "durum_kod": "HT",
-    "durum": "Devre Arasi",
-    "dakika": 45,
+    "durum_kod": "FT",
+    "durum": "Bitti",
+    "dakika": 90,
     "ev_id": 3443,
     "dep_id": 3437,
     "ev_sahibi": "Portmore United",
@@ -79020,10 +79214,10 @@
     "ev_logo": "https://media.api-sports.io/football/teams/3443.png",
     "dep_logo": "https://media.api-sports.io/football/teams/3437.png",
     "hakem": null,
-    "skor_yazi": "1 - 0",
+    "skor_yazi": "2 - 0",
     "iy_skor_yaz": "1 - 0",
     "skor": {
-      "ev": 1,
+      "ev": 2,
       "deplasman": 0,
       "iy_ev": 1,
       "iy_deplasman": 0
@@ -79037,13 +79231,19 @@
       "xgot_dep": null,
       "istatistik_ozet": null,
       "istatistik_ham": null,
-      "olay_sayisi": 1,
+      "olay_sayisi": 2,
       "gol_dakikalari": [
         {
           "dakika": 30,
           "uzatma": null,
           "takim": "Portmore United",
           "tur": "Normal Goal"
+        },
+        {
+          "dakika": 72,
+          "uzatma": null,
+          "takim": "Portmore United",
+          "tur": "Own Goal"
         }
       ],
       "form_son5": {
@@ -79450,9 +79650,9 @@
     "tarih_tr": "2026-12-23",
     "saat_tr": "23:00",
     "tarih_saat_utc": "2026-12-23T23:00:00+03:00",
-    "durum_kod": "HT",
-    "durum": "Devre Arasi",
-    "dakika": 45,
+    "durum_kod": "FT",
+    "durum": "Bitti",
+    "dakika": 90,
     "ev_id": 3445,
     "dep_id": 22606,
     "ev_sahibi": "Tivoli Gardens",
@@ -79460,10 +79660,10 @@
     "ev_logo": "https://media.api-sports.io/football/teams/3445.png",
     "dep_logo": "https://media.api-sports.io/football/teams/22606.png",
     "hakem": null,
-    "skor_yazi": "3 - 2",
+    "skor_yazi": "4 - 2",
     "iy_skor_yaz": "3 - 2",
     "skor": {
-      "ev": 3,
+      "ev": 4,
       "deplasman": 2,
       "iy_ev": 3,
       "iy_deplasman": 2
@@ -79477,7 +79677,7 @@
       "xgot_dep": null,
       "istatistik_ozet": null,
       "istatistik_ham": null,
-      "olay_sayisi": 7,
+      "olay_sayisi": 8,
       "gol_dakikalari": [
         {
           "dakika": 5,
@@ -79505,8 +79705,14 @@
         },
         {
           "dakika": 45,
-          "uzatma": 3,
+          "uzatma": 4,
           "takim": "Treasure Beach",
+          "tur": "Penalty"
+        },
+        {
+          "dakika": 69,
+          "uzatma": null,
+          "takim": "Tivoli Gardens",
           "tur": "Normal Goal"
         }
       ],
@@ -79955,9 +80161,9 @@
     "tarih_tr": "2026-12-23",
     "saat_tr": "23:00",
     "tarih_saat_utc": "2026-12-23T23:00:00+03:00",
-    "durum_kod": "HT",
-    "durum": "Devre Arasi",
-    "dakika": 45,
+    "durum_kod": "FT",
+    "durum": "Bitti",
+    "dakika": 90,
     "ev_id": 969,
     "dep_id": 18753,
     "ev_sahibi": "FAR Rabat",
@@ -79965,10 +80171,10 @@
     "ev_logo": "https://media.api-sports.io/football/teams/969.png",
     "dep_logo": "https://media.api-sports.io/football/teams/18753.png",
     "hakem": "A. Boulfaid",
-    "skor_yazi": "1 - 0",
+    "skor_yazi": "2 - 0",
     "iy_skor_yaz": "1 - 0",
     "skor": {
-      "ev": 1,
+      "ev": 2,
       "deplasman": 0,
       "iy_ev": 1,
       "iy_deplasman": 0
@@ -79980,15 +80186,135 @@
       "xg_dep": null,
       "xgot_ev": null,
       "xgot_dep": null,
-      "istatistik_ozet": null,
-      "istatistik_ham": null,
-      "olay_sayisi": 4,
+      "istatistik_ozet": {
+        "shots_off_goal": {
+          "ev": 2,
+          "deplasman": 8
+        },
+        "yellow_cards": {
+          "ev": 1,
+          "deplasman": 3
+        },
+        "red_cards": {
+          "ev": 1,
+          "deplasman": 0
+        },
+        "shots_on_goal": {
+          "ev": 4,
+          "deplasman": 3
+        },
+        "corner_kicks": {
+          "ev": 4,
+          "deplasman": 3
+        },
+        "ball_possession": {
+          "ev": 38.0,
+          "deplasman": 62.0
+        },
+        "free_kicks": {
+          "ev": 17,
+          "deplasman": 8
+        },
+        "blocked_shots": {
+          "ev": 0,
+          "deplasman": 0
+        },
+        "total_shots": {
+          "ev": 6,
+          "deplasman": 11
+        }
+      },
+      "istatistik_ham": {
+        "ev": [
+          {
+            "type": "Shots off Goal",
+            "value": 2
+          },
+          {
+            "type": "Yellow Cards",
+            "value": 1
+          },
+          {
+            "type": "Red Cards",
+            "value": 1
+          },
+          {
+            "type": "Shots on Goal",
+            "value": 4
+          },
+          {
+            "type": "Corner Kicks",
+            "value": 4
+          },
+          {
+            "type": "Ball Possession",
+            "value": "38%"
+          },
+          {
+            "type": "Free Kicks",
+            "value": 17
+          },
+          {
+            "type": "Blocked Shots",
+            "value": 0
+          },
+          {
+            "type": "Total Shots",
+            "value": 6
+          }
+        ],
+        "deplasman": [
+          {
+            "type": "Shots off Goal",
+            "value": 8
+          },
+          {
+            "type": "Yellow Cards",
+            "value": 3
+          },
+          {
+            "type": "Red Cards",
+            "value": 0
+          },
+          {
+            "type": "Shots on Goal",
+            "value": 3
+          },
+          {
+            "type": "Corner Kicks",
+            "value": 3
+          },
+          {
+            "type": "Ball Possession",
+            "value": "62%"
+          },
+          {
+            "type": "Free Kicks",
+            "value": 8
+          },
+          {
+            "type": "Blocked Shots",
+            "value": 0
+          },
+          {
+            "type": "Total Shots",
+            "value": 11
+          }
+        ]
+      },
+      "olay_sayisi": 17,
       "gol_dakikalari": [
         {
           "dakika": 31,
           "uzatma": null,
           "takim": "FAR Rabat",
           "tur": "Penalty"
+        },
+        {
+          "dakika": 69,
+          "uzatma": null,
+          "takim": "FAR Rabat",
+          "tur": "Normal Goal"
         }
       ],
       "form_son5": {
@@ -81465,9 +81791,9 @@
     "tarih_tr": "2026-12-23",
     "saat_tr": "23:15",
     "tarih_saat_utc": "2026-12-23T23:15:00+03:00",
-    "durum_kod": "HT",
-    "durum": "Devre Arasi",
-    "dakika": 45,
+    "durum_kod": "2H",
+    "durum": "Canli (90')",
+    "dakika": 90,
     "ev_id": 218,
     "dep_id": 229,
     "ev_sahibi": "Tondela",
@@ -81475,11 +81801,11 @@
     "ev_logo": "https://media.api-sports.io/football/teams/218.png",
     "dep_logo": "https://media.api-sports.io/football/teams/229.png",
     "hakem": "Flavio Miguel Gomes Azevedo Duarte",
-    "skor_yazi": "1 - 1",
+    "skor_yazi": "2 - 2",
     "iy_skor_yaz": "1 - 1",
     "skor": {
-      "ev": 1,
-      "deplasman": 1,
+      "ev": 2,
+      "deplasman": 2,
       "iy_ev": 1,
       "iy_deplasman": 1
     },
@@ -81491,72 +81817,72 @@
       "xgot_ev": null,
       "xgot_dep": null,
       "istatistik_ozet": {
-        "yellow_cards": {
-          "ev": 3,
-          "deplasman": 2
+        "red_cards": {
+          "ev": 0,
+          "deplasman": 0
         },
-        "shots_off_goal": {
+        "shots_on_goal": {
           "ev": 4,
           "deplasman": 5
         },
-        "corner_kicks": {
-          "ev": 2,
-          "deplasman": 4
-        },
-        "shots_on_goal": {
-          "ev": 1,
+        "yellow_cards": {
+          "ev": 4,
           "deplasman": 3
         },
         "free_kicks": {
           "ev": 0,
           "deplasman": 0
         },
-        "ball_possession": {
-          "ev": 43.0,
-          "deplasman": 57.0
+        "corner_kicks": {
+          "ev": 4,
+          "deplasman": 8
         },
-        "red_cards": {
-          "ev": 0,
-          "deplasman": 0
+        "ball_possession": {
+          "ev": 48.0,
+          "deplasman": 52.0
+        },
+        "shots_off_goal": {
+          "ev": 6,
+          "deplasman": 8
         },
         "blocked_shots": {
           "ev": 0,
           "deplasman": 0
         },
         "total_shots": {
-          "ev": 5,
-          "deplasman": 8
+          "ev": 10,
+          "deplasman": 13
         }
       },
       "istatistik_ham": {
         "ev": [
           {
-            "type": "Yellow Cards",
-            "value": 3
-          },
-          {
-            "type": "Shots off Goal",
-            "value": 4
-          },
-          {
-            "type": "Corner Kicks",
-            "value": 2
+            "type": "Red Cards",
+            "value": 0
           },
           {
             "type": "Shots on Goal",
-            "value": 1
+            "value": 4
+          },
+          {
+            "type": "Yellow Cards",
+            "value": 4
           },
           {
             "type": "Free Kicks",
             "value": 0
           },
           {
-            "type": "Ball Possession",
-            "value": "43%"
+            "type": "Corner Kicks",
+            "value": 4
           },
           {
-            "type": "Red Cards",
-            "value": 0
+            "type": "Ball Possession",
+            "value": "48%"
+          },
+          {
+            "type": "Shots off Goal",
+            "value": 6
           },
           {
             "type": "Blocked Shots",
@@ -81564,24 +81890,20 @@
           },
           {
             "type": "Total Shots",
-            "value": 5
+            "value": 10
           }
         ],
         "deplasman": [
           {
-            "type": "Yellow Cards",
-            "value": 2
-          },
-          {
-            "type": "Shots off Goal",
-            "value": 5
-          },
-          {
-            "type": "Corner Kicks",
-            "value": 4
+            "type": "Red Cards",
+            "value": 0
           },
           {
             "type": "Shots on Goal",
+            "value": 5
+          },
+          {
+            "type": "Yellow Cards",
             "value": 3
           },
           {
@@ -81589,12 +81911,16 @@
             "value": 0
           },
           {
-            "type": "Ball Possession",
-            "value": "57%"
+            "type": "Corner Kicks",
+            "value": 8
           },
           {
-            "type": "Red Cards",
-            "value": 0
+            "type": "Ball Possession",
+            "value": "52%"
+          },
+          {
+            "type": "Shots off Goal",
+            "value": 8
           },
           {
             "type": "Blocked Shots",
@@ -81602,11 +81928,11 @@
           },
           {
             "type": "Total Shots",
-            "value": 8
+            "value": 13
           }
         ]
       },
-      "olay_sayisi": 8,
+      "olay_sayisi": 24,
       "gol_dakikalari": [
         {
           "dakika": 9,
@@ -81616,6 +81942,18 @@
         },
         {
           "dakika": 20,
+          "uzatma": null,
+          "takim": "Benfica B",
+          "tur": "Normal Goal"
+        },
+        {
+          "dakika": 75,
+          "uzatma": null,
+          "takim": "Tondela",
+          "tur": "Normal Goal"
+        },
+        {
+          "dakika": 87,
           "uzatma": null,
           "takim": "Benfica B",
           "tur": "Normal Goal"
@@ -82460,61 +82798,6 @@
     }
   },
   {
-    "id": 1658925,
-    "kaynak": "apisports",
-    "anahtar": "2026-12-24|atletico san luis|cds tampico madero",
-    "lig_id": 667,
-    "lig_kodu": "World",
-    "lig": "Friendlies Clubs",
-    "sezon": 2026,
-    "tarih_tr": "2026-12-24",
-    "saat_tr": "00:00",
-    "tarih_saat_utc": "2026-12-24T00:00:00+03:00",
-    "durum_kod": "FT",
-    "durum": "Bitti",
-    "dakika": 90,
-    "ev_id": 2314,
-    "dep_id": 19905,
-    "ev_sahibi": "Atletico San Luis",
-    "deplasman": "CDS Tampico Madero",
-    "ev_logo": "https://media.api-sports.io/football/teams/2314.png",
-    "dep_logo": "https://media.api-sports.io/football/teams/19905.png",
-    "hakem": null,
-    "skor_yazi": "1 - 1",
-    "iy_skor_yaz": "-",
-    "skor": {
-      "ev": 1,
-      "deplasman": 1,
-      "iy_ev": null,
-      "iy_deplasman": null
-    },
-    "ev_istatistik": null,
-    "dep_istatistik": null,
-    "detay": {
-      "xg_ev": null,
-      "xg_dep": null,
-      "xgot_ev": null,
-      "xgot_dep": null,
-      "istatistik_ozet": null,
-      "istatistik_ham": null,
-      "olay_sayisi": null,
-      "gol_dakikalari": [],
-      "form_son5": {
-        "ev": "",
-        "deplasman": ""
-      },
-      "kadrolar": {
-        "status": "unavailable",
-        "source": "provider_missing"
-      },
-      "oyuncular": null,
-      "sakatliklar": null,
-      "momentum": null,
-      "h2h": null,
-      "oranlar": null
-    }
-  },
-  {
     "id": 1658929,
     "kaynak": "apisports",
     "anahtar": "2026-12-24|caxias|monsoon",
@@ -82757,116 +83040,6 @@
           }
         }
       ],
-      "oranlar": null
-    }
-  },
-  {
-    "id": 1659602,
-    "kaynak": "apisports",
-    "anahtar": "2026-12-24|santos laguna|cruz azul hidalgo",
-    "lig_id": 667,
-    "lig_kodu": "World",
-    "lig": "Friendlies Clubs",
-    "sezon": 2026,
-    "tarih_tr": "2026-12-24",
-    "saat_tr": "00:00",
-    "tarih_saat_utc": "2026-12-24T00:00:00+03:00",
-    "durum_kod": "FT",
-    "durum": "Bitti",
-    "dakika": 90,
-    "ev_id": 2285,
-    "dep_id": 15928,
-    "ev_sahibi": "Santos Laguna",
-    "deplasman": "Cruz Azul Hidalgo",
-    "ev_logo": "https://media.api-sports.io/football/teams/2285.png",
-    "dep_logo": "https://media.api-sports.io/football/teams/15928.png",
-    "hakem": null,
-    "skor_yazi": "2 - 2",
-    "iy_skor_yaz": "-",
-    "skor": {
-      "ev": 2,
-      "deplasman": 2,
-      "iy_ev": null,
-      "iy_deplasman": null
-    },
-    "ev_istatistik": null,
-    "dep_istatistik": null,
-    "detay": {
-      "xg_ev": null,
-      "xg_dep": null,
-      "xgot_ev": null,
-      "xgot_dep": null,
-      "istatistik_ozet": null,
-      "istatistik_ham": null,
-      "olay_sayisi": null,
-      "gol_dakikalari": [],
-      "form_son5": {
-        "ev": "",
-        "deplasman": ""
-      },
-      "kadrolar": {
-        "status": "unavailable",
-        "source": "provider_missing"
-      },
-      "oyuncular": null,
-      "sakatliklar": null,
-      "momentum": null,
-      "h2h": null,
-      "oranlar": null
-    }
-  },
-  {
-    "id": 1658926,
-    "kaynak": "apisports",
-    "anahtar": "2026-12-24|puebla|necaxa",
-    "lig_id": 667,
-    "lig_kodu": "World",
-    "lig": "Friendlies Clubs",
-    "sezon": 2026,
-    "tarih_tr": "2026-12-24",
-    "saat_tr": "00:30",
-    "tarih_saat_utc": "2026-12-24T00:30:00+03:00",
-    "durum_kod": "FT",
-    "durum": "Bitti",
-    "dakika": 90,
-    "ev_id": 2291,
-    "dep_id": 2288,
-    "ev_sahibi": "Puebla",
-    "deplasman": "Necaxa",
-    "ev_logo": "https://media.api-sports.io/football/teams/2291.png",
-    "dep_logo": "https://media.api-sports.io/football/teams/2288.png",
-    "hakem": null,
-    "skor_yazi": "4 - 5",
-    "iy_skor_yaz": "-",
-    "skor": {
-      "ev": 4,
-      "deplasman": 5,
-      "iy_ev": null,
-      "iy_deplasman": null
-    },
-    "ev_istatistik": null,
-    "dep_istatistik": null,
-    "detay": {
-      "xg_ev": null,
-      "xg_dep": null,
-      "xgot_ev": null,
-      "xgot_dep": null,
-      "istatistik_ozet": null,
-      "istatistik_ham": null,
-      "olay_sayisi": null,
-      "gol_dakikalari": [],
-      "form_son5": {
-        "ev": "",
-        "deplasman": ""
-      },
-      "kadrolar": {
-        "status": "unavailable",
-        "source": "provider_missing"
-      },
-      "oyuncular": null,
-      "sakatliklar": null,
-      "momentum": null,
-      "h2h": null,
       "oranlar": null
     }
   },
