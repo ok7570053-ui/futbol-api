@@ -204,6 +204,8 @@ def _has_valid_lineups(lineups):
                     return True
         return False
     if isinstance(lineups, dict):
+        if lineups.get("source") == "players_fallback" and _has_valid_players(lineups.get("players")):
+            return True
         for side in ("home", "away"):
             block = lineups.get(side)
             if isinstance(block, dict):
@@ -284,6 +286,16 @@ def fetch_team_last5_form(team_id, form_cache):
             "status": "FT-AET-PEN-AWD-WO",
         },
     )
+    if not rows:
+        rows = _safe_get_response(
+            "/fixtures",
+            {
+                "team": tid_str,
+                "season": APISPORTS_SEASON,
+                "last": 5,
+                "status": "FT-AET-PEN-AWD-WO",
+            },
+        )
     if not rows:
         form_cache[tid_str] = ""
         return ""
@@ -671,10 +683,16 @@ def enrich_matches_from_apisports(matches, existing_by_id, standings_map):
             lineups_rows = _safe_get_response("/fixtures/lineups", {"fixture": fid})
             if _has_valid_lineups(lineups_rows):
                 detay["kadrolar"] = lineups_rows
-            elif lineups_rows:
-                detay["kadrolar"] = lineups_rows
-            elif old_lineups:
-                detay["kadrolar"] = old_lineups
+            else:
+                players_src = detay.get("oyuncular") or old_detay.get("oyuncular")
+                if _has_valid_players(players_src):
+                    detay["kadrolar"] = {"source": "players_fallback", "players": players_src}
+                elif old_lineups:
+                    detay["kadrolar"] = old_lineups
+                else:
+                    detay["kadrolar"] = {"status": "unavailable", "source": "provider_missing"}
+        elif old_lineups:
+            detay["kadrolar"] = old_lineups
 
         if old_detay.get("sakatliklar") is not None:
             detay["sakatliklar"] = old_detay["sakatliklar"]
@@ -883,7 +901,15 @@ def preserve_finished_data(new_matches, existing_matches):
         new_detay = m.get("detay") if isinstance(m.get("detay"), dict) else {}
         for k, v in old_detay.items():
             if k == "kadrolar":
-                if not _has_valid_lineups(new_detay.get("kadrolar")) and _has_valid_lineups(v):
+                new_lineups = new_detay.get("kadrolar")
+                if not _has_valid_lineups(new_lineups) and _has_valid_lineups(v):
+                    new_detay[k] = v
+                elif (
+                    isinstance(new_lineups, dict)
+                    and new_lineups.get("status") == "unavailable"
+                    and isinstance(v, dict)
+                    and v.get("status") != "unavailable"
+                ):
                     new_detay[k] = v
             elif k == "oyuncular":
                 if not _has_valid_players(new_detay.get("oyuncular")) and _has_valid_players(v):
