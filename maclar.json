@@ -29,11 +29,11 @@
       "iy_deplasman": 1
     },
     "ev_istatistik": {
-      "form_son5": "WLLLD",
+      "form_son5": "GMMMB",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LWWWD",
+      "form_son5": "MGGGB",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -65,8 +65,8 @@
         }
       ],
       "form_son5": {
-        "ev": "WLLLD",
-        "deplasman": "LWWWD"
+        "ev": "GMMMB",
+        "deplasman": "MGGGB"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -106,11 +106,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "LLWLW",
+      "form_son5": "MMGMG",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "WWWDW",
+      "form_son5": "GGGBG",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -123,8 +123,8 @@
       "olay_sayisi": null,
       "gol_dakikalari": [],
       "form_son5": {
-        "ev": "LLWLW",
-        "deplasman": "WWWDW"
+        "ev": "MMGMG",
+        "deplasman": "GGGBG"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -164,11 +164,11 @@
       "iy_deplasman": 3
     },
     "ev_istatistik": {
-      "form_son5": "LWLLD",
+      "form_son5": "MGMMB",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "WWDDW",
+      "form_son5": "GGBBG",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -181,8 +181,8 @@
       "olay_sayisi": null,
       "gol_dakikalari": [],
       "form_son5": {
-        "ev": "LWLLD",
-        "deplasman": "WWDDW"
+        "ev": "MGMMB",
+        "deplasman": "GGBBG"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -222,11 +222,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "WLWWW",
+      "form_son5": "GMGGG",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LDDLD",
+      "form_son5": "MBBMB",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -252,8 +252,8 @@
         }
       ],
       "form_son5": {
-        "ev": "WLWWW",
-        "deplasman": "LDDLD"
+        "ev": "GMGGG",
+        "deplasman": "MBBMB"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -293,11 +293,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "WDWWL",
+      "form_son5": "GBGGM",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LWLWW",
+      "form_son5": "MGMGG",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -323,8 +323,8 @@
         }
       ],
       "form_son5": {
-        "ev": "WDWWL",
-        "deplasman": "LWLWW"
+        "ev": "GBGGM",
+        "deplasman": "MGMGG"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -364,11 +364,11 @@
       "iy_deplasman": 3
     },
     "ev_istatistik": {
-      "form_son5": "LLLLW",
+      "form_son5": "MMMMG",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "WWWWW",
+      "form_son5": "GGGGG",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -412,8 +412,8 @@
         }
       ],
       "form_son5": {
-        "ev": "LLLLW",
-        "deplasman": "WWWWW"
+        "ev": "MMMMG",
+        "deplasman": "GGGGG"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -453,11 +453,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "LDLLD",
+      "form_son5": "MBMMB",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "WLWLL",
+      "form_son5": "GMGMM",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -483,8 +483,8 @@
         }
       ],
       "form_son5": {
-        "ev": "LDLLD",
-        "deplasman": "WLWLL"
+        "ev": "MBMMB",
+        "deplasman": "GMGMM"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -524,11 +524,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "DWWWD",
+      "form_son5": "BGGGB",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "DWLLD",
+      "form_son5": "BGMMB",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -668,8 +668,8 @@
         }
       ],
       "form_son5": {
-        "ev": "DWWWD",
-        "deplasman": "DWLLD"
+        "ev": "BGGGB",
+        "deplasman": "BGMMB"
       },
       "kadrolar": [
         {
@@ -738,11 +738,11 @@
       "iy_deplasman": 1
     },
     "ev_istatistik": {
-      "form_son5": "DLLWW",
+      "form_son5": "BMMGG",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "DWLLW",
+      "form_son5": "BGMMG",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -906,8 +906,8 @@
         }
       ],
       "form_son5": {
-        "ev": "DLLWW",
-        "deplasman": "DWLLW"
+        "ev": "BMMGG",
+        "deplasman": "BGMMG"
       },
       "kadrolar": [
         {
@@ -976,11 +976,11 @@
       "iy_deplasman": 1
     },
     "ev_istatistik": {
-      "form_son5": "WLWWL",
+      "form_son5": "GMGGM",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LWLLL",
+      "form_son5": "MGMMM",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -1018,8 +1018,8 @@
         }
       ],
       "form_son5": {
-        "ev": "WLWWL",
-        "deplasman": "LWLLL"
+        "ev": "GMGGM",
+        "deplasman": "MGMMM"
       },
       "kadrolar": [
         {
@@ -1074,11 +1074,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "WDLLW",
+      "form_son5": "GBMMG",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LLDLL",
+      "form_son5": "MMBMM",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -1098,8 +1098,8 @@
         }
       ],
       "form_son5": {
-        "ev": "WDLLW",
-        "deplasman": "LLDLL"
+        "ev": "GBMMG",
+        "deplasman": "MMBMM"
       },
       "kadrolar": [
         {
@@ -1168,11 +1168,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "LWLDD",
+      "form_son5": "MGMBB",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "WWDWW",
+      "form_son5": "GGBGG",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -1198,8 +1198,8 @@
         }
       ],
       "form_son5": {
-        "ev": "LWLDD",
-        "deplasman": "WWDWW"
+        "ev": "MGMBB",
+        "deplasman": "GGBGG"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -1239,11 +1239,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "WDDDD",
+      "form_son5": "GBBBB",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LDDDL",
+      "form_son5": "MBBBM",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -1281,8 +1281,8 @@
         }
       ],
       "form_son5": {
-        "ev": "WDDDD",
-        "deplasman": "LDDDL"
+        "ev": "GBBBB",
+        "deplasman": "MBBBM"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -1322,11 +1322,11 @@
       "iy_deplasman": 1
     },
     "ev_istatistik": {
-      "form_son5": "LLLDD",
+      "form_son5": "MMMBB",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "WWLDW",
+      "form_son5": "GGMBG",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -1339,8 +1339,8 @@
       "olay_sayisi": null,
       "gol_dakikalari": [],
       "form_son5": {
-        "ev": "LLLDD",
-        "deplasman": "WWLDW"
+        "ev": "MMMBB",
+        "deplasman": "GGMBG"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -1380,11 +1380,11 @@
       "iy_deplasman": 1
     },
     "ev_istatistik": {
-      "form_son5": "DDWDD",
+      "form_son5": "BBGBB",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "DDLWL",
+      "form_son5": "BBMGM",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -1410,8 +1410,8 @@
         }
       ],
       "form_son5": {
-        "ev": "DDWDD",
-        "deplasman": "DDLWL"
+        "ev": "BBGBB",
+        "deplasman": "BBMGM"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -1451,11 +1451,11 @@
       "iy_deplasman": 1
     },
     "ev_istatistik": {
-      "form_son5": "LLLLW",
+      "form_son5": "MMMMG",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "WLDDW",
+      "form_son5": "GMBBG",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -1487,8 +1487,8 @@
         }
       ],
       "form_son5": {
-        "ev": "LLLLW",
-        "deplasman": "WLDDW"
+        "ev": "MMMMG",
+        "deplasman": "GMBBG"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -1528,11 +1528,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "LWLLL",
+      "form_son5": "MGMMM",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "WWLDL",
+      "form_son5": "GGMBM",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -1564,8 +1564,8 @@
         }
       ],
       "form_son5": {
-        "ev": "LWLLL",
-        "deplasman": "WWLDL"
+        "ev": "MGMMM",
+        "deplasman": "GGMBM"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -1605,11 +1605,11 @@
       "iy_deplasman": 1
     },
     "ev_istatistik": {
-      "form_son5": "WWDLW",
+      "form_son5": "GGBMG",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LDWWW",
+      "form_son5": "MBGGG",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -1863,8 +1863,8 @@
         }
       ],
       "form_son5": {
-        "ev": "WWDLW",
-        "deplasman": "LDWWW"
+        "ev": "GGBMG",
+        "deplasman": "MBGGG"
       },
       "kadrolar": [
         {
@@ -5174,11 +5174,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "WWWLL",
+      "form_son5": "GGGMM",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LDLDL",
+      "form_son5": "MBMBM",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -5198,8 +5198,8 @@
         }
       ],
       "form_son5": {
-        "ev": "WWWLL",
-        "deplasman": "LDLDL"
+        "ev": "GGGMM",
+        "deplasman": "MBMBM"
       },
       "kadrolar": [
         {
@@ -5268,11 +5268,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "DDWWW",
+      "form_son5": "BBGGG",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "DDWLD",
+      "form_son5": "BBGMB",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -5507,8 +5507,8 @@
       "olay_sayisi": 17,
       "gol_dakikalari": [],
       "form_son5": {
-        "ev": "DDWWW",
-        "deplasman": "DDWLD"
+        "ev": "BBGGG",
+        "deplasman": "BBGMB"
       },
       "kadrolar": [
         {
@@ -8548,11 +8548,11 @@
       "iy_deplasman": 1
     },
     "ev_istatistik": {
-      "form_son5": "WWLWW",
+      "form_son5": "GGMGG",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LLWWL",
+      "form_son5": "MMGGM",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -8584,8 +8584,8 @@
         }
       ],
       "form_son5": {
-        "ev": "WWLWW",
-        "deplasman": "LLWWL"
+        "ev": "GGMGG",
+        "deplasman": "MMGGM"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -8625,11 +8625,11 @@
       "iy_deplasman": 1
     },
     "ev_istatistik": {
-      "form_son5": "LLLLL",
+      "form_son5": "MMMMM",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "WWWLW",
+      "form_son5": "GGGMG",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -8655,8 +8655,8 @@
         }
       ],
       "form_son5": {
-        "ev": "LLLLL",
-        "deplasman": "WWWLW"
+        "ev": "MMMMM",
+        "deplasman": "GGGMG"
       },
       "kadrolar": [
         {
@@ -8725,11 +8725,11 @@
       "iy_deplasman": 2
     },
     "ev_istatistik": {
-      "form_son5": "LLLLL",
+      "form_son5": "MMMMM",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "WWWLD",
+      "form_son5": "GGGMB",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -8773,8 +8773,8 @@
         }
       ],
       "form_son5": {
-        "ev": "LLLLL",
-        "deplasman": "WWWLD"
+        "ev": "MMMMM",
+        "deplasman": "GGGMB"
       },
       "kadrolar": [
         {
@@ -8843,11 +8843,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "LLLWW",
+      "form_son5": "MMMGG",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "WLWDL",
+      "form_son5": "GMGBM",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -9065,8 +9065,8 @@
         }
       ],
       "form_son5": {
-        "ev": "LLLWW",
-        "deplasman": "WLWDL"
+        "ev": "MMMGG",
+        "deplasman": "GMGBM"
       },
       "kadrolar": [
         {
@@ -12157,11 +12157,11 @@
       "iy_deplasman": 1
     },
     "ev_istatistik": {
-      "form_son5": "WWWWL",
+      "form_son5": "GGGGM",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LLLWW",
+      "form_son5": "MMMGG",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -12205,8 +12205,8 @@
         }
       ],
       "form_son5": {
-        "ev": "WWWWL",
-        "deplasman": "LLLWW"
+        "ev": "GGGGM",
+        "deplasman": "MMMGG"
       },
       "kadrolar": [
         {
@@ -12275,11 +12275,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "WDWDD",
+      "form_son5": "GBGBB",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LWLDL",
+      "form_son5": "MGMBM",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -12311,8 +12311,8 @@
         }
       ],
       "form_son5": {
-        "ev": "WDWDD",
-        "deplasman": "LWLDL"
+        "ev": "GBGBB",
+        "deplasman": "MGMBM"
       },
       "kadrolar": [
         {
@@ -12381,11 +12381,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "WLLLL",
+      "form_son5": "GMMMM",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LLWLW",
+      "form_son5": "MMGMG",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -12411,8 +12411,8 @@
         }
       ],
       "form_son5": {
-        "ev": "WLLLL",
-        "deplasman": "LLWLW"
+        "ev": "GMMMM",
+        "deplasman": "MMGMG"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -12452,11 +12452,11 @@
       "iy_deplasman": null
     },
     "ev_istatistik": {
-      "form_son5": "LDLLW",
+      "form_son5": "MBMMG",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LDDLW",
+      "form_son5": "MBBMG",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -12469,8 +12469,8 @@
       "olay_sayisi": null,
       "gol_dakikalari": [],
       "form_son5": {
-        "ev": "LDLLW",
-        "deplasman": "LDDLW"
+        "ev": "MBMMG",
+        "deplasman": "MBBMG"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -12651,11 +12651,11 @@
       "iy_deplasman": 2
     },
     "ev_istatistik": {
-      "form_son5": "WLLLD",
+      "form_son5": "GMMMB",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LWWWL",
+      "form_son5": "MGGGM",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -12735,8 +12735,8 @@
         }
       ],
       "form_son5": {
-        "ev": "WLLLD",
-        "deplasman": "LWWWL"
+        "ev": "GMMMB",
+        "deplasman": "MGGGM"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -12776,11 +12776,11 @@
       "iy_deplasman": 2
     },
     "ev_istatistik": {
-      "form_son5": "LWWLL",
+      "form_son5": "MGGMM",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "WWWWL",
+      "form_son5": "GGGGM",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -12806,8 +12806,8 @@
         }
       ],
       "form_son5": {
-        "ev": "LWWLL",
-        "deplasman": "WWWWL"
+        "ev": "MGGMM",
+        "deplasman": "GGGGM"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -12847,11 +12847,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "LLLLD",
+      "form_son5": "MMMMB",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "WLLLW",
+      "form_son5": "GMMMG",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -12883,8 +12883,8 @@
         }
       ],
       "form_son5": {
-        "ev": "LLLLD",
-        "deplasman": "WLLLW"
+        "ev": "MMMMB",
+        "deplasman": "GMMMG"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -12924,11 +12924,11 @@
       "iy_deplasman": null
     },
     "ev_istatistik": {
-      "form_son5": "WWWWW",
+      "form_son5": "GGGGG",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LDDLL",
+      "form_son5": "MBBMM",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -12941,8 +12941,8 @@
       "olay_sayisi": null,
       "gol_dakikalari": [],
       "form_son5": {
-        "ev": "WWWWW",
-        "deplasman": "LDDLL"
+        "ev": "GGGGG",
+        "deplasman": "MBBMM"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -12982,11 +12982,11 @@
       "iy_deplasman": null
     },
     "ev_istatistik": {
-      "form_son5": "DWLWW",
+      "form_son5": "BGMGG",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "DDWLD",
+      "form_son5": "BBGMB",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -12999,8 +12999,8 @@
       "olay_sayisi": null,
       "gol_dakikalari": [],
       "form_son5": {
-        "ev": "DWLWW",
-        "deplasman": "DDWLD"
+        "ev": "BGMGG",
+        "deplasman": "BBGMB"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -13040,11 +13040,11 @@
       "iy_deplasman": null
     },
     "ev_istatistik": {
-      "form_son5": "DLLLW",
+      "form_son5": "BMMMG",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LWLWL",
+      "form_son5": "MGMGM",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -13057,8 +13057,8 @@
       "olay_sayisi": null,
       "gol_dakikalari": [],
       "form_son5": {
-        "ev": "DLLLW",
-        "deplasman": "LWLWL"
+        "ev": "BMMMG",
+        "deplasman": "MGMGM"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -13098,11 +13098,11 @@
       "iy_deplasman": null
     },
     "ev_istatistik": {
-      "form_son5": "DLLDL",
+      "form_son5": "BMMBM",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "DLLLW",
+      "form_son5": "BMMMG",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -13115,8 +13115,8 @@
       "olay_sayisi": null,
       "gol_dakikalari": [],
       "form_son5": {
-        "ev": "DLLDL",
-        "deplasman": "DLLLW"
+        "ev": "BMMBM",
+        "deplasman": "BMMMG"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -13156,11 +13156,11 @@
       "iy_deplasman": null
     },
     "ev_istatistik": {
-      "form_son5": "LDDLL",
+      "form_son5": "MBBMM",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "DLWDL",
+      "form_son5": "BMGBM",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -13173,8 +13173,8 @@
       "olay_sayisi": null,
       "gol_dakikalari": [],
       "form_son5": {
-        "ev": "LDDLL",
-        "deplasman": "DLWDL"
+        "ev": "MBBMM",
+        "deplasman": "BMGBM"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -13214,11 +13214,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "WWDWW",
+      "form_son5": "GGBGG",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LDLWL",
+      "form_son5": "MBMGM",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -13250,8 +13250,8 @@
         }
       ],
       "form_son5": {
-        "ev": "WWDWW",
-        "deplasman": "LDLWL"
+        "ev": "GGBGG",
+        "deplasman": "MBMGM"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -13291,11 +13291,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "WWDDD",
+      "form_son5": "GGBBB",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LWLDL",
+      "form_son5": "MGMBM",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -13327,8 +13327,8 @@
         }
       ],
       "form_son5": {
-        "ev": "WWDDD",
-        "deplasman": "LWLDL"
+        "ev": "GGBBB",
+        "deplasman": "MGMBM"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -13368,11 +13368,11 @@
       "iy_deplasman": 2
     },
     "ev_istatistik": {
-      "form_son5": "LDDLW",
+      "form_son5": "MBBMG",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "WLLWW",
+      "form_son5": "GMMGG",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -13404,8 +13404,8 @@
         }
       ],
       "form_son5": {
-        "ev": "LDDLW",
-        "deplasman": "WLLWW"
+        "ev": "MBBMG",
+        "deplasman": "GMMGG"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -13445,11 +13445,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "WWDDL",
+      "form_son5": "GGBBM",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LWDDW",
+      "form_son5": "MGBBG",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -13469,8 +13469,8 @@
         }
       ],
       "form_son5": {
-        "ev": "WWDDL",
-        "deplasman": "LWDDW"
+        "ev": "GGBBM",
+        "deplasman": "MGBBG"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -13510,11 +13510,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "DLDWD",
+      "form_son5": "BMBGB",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "DDDDW",
+      "form_son5": "BBBBG",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -13527,8 +13527,8 @@
       "olay_sayisi": 1,
       "gol_dakikalari": [],
       "form_son5": {
-        "ev": "DLDWD",
-        "deplasman": "DDDDW"
+        "ev": "BMBGB",
+        "deplasman": "BBBBG"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -13568,11 +13568,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "DLWLL",
+      "form_son5": "BMGMM",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "DWDDW",
+      "form_son5": "BGBBG",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -13585,8 +13585,8 @@
       "olay_sayisi": null,
       "gol_dakikalari": [],
       "form_son5": {
-        "ev": "DLWLL",
-        "deplasman": "DWDDW"
+        "ev": "BMGMM",
+        "deplasman": "BGBBG"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -13626,11 +13626,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "DLWDL",
+      "form_son5": "BMGBM",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "DWLLL",
+      "form_son5": "BGMMM",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -13656,8 +13656,8 @@
         }
       ],
       "form_son5": {
-        "ev": "DLWDL",
-        "deplasman": "DWLLL"
+        "ev": "BMGBM",
+        "deplasman": "BGMMM"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -13697,11 +13697,11 @@
       "iy_deplasman": 1
     },
     "ev_istatistik": {
-      "form_son5": "WDWDD",
+      "form_son5": "GBGBB",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LDWDW",
+      "form_son5": "MBGBG",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -13733,8 +13733,8 @@
         }
       ],
       "form_son5": {
-        "ev": "WDWDD",
-        "deplasman": "LDWDW"
+        "ev": "GBGBB",
+        "deplasman": "MBGBG"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -13774,11 +13774,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "WLLDD",
+      "form_son5": "GMMBB",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LDWDW",
+      "form_son5": "MBGBG",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -13798,8 +13798,8 @@
         }
       ],
       "form_son5": {
-        "ev": "WLLDD",
-        "deplasman": "LDWDW"
+        "ev": "GMMBB",
+        "deplasman": "MBGBG"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -13839,11 +13839,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "LDLDL",
+      "form_son5": "MBMBM",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "WWLDD",
+      "form_son5": "GGMBB",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -13863,8 +13863,8 @@
         }
       ],
       "form_son5": {
-        "ev": "LDLDL",
-        "deplasman": "WWLDD"
+        "ev": "MBMBM",
+        "deplasman": "GGMBB"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -13904,11 +13904,11 @@
       "iy_deplasman": 1
     },
     "ev_istatistik": {
-      "form_son5": "DWWLD",
+      "form_son5": "BGGMB",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "DLLLW",
+      "form_son5": "BMMMG",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -13958,8 +13958,8 @@
         }
       ],
       "form_son5": {
-        "ev": "DWWLD",
-        "deplasman": "DLLLW"
+        "ev": "BGGMB",
+        "deplasman": "BMMMG"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -13999,11 +13999,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "WDWDW",
+      "form_son5": "GBGBG",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LWDLW",
+      "form_son5": "MGBMG",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -14065,8 +14065,8 @@
         }
       ],
       "form_son5": {
-        "ev": "WDWDW",
-        "deplasman": "LWDLW"
+        "ev": "GBGBG",
+        "deplasman": "MGBMG"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -14106,11 +14106,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "WDWWL",
+      "form_son5": "GBGGM",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LDLDW",
+      "form_son5": "MBMBG",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -14364,8 +14364,8 @@
         }
       ],
       "form_son5": {
-        "ev": "WDWWL",
-        "deplasman": "LDLDW"
+        "ev": "GBGGM",
+        "deplasman": "MBMBG"
       },
       "kadrolar": [
         {
@@ -17405,11 +17405,11 @@
       "iy_deplasman": null
     },
     "ev_istatistik": {
-      "form_son5": "DWLLL",
+      "form_son5": "BGMMM",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "DDWLL",
+      "form_son5": "BBGMM",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -17422,8 +17422,8 @@
       "olay_sayisi": null,
       "gol_dakikalari": [],
       "form_son5": {
-        "ev": "DWLLL",
-        "deplasman": "DDWLL"
+        "ev": "BGMMM",
+        "deplasman": "BBGMM"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -17463,11 +17463,11 @@
       "iy_deplasman": null
     },
     "ev_istatistik": {
-      "form_son5": "WWLLD",
+      "form_son5": "GGMMB",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LDWWD",
+      "form_son5": "MBGGB",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -17480,8 +17480,8 @@
       "olay_sayisi": null,
       "gol_dakikalari": [],
       "form_son5": {
-        "ev": "WWLLD",
-        "deplasman": "LDWWD"
+        "ev": "GGMMB",
+        "deplasman": "MBGGB"
       },
       "kadrolar": [
         {
@@ -17550,11 +17550,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "WDDLD",
+      "form_son5": "GBBMB",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LDWDL",
+      "form_son5": "MBGBM",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -17567,8 +17567,8 @@
       "olay_sayisi": null,
       "gol_dakikalari": [],
       "form_son5": {
-        "ev": "WDDLD",
-        "deplasman": "LDWDL"
+        "ev": "GBBMB",
+        "deplasman": "MBGBM"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -17608,11 +17608,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "WLWLL",
+      "form_son5": "GMGMM",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LDLLL",
+      "form_son5": "MBMMM",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -17644,8 +17644,8 @@
         }
       ],
       "form_son5": {
-        "ev": "WLWLL",
-        "deplasman": "LDLLL"
+        "ev": "GMGMM",
+        "deplasman": "MBMMM"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -17685,11 +17685,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "DDWWD",
+      "form_son5": "BBGGB",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "DDDDD",
+      "form_son5": "BBBBB",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -17924,8 +17924,8 @@
       "olay_sayisi": 15,
       "gol_dakikalari": [],
       "form_son5": {
-        "ev": "DDWWD",
-        "deplasman": "DDDDD"
+        "ev": "BBGGB",
+        "deplasman": "BBBBB"
       },
       "kadrolar": [
         {
@@ -20870,11 +20870,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "LLLLL",
+      "form_son5": "MMMMM",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "WWDWW",
+      "form_son5": "GGBGG",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -21128,8 +21128,8 @@
         }
       ],
       "form_son5": {
-        "ev": "LLLLL",
-        "deplasman": "WWDWW"
+        "ev": "MMMMM",
+        "deplasman": "GGBGG"
       },
       "kadrolar": [
         {
@@ -24147,11 +24147,11 @@
       "iy_deplasman": 1
     },
     "ev_istatistik": {
-      "form_son5": "WDWWL",
+      "form_son5": "GBGGM",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LLLWL",
+      "form_son5": "MMMGM",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -24183,8 +24183,8 @@
         }
       ],
       "form_son5": {
-        "ev": "WDWWL",
-        "deplasman": "LLLWL"
+        "ev": "GBGGM",
+        "deplasman": "MMMGM"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -24224,11 +24224,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "DDWLW",
+      "form_son5": "BBGMG",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "DDWLL",
+      "form_son5": "BBGMM",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -24241,8 +24241,8 @@
       "olay_sayisi": 1,
       "gol_dakikalari": [],
       "form_son5": {
-        "ev": "DDWLW",
-        "deplasman": "DDWLL"
+        "ev": "BBGMG",
+        "deplasman": "BBGMM"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -24282,11 +24282,11 @@
       "iy_deplasman": 3
     },
     "ev_istatistik": {
-      "form_son5": "WDWDW",
+      "form_son5": "GBGBG",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LDWWD",
+      "form_son5": "MBGGB",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -24342,8 +24342,8 @@
         }
       ],
       "form_son5": {
-        "ev": "WDWDW",
-        "deplasman": "LDWWD"
+        "ev": "GBGBG",
+        "deplasman": "MBGGB"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -24383,11 +24383,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "LLDWL",
+      "form_son5": "MMBGM",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "WDWDW",
+      "form_son5": "GBGBG",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -24419,8 +24419,8 @@
         }
       ],
       "form_son5": {
-        "ev": "LLDWL",
-        "deplasman": "WDWDW"
+        "ev": "MMBGM",
+        "deplasman": "GBGBG"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -24460,11 +24460,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "WWLDW",
+      "form_son5": "GGMBG",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LLWDL",
+      "form_son5": "MMGBM",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -24508,8 +24508,8 @@
         }
       ],
       "form_son5": {
-        "ev": "WWLDW",
-        "deplasman": "LLWDL"
+        "ev": "GGMBG",
+        "deplasman": "MMGBM"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -24549,11 +24549,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "WWDWW",
+      "form_son5": "GGBGG",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LDWDW",
+      "form_son5": "MBGBG",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -24573,8 +24573,8 @@
         }
       ],
       "form_son5": {
-        "ev": "WWDWW",
-        "deplasman": "LDWDW"
+        "ev": "GGBGG",
+        "deplasman": "MBGBG"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -24614,11 +24614,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "WDLLW",
+      "form_son5": "GBMMG",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LLLDL",
+      "form_son5": "MMMBM",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -24668,8 +24668,8 @@
         }
       ],
       "form_son5": {
-        "ev": "WDLLW",
-        "deplasman": "LLLDL"
+        "ev": "GBMMG",
+        "deplasman": "MMMBM"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -24709,11 +24709,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "LDWDW",
+      "form_son5": "MBGBG",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "WWWDW",
+      "form_son5": "GGGBG",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -24751,8 +24751,8 @@
         }
       ],
       "form_son5": {
-        "ev": "LDWDW",
-        "deplasman": "WWWDW"
+        "ev": "MBGBG",
+        "deplasman": "GGGBG"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -24792,11 +24792,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "WLLDL",
+      "form_son5": "GMMBM",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LWWWL",
+      "form_son5": "MGGGM",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -24828,8 +24828,8 @@
         }
       ],
       "form_son5": {
-        "ev": "WLLDL",
-        "deplasman": "LWWWL"
+        "ev": "GMMBM",
+        "deplasman": "MGGGM"
       },
       "kadrolar": [
         {
@@ -24898,11 +24898,11 @@
       "iy_deplasman": 1
     },
     "ev_istatistik": {
-      "form_son5": "LLDLD",
+      "form_son5": "MMBMB",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "WWLLD",
+      "form_son5": "GGMMB",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -24928,8 +24928,8 @@
         }
       ],
       "form_son5": {
-        "ev": "LLDLD",
-        "deplasman": "WWLLD"
+        "ev": "MMBMB",
+        "deplasman": "GGMMB"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -24969,11 +24969,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "WDLDW",
+      "form_son5": "GBMBG",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LWWWW",
+      "form_son5": "MGGGG",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -24999,8 +24999,8 @@
         }
       ],
       "form_son5": {
-        "ev": "WDLDW",
-        "deplasman": "LWWWW"
+        "ev": "GBMBG",
+        "deplasman": "MGGGG"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -25040,11 +25040,11 @@
       "iy_deplasman": 1
     },
     "ev_istatistik": {
-      "form_son5": "LLWDL",
+      "form_son5": "MMGBM",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "WDWLD",
+      "form_son5": "GBGMB",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -25088,8 +25088,8 @@
         }
       ],
       "form_son5": {
-        "ev": "LLWDL",
-        "deplasman": "WDWLD"
+        "ev": "MMGBM",
+        "deplasman": "GBGMB"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -25129,12 +25129,12 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "WDWWW",
+      "form_son5": "GBGGG",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LDDLL",
-      "form_kaynak": "fixtures_last5"
+      "form_son5": "MBBMM",
+      "form_kaynak": "fixtures_last5_cache"
     },
     "detay": {
       "xg_ev": null,
@@ -25159,8 +25159,8 @@
         }
       ],
       "form_son5": {
-        "ev": "WDWWW",
-        "deplasman": "LDDLL"
+        "ev": "GBGGG",
+        "deplasman": "MBBMM"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -25200,11 +25200,11 @@
       "iy_deplasman": null
     },
     "ev_istatistik": {
-      "form_son5": "WDWDD",
+      "form_son5": "GBGBB",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LLLDD",
+      "form_son5": "MMMBB",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -25217,8 +25217,8 @@
       "olay_sayisi": null,
       "gol_dakikalari": [],
       "form_son5": {
-        "ev": "WDWDD",
-        "deplasman": "LLLDD"
+        "ev": "GBGBB",
+        "deplasman": "MMMBB"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -25258,11 +25258,11 @@
       "iy_deplasman": 1
     },
     "ev_istatistik": {
-      "form_son5": "WDWDD",
+      "form_son5": "GBGBB",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LWWLW",
+      "form_son5": "MGGMG",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -25318,8 +25318,8 @@
         }
       ],
       "form_son5": {
-        "ev": "WDWDD",
-        "deplasman": "LWWLW"
+        "ev": "GBGBB",
+        "deplasman": "MGGMG"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -25359,11 +25359,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "DDLLW",
+      "form_son5": "BBMMG",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "DLDWW",
+      "form_son5": "BMBGG",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -25611,8 +25611,8 @@
         }
       ],
       "form_son5": {
-        "ev": "DDLLW",
-        "deplasman": "DLDWW"
+        "ev": "BBMMG",
+        "deplasman": "BMBGG"
       },
       "kadrolar": [
         {
@@ -28557,11 +28557,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "DLWDD",
+      "form_son5": "BMGBB",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "DLDLD",
+      "form_son5": "BMBMB",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -28821,8 +28821,8 @@
         }
       ],
       "form_son5": {
-        "ev": "DLWDD",
-        "deplasman": "DLDLD"
+        "ev": "BMGBB",
+        "deplasman": "BMBMB"
       },
       "kadrolar": [
         {
@@ -31840,11 +31840,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "LWLDL",
+      "form_son5": "MGMBM",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "WLLDW",
+      "form_son5": "GMMBG",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -32098,8 +32098,8 @@
         }
       ],
       "form_son5": {
-        "ev": "LWLDL",
-        "deplasman": "WLLDW"
+        "ev": "MGMBM",
+        "deplasman": "GMMBG"
       },
       "kadrolar": [
         {
@@ -32590,11 +32590,11 @@
       "iy_deplasman": null
     },
     "ev_istatistik": {
-      "form_son5": "LDLDL",
+      "form_son5": "MBMBM",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "DDDWD",
+      "form_son5": "BBBGB",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -32607,8 +32607,8 @@
       "olay_sayisi": null,
       "gol_dakikalari": [],
       "form_son5": {
-        "ev": "LDLDL",
-        "deplasman": "DDDWD"
+        "ev": "MBMBM",
+        "deplasman": "BBBGB"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -32648,11 +32648,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "WWLLW",
+      "form_son5": "GGMMG",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LDLLL",
+      "form_son5": "MBMMM",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -32906,8 +32906,8 @@
         }
       ],
       "form_son5": {
-        "ev": "WWLLW",
-        "deplasman": "LDLLL"
+        "ev": "GGMMG",
+        "deplasman": "MBMMM"
       },
       "kadrolar": [
         {
@@ -36434,11 +36434,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "DWWLW",
+      "form_son5": "BGGMG",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "DWLDW",
+      "form_son5": "BGMBG",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -36464,8 +36464,8 @@
         }
       ],
       "form_son5": {
-        "ev": "DWWLW",
-        "deplasman": "DWLDW"
+        "ev": "BGGMG",
+        "deplasman": "BGMBG"
       },
       "kadrolar": [
         {
@@ -37253,11 +37253,11 @@
       "iy_deplasman": 2
     },
     "ev_istatistik": {
-      "form_son5": "LDWWW",
+      "form_son5": "MBGGG",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "WLWWL",
+      "form_son5": "GMGGM",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -37529,8 +37529,8 @@
         }
       ],
       "form_son5": {
-        "ev": "LDWWW",
-        "deplasman": "WLWWL"
+        "ev": "MBGGG",
+        "deplasman": "GMGGM"
       },
       "kadrolar": [
         {
@@ -40254,11 +40254,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "DLLWW",
+      "form_son5": "BMMGG",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "DLLWW",
+      "form_son5": "BMMGG",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -40296,8 +40296,8 @@
         }
       ],
       "form_son5": {
-        "ev": "DLLWW",
-        "deplasman": "DLLWW"
+        "ev": "BMMGG",
+        "deplasman": "BMMGG"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -40478,11 +40478,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "WDLWW",
+      "form_son5": "GBMGG",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LDDLD",
+      "form_son5": "MBBMB",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -40754,8 +40754,8 @@
         }
       ],
       "form_son5": {
-        "ev": "WDLWW",
-        "deplasman": "LDDLD"
+        "ev": "GBMGG",
+        "deplasman": "MBBMB"
       },
       "kadrolar": [
         {
@@ -43551,11 +43551,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "DWWWW",
+      "form_son5": "BGGGG",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "DLLWL",
+      "form_son5": "BMMGM",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -43803,8 +43803,8 @@
         }
       ],
       "form_son5": {
-        "ev": "DWWWW",
-        "deplasman": "DLLWL"
+        "ev": "BGGGG",
+        "deplasman": "BMMGM"
       },
       "kadrolar": [
         {
@@ -46522,11 +46522,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "WWWWW",
+      "form_son5": "GGGGG",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LWLLL",
+      "form_son5": "MGMMM",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -46546,8 +46546,8 @@
         }
       ],
       "form_son5": {
-        "ev": "WWWWW",
-        "deplasman": "LWLLL"
+        "ev": "GGGGG",
+        "deplasman": "MGMMM"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -46728,11 +46728,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "WLWLD",
+      "form_son5": "GMGMB",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LLLWW",
+      "form_son5": "MMMGG",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -46980,8 +46980,8 @@
         }
       ],
       "form_son5": {
-        "ev": "WLWLD",
-        "deplasman": "LLLWW"
+        "ev": "GMGMB",
+        "deplasman": "MMMGG"
       },
       "kadrolar": [
         {
@@ -49778,11 +49778,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "DDLWL",
+      "form_son5": "BBMGM",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "DLLDW",
+      "form_son5": "BMMBG",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -50018,8 +50018,8 @@
         }
       ],
       "form_son5": {
-        "ev": "DDLWL",
-        "deplasman": "DLLDW"
+        "ev": "BBMGM",
+        "deplasman": "BMMBG"
       },
       "kadrolar": [
         {
@@ -53517,11 +53517,11 @@
       "iy_deplasman": 1
     },
     "ev_istatistik": {
-      "form_son5": "DWLWW",
+      "form_son5": "BGMGG",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "DWWWL",
+      "form_son5": "BGGGM",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -53559,8 +53559,8 @@
         }
       ],
       "form_son5": {
-        "ev": "DWLWW",
-        "deplasman": "DWWWL"
+        "ev": "BGMGG",
+        "deplasman": "BGGGM"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -53951,11 +53951,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "WWWWW",
+      "form_son5": "GGGGG",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LDDLW",
+      "form_son5": "MBBMG",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -53968,8 +53968,8 @@
       "olay_sayisi": null,
       "gol_dakikalari": [],
       "form_son5": {
-        "ev": "WWWWW",
-        "deplasman": "LDDLW"
+        "ev": "GGGGG",
+        "deplasman": "MBBMG"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -54360,11 +54360,11 @@
       "iy_deplasman": 0
     },
     "ev_istatistik": {
-      "form_son5": "DLDWW",
+      "form_son5": "BMBGG",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "DWLLL",
+      "form_son5": "BGMMM",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -54377,8 +54377,8 @@
       "olay_sayisi": 8,
       "gol_dakikalari": [],
       "form_son5": {
-        "ev": "DLDWW",
-        "deplasman": "DWLLL"
+        "ev": "BMBGG",
+        "deplasman": "BGMMM"
       },
       "kadrolar": [
         {
@@ -55130,11 +55130,11 @@
       "iy_deplasman": 1
     },
     "ev_istatistik": {
-      "form_son5": "LWDLD",
+      "form_son5": "MGBMB",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "WWWDW",
+      "form_son5": "GGGBG",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -55388,8 +55388,8 @@
         }
       ],
       "form_son5": {
-        "ev": "LWDLD",
-        "deplasman": "WWWDW"
+        "ev": "MGBMB",
+        "deplasman": "GGGBG"
       },
       "kadrolar": [
         {
@@ -59510,11 +59510,11 @@
       "iy_deplasman": 1
     },
     "ev_istatistik": {
-      "form_son5": "WWWDW",
+      "form_son5": "GGGBG",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "LWDLL",
+      "form_son5": "MGBMM",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -59762,8 +59762,8 @@
         }
       ],
       "form_son5": {
-        "ev": "WWWDW",
-        "deplasman": "LWDLL"
+        "ev": "GGGBG",
+        "deplasman": "MGBMM"
       },
       "kadrolar": [
         {
@@ -63638,11 +63638,11 @@
       "iy_deplasman": 1
     },
     "ev_istatistik": {
-      "form_son5": "DLDWD",
+      "form_son5": "BMBGB",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "DLLLW",
+      "form_son5": "BMMMG",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -63655,8 +63655,8 @@
       "olay_sayisi": null,
       "gol_dakikalari": [],
       "form_son5": {
-        "ev": "DLDWD",
-        "deplasman": "DLLLW"
+        "ev": "BMBGB",
+        "deplasman": "BMMMG"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -64047,11 +64047,11 @@
       "iy_deplasman": 2
     },
     "ev_istatistik": {
-      "form_son5": "DWWDW",
+      "form_son5": "BGGBG",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "DLWDW",
+      "form_son5": "BMGBG",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -64101,8 +64101,8 @@
         }
       ],
       "form_son5": {
-        "ev": "DWWDW",
-        "deplasman": "DLWDW"
+        "ev": "BGGBG",
+        "deplasman": "BMGBG"
       },
       "kadrolar": [
         {
@@ -64968,7 +64968,7 @@
       "iy_deplasman": 1
     },
     "ev_istatistik": {
-      "form_son5": "DLLWD",
+      "form_son5": "BMMGB",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": null,
@@ -65109,7 +65109,7 @@
         }
       ],
       "form_son5": {
-        "ev": "DLLWD",
+        "ev": "BMMGB",
         "deplasman": ""
       },
       "kadrolar": [
@@ -102716,8 +102716,8 @@
     },
     "ev_istatistik": null,
     "dep_istatistik": {
-      "form_son5": "WDWWW",
-      "form_kaynak": "fixtures_last5"
+      "form_son5": "GBGGG",
+      "form_kaynak": "fixtures_last5_cache"
     },
     "detay": {
       "xg_ev": null,
@@ -102730,7 +102730,7 @@
       "gol_dakikalari": [],
       "form_son5": {
         "ev": "",
-        "deplasman": "WDWWW"
+        "deplasman": "GBGGG"
       },
       "kadrolar": null,
       "oyuncular": null,
@@ -121271,8 +121271,8 @@
     "tarih_tr": "2026-12-23",
     "saat_tr": "20:30",
     "tarih_saat_utc": "2026-12-23T20:30:00+03:00",
-    "durum_kod": "TBD",
-    "durum": "Baslamadi",
+    "durum_kod": "PST",
+    "durum": "Ertelendi",
     "dakika": null,
     "ev_id": 24757,
     "dep_id": 2698,
@@ -121842,14 +121842,10 @@
     "dep_istatistik": null,
     "detay": {
       "xg_ev": 0.66,
-      "xg_dep": 0.78,
+      "xg_dep": 1,
       "xgot_ev": null,
       "xgot_dep": null,
       "istatistik_ozet": {
-        "expected_goals": {
-          "ev": 0.66,
-          "deplasman": 0.78
-        },
         "passes_accurate": {
           "ev": 172,
           "deplasman": 486
@@ -121913,14 +121909,14 @@
         "ball_possession": {
           "ev": 31.0,
           "deplasman": 69.0
+        },
+        "expected_goals": {
+          "ev": 0.66,
+          "deplasman": 1
         }
       },
       "istatistik_ham": {
         "ev": [
-          {
-            "type": "expected_goals",
-            "value": "0.66"
-          },
           {
             "type": "Passes accurate",
             "value": 172
@@ -121984,13 +121980,13 @@
           {
             "type": "Ball Possession",
             "value": "31%"
+          },
+          {
+            "type": "expected_goals",
+            "value": "0.66"
           }
         ],
         "deplasman": [
-          {
-            "type": "expected_goals",
-            "value": "0.78"
-          },
           {
             "type": "Passes accurate",
             "value": 486
@@ -122054,6 +122050,10 @@
           {
             "type": "Ball Possession",
             "value": "69%"
+          },
+          {
+            "type": "expected_goals",
+            "value": "1"
           }
         ]
       },
@@ -129061,7 +129061,7 @@
     "ev_istatistik": null,
     "dep_istatistik": null,
     "detay": {
-      "xg_ev": 0.88,
+      "xg_ev": 0.9,
       "xg_dep": 0.99,
       "xgot_ev": null,
       "xgot_dep": null,
@@ -129131,7 +129131,7 @@
           "deplasman": 54.0
         },
         "expected_goals": {
-          "ev": 0.88,
+          "ev": 0.9,
           "deplasman": 0.99
         }
       },
@@ -129203,7 +129203,7 @@
           },
           {
             "type": "expected_goals",
-            "value": "0.88"
+            "value": "0.9"
           }
         ],
         "deplasman": [
@@ -133209,12 +133209,12 @@
           "deplasman": null
         },
         "yellow_cards": {
-          "ev": null,
-          "deplasman": null
+          "ev": 1,
+          "deplasman": 2
         },
         "red_cards": {
-          "ev": null,
-          "deplasman": null
+          "ev": 0,
+          "deplasman": 0
         },
         "goalkeeper_saves": {
           "ev": null,
@@ -133285,11 +133285,11 @@
           },
           {
             "type": "Yellow Cards",
-            "value": null
+            "value": 1
           },
           {
             "type": "Red Cards",
-            "value": null
+            "value": 0
           },
           {
             "type": "Goalkeeper Saves",
@@ -133359,11 +133359,11 @@
           },
           {
             "type": "Yellow Cards",
-            "value": null
+            "value": 2
           },
           {
             "type": "Red Cards",
-            "value": null
+            "value": 0
           },
           {
             "type": "Goalkeeper Saves",
@@ -135252,9 +135252,9 @@
     "tarih_tr": "2026-12-23",
     "saat_tr": "22:30",
     "tarih_saat_utc": "2026-12-23T22:30:00+03:00",
-    "durum_kod": "1H",
-    "durum": "Canli (38')",
-    "dakika": 38,
+    "durum_kod": "2H",
+    "durum": "Canli (63')",
+    "dakika": 63,
     "ev_id": 4249,
     "dep_id": 903,
     "ev_sahibi": "Arbroath",
@@ -135279,7 +135279,7 @@
       "xgot_dep": null,
       "istatistik_ozet": null,
       "istatistik_ham": null,
-      "olay_sayisi": 2,
+      "olay_sayisi": 4,
       "gol_dakikalari": [],
       "form_son5": {
         "ev": "",
@@ -135838,9 +135838,9 @@
     "tarih_tr": "2026-12-23",
     "saat_tr": "22:45",
     "tarih_saat_utc": "2026-12-23T22:45:00+03:00",
-    "durum_kod": "1H",
-    "durum": "Canli (24')",
-    "dakika": 24,
+    "durum_kod": "2H",
+    "durum": "Canli (50')",
+    "dakika": 50,
     "ev_id": 1391,
     "dep_id": 6764,
     "ev_sahibi": "Alloa Athletic",
@@ -135865,7 +135865,7 @@
       "xgot_dep": null,
       "istatistik_ozet": null,
       "istatistik_ham": null,
-      "olay_sayisi": 1,
+      "olay_sayisi": 3,
       "gol_dakikalari": [
         {
           "dakika": 18,
@@ -136308,9 +136308,9 @@
     "tarih_tr": "2026-12-23",
     "saat_tr": "22:45",
     "tarih_saat_utc": "2026-12-23T22:45:00+03:00",
-    "durum_kod": "1H",
-    "durum": "Canli (23')",
-    "dakika": 23,
+    "durum_kod": "2H",
+    "durum": "Canli (47')",
+    "dakika": 47,
     "ev_id": 1387,
     "dep_id": 1383,
     "ev_sahibi": "Ayr Utd",
@@ -136335,7 +136335,7 @@
       "xgot_dep": null,
       "istatistik_ozet": null,
       "istatistik_ham": null,
-      "olay_sayisi": 2,
+      "olay_sayisi": 5,
       "gol_dakikalari": [],
       "form_son5": {
         "ev": "",
@@ -136771,9 +136771,9 @@
     "tarih_tr": "2026-12-23",
     "saat_tr": "22:45",
     "tarih_saat_utc": "2026-12-23T22:45:00+03:00",
-    "durum_kod": "1H",
-    "durum": "Canli (23')",
-    "dakika": 23,
+    "durum_kod": "2H",
+    "durum": "Canli (48')",
+    "dakika": 48,
     "ev_id": 6767,
     "dep_id": 4250,
     "ev_sahibi": "Elgin City",
@@ -136781,13 +136781,13 @@
     "ev_logo": "https://media.api-sports.io/football/teams/6767.png",
     "dep_logo": "https://media.api-sports.io/football/teams/4250.png",
     "hakem": null,
-    "skor_yazi": "0 - 1",
-    "iy_skor_yaz": "0 - 1",
+    "skor_yazi": "0 - 2",
+    "iy_skor_yaz": "0 - 2",
     "skor": {
       "ev": 0,
-      "deplasman": 1,
+      "deplasman": 2,
       "iy_ev": 0,
-      "iy_deplasman": 1
+      "iy_deplasman": 2
     },
     "ev_istatistik": null,
     "dep_istatistik": null,
@@ -136798,10 +136798,16 @@
       "xgot_dep": null,
       "istatistik_ozet": null,
       "istatistik_ham": null,
-      "olay_sayisi": 1,
+      "olay_sayisi": 4,
       "gol_dakikalari": [
         {
           "dakika": 20,
+          "uzatma": null,
+          "takim": "Forfar Athletic",
+          "tur": "Normal Goal"
+        },
+        {
+          "dakika": 44,
           "uzatma": null,
           "takim": "Forfar Athletic",
           "tur": "Normal Goal"
@@ -137918,9 +137924,9 @@
     "tarih_tr": "2026-12-23",
     "saat_tr": "22:45",
     "tarih_saat_utc": "2026-12-23T22:45:00+03:00",
-    "durum_kod": "1H",
-    "durum": "Canli (24')",
-    "dakika": 24,
+    "durum_kod": "2H",
+    "durum": "Canli (49')",
+    "dakika": 49,
     "ev_id": 902,
     "dep_id": 4251,
     "ev_sahibi": "Ross County",
@@ -138389,9 +138395,9 @@
     "tarih_tr": "2026-12-23",
     "saat_tr": "22:45",
     "tarih_saat_utc": "2026-12-23T22:45:00+03:00",
-    "durum_kod": "1H",
-    "durum": "Canli (21')",
-    "dakika": 21,
+    "durum_kod": "2H",
+    "durum": "Canli (48')",
+    "dakika": 48,
     "ev_id": 6785,
     "dep_id": 6757,
     "ev_sahibi": "Stranraer",
@@ -138399,13 +138405,13 @@
     "ev_logo": "https://media.api-sports.io/football/teams/6785.png",
     "dep_logo": "https://media.api-sports.io/football/teams/6757.png",
     "hakem": null,
-    "skor_yazi": "2 - 2",
-    "iy_skor_yaz": "2 - 2",
+    "skor_yazi": "2 - 4",
+    "iy_skor_yaz": "2 - 4",
     "skor": {
       "ev": 2,
-      "deplasman": 2,
+      "deplasman": 4,
       "iy_ev": 2,
-      "iy_deplasman": 2
+      "iy_deplasman": 4
     },
     "ev_istatistik": null,
     "dep_istatistik": null,
@@ -138416,7 +138422,7 @@
       "xgot_dep": null,
       "istatistik_ozet": null,
       "istatistik_ham": null,
-      "olay_sayisi": 4,
+      "olay_sayisi": 7,
       "gol_dakikalari": [
         {
           "dakika": 4,
@@ -138438,6 +138444,18 @@
         },
         {
           "dakika": 20,
+          "uzatma": null,
+          "takim": "Annan Athletic",
+          "tur": "Normal Goal"
+        },
+        {
+          "dakika": 29,
+          "uzatma": null,
+          "takim": "Annan Athletic",
+          "tur": "Normal Goal"
+        },
+        {
+          "dakika": 45,
           "uzatma": null,
           "takim": "Annan Athletic",
           "tur": "Normal Goal"
@@ -138877,9 +138895,9 @@
     "tarih_tr": "2026-12-23",
     "saat_tr": "23:00",
     "tarih_saat_utc": "2026-12-23T23:00:00+03:00",
-    "durum_kod": "1H",
-    "durum": "Canli (7')",
-    "dakika": 7,
+    "durum_kod": "HT",
+    "durum": "Devre Arasi",
+    "dakika": 45,
     "ev_id": 3443,
     "dep_id": 3437,
     "ev_sahibi": "Portmore United",
@@ -138887,12 +138905,12 @@
     "ev_logo": "https://media.api-sports.io/football/teams/3443.png",
     "dep_logo": "https://media.api-sports.io/football/teams/3437.png",
     "hakem": null,
-    "skor_yazi": "0 - 0",
-    "iy_skor_yaz": "0 - 0",
+    "skor_yazi": "1 - 0",
+    "iy_skor_yaz": "1 - 0",
     "skor": {
-      "ev": 0,
+      "ev": 1,
       "deplasman": 0,
-      "iy_ev": 0,
+      "iy_ev": 1,
       "iy_deplasman": 0
     },
     "ev_istatistik": null,
@@ -138904,8 +138922,15 @@
       "xgot_dep": null,
       "istatistik_ozet": null,
       "istatistik_ham": null,
-      "olay_sayisi": null,
-      "gol_dakikalari": [],
+      "olay_sayisi": 1,
+      "gol_dakikalari": [
+        {
+          "dakika": 30,
+          "uzatma": null,
+          "takim": "Portmore United",
+          "tur": "Normal Goal"
+        }
+      ],
       "form_son5": {
         "ev": "",
         "deplasman": ""
@@ -139307,9 +139332,9 @@
     "tarih_tr": "2026-12-23",
     "saat_tr": "23:00",
     "tarih_saat_utc": "2026-12-23T23:00:00+03:00",
-    "durum_kod": "NS",
-    "durum": "Baslamadi",
-    "dakika": null,
+    "durum_kod": "1H",
+    "durum": "Canli (39')",
+    "dakika": 39,
     "ev_id": 3445,
     "dep_id": 22606,
     "ev_sahibi": "Tivoli Gardens",
@@ -139317,13 +139342,13 @@
     "ev_logo": "https://media.api-sports.io/football/teams/3445.png",
     "dep_logo": "https://media.api-sports.io/football/teams/22606.png",
     "hakem": null,
-    "skor_yazi": " - ",
-    "iy_skor_yaz": "-",
+    "skor_yazi": "3 - 1",
+    "iy_skor_yaz": "3 - 1",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 3,
+      "deplasman": 1,
+      "iy_ev": 3,
+      "iy_deplasman": 1
     },
     "ev_istatistik": null,
     "dep_istatistik": null,
@@ -139334,8 +139359,33 @@
       "xgot_dep": null,
       "istatistik_ozet": null,
       "istatistik_ham": null,
-      "olay_sayisi": null,
-      "gol_dakikalari": [],
+      "olay_sayisi": 4,
+      "gol_dakikalari": [
+        {
+          "dakika": 5,
+          "uzatma": null,
+          "takim": "Treasure Beach",
+          "tur": "Normal Goal"
+        },
+        {
+          "dakika": 10,
+          "uzatma": null,
+          "takim": "Tivoli Gardens",
+          "tur": "Normal Goal"
+        },
+        {
+          "dakika": 21,
+          "uzatma": null,
+          "takim": "Tivoli Gardens",
+          "tur": "Own Goal"
+        },
+        {
+          "dakika": 40,
+          "uzatma": null,
+          "takim": "Tivoli Gardens",
+          "tur": "Normal Goal"
+        }
+      ],
       "form_son5": {
         "ev": "",
         "deplasman": ""
@@ -139779,8 +139829,8 @@
     "saat_tr": "23:00",
     "tarih_saat_utc": "2026-12-23T23:00:00+03:00",
     "durum_kod": "1H",
-    "durum": "Canli (9')",
-    "dakika": 9,
+    "durum": "Canli (45')",
+    "dakika": 45,
     "ev_id": 969,
     "dep_id": 18753,
     "ev_sahibi": "FAR Rabat",
@@ -139788,12 +139838,12 @@
     "ev_logo": "https://media.api-sports.io/football/teams/969.png",
     "dep_logo": "https://media.api-sports.io/football/teams/18753.png",
     "hakem": "A. Boulfaid",
-    "skor_yazi": "0 - 0",
-    "iy_skor_yaz": "0 - 0",
+    "skor_yazi": "1 - 0",
+    "iy_skor_yaz": "1 - 0",
     "skor": {
-      "ev": 0,
+      "ev": 1,
       "deplasman": 0,
-      "iy_ev": 0,
+      "iy_ev": 1,
       "iy_deplasman": 0
     },
     "ev_istatistik": null,
@@ -139805,8 +139855,15 @@
       "xgot_dep": null,
       "istatistik_ozet": null,
       "istatistik_ham": null,
-      "olay_sayisi": 1,
-      "gol_dakikalari": [],
+      "olay_sayisi": 4,
+      "gol_dakikalari": [
+        {
+          "dakika": 31,
+          "uzatma": null,
+          "takim": "FAR Rabat",
+          "tur": "Penalty"
+        }
+      ],
       "form_son5": {
         "ev": "",
         "deplasman": ""
@@ -141278,9 +141335,9 @@
     "tarih_tr": "2026-12-23",
     "saat_tr": "23:15",
     "tarih_saat_utc": "2026-12-23T23:15:00+03:00",
-    "durum_kod": "NS",
-    "durum": "Baslamadi",
-    "dakika": null,
+    "durum_kod": "1H",
+    "durum": "Canli (33')",
+    "dakika": 33,
     "ev_id": 218,
     "dep_id": 229,
     "ev_sahibi": "Tondela",
@@ -141288,13 +141345,13 @@
     "ev_logo": "https://media.api-sports.io/football/teams/218.png",
     "dep_logo": "https://media.api-sports.io/football/teams/229.png",
     "hakem": "Flavio Miguel Gomes Azevedo Duarte",
-    "skor_yazi": " - ",
-    "iy_skor_yaz": "-",
+    "skor_yazi": "1 - 1",
+    "iy_skor_yaz": "1 - 1",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 1,
+      "deplasman": 1,
+      "iy_ev": 1,
+      "iy_deplasman": 1
     },
     "ev_istatistik": null,
     "dep_istatistik": null,
@@ -141303,15 +141360,557 @@
       "xg_dep": null,
       "xgot_ev": null,
       "xgot_dep": null,
-      "istatistik_ozet": null,
-      "istatistik_ham": null,
-      "olay_sayisi": null,
-      "gol_dakikalari": [],
+      "istatistik_ozet": {
+        "free_kicks": {
+          "ev": 0,
+          "deplasman": 0
+        },
+        "yellow_cards": {
+          "ev": 2,
+          "deplasman": 0
+        },
+        "corner_kicks": {
+          "ev": 2,
+          "deplasman": 3
+        },
+        "shots_off_goal": {
+          "ev": 2,
+          "deplasman": 2
+        },
+        "ball_possession": {
+          "ev": 36.0,
+          "deplasman": 64.0
+        },
+        "red_cards": {
+          "ev": 0,
+          "deplasman": 0
+        },
+        "shots_on_goal": {
+          "ev": 1,
+          "deplasman": 3
+        },
+        "blocked_shots": {
+          "ev": 0,
+          "deplasman": 0
+        },
+        "total_shots": {
+          "ev": 3,
+          "deplasman": 5
+        }
+      },
+      "istatistik_ham": {
+        "ev": [
+          {
+            "type": "Free Kicks",
+            "value": 0
+          },
+          {
+            "type": "Yellow Cards",
+            "value": 2
+          },
+          {
+            "type": "Corner Kicks",
+            "value": 2
+          },
+          {
+            "type": "Shots off Goal",
+            "value": 2
+          },
+          {
+            "type": "Ball Possession",
+            "value": "36%"
+          },
+          {
+            "type": "Red Cards",
+            "value": 0
+          },
+          {
+            "type": "Shots on Goal",
+            "value": 1
+          },
+          {
+            "type": "Blocked Shots",
+            "value": 0
+          },
+          {
+            "type": "Total Shots",
+            "value": 3
+          }
+        ],
+        "deplasman": [
+          {
+            "type": "Free Kicks",
+            "value": 0
+          },
+          {
+            "type": "Yellow Cards",
+            "value": 0
+          },
+          {
+            "type": "Corner Kicks",
+            "value": 3
+          },
+          {
+            "type": "Shots off Goal",
+            "value": 2
+          },
+          {
+            "type": "Ball Possession",
+            "value": "64%"
+          },
+          {
+            "type": "Red Cards",
+            "value": 0
+          },
+          {
+            "type": "Shots on Goal",
+            "value": 3
+          },
+          {
+            "type": "Blocked Shots",
+            "value": 0
+          },
+          {
+            "type": "Total Shots",
+            "value": 5
+          }
+        ]
+      },
+      "olay_sayisi": 5,
+      "gol_dakikalari": [
+        {
+          "dakika": 9,
+          "uzatma": null,
+          "takim": "Tondela",
+          "tur": "Normal Goal"
+        },
+        {
+          "dakika": 20,
+          "uzatma": null,
+          "takim": "Benfica B",
+          "tur": "Normal Goal"
+        }
+      ],
       "form_son5": {
         "ev": "",
         "deplasman": ""
       },
-      "kadrolar": null,
+      "kadrolar": [
+        {
+          "team": {
+            "id": 218,
+            "name": "Tondela",
+            "logo": "https://media.api-sports.io/football/teams/218.png",
+            "colors": null
+          },
+          "formation": "4-2-3-1",
+          "coach": {
+            "id": 0,
+            "name": "Ricardo Costa",
+            "photo": null
+          },
+          "startXI": [
+            {
+              "player": {
+                "id": 668735,
+                "name": "Araujo Carlos",
+                "number": 28,
+                "pos": "G",
+                "grid": "1:1"
+              }
+            },
+            {
+              "player": {
+                "id": 41269,
+                "name": "Bebeto",
+                "number": 2,
+                "pos": "M",
+                "grid": "2:4"
+              }
+            },
+            {
+              "player": {
+                "id": 152964,
+                "name": "Christian Marques",
+                "number": 4,
+                "pos": "D",
+                "grid": "2:3"
+              }
+            },
+            {
+              "player": {
+                "id": 357338,
+                "name": "B. Medina",
+                "number": 23,
+                "pos": "D",
+                "grid": "2:2"
+              }
+            },
+            {
+              "player": {
+                "id": 189042,
+                "name": "Farru",
+                "number": 6,
+                "pos": "D",
+                "grid": "2:1"
+              }
+            },
+            {
+              "player": {
+                "id": 62085,
+                "name": "Hélder Tavares",
+                "number": 8,
+                "pos": "M",
+                "grid": "3:2"
+              }
+            },
+            {
+              "player": {
+                "id": 308892,
+                "name": "Sarará",
+                "number": 37,
+                "pos": "M",
+                "grid": "3:1"
+              }
+            },
+            {
+              "player": {
+                "id": 349193,
+                "name": "Hugo Félix",
+                "number": 20,
+                "pos": "M",
+                "grid": "4:3"
+              }
+            },
+            {
+              "player": {
+                "id": 197799,
+                "name": "Xabi Huarte",
+                "number": 14,
+                "pos": "M",
+                "grid": "4:2"
+              }
+            },
+            {
+              "player": {
+                "id": 126897,
+                "name": "Zé Ricardo",
+                "number": 12,
+                "pos": "D",
+                "grid": "4:1"
+              }
+            },
+            {
+              "player": {
+                "id": 41453,
+                "name": "Tómané",
+                "number": 19,
+                "pos": "F",
+                "grid": "5:1"
+              }
+            }
+          ],
+          "substitutes": [
+            {
+              "player": {
+                "id": 41148,
+                "name": "João Afonso",
+                "number": 5,
+                "pos": "D",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 356573,
+                "name": "G. Novero",
+                "number": 17,
+                "pos": "F",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 342928,
+                "name": "H. Addo",
+                "number": 10,
+                "pos": "F",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 41613,
+                "name": "Cícero",
+                "number": 97,
+                "pos": "M",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 36990,
+                "name": "A. van der Heide",
+                "number": 26,
+                "pos": "F",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 185075,
+                "name": "Ruly García",
+                "number": 25,
+                "pos": "G",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 553929,
+                "name": "B. Almeida",
+                "number": 22,
+                "pos": "D",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 644710,
+                "name": "I. Kamga",
+                "number": 3,
+                "pos": "D",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 41304,
+                "name": "Carraça",
+                "number": 15,
+                "pos": "D",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 158433,
+                "name": "S. Sithole",
+                "number": 13,
+                "pos": "M",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 668736,
+                "name": "Alves Richarllyson Carvalho",
+                "number": 11,
+                "pos": "F",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 292565,
+                "name": "João Lima",
+                "number": 9,
+                "pos": "F",
+                "grid": null
+              }
+            }
+          ]
+        },
+        {
+          "team": {
+            "id": 229,
+            "name": "Benfica B",
+            "logo": "https://media.api-sports.io/football/teams/229.png",
+            "colors": null
+          },
+          "formation": "4-2-3-1",
+          "coach": {
+            "id": 12090,
+            "name": "Nelson Veríssimo",
+            "photo": "https://media.api-sports.io/football/coachs/12090.png"
+          },
+          "startXI": [
+            {
+              "player": {
+                "id": 568191,
+                "name": "D. Ferreira",
+                "number": 50,
+                "pos": "G",
+                "grid": "1:1"
+              }
+            },
+            {
+              "player": {
+                "id": 568195,
+                "name": "D. Soares",
+                "number": 78,
+                "pos": "D",
+                "grid": "2:4"
+              }
+            },
+            {
+              "player": {
+                "id": 397929,
+                "name": "João Carvalho Fonseca",
+                "number": 55,
+                "pos": "D",
+                "grid": "2:3"
+              }
+            },
+            {
+              "player": {
+                "id": 449639,
+                "name": "Rui Silva",
+                "number": 94,
+                "pos": "D",
+                "grid": "2:2"
+              }
+            },
+            {
+              "player": {
+                "id": 567694,
+                "name": "J. Neto",
+                "number": 62,
+                "pos": "D",
+                "grid": "2:1"
+              }
+            },
+            {
+              "player": {
+                "id": 579364,
+                "name": "F. Coletta",
+                "number": 71,
+                "pos": "M",
+                "grid": "3:2"
+              }
+            },
+            {
+              "player": {
+                "id": 496719,
+                "name": "Rafael Quintas",
+                "number": 76,
+                "pos": "M",
+                "grid": "3:1"
+              }
+            },
+            {
+              "player": {
+                "id": 400513,
+                "name": "Gonçalo Carvalho Moreira",
+                "number": 77,
+                "pos": "F",
+                "grid": "4:3"
+              }
+            },
+            {
+              "player": {
+                "id": null,
+                "name": "Tiago Freitas",
+                "number": 88,
+                "pos": "M",
+                "grid": "4:2"
+              }
+            },
+            {
+              "player": {
+                "id": 577996,
+                "name": "P. Edokpolor",
+                "number": 87,
+                "pos": "F",
+                "grid": "4:1"
+              }
+            },
+            {
+              "player": {
+                "id": 567695,
+                "name": "A. Cabral",
+                "number": 72,
+                "pos": "F",
+                "grid": "5:1"
+              }
+            }
+          ],
+          "substitutes": [
+            {
+              "player": {
+                "id": 471108,
+                "name": "Eduardo Fernandes",
+                "number": 99,
+                "pos": "F",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 550933,
+                "name": "O. Tome",
+                "number": 74,
+                "pos": "F",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 335050,
+                "name": "Nuno Félix",
+                "number": 60,
+                "pos": "M",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 412706,
+                "name": "Martim Maria Ferreira",
+                "number": 85,
+                "pos": "M",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 660677,
+                "name": "João Capucho",
+                "number": 52,
+                "pos": "D",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 568194,
+                "name": "L. Lopes",
+                "number": 90,
+                "pos": "G",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 462279,
+                "name": "Francisco Silva",
+                "number": 91,
+                "pos": "F",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 469662,
+                "name": "Francisco Neto",
+                "number": 54,
+                "pos": "F",
+                "grid": null
+              }
+            }
+          ]
+        }
+      ],
       "oyuncular": null,
       "sakatliklar": null,
       "momentum": null,
