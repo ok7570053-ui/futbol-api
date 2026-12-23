@@ -591,7 +591,36 @@
           "tur": "Normal Goal"
         }
       ],
-      "kadrolar": null,
+      "kadrolar": [
+        {
+          "team": {
+            "id": 17902,
+            "name": "Dewa United",
+            "logo": "https://media.api-sports.io/football/teams/17902.png",
+            "colors": null
+          },
+          "coach": {
+            "id": 29501,
+            "name": "Osmar Loss",
+            "photo": "https://media.api-sports.io/football/coachs/29501.png"
+          },
+          "formation": null
+        },
+        {
+          "team": {
+            "id": 2448,
+            "name": "Bali United",
+            "logo": "https://media.api-sports.io/football/teams/2448.png",
+            "colors": null
+          },
+          "coach": {
+            "id": 26990,
+            "name": "Johnny Jansen",
+            "photo": "https://media.api-sports.io/football/coachs/26990.png"
+          },
+          "formation": null
+        }
+      ],
       "oyuncular": null,
       "sakatliklar": null,
       "momentum": null,
@@ -790,7 +819,36 @@
           "tur": "Normal Goal"
         }
       ],
-      "kadrolar": null,
+      "kadrolar": [
+        {
+          "team": {
+            "id": 22409,
+            "name": "Java United",
+            "logo": "https://media.api-sports.io/football/teams/22409.png",
+            "colors": null
+          },
+          "coach": {
+            "id": 26999,
+            "name": "Fabio Lefundes",
+            "photo": "https://media.api-sports.io/football/coachs/26999.png"
+          },
+          "formation": null
+        },
+        {
+          "team": {
+            "id": 3882,
+            "name": "PSS Sleman",
+            "logo": "https://media.api-sports.io/football/teams/3882.png",
+            "colors": null
+          },
+          "coach": {
+            "id": 30027,
+            "name": "Demerson",
+            "photo": "https://media.api-sports.io/football/coachs/30027.png"
+          },
+          "formation": null
+        }
+      ],
       "oyuncular": null,
       "sakatliklar": null,
       "momentum": null,
@@ -863,7 +921,22 @@
           "tur": "Normal Goal"
         }
       ],
-      "kadrolar": null,
+      "kadrolar": [
+        {
+          "team": {
+            "id": 4235,
+            "name": "PSIM Yogyakarta",
+            "logo": "https://media.api-sports.io/football/teams/4235.png",
+            "colors": null
+          },
+          "coach": {
+            "id": 26757,
+            "name": "Risto Vidakovic",
+            "photo": "https://media.api-sports.io/football/coachs/26757.png"
+          },
+          "formation": null
+        }
+      ],
       "oyuncular": null,
       "sakatliklar": null,
       "momentum": null,
@@ -918,7 +991,36 @@
           "tur": "Normal Goal"
         }
       ],
-      "kadrolar": null,
+      "kadrolar": [
+        {
+          "team": {
+            "id": 3673,
+            "name": "Hoang Anh Gia Lai",
+            "logo": "https://media.api-sports.io/football/teams/3673.png",
+            "colors": null
+          },
+          "coach": {
+            "id": 27265,
+            "name": "Trai Le Quang",
+            "photo": "https://media.api-sports.io/football/coachs/27265.png"
+          },
+          "formation": null
+        },
+        {
+          "team": {
+            "id": 11134,
+            "name": "Hồng Lĩnh Hà Tĩnh",
+            "logo": "https://media.api-sports.io/football/teams/11134.png",
+            "colors": null
+          },
+          "coach": {
+            "id": 27263,
+            "name": "Thuat Phan Nhu",
+            "photo": "https://media.api-sports.io/football/coachs/27263.png"
+          },
+          "formation": null
+        }
+      ],
       "oyuncular": null,
       "sakatliklar": null,
       "momentum": null,
@@ -4909,7 +5011,36 @@
           "tur": "Normal Goal"
         }
       ],
-      "kadrolar": null,
+      "kadrolar": [
+        {
+          "team": {
+            "id": 9167,
+            "name": "Phu Dong",
+            "logo": "https://media.api-sports.io/football/teams/9167.png",
+            "colors": null
+          },
+          "coach": {
+            "id": 27261,
+            "name": "Nghiem Chu Dinh",
+            "photo": "https://media.api-sports.io/football/coachs/27261.png"
+          },
+          "formation": null
+        },
+        {
+          "team": {
+            "id": 3681,
+            "name": "Viettel",
+            "logo": "https://media.api-sports.io/football/teams/3681.png",
+            "colors": null
+          },
+          "coach": {
+            "id": 29914,
+            "name": "Guilherme Almeida",
+            "photo": "https://media.api-sports.io/football/coachs/29914.png"
+          },
+          "formation": null
+        }
+      ],
       "oyuncular": null,
       "sakatliklar": null,
       "momentum": null,
@@ -8307,7 +8438,36 @@
           "tur": "Normal Goal"
         }
       ],
-      "kadrolar": null,
+      "kadrolar": [
+        {
+          "team": {
+            "id": 2446,
+            "name": "Persebaya Surabaya",
+            "logo": "https://media.api-sports.io/football/teams/2446.png",
+            "colors": null
+          },
+          "coach": {
+            "id": 29499,
+            "name": "Bernardo Tavares",
+            "photo": "https://media.api-sports.io/football/coachs/29499.png"
+          },
+          "formation": null
+        },
+        {
+          "team": {
+            "id": 4241,
+            "name": "Persik Kediri",
+            "logo": "https://media.api-sports.io/football/teams/4241.png",
+            "colors": null
+          },
+          "coach": {
+            "id": 29500,
+            "name": "Marcos Reina",
+            "photo": "https://media.api-sports.io/football/coachs/29500.png"
+          },
+          "formation": null
+        }
+      ],
       "oyuncular": null,
       "sakatliklar": null,
       "momentum": null,
@@ -8386,7 +8546,36 @@
           "tur": "Normal Goal"
         }
       ],
-      "kadrolar": null,
+      "kadrolar": [
+        {
+          "team": {
+            "id": 11132,
+            "name": "Persijap",
+            "logo": "https://media.api-sports.io/football/teams/11132.png",
+            "colors": null
+          },
+          "coach": {
+            "id": 27469,
+            "name": "Juan Cortes",
+            "photo": "https://media.api-sports.io/football/coachs/27469.png"
+          },
+          "formation": null
+        },
+        {
+          "team": {
+            "id": 10134,
+            "name": "Persija",
+            "logo": "https://media.api-sports.io/football/teams/10134.png",
+            "colors": null
+          },
+          "coach": {
+            "id": 29502,
+            "name": "Tae-Yong Shin",
+            "photo": "https://media.api-sports.io/football/coachs/29502.png"
+          },
+          "formation": null
+        }
+      ],
       "oyuncular": null,
       "sakatliklar": null,
       "momentum": null,
@@ -11769,7 +11958,36 @@
           "tur": "Normal Goal"
         }
       ],
-      "kadrolar": null,
+      "kadrolar": [
+        {
+          "team": {
+            "id": 10524,
+            "name": "Al Zulfi",
+            "logo": "https://media.api-sports.io/football/teams/10524.png",
+            "colors": null
+          },
+          "coach": {
+            "id": 29245,
+            "name": "Habib Ben Romdhane",
+            "photo": "https://media.api-sports.io/football/coachs/29245.png"
+          },
+          "formation": null
+        },
+        {
+          "team": {
+            "id": 2977,
+            "name": "Al Okhdood",
+            "logo": "https://media.api-sports.io/football/teams/2977.png",
+            "colors": null
+          },
+          "coach": {
+            "id": 30010,
+            "name": "Saleh Al-Mohammadi",
+            "photo": "https://media.api-sports.io/football/coachs/30010.png"
+          },
+          "formation": null
+        }
+      ],
       "oyuncular": null,
       "sakatliklar": null,
       "momentum": null,
@@ -11836,7 +12054,36 @@
           "tur": "Normal Goal"
         }
       ],
-      "kadrolar": null,
+      "kadrolar": [
+        {
+          "team": {
+            "id": 2935,
+            "name": "Al-Raed",
+            "logo": "https://media.api-sports.io/football/teams/2935.png",
+            "colors": null
+          },
+          "coach": {
+            "id": 29244,
+            "name": "Reda Hakam",
+            "photo": "https://media.api-sports.io/football/coachs/29244.png"
+          },
+          "formation": null
+        },
+        {
+          "team": {
+            "id": 10507,
+            "name": "Al Jandal",
+            "logo": "https://media.api-sports.io/football/teams/10507.png",
+            "colors": null
+          },
+          "coach": {
+            "id": 29368,
+            "name": "Ziyad Al-Afar",
+            "photo": "https://media.api-sports.io/football/coachs/29368.png"
+          },
+          "formation": null
+        }
+      ],
       "oyuncular": null,
       "sakatliklar": null,
       "momentum": null,
@@ -13609,7 +13856,7 @@
           }
         ]
       },
-      "olay_sayisi": 16,
+      "olay_sayisi": 17,
       "gol_dakikalari": [
         {
           "dakika": 7,
@@ -16726,7 +16973,36 @@
       "istatistik_ham": null,
       "olay_sayisi": null,
       "gol_dakikalari": [],
-      "kadrolar": null,
+      "kadrolar": [
+        {
+          "team": {
+            "id": 2279,
+            "name": "Tigres UANL",
+            "logo": "https://media.api-sports.io/football/teams/2279.png",
+            "colors": null
+          },
+          "coach": {
+            "id": 29348,
+            "name": "Manuel Vucetich Rojas Victor",
+            "photo": "https://media.api-sports.io/football/coachs/29348.png"
+          },
+          "formation": null
+        },
+        {
+          "team": {
+            "id": 2298,
+            "name": "FC Juarez",
+            "logo": "https://media.api-sports.io/football/teams/2298.png",
+            "colors": null
+          },
+          "coach": {
+            "id": 25891,
+            "name": "Gustavo Lema",
+            "photo": "https://media.api-sports.io/football/coachs/25891.png"
+          },
+          "formation": null
+        }
+      ],
       "oyuncular": null,
       "sakatliklar": null,
       "momentum": null,
@@ -23891,7 +24167,36 @@
           "tur": "Penalty"
         }
       ],
-      "kadrolar": null,
+      "kadrolar": [
+        {
+          "team": {
+            "id": 2947,
+            "name": "Jeddah Club",
+            "logo": "https://media.api-sports.io/football/teams/2947.png",
+            "colors": null
+          },
+          "coach": {
+            "id": 29395,
+            "name": "Maher Al-Shammari",
+            "photo": "https://media.api-sports.io/football/coachs/29395.png"
+          },
+          "formation": null
+        },
+        {
+          "team": {
+            "id": 10503,
+            "name": "Al Anwar",
+            "logo": "https://media.api-sports.io/football/teams/10503.png",
+            "colors": null
+          },
+          "coach": {
+            "id": 29242,
+            "name": "Essa Al Mahyani",
+            "photo": "https://media.api-sports.io/football/coachs/29242.png"
+          },
+          "formation": null
+        }
+      ],
       "oyuncular": null,
       "sakatliklar": null,
       "momentum": null,
@@ -52595,9 +52900,9 @@
     "tarih_tr": "2026-12-22",
     "saat_tr": "22:45",
     "tarih_saat_utc": "2026-12-22T22:45:00+03:00",
-    "durum_kod": "NS",
-    "durum": "Baslamadi",
-    "dakika": null,
+    "durum_kod": "FT",
+    "durum": "Bitti",
+    "dakika": 90,
     "ev_id": 16845,
     "dep_id": 7444,
     "ev_sahibi": "Celtic II",
@@ -52605,13 +52910,13 @@
     "ev_logo": "https://media.api-sports.io/football/teams/16845.png",
     "dep_logo": "https://media.api-sports.io/football/teams/7444.png",
     "hakem": null,
-    "skor_yazi": " - ",
-    "iy_skor_yaz": "-",
+    "skor_yazi": "2 - 0",
+    "iy_skor_yaz": "1 - 0",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 2,
+      "deplasman": 0,
+      "iy_ev": 1,
+      "iy_deplasman": 0
     },
     "ev_istatistik": null,
     "dep_istatistik": null,
@@ -59277,9 +59582,9 @@
     "tarih_tr": "2026-12-23",
     "saat_tr": "05:00",
     "tarih_saat_utc": "2026-12-23T05:00:00+03:00",
-    "durum_kod": "NS",
-    "durum": "Baslamadi",
-    "dakika": null,
+    "durum_kod": "FT",
+    "durum": "Bitti",
+    "dakika": 90,
     "ev_id": 14868,
     "dep_id": 14879,
     "ev_sahibi": "América W",
@@ -59287,13 +59592,13 @@
     "ev_logo": "https://media.api-sports.io/football/teams/14868.png",
     "dep_logo": "https://media.api-sports.io/football/teams/14879.png",
     "hakem": null,
-    "skor_yazi": " - ",
-    "iy_skor_yaz": "-",
+    "skor_yazi": "3 - 3",
+    "iy_skor_yaz": "1 - 2",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 3,
+      "deplasman": 3,
+      "iy_ev": 1,
+      "iy_deplasman": 2
     },
     "ev_istatistik": null,
     "dep_istatistik": null,
@@ -59304,9 +59609,461 @@
       "xgot_dep": null,
       "istatistik_ozet": null,
       "istatistik_ham": null,
-      "olay_sayisi": null,
-      "gol_dakikalari": [],
-      "kadrolar": null,
+      "olay_sayisi": 14,
+      "gol_dakikalari": [
+        {
+          "dakika": 41,
+          "uzatma": null,
+          "takim": "América W",
+          "tur": "Normal Goal"
+        },
+        {
+          "dakika": 44,
+          "uzatma": null,
+          "takim": "Monterrey W",
+          "tur": "Normal Goal"
+        },
+        {
+          "dakika": 45,
+          "uzatma": null,
+          "takim": "Monterrey W",
+          "tur": "Normal Goal"
+        },
+        {
+          "dakika": 72,
+          "uzatma": null,
+          "takim": "Monterrey W",
+          "tur": "Normal Goal"
+        },
+        {
+          "dakika": 87,
+          "uzatma": null,
+          "takim": "América W",
+          "tur": "Normal Goal"
+        },
+        {
+          "dakika": 90,
+          "uzatma": 1,
+          "takim": "América W",
+          "tur": "Normal Goal"
+        }
+      ],
+      "kadrolar": [
+        {
+          "team": {
+            "id": 14868,
+            "name": "América W",
+            "logo": "https://media.api-sports.io/football/teams/14868.png",
+            "colors": null
+          },
+          "formation": "4-1-4-1",
+          "coach": {
+            "id": 0,
+            "name": "Angel Villacampa Carrasco",
+            "photo": null
+          },
+          "startXI": [
+            {
+              "player": {
+                "id": 420442,
+                "name": "I. Velasco",
+                "number": 12,
+                "pos": "G",
+                "grid": "1:1"
+              }
+            },
+            {
+              "player": {
+                "id": 321921,
+                "name": "Kimberly Rodríguez",
+                "number": 3,
+                "pos": "D",
+                "grid": "2:4"
+              }
+            },
+            {
+              "player": {
+                "id": 614883,
+                "name": "Haas Isa",
+                "number": 2,
+                "pos": "D",
+                "grid": "2:3"
+              }
+            },
+            {
+              "player": {
+                "id": 321921,
+                "name": "Kimberly Rodríguez",
+                "number": 15,
+                "pos": "D",
+                "grid": "2:2"
+              }
+            },
+            {
+              "player": {
+                "id": 545211,
+                "name": "M. Ramos",
+                "number": 28,
+                "pos": "D",
+                "grid": "2:1"
+              }
+            },
+            {
+              "player": {
+                "id": 144828,
+                "name": "G. GarcÃ­a",
+                "number": 5,
+                "pos": "M",
+                "grid": "3:1"
+              }
+            },
+            {
+              "player": {
+                "id": 367089,
+                "name": "M. SaldÃ­var",
+                "number": 19,
+                "pos": "M",
+                "grid": "4:4"
+              }
+            },
+            {
+              "player": {
+                "id": 321922,
+                "name": "N. Antonio",
+                "number": 18,
+                "pos": "M",
+                "grid": "4:3"
+              }
+            },
+            {
+              "player": {
+                "id": 68696,
+                "name": "Irene Guerrero",
+                "number": 8,
+                "pos": "M",
+                "grid": "4:2"
+              }
+            },
+            {
+              "player": {
+                "id": 385195,
+                "name": "S. Camberos",
+                "number": 10,
+                "pos": "M",
+                "grid": "4:1"
+              }
+            },
+            {
+              "player": {
+                "id": 68749,
+                "name": "Geyse Ferreira",
+                "number": 17,
+                "pos": "F",
+                "grid": "5:1"
+              }
+            }
+          ],
+          "substitutes": [
+            {
+              "player": {
+                "id": 455945,
+                "name": "A. Soto",
+                "number": 14,
+                "pos": "M",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 385070,
+                "name": "A. Aviléz",
+                "number": 11,
+                "pos": "F",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 475761,
+                "name": "A. Cabanillas",
+                "number": 24,
+                "pos": "F",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 572244,
+                "name": "C. Espino",
+                "number": 1,
+                "pos": "G",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 265345,
+                "name": "S. Luebbert",
+                "number": 22,
+                "pos": "M",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 455996,
+                "name": "V. Murrieta",
+                "number": 20,
+                "pos": "G",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 632493,
+                "name": "X. Pineda",
+                "number": 13,
+                "pos": "M",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 592814,
+                "name": "Priscila",
+                "number": 9,
+                "pos": "F",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 632495,
+                "name": "G. Riley",
+                "number": 30,
+                "pos": "F",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 545210,
+                "name": "A. Segura",
+                "number": 77,
+                "pos": "D",
+                "grid": null
+              }
+            }
+          ]
+        },
+        {
+          "team": {
+            "id": 14879,
+            "name": "Monterrey W",
+            "logo": "https://media.api-sports.io/football/teams/14879.png",
+            "colors": null
+          },
+          "formation": "4-2-3-1",
+          "coach": {
+            "id": 14899,
+            "name": "A. Valverde",
+            "photo": "https://media.api-sports.io/football/coachs/14899.png"
+          },
+          "startXI": [
+            {
+              "player": {
+                "id": 572248,
+                "name": "Alejandria Godinez",
+                "number": 13,
+                "pos": "G",
+                "grid": "1:1"
+              }
+            },
+            {
+              "player": {
+                "id": 545246,
+                "name": "A. Godinez",
+                "number": 5,
+                "pos": "D",
+                "grid": "2:4"
+              }
+            },
+            {
+              "player": {
+                "id": 321950,
+                "name": "V. del Campo",
+                "number": 23,
+                "pos": "D",
+                "grid": "2:3"
+              }
+            },
+            {
+              "player": {
+                "id": 379911,
+                "name": "C. Cázares",
+                "number": 33,
+                "pos": "D",
+                "grid": "2:2"
+              }
+            },
+            {
+              "player": {
+                "id": 379929,
+                "name": "D. Monroy",
+                "number": 2,
+                "pos": "D",
+                "grid": "2:1"
+              }
+            },
+            {
+              "player": {
+                "id": 407663,
+                "name": "M. Restrepo",
+                "number": 24,
+                "pos": "M",
+                "grid": "3:2"
+              }
+            },
+            {
+              "player": {
+                "id": 321919,
+                "name": "D. García",
+                "number": 22,
+                "pos": "M",
+                "grid": "3:1"
+              }
+            },
+            {
+              "player": {
+                "id": 632849,
+                "name": "V. Vargas",
+                "number": 11,
+                "pos": "M",
+                "grid": "4:3"
+              }
+            },
+            {
+              "player": {
+                "id": 367093,
+                "name": "A. Soto",
+                "number": 30,
+                "pos": "M",
+                "grid": "4:2"
+              }
+            },
+            {
+              "player": {
+                "id": 68702,
+                "name": "Lucía García",
+                "number": 17,
+                "pos": "M",
+                "grid": "4:1"
+              }
+            },
+            {
+              "player": {
+                "id": 68729,
+                "name": "J. Seoposenwe",
+                "number": 12,
+                "pos": "F",
+                "grid": "5:1"
+              }
+            }
+          ],
+          "substitutes": [
+            {
+              "player": {
+                "id": 536174,
+                "name": "Daiane",
+                "number": 3,
+                "pos": "D",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 572184,
+                "name": "L. Bosch",
+                "number": 9,
+                "pos": "M",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 543462,
+                "name": "A. Fernandez",
+                "number": 21,
+                "pos": "D",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 420643,
+                "name": "A. Calderón",
+                "number": 14,
+                "pos": "D",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 379939,
+                "name": "P. Manrique",
+                "number": 28,
+                "pos": "G",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 321886,
+                "name": "N. Pérez",
+                "number": 10,
+                "pos": "M",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 549912,
+                "name": "D. Sanchez",
+                "number": 54,
+                "pos": "M",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 385071,
+                "name": "F. Servín",
+                "number": 27,
+                "pos": "M",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 385072,
+                "name": "S. Simental",
+                "number": 15,
+                "pos": "M",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 571960,
+                "name": "L. Martinez",
+                "number": 6,
+                "pos": "F",
+                "grid": null
+              }
+            }
+          ]
+        }
+      ],
       "oyuncular": null,
       "sakatliklar": null,
       "momentum": null,
@@ -63769,545 +64526,6 @@
           }
         ],
         "kg_var": null
-      }
-    }
-  },
-  {
-    "id": 1649621,
-    "kaynak": "apisports",
-    "anahtar": "2026-12-23|aluminium arak|tractor sazi",
-    "lig_id": 290,
-    "lig_kodu": "Iran",
-    "lig": "Persian Gulf Pro League",
-    "sezon": 2026,
-    "tarih_tr": "2026-12-23",
-    "saat_tr": "14:30",
-    "tarih_saat_utc": "2026-12-23T14:30:00+03:00",
-    "durum_kod": "NS",
-    "durum": "Baslamadi",
-    "dakika": null,
-    "ev_id": 2703,
-    "dep_id": 2737,
-    "ev_sahibi": "Aluminium Arak",
-    "deplasman": "Tractor Sazi",
-    "ev_logo": "https://media.api-sports.io/football/teams/2703.png",
-    "dep_logo": "https://media.api-sports.io/football/teams/2737.png",
-    "hakem": null,
-    "skor_yazi": " - ",
-    "iy_skor_yaz": "-",
-    "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
-    },
-    "ev_istatistik": null,
-    "dep_istatistik": null,
-    "detay": {
-      "xg_ev": null,
-      "xg_dep": null,
-      "xgot_ev": null,
-      "xgot_dep": null,
-      "istatistik_ozet": null,
-      "istatistik_ham": null,
-      "olay_sayisi": null,
-      "gol_dakikalari": [],
-      "kadrolar": null,
-      "oyuncular": null,
-      "sakatliklar": null,
-      "momentum": null,
-      "h2h": [
-        {
-          "fixture": {
-            "id": 1510191,
-            "referee": null,
-            "timezone": "UTC",
-            "date": "2026-01-27T11:00:00+00:00",
-            "timestamp": 1769511600,
-            "periods": {
-              "first": 1769511600,
-              "second": 1769515200
-            },
-            "venue": {
-              "id": null,
-              "name": "Imam Khomeini",
-              "city": "Arak"
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": 3
-            }
-          },
-          "league": {
-            "id": 290,
-            "name": "Persian Gulf Pro League",
-            "country": "Iran",
-            "logo": "https://media.api-sports.io/football/leagues/290.png",
-            "flag": "https://media.api-sports.io/flags/ir.svg",
-            "season": 2025,
-            "round": "Regular Season - 18",
-            "standings": true
-          },
-          "teams": {
-            "home": {
-              "id": 2703,
-              "name": "Aluminium Arak",
-              "logo": "https://media.api-sports.io/football/teams/2703.png",
-              "winner": false
-            },
-            "away": {
-              "id": 2737,
-              "name": "Tractor Sazi",
-              "logo": "https://media.api-sports.io/football/teams/2737.png",
-              "winner": true
-            }
-          },
-          "goals": {
-            "home": 0,
-            "away": 1
-          },
-          "score": {
-            "halftime": {
-              "home": 0,
-              "away": 0
-            },
-            "fulltime": {
-              "home": 0,
-              "away": 1
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
-          }
-        },
-        {
-          "fixture": {
-            "id": 1449737,
-            "referee": "Seyed Reza Mahdavi",
-            "timezone": "UTC",
-            "date": "2025-09-12T14:30:00+00:00",
-            "timestamp": 1757687400,
-            "periods": {
-              "first": 1757687400,
-              "second": 1757691000
-            },
-            "venue": {
-              "id": 860,
-              "name": "Yadegar-e-Emam Stadium",
-              "city": "Tabriz"
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": 6
-            }
-          },
-          "league": {
-            "id": 290,
-            "name": "Persian Gulf Pro League",
-            "country": "Iran",
-            "logo": "https://media.api-sports.io/football/leagues/290.png",
-            "flag": "https://media.api-sports.io/flags/ir.svg",
-            "season": 2025,
-            "round": "Regular Season - 3",
-            "standings": true
-          },
-          "teams": {
-            "home": {
-              "id": 2737,
-              "name": "Tractor Sazi",
-              "logo": "https://media.api-sports.io/football/teams/2737.png",
-              "winner": true
-            },
-            "away": {
-              "id": 2703,
-              "name": "Aluminium Arak",
-              "logo": "https://media.api-sports.io/football/teams/2703.png",
-              "winner": false
-            }
-          },
-          "goals": {
-            "home": 4,
-            "away": 1
-          },
-          "score": {
-            "halftime": {
-              "home": 3,
-              "away": 1
-            },
-            "fulltime": {
-              "home": 4,
-              "away": 1
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
-          }
-        },
-        {
-          "fixture": {
-            "id": 1353231,
-            "referee": "P. Heydari",
-            "timezone": "UTC",
-            "date": "2025-03-29T15:45:00+00:00",
-            "timestamp": 1743263100,
-            "periods": {
-              "first": 1743263100,
-              "second": 1743266700
-            },
-            "venue": {
-              "id": 1738,
-              "name": "Imam Khomeini Stadium",
-              "city": "Arak"
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": 7
-            }
-          },
-          "league": {
-            "id": 290,
-            "name": "Persian Gulf Pro League",
-            "country": "Iran",
-            "logo": "https://media.api-sports.io/football/leagues/290.png",
-            "flag": "https://media.api-sports.io/flags/ir.svg",
-            "season": 2024,
-            "round": "Regular Season - 24",
-            "standings": true
-          },
-          "teams": {
-            "home": {
-              "id": 2703,
-              "name": "Aluminium Arak",
-              "logo": "https://media.api-sports.io/football/teams/2703.png",
-              "winner": false
-            },
-            "away": {
-              "id": 2737,
-              "name": "Tractor Sazi",
-              "logo": "https://media.api-sports.io/football/teams/2737.png",
-              "winner": true
-            }
-          },
-          "goals": {
-            "home": 0,
-            "away": 1
-          },
-          "score": {
-            "halftime": {
-              "home": 0,
-              "away": 1
-            },
-            "fulltime": {
-              "home": 0,
-              "away": 1
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
-          }
-        },
-        {
-          "fixture": {
-            "id": 1298630,
-            "referee": "F. Amini",
-            "timezone": "UTC",
-            "date": "2024-10-27T13:30:00+00:00",
-            "timestamp": 1730035800,
-            "periods": {
-              "first": 1730035800,
-              "second": 1730039400
-            },
-            "venue": {
-              "id": 21440,
-              "name": "Yadegar-e-Imam Stadium",
-              "city": "Tabriz"
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": 9
-            }
-          },
-          "league": {
-            "id": 290,
-            "name": "Persian Gulf Pro League",
-            "country": "Iran",
-            "logo": "https://media.api-sports.io/football/leagues/290.png",
-            "flag": "https://media.api-sports.io/flags/ir.svg",
-            "season": 2024,
-            "round": "Regular Season - 9",
-            "standings": true
-          },
-          "teams": {
-            "home": {
-              "id": 2737,
-              "name": "Tractor Sazi",
-              "logo": "https://media.api-sports.io/football/teams/2737.png",
-              "winner": true
-            },
-            "away": {
-              "id": 2703,
-              "name": "Aluminium Arak",
-              "logo": "https://media.api-sports.io/football/teams/2703.png",
-              "winner": false
-            }
-          },
-          "goals": {
-            "home": 2,
-            "away": 0
-          },
-          "score": {
-            "halftime": {
-              "home": 2,
-              "away": 0
-            },
-            "fulltime": {
-              "home": 2,
-              "away": 0
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
-          }
-        },
-        {
-          "fixture": {
-            "id": 1186335,
-            "referee": "R. Mahdavi",
-            "timezone": "UTC",
-            "date": "2024-04-08T16:00:00+00:00",
-            "timestamp": 1712592000,
-            "periods": {
-              "first": 1712592000,
-              "second": 1712595600
-            },
-            "venue": {
-              "id": 860,
-              "name": "Yadegar-e-Emam Stadium",
-              "city": "Tabriz"
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": null
-            }
-          },
-          "league": {
-            "id": 290,
-            "name": "Persian Gulf Pro League",
-            "country": "Iran",
-            "logo": "https://media.api-sports.io/football/leagues/290.png",
-            "flag": "https://media.api-sports.io/flags/ir.svg",
-            "season": 2023,
-            "round": "Regular Season - 22",
-            "standings": true
-          },
-          "teams": {
-            "home": {
-              "id": 2737,
-              "name": "Tractor Sazi",
-              "logo": "https://media.api-sports.io/football/teams/2737.png",
-              "winner": null
-            },
-            "away": {
-              "id": 2703,
-              "name": "Aluminium Arak",
-              "logo": "https://media.api-sports.io/football/teams/2703.png",
-              "winner": null
-            }
-          },
-          "goals": {
-            "home": 1,
-            "away": 1
-          },
-          "score": {
-            "halftime": {
-              "home": 1,
-              "away": 0
-            },
-            "fulltime": {
-              "home": 1,
-              "away": 1
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
-          }
-        }
-      ],
-      "oranlar": {
-        "kaynak": "Marathonbet",
-        "mac_sonucu": [
-          {
-            "value": "Home",
-            "odd": "3.68"
-          },
-          {
-            "value": "Draw",
-            "odd": "2.79"
-          },
-          {
-            "value": "Away",
-            "odd": "2.05"
-          }
-        ],
-        "alt_ust": [
-          {
-            "value": "Over 1.5",
-            "odd": "1.64"
-          },
-          {
-            "value": "Under 1.5",
-            "odd": "2.08"
-          },
-          {
-            "value": "Over 1.75",
-            "odd": "1.82"
-          },
-          {
-            "value": "Under 1.75",
-            "odd": "1.80"
-          },
-          {
-            "value": "Over 2.0",
-            "odd": "2.21"
-          },
-          {
-            "value": "Under 2.0",
-            "odd": "1.53"
-          },
-          {
-            "value": "Over 2.25",
-            "odd": "2.59"
-          },
-          {
-            "value": "Under 2.25",
-            "odd": "1.39"
-          },
-          {
-            "value": "Over 2.5",
-            "odd": "2.92"
-          },
-          {
-            "value": "Under 2.5",
-            "odd": "1.31"
-          },
-          {
-            "value": "Over 2.75",
-            "odd": "3.72"
-          },
-          {
-            "value": "Under 2.75",
-            "odd": "1.20"
-          },
-          {
-            "value": "Over 3.5",
-            "odd": "6.25"
-          },
-          {
-            "value": "Under 3.5",
-            "odd": "1.06"
-          },
-          {
-            "value": "Over 0.5",
-            "odd": "1.09"
-          },
-          {
-            "value": "Under 0.5",
-            "odd": "5.30"
-          },
-          {
-            "value": "Over 0.75",
-            "odd": "1.12"
-          },
-          {
-            "value": "Under 0.75",
-            "odd": "4.65"
-          },
-          {
-            "value": "Over 1.0",
-            "odd": "1.17"
-          },
-          {
-            "value": "Under 1.0",
-            "odd": "3.98"
-          },
-          {
-            "value": "Over 1.25",
-            "odd": "1.40"
-          },
-          {
-            "value": "Under 1.25",
-            "odd": "2.56"
-          },
-          {
-            "value": "Over 3.0",
-            "odd": "5.35"
-          },
-          {
-            "value": "Under 3.0",
-            "odd": "1.09"
-          },
-          {
-            "value": "Over 3.25",
-            "odd": "5.80"
-          },
-          {
-            "value": "Under 3.25",
-            "odd": "1.07"
-          },
-          {
-            "value": "Over 3.75",
-            "odd": "8.20"
-          },
-          {
-            "value": "Under 3.75",
-            "odd": "1.02"
-          }
-        ],
-        "kg_var": [
-          {
-            "value": "Yes",
-            "odd": "2.42"
-          },
-          {
-            "value": "No",
-            "odd": "1.47"
-          }
-        ]
       }
     }
   },
@@ -73565,7 +73783,7 @@
     "deplasman": "Niki Volos",
     "ev_logo": "https://media.api-sports.io/football/teams/1123.png",
     "dep_logo": "https://media.api-sports.io/football/teams/5056.png",
-    "hakem": null,
+    "hakem": "K. Katoikos",
     "skor_yazi": " - ",
     "iy_skor_yaz": "-",
     "skor": {
@@ -74427,6 +74645,247 @@
           {
             "value": "No",
             "odd": "2.20"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 1632561,
+    "kaynak": "apisports",
+    "anahtar": "2026-12-23|al hilal omdurman|gicumbi",
+    "lig_id": 405,
+    "lig_kodu": "Rwanda",
+    "lig": "National Soccer League",
+    "sezon": 2026,
+    "tarih_tr": "2026-12-23",
+    "saat_tr": "16:00",
+    "tarih_saat_utc": "2026-12-23T16:00:00+03:00",
+    "durum_kod": "NS",
+    "durum": "Baslamadi",
+    "dakika": null,
+    "ev_id": 5237,
+    "dep_id": 5315,
+    "ev_sahibi": "Al Hilal Omdurman",
+    "deplasman": "Gicumbi",
+    "ev_logo": "https://media.api-sports.io/football/teams/5237.png",
+    "dep_logo": "https://media.api-sports.io/football/teams/5315.png",
+    "hakem": null,
+    "skor_yazi": " - ",
+    "iy_skor_yaz": "-",
+    "skor": {
+      "ev": null,
+      "deplasman": null,
+      "iy_ev": null,
+      "iy_deplasman": null
+    },
+    "ev_istatistik": null,
+    "dep_istatistik": null,
+    "detay": {
+      "xg_ev": null,
+      "xg_dep": null,
+      "xgot_ev": null,
+      "xgot_dep": null,
+      "istatistik_ozet": null,
+      "istatistik_ham": null,
+      "olay_sayisi": null,
+      "gol_dakikalari": [],
+      "kadrolar": null,
+      "oyuncular": null,
+      "sakatliklar": null,
+      "momentum": null,
+      "h2h": [
+        {
+          "fixture": {
+            "id": 1507853,
+            "referee": null,
+            "timezone": "UTC",
+            "date": "2026-03-03T18:30:00+00:00",
+            "timestamp": 1772562600,
+            "periods": {
+              "first": 1772562600,
+              "second": 1772566200
+            },
+            "venue": {
+              "id": null,
+              "name": "Al Hilal Stadium",
+              "city": "Omdurman"
+            },
+            "status": {
+              "long": "Match Finished",
+              "short": "FT",
+              "elapsed": 90,
+              "extra": 2
+            }
+          },
+          "league": {
+            "id": 405,
+            "name": "National Soccer League",
+            "country": "Rwanda",
+            "logo": "https://media.api-sports.io/football/leagues/405.png",
+            "flag": "https://media.api-sports.io/flags/rw.svg",
+            "season": 2025,
+            "round": "Group Stage",
+            "standings": true
+          },
+          "teams": {
+            "home": {
+              "id": 5237,
+              "name": "Al Hilal Omdurman",
+              "logo": "https://media.api-sports.io/football/teams/5237.png",
+              "winner": true
+            },
+            "away": {
+              "id": 5315,
+              "name": "Gicumbi",
+              "logo": "https://media.api-sports.io/football/teams/5315.png",
+              "winner": false
+            }
+          },
+          "goals": {
+            "home": 5,
+            "away": 0
+          },
+          "score": {
+            "halftime": {
+              "home": 3,
+              "away": 0
+            },
+            "fulltime": {
+              "home": 5,
+              "away": 0
+            },
+            "extratime": {
+              "home": null,
+              "away": null
+            },
+            "penalty": {
+              "home": null,
+              "away": null
+            }
+          }
+        },
+        {
+          "fixture": {
+            "id": 1488162,
+            "referee": null,
+            "timezone": "UTC",
+            "date": "2026-01-02T16:30:00+00:00",
+            "timestamp": 1767371400,
+            "periods": {
+              "first": 1767371400,
+              "second": 1767375000
+            },
+            "venue": {
+              "id": null,
+              "name": null,
+              "city": null
+            },
+            "status": {
+              "long": "Match Finished",
+              "short": "FT",
+              "elapsed": 90,
+              "extra": 5
+            }
+          },
+          "league": {
+            "id": 405,
+            "name": "National Soccer League",
+            "country": "Rwanda",
+            "logo": "https://media.api-sports.io/football/leagues/405.png",
+            "flag": "https://media.api-sports.io/flags/rw.svg",
+            "season": 2025,
+            "round": "Regular Season",
+            "standings": true
+          },
+          "teams": {
+            "home": {
+              "id": 5315,
+              "name": "Gicumbi",
+              "logo": "https://media.api-sports.io/football/teams/5315.png",
+              "winner": false
+            },
+            "away": {
+              "id": 5237,
+              "name": "Al Hilal Omdurman",
+              "logo": "https://media.api-sports.io/football/teams/5237.png",
+              "winner": true
+            }
+          },
+          "goals": {
+            "home": 1,
+            "away": 3
+          },
+          "score": {
+            "halftime": {
+              "home": 0,
+              "away": 2
+            },
+            "fulltime": {
+              "home": 1,
+              "away": 3
+            },
+            "extratime": {
+              "home": null,
+              "away": null
+            },
+            "penalty": {
+              "home": null,
+              "away": null
+            }
+          }
+        }
+      ],
+      "oranlar": {
+        "kaynak": "William Hill",
+        "mac_sonucu": [
+          {
+            "value": "Home",
+            "odd": "1.29"
+          },
+          {
+            "value": "Draw",
+            "odd": "4.50"
+          },
+          {
+            "value": "Away",
+            "odd": "8.50"
+          }
+        ],
+        "alt_ust": [
+          {
+            "value": "Over 1.5",
+            "odd": "2.38"
+          },
+          {
+            "value": "Under 1.5",
+            "odd": "1.53"
+          },
+          {
+            "value": "Over 2.5",
+            "odd": "5.50"
+          },
+          {
+            "value": "Under 2.5",
+            "odd": "1.12"
+          },
+          {
+            "value": "Over 0.5",
+            "odd": "1.29"
+          },
+          {
+            "value": "Under 0.5",
+            "odd": "3.50"
+          }
+        ],
+        "kg_var": [
+          {
+            "value": "Yes",
+            "odd": "2.30"
+          },
+          {
+            "value": "No",
+            "odd": "1.57"
           }
         ]
       }
@@ -75439,7 +75898,34 @@
       "sakatliklar": null,
       "momentum": null,
       "h2h": null,
-      "oranlar": null
+      "oranlar": {
+        "kaynak": "Bet365",
+        "mac_sonucu": [
+          {
+            "value": "Home",
+            "odd": "3.00"
+          },
+          {
+            "value": "Draw",
+            "odd": "3.10"
+          },
+          {
+            "value": "Away",
+            "odd": "2.15"
+          }
+        ],
+        "alt_ust": [
+          {
+            "value": "Over 2.5",
+            "odd": "2.15"
+          },
+          {
+            "value": "Under 2.5",
+            "odd": "1.67"
+          }
+        ],
+        "kg_var": null
+      }
     }
   },
   {
@@ -75487,7 +75973,59 @@
       "sakatliklar": null,
       "momentum": null,
       "h2h": null,
-      "oranlar": null
+      "oranlar": {
+        "kaynak": "William Hill",
+        "mac_sonucu": [
+          {
+            "value": "Home",
+            "odd": "1.83"
+          },
+          {
+            "value": "Draw",
+            "odd": "3.00"
+          },
+          {
+            "value": "Away",
+            "odd": "4.00"
+          }
+        ],
+        "alt_ust": [
+          {
+            "value": "Over 1.5",
+            "odd": "2.62"
+          },
+          {
+            "value": "Under 1.5",
+            "odd": "1.44"
+          },
+          {
+            "value": "Over 2.5",
+            "odd": "6.50"
+          },
+          {
+            "value": "Under 2.5",
+            "odd": "1.10"
+          },
+          {
+            "value": "Over 0.5",
+            "odd": "1.36"
+          },
+          {
+            "value": "Under 0.5",
+            "odd": "3.00"
+          }
+        ],
+        "kg_var": [
+          {
+            "value": "Yes",
+            "odd": "1.91"
+          },
+          {
+            "value": "No",
+            "odd": "1.91"
+          }
+        ]
+      }
     }
   },
   {
@@ -75535,7 +76073,59 @@
       "sakatliklar": null,
       "momentum": null,
       "h2h": null,
-      "oranlar": null
+      "oranlar": {
+        "kaynak": "William Hill",
+        "mac_sonucu": [
+          {
+            "value": "Home",
+            "odd": "3.20"
+          },
+          {
+            "value": "Draw",
+            "odd": "3.00"
+          },
+          {
+            "value": "Away",
+            "odd": "2.05"
+          }
+        ],
+        "alt_ust": [
+          {
+            "value": "Over 1.5",
+            "odd": "2.62"
+          },
+          {
+            "value": "Under 1.5",
+            "odd": "1.44"
+          },
+          {
+            "value": "Over 2.5",
+            "odd": "6.50"
+          },
+          {
+            "value": "Under 2.5",
+            "odd": "1.10"
+          },
+          {
+            "value": "Over 0.5",
+            "odd": "1.36"
+          },
+          {
+            "value": "Under 0.5",
+            "odd": "3.00"
+          }
+        ],
+        "kg_var": [
+          {
+            "value": "Yes",
+            "odd": "1.62"
+          },
+          {
+            "value": "No",
+            "odd": "2.20"
+          }
+        ]
+      }
     }
   },
   {
@@ -75597,8 +76187,8 @@
     "tarih_tr": "2026-12-23",
     "saat_tr": "16:00",
     "tarih_saat_utc": "2026-12-23T16:00:00+03:00",
-    "durum_kod": "NS",
-    "durum": "Baslamadi",
+    "durum_kod": "PST",
+    "durum": "Ertelendi",
     "dakika": null,
     "ev_id": 5200,
     "dep_id": 5210,
@@ -75969,804 +76559,6 @@
             },
             "fulltime": {
               "home": 0,
-              "away": 0
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
-          }
-        }
-      ],
-      "oranlar": null
-    }
-  },
-  {
-    "id": 1630696,
-    "kaynak": "apisports",
-    "anahtar": "2026-12-23|kansanshi dynamos|zanaco",
-    "lig_id": 400,
-    "lig_kodu": "Zambia",
-    "lig": "Super League",
-    "sezon": 2026,
-    "tarih_tr": "2026-12-23",
-    "saat_tr": "16:00",
-    "tarih_saat_utc": "2026-12-23T16:00:00+03:00",
-    "durum_kod": "NS",
-    "durum": "Baslamadi",
-    "dakika": null,
-    "ev_id": 7455,
-    "dep_id": 5215,
-    "ev_sahibi": "Kansanshi Dynamos",
-    "deplasman": "Zanaco",
-    "ev_logo": "https://media.api-sports.io/football/teams/7455.png",
-    "dep_logo": "https://media.api-sports.io/football/teams/5215.png",
-    "hakem": null,
-    "skor_yazi": " - ",
-    "iy_skor_yaz": "-",
-    "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
-    },
-    "ev_istatistik": null,
-    "dep_istatistik": null,
-    "detay": {
-      "xg_ev": null,
-      "xg_dep": null,
-      "xgot_ev": null,
-      "xgot_dep": null,
-      "istatistik_ozet": null,
-      "istatistik_ham": null,
-      "olay_sayisi": null,
-      "gol_dakikalari": [],
-      "kadrolar": null,
-      "oyuncular": null,
-      "sakatliklar": null,
-      "momentum": null,
-      "h2h": [
-        {
-          "fixture": {
-            "id": 1630613,
-            "referee": null,
-            "timezone": "UTC",
-            "date": "2026-10-24T13:00:00+00:00",
-            "timestamp": 1792846800,
-            "periods": {
-              "first": 1792846800,
-              "second": 1792850400
-            },
-            "venue": {
-              "id": null,
-              "name": null,
-              "city": null
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": 5
-            }
-          },
-          "league": {
-            "id": 400,
-            "name": "Super League",
-            "country": "Zambia",
-            "logo": "https://media.api-sports.io/football/leagues/400.png",
-            "flag": "https://media.api-sports.io/flags/zm.svg",
-            "season": 2026,
-            "round": "Regular Season - 5",
-            "standings": true
-          },
-          "teams": {
-            "home": {
-              "id": 5215,
-              "name": "Zanaco",
-              "logo": "https://media.api-sports.io/football/teams/5215.png",
-              "winner": true
-            },
-            "away": {
-              "id": 7455,
-              "name": "Kansanshi Dynamos",
-              "logo": "https://media.api-sports.io/football/teams/7455.png",
-              "winner": false
-            }
-          },
-          "goals": {
-            "home": 3,
-            "away": 0
-          },
-          "score": {
-            "halftime": {
-              "home": 2,
-              "away": 0
-            },
-            "fulltime": {
-              "home": 3,
-              "away": 0
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
-          }
-        },
-        {
-          "fixture": {
-            "id": 1416077,
-            "referee": null,
-            "timezone": "UTC",
-            "date": "2026-02-11T13:00:00+00:00",
-            "timestamp": 1770814800,
-            "periods": {
-              "first": 1770814800,
-              "second": 1770818400
-            },
-            "venue": {
-              "id": null,
-              "name": "Solwezi Stadium",
-              "city": "Solwezi"
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": null
-            }
-          },
-          "league": {
-            "id": 400,
-            "name": "Super League",
-            "country": "Zambia",
-            "logo": "https://media.api-sports.io/football/leagues/400.png",
-            "flag": "https://media.api-sports.io/flags/zm.svg",
-            "season": 2025,
-            "round": "Regular Season - 19",
-            "standings": true
-          },
-          "teams": {
-            "home": {
-              "id": 7455,
-              "name": "Kansanshi Dynamos",
-              "logo": "https://media.api-sports.io/football/teams/7455.png",
-              "winner": true
-            },
-            "away": {
-              "id": 5215,
-              "name": "Zanaco",
-              "logo": "https://media.api-sports.io/football/teams/5215.png",
-              "winner": false
-            }
-          },
-          "goals": {
-            "home": 1,
-            "away": 0
-          },
-          "score": {
-            "halftime": {
-              "home": 1,
-              "away": 0
-            },
-            "fulltime": {
-              "home": 1,
-              "away": 0
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
-          }
-        },
-        {
-          "fixture": {
-            "id": 1415947,
-            "referee": null,
-            "timezone": "UTC",
-            "date": "2025-08-23T13:00:00+00:00",
-            "timestamp": 1755954000,
-            "periods": {
-              "first": 1755954000,
-              "second": 1755957600
-            },
-            "venue": {
-              "id": 21936,
-              "name": "Sunset Stadium",
-              "city": "Lusaka"
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": null
-            }
-          },
-          "league": {
-            "id": 400,
-            "name": "Super League",
-            "country": "Zambia",
-            "logo": "https://media.api-sports.io/football/leagues/400.png",
-            "flag": "https://media.api-sports.io/flags/zm.svg",
-            "season": 2025,
-            "round": "Regular Season - 2",
-            "standings": true
-          },
-          "teams": {
-            "home": {
-              "id": 5215,
-              "name": "Zanaco",
-              "logo": "https://media.api-sports.io/football/teams/5215.png",
-              "winner": true
-            },
-            "away": {
-              "id": 7455,
-              "name": "Kansanshi Dynamos",
-              "logo": "https://media.api-sports.io/football/teams/7455.png",
-              "winner": false
-            }
-          },
-          "goals": {
-            "home": 1,
-            "away": 0
-          },
-          "score": {
-            "halftime": {
-              "home": 0,
-              "away": 0
-            },
-            "fulltime": {
-              "home": 1,
-              "away": 0
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
-          }
-        },
-        {
-          "fixture": {
-            "id": 1082326,
-            "referee": null,
-            "timezone": "UTC",
-            "date": "2024-04-21T13:00:00+00:00",
-            "timestamp": 1713704400,
-            "periods": {
-              "first": null,
-              "second": null
-            },
-            "venue": {
-              "id": null,
-              "name": "Solwezi Stadium",
-              "city": "Solwezi"
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": null
-            }
-          },
-          "league": {
-            "id": 400,
-            "name": "Super League",
-            "country": "Zambia",
-            "logo": "https://media.api-sports.io/football/leagues/400.png",
-            "flag": "https://media.api-sports.io/flags/zm.svg",
-            "season": 2023,
-            "round": "Regular Season - 29",
-            "standings": true
-          },
-          "teams": {
-            "home": {
-              "id": 7455,
-              "name": "Kansanshi Dynamos",
-              "logo": "https://media.api-sports.io/football/teams/7455.png",
-              "winner": true
-            },
-            "away": {
-              "id": 5215,
-              "name": "Zanaco",
-              "logo": "https://media.api-sports.io/football/teams/5215.png",
-              "winner": false
-            }
-          },
-          "goals": {
-            "home": 2,
-            "away": 1
-          },
-          "score": {
-            "halftime": {
-              "home": 1,
-              "away": 1
-            },
-            "fulltime": {
-              "home": 2,
-              "away": 1
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
-          }
-        },
-        {
-          "fixture": {
-            "id": 1082173,
-            "referee": null,
-            "timezone": "UTC",
-            "date": "2023-11-11T13:00:00+00:00",
-            "timestamp": 1699707600,
-            "periods": {
-              "first": 1699707600,
-              "second": 1699711200
-            },
-            "venue": {
-              "id": 21936,
-              "name": "Sunset Stadium",
-              "city": "Lusaka"
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": null
-            }
-          },
-          "league": {
-            "id": 400,
-            "name": "Super League",
-            "country": "Zambia",
-            "logo": "https://media.api-sports.io/football/leagues/400.png",
-            "flag": "https://media.api-sports.io/flags/zm.svg",
-            "season": 2023,
-            "round": "Regular Season - 12",
-            "standings": true
-          },
-          "teams": {
-            "home": {
-              "id": 5215,
-              "name": "Zanaco",
-              "logo": "https://media.api-sports.io/football/teams/5215.png",
-              "winner": true
-            },
-            "away": {
-              "id": 7455,
-              "name": "Kansanshi Dynamos",
-              "logo": "https://media.api-sports.io/football/teams/7455.png",
-              "winner": false
-            }
-          },
-          "goals": {
-            "home": 1,
-            "away": 0
-          },
-          "score": {
-            "halftime": {
-              "home": 1,
-              "away": 0
-            },
-            "fulltime": {
-              "home": 1,
-              "away": 0
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
-          }
-        }
-      ],
-      "oranlar": null
-    }
-  },
-  {
-    "id": 1630697,
-    "kaynak": "apisports",
-    "anahtar": "2026-12-23|nchanga rangers|napsa stars",
-    "lig_id": 400,
-    "lig_kodu": "Zambia",
-    "lig": "Super League",
-    "sezon": 2026,
-    "tarih_tr": "2026-12-23",
-    "saat_tr": "16:00",
-    "tarih_saat_utc": "2026-12-23T16:00:00+03:00",
-    "durum_kod": "NS",
-    "durum": "Baslamadi",
-    "dakika": null,
-    "ev_id": 5511,
-    "dep_id": 5207,
-    "ev_sahibi": "Nchanga Rangers",
-    "deplasman": "NAPSA Stars",
-    "ev_logo": "https://media.api-sports.io/football/teams/5511.png",
-    "dep_logo": "https://media.api-sports.io/football/teams/5207.png",
-    "hakem": null,
-    "skor_yazi": " - ",
-    "iy_skor_yaz": "-",
-    "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
-    },
-    "ev_istatistik": null,
-    "dep_istatistik": null,
-    "detay": {
-      "xg_ev": null,
-      "xg_dep": null,
-      "xgot_ev": null,
-      "xgot_dep": null,
-      "istatistik_ozet": null,
-      "istatistik_ham": null,
-      "olay_sayisi": null,
-      "gol_dakikalari": [],
-      "kadrolar": null,
-      "oyuncular": null,
-      "sakatliklar": null,
-      "momentum": null,
-      "h2h": [
-        {
-          "fixture": {
-            "id": 1630609,
-            "referee": null,
-            "timezone": "UTC",
-            "date": "2026-10-24T13:00:00+00:00",
-            "timestamp": 1792846800,
-            "periods": {
-              "first": 1792846800,
-              "second": 1792850400
-            },
-            "venue": {
-              "id": null,
-              "name": null,
-              "city": null
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": null
-            }
-          },
-          "league": {
-            "id": 400,
-            "name": "Super League",
-            "country": "Zambia",
-            "logo": "https://media.api-sports.io/football/leagues/400.png",
-            "flag": "https://media.api-sports.io/flags/zm.svg",
-            "season": 2026,
-            "round": "Regular Season - 5",
-            "standings": true
-          },
-          "teams": {
-            "home": {
-              "id": 5207,
-              "name": "NAPSA Stars",
-              "logo": "https://media.api-sports.io/football/teams/5207.png",
-              "winner": false
-            },
-            "away": {
-              "id": 5511,
-              "name": "Nchanga Rangers",
-              "logo": "https://media.api-sports.io/football/teams/5511.png",
-              "winner": true
-            }
-          },
-          "goals": {
-            "home": 0,
-            "away": 1
-          },
-          "score": {
-            "halftime": {
-              "home": 0,
-              "away": 1
-            },
-            "fulltime": {
-              "home": 0,
-              "away": 1
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
-          }
-        },
-        {
-          "fixture": {
-            "id": 1416118,
-            "referee": null,
-            "timezone": "UTC",
-            "date": "2026-03-12T13:00:00+00:00",
-            "timestamp": 1773320400,
-            "periods": {
-              "first": 1773320400,
-              "second": 1773324000
-            },
-            "venue": {
-              "id": 20799,
-              "name": "REIZ Arena",
-              "city": "Lusaka"
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": null
-            }
-          },
-          "league": {
-            "id": 400,
-            "name": "Super League",
-            "country": "Zambia",
-            "logo": "https://media.api-sports.io/football/leagues/400.png",
-            "flag": "https://media.api-sports.io/flags/zm.svg",
-            "season": 2025,
-            "round": "Regular Season - 24",
-            "standings": true
-          },
-          "teams": {
-            "home": {
-              "id": 5207,
-              "name": "NAPSA Stars",
-              "logo": "https://media.api-sports.io/football/teams/5207.png",
-              "winner": false
-            },
-            "away": {
-              "id": 5511,
-              "name": "Nchanga Rangers",
-              "logo": "https://media.api-sports.io/football/teams/5511.png",
-              "winner": true
-            }
-          },
-          "goals": {
-            "home": 0,
-            "away": 1
-          },
-          "score": {
-            "halftime": {
-              "home": 0,
-              "away": 1
-            },
-            "fulltime": {
-              "home": 0,
-              "away": 1
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
-          }
-        },
-        {
-          "fixture": {
-            "id": 1415974,
-            "referee": null,
-            "timezone": "UTC",
-            "date": "2025-10-05T13:00:00+00:00",
-            "timestamp": 1759669200,
-            "periods": {
-              "first": 1759669200,
-              "second": 1759672800
-            },
-            "venue": {
-              "id": 4141,
-              "name": "Nchanga Stadium",
-              "city": "Chingola"
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": null
-            }
-          },
-          "league": {
-            "id": 400,
-            "name": "Super League",
-            "country": "Zambia",
-            "logo": "https://media.api-sports.io/football/leagues/400.png",
-            "flag": "https://media.api-sports.io/flags/zm.svg",
-            "season": 2025,
-            "round": "Regular Season - 7",
-            "standings": true
-          },
-          "teams": {
-            "home": {
-              "id": 5511,
-              "name": "Nchanga Rangers",
-              "logo": "https://media.api-sports.io/football/teams/5511.png",
-              "winner": null
-            },
-            "away": {
-              "id": 5207,
-              "name": "NAPSA Stars",
-              "logo": "https://media.api-sports.io/football/teams/5207.png",
-              "winner": null
-            }
-          },
-          "goals": {
-            "home": 1,
-            "away": 1
-          },
-          "score": {
-            "halftime": {
-              "home": 1,
-              "away": 0
-            },
-            "fulltime": {
-              "home": 1,
-              "away": 1
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
-          }
-        },
-        {
-          "fixture": {
-            "id": 1347442,
-            "referee": null,
-            "timezone": "UTC",
-            "date": "2025-02-08T13:00:00+00:00",
-            "timestamp": 1739019600,
-            "periods": {
-              "first": 1739019600,
-              "second": 1739023200
-            },
-            "venue": {
-              "id": 4141,
-              "name": "Nchanga Stadium",
-              "city": "Chingola"
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": 2
-            }
-          },
-          "league": {
-            "id": 400,
-            "name": "Super League",
-            "country": "Zambia",
-            "logo": "https://media.api-sports.io/football/leagues/400.png",
-            "flag": "https://media.api-sports.io/flags/zm.svg",
-            "season": 2024,
-            "round": "Regular Season - 23",
-            "standings": true
-          },
-          "teams": {
-            "home": {
-              "id": 5511,
-              "name": "Nchanga Rangers",
-              "logo": "https://media.api-sports.io/football/teams/5511.png",
-              "winner": null
-            },
-            "away": {
-              "id": 5207,
-              "name": "NAPSA Stars",
-              "logo": "https://media.api-sports.io/football/teams/5207.png",
-              "winner": null
-            }
-          },
-          "goals": {
-            "home": 0,
-            "away": 0
-          },
-          "score": {
-            "halftime": {
-              "home": 0,
-              "away": 0
-            },
-            "fulltime": {
-              "home": 0,
-              "away": 0
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
-          }
-        },
-        {
-          "fixture": {
-            "id": 1306080,
-            "referee": null,
-            "timezone": "UTC",
-            "date": "2024-09-29T13:00:00+00:00",
-            "timestamp": 1727614800,
-            "periods": {
-              "first": 1727614800,
-              "second": 1727618400
-            },
-            "venue": {
-              "id": 20799,
-              "name": "REIZ Arena",
-              "city": "Lusaka"
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": 2
-            }
-          },
-          "league": {
-            "id": 400,
-            "name": "Super League",
-            "country": "Zambia",
-            "logo": "https://media.api-sports.io/football/leagues/400.png",
-            "flag": "https://media.api-sports.io/flags/zm.svg",
-            "season": 2024,
-            "round": "Regular Season - 6",
-            "standings": true
-          },
-          "teams": {
-            "home": {
-              "id": 5207,
-              "name": "NAPSA Stars",
-              "logo": "https://media.api-sports.io/football/teams/5207.png",
-              "winner": true
-            },
-            "away": {
-              "id": 5511,
-              "name": "Nchanga Rangers",
-              "logo": "https://media.api-sports.io/football/teams/5511.png",
-              "winner": false
-            }
-          },
-          "goals": {
-            "home": 3,
-            "away": 0
-          },
-          "score": {
-            "halftime": {
-              "home": 2,
-              "away": 0
-            },
-            "fulltime": {
-              "home": 3,
               "away": 0
             },
             "extratime": {
@@ -77605,7 +77397,34 @@
           }
         }
       ],
-      "oranlar": null
+      "oranlar": {
+        "kaynak": "Bet365",
+        "mac_sonucu": [
+          {
+            "value": "Home",
+            "odd": "1.75"
+          },
+          {
+            "value": "Draw",
+            "odd": "3.10"
+          },
+          {
+            "value": "Away",
+            "odd": "4.50"
+          }
+        ],
+        "alt_ust": [
+          {
+            "value": "Over 2.5",
+            "odd": "2.62"
+          },
+          {
+            "value": "Under 2.5",
+            "odd": "1.44"
+          }
+        ],
+        "kg_var": null
+      }
     }
   },
   {
@@ -78031,6 +77850,545 @@
           }
         ],
         "kg_var": null
+      }
+    }
+  },
+  {
+    "id": 1649621,
+    "kaynak": "apisports",
+    "anahtar": "2026-12-23|aluminium arak|tractor sazi",
+    "lig_id": 290,
+    "lig_kodu": "Iran",
+    "lig": "Persian Gulf Pro League",
+    "sezon": 2026,
+    "tarih_tr": "2026-12-23",
+    "saat_tr": "16:30",
+    "tarih_saat_utc": "2026-12-23T16:30:00+03:00",
+    "durum_kod": "NS",
+    "durum": "Baslamadi",
+    "dakika": null,
+    "ev_id": 2703,
+    "dep_id": 2737,
+    "ev_sahibi": "Aluminium Arak",
+    "deplasman": "Tractor Sazi",
+    "ev_logo": "https://media.api-sports.io/football/teams/2703.png",
+    "dep_logo": "https://media.api-sports.io/football/teams/2737.png",
+    "hakem": null,
+    "skor_yazi": " - ",
+    "iy_skor_yaz": "-",
+    "skor": {
+      "ev": null,
+      "deplasman": null,
+      "iy_ev": null,
+      "iy_deplasman": null
+    },
+    "ev_istatistik": null,
+    "dep_istatistik": null,
+    "detay": {
+      "xg_ev": null,
+      "xg_dep": null,
+      "xgot_ev": null,
+      "xgot_dep": null,
+      "istatistik_ozet": null,
+      "istatistik_ham": null,
+      "olay_sayisi": null,
+      "gol_dakikalari": [],
+      "kadrolar": null,
+      "oyuncular": null,
+      "sakatliklar": null,
+      "momentum": null,
+      "h2h": [
+        {
+          "fixture": {
+            "id": 1510191,
+            "referee": null,
+            "timezone": "UTC",
+            "date": "2026-01-27T11:00:00+00:00",
+            "timestamp": 1769511600,
+            "periods": {
+              "first": 1769511600,
+              "second": 1769515200
+            },
+            "venue": {
+              "id": null,
+              "name": "Imam Khomeini",
+              "city": "Arak"
+            },
+            "status": {
+              "long": "Match Finished",
+              "short": "FT",
+              "elapsed": 90,
+              "extra": 3
+            }
+          },
+          "league": {
+            "id": 290,
+            "name": "Persian Gulf Pro League",
+            "country": "Iran",
+            "logo": "https://media.api-sports.io/football/leagues/290.png",
+            "flag": "https://media.api-sports.io/flags/ir.svg",
+            "season": 2025,
+            "round": "Regular Season - 18",
+            "standings": true
+          },
+          "teams": {
+            "home": {
+              "id": 2703,
+              "name": "Aluminium Arak",
+              "logo": "https://media.api-sports.io/football/teams/2703.png",
+              "winner": false
+            },
+            "away": {
+              "id": 2737,
+              "name": "Tractor Sazi",
+              "logo": "https://media.api-sports.io/football/teams/2737.png",
+              "winner": true
+            }
+          },
+          "goals": {
+            "home": 0,
+            "away": 1
+          },
+          "score": {
+            "halftime": {
+              "home": 0,
+              "away": 0
+            },
+            "fulltime": {
+              "home": 0,
+              "away": 1
+            },
+            "extratime": {
+              "home": null,
+              "away": null
+            },
+            "penalty": {
+              "home": null,
+              "away": null
+            }
+          }
+        },
+        {
+          "fixture": {
+            "id": 1449737,
+            "referee": "Seyed Reza Mahdavi",
+            "timezone": "UTC",
+            "date": "2025-09-12T14:30:00+00:00",
+            "timestamp": 1757687400,
+            "periods": {
+              "first": 1757687400,
+              "second": 1757691000
+            },
+            "venue": {
+              "id": 860,
+              "name": "Yadegar-e-Emam Stadium",
+              "city": "Tabriz"
+            },
+            "status": {
+              "long": "Match Finished",
+              "short": "FT",
+              "elapsed": 90,
+              "extra": 6
+            }
+          },
+          "league": {
+            "id": 290,
+            "name": "Persian Gulf Pro League",
+            "country": "Iran",
+            "logo": "https://media.api-sports.io/football/leagues/290.png",
+            "flag": "https://media.api-sports.io/flags/ir.svg",
+            "season": 2025,
+            "round": "Regular Season - 3",
+            "standings": true
+          },
+          "teams": {
+            "home": {
+              "id": 2737,
+              "name": "Tractor Sazi",
+              "logo": "https://media.api-sports.io/football/teams/2737.png",
+              "winner": true
+            },
+            "away": {
+              "id": 2703,
+              "name": "Aluminium Arak",
+              "logo": "https://media.api-sports.io/football/teams/2703.png",
+              "winner": false
+            }
+          },
+          "goals": {
+            "home": 4,
+            "away": 1
+          },
+          "score": {
+            "halftime": {
+              "home": 3,
+              "away": 1
+            },
+            "fulltime": {
+              "home": 4,
+              "away": 1
+            },
+            "extratime": {
+              "home": null,
+              "away": null
+            },
+            "penalty": {
+              "home": null,
+              "away": null
+            }
+          }
+        },
+        {
+          "fixture": {
+            "id": 1353231,
+            "referee": "P. Heydari",
+            "timezone": "UTC",
+            "date": "2025-03-29T15:45:00+00:00",
+            "timestamp": 1743263100,
+            "periods": {
+              "first": 1743263100,
+              "second": 1743266700
+            },
+            "venue": {
+              "id": 1738,
+              "name": "Imam Khomeini Stadium",
+              "city": "Arak"
+            },
+            "status": {
+              "long": "Match Finished",
+              "short": "FT",
+              "elapsed": 90,
+              "extra": 7
+            }
+          },
+          "league": {
+            "id": 290,
+            "name": "Persian Gulf Pro League",
+            "country": "Iran",
+            "logo": "https://media.api-sports.io/football/leagues/290.png",
+            "flag": "https://media.api-sports.io/flags/ir.svg",
+            "season": 2024,
+            "round": "Regular Season - 24",
+            "standings": true
+          },
+          "teams": {
+            "home": {
+              "id": 2703,
+              "name": "Aluminium Arak",
+              "logo": "https://media.api-sports.io/football/teams/2703.png",
+              "winner": false
+            },
+            "away": {
+              "id": 2737,
+              "name": "Tractor Sazi",
+              "logo": "https://media.api-sports.io/football/teams/2737.png",
+              "winner": true
+            }
+          },
+          "goals": {
+            "home": 0,
+            "away": 1
+          },
+          "score": {
+            "halftime": {
+              "home": 0,
+              "away": 1
+            },
+            "fulltime": {
+              "home": 0,
+              "away": 1
+            },
+            "extratime": {
+              "home": null,
+              "away": null
+            },
+            "penalty": {
+              "home": null,
+              "away": null
+            }
+          }
+        },
+        {
+          "fixture": {
+            "id": 1298630,
+            "referee": "F. Amini",
+            "timezone": "UTC",
+            "date": "2024-10-27T13:30:00+00:00",
+            "timestamp": 1730035800,
+            "periods": {
+              "first": 1730035800,
+              "second": 1730039400
+            },
+            "venue": {
+              "id": 21440,
+              "name": "Yadegar-e-Imam Stadium",
+              "city": "Tabriz"
+            },
+            "status": {
+              "long": "Match Finished",
+              "short": "FT",
+              "elapsed": 90,
+              "extra": 9
+            }
+          },
+          "league": {
+            "id": 290,
+            "name": "Persian Gulf Pro League",
+            "country": "Iran",
+            "logo": "https://media.api-sports.io/football/leagues/290.png",
+            "flag": "https://media.api-sports.io/flags/ir.svg",
+            "season": 2024,
+            "round": "Regular Season - 9",
+            "standings": true
+          },
+          "teams": {
+            "home": {
+              "id": 2737,
+              "name": "Tractor Sazi",
+              "logo": "https://media.api-sports.io/football/teams/2737.png",
+              "winner": true
+            },
+            "away": {
+              "id": 2703,
+              "name": "Aluminium Arak",
+              "logo": "https://media.api-sports.io/football/teams/2703.png",
+              "winner": false
+            }
+          },
+          "goals": {
+            "home": 2,
+            "away": 0
+          },
+          "score": {
+            "halftime": {
+              "home": 2,
+              "away": 0
+            },
+            "fulltime": {
+              "home": 2,
+              "away": 0
+            },
+            "extratime": {
+              "home": null,
+              "away": null
+            },
+            "penalty": {
+              "home": null,
+              "away": null
+            }
+          }
+        },
+        {
+          "fixture": {
+            "id": 1186335,
+            "referee": "R. Mahdavi",
+            "timezone": "UTC",
+            "date": "2024-04-08T16:00:00+00:00",
+            "timestamp": 1712592000,
+            "periods": {
+              "first": 1712592000,
+              "second": 1712595600
+            },
+            "venue": {
+              "id": 860,
+              "name": "Yadegar-e-Emam Stadium",
+              "city": "Tabriz"
+            },
+            "status": {
+              "long": "Match Finished",
+              "short": "FT",
+              "elapsed": 90,
+              "extra": null
+            }
+          },
+          "league": {
+            "id": 290,
+            "name": "Persian Gulf Pro League",
+            "country": "Iran",
+            "logo": "https://media.api-sports.io/football/leagues/290.png",
+            "flag": "https://media.api-sports.io/flags/ir.svg",
+            "season": 2023,
+            "round": "Regular Season - 22",
+            "standings": true
+          },
+          "teams": {
+            "home": {
+              "id": 2737,
+              "name": "Tractor Sazi",
+              "logo": "https://media.api-sports.io/football/teams/2737.png",
+              "winner": null
+            },
+            "away": {
+              "id": 2703,
+              "name": "Aluminium Arak",
+              "logo": "https://media.api-sports.io/football/teams/2703.png",
+              "winner": null
+            }
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "score": {
+            "halftime": {
+              "home": 1,
+              "away": 0
+            },
+            "fulltime": {
+              "home": 1,
+              "away": 1
+            },
+            "extratime": {
+              "home": null,
+              "away": null
+            },
+            "penalty": {
+              "home": null,
+              "away": null
+            }
+          }
+        }
+      ],
+      "oranlar": {
+        "kaynak": "Marathonbet",
+        "mac_sonucu": [
+          {
+            "value": "Home",
+            "odd": "3.68"
+          },
+          {
+            "value": "Draw",
+            "odd": "2.79"
+          },
+          {
+            "value": "Away",
+            "odd": "2.05"
+          }
+        ],
+        "alt_ust": [
+          {
+            "value": "Over 1.5",
+            "odd": "1.64"
+          },
+          {
+            "value": "Under 1.5",
+            "odd": "2.08"
+          },
+          {
+            "value": "Over 1.75",
+            "odd": "1.82"
+          },
+          {
+            "value": "Under 1.75",
+            "odd": "1.80"
+          },
+          {
+            "value": "Over 2.0",
+            "odd": "2.21"
+          },
+          {
+            "value": "Under 2.0",
+            "odd": "1.53"
+          },
+          {
+            "value": "Over 2.25",
+            "odd": "2.59"
+          },
+          {
+            "value": "Under 2.25",
+            "odd": "1.39"
+          },
+          {
+            "value": "Over 2.5",
+            "odd": "2.92"
+          },
+          {
+            "value": "Under 2.5",
+            "odd": "1.31"
+          },
+          {
+            "value": "Over 2.75",
+            "odd": "3.72"
+          },
+          {
+            "value": "Under 2.75",
+            "odd": "1.20"
+          },
+          {
+            "value": "Over 3.5",
+            "odd": "6.25"
+          },
+          {
+            "value": "Under 3.5",
+            "odd": "1.06"
+          },
+          {
+            "value": "Over 0.5",
+            "odd": "1.09"
+          },
+          {
+            "value": "Under 0.5",
+            "odd": "5.30"
+          },
+          {
+            "value": "Over 0.75",
+            "odd": "1.12"
+          },
+          {
+            "value": "Under 0.75",
+            "odd": "4.65"
+          },
+          {
+            "value": "Over 1.0",
+            "odd": "1.17"
+          },
+          {
+            "value": "Under 1.0",
+            "odd": "3.98"
+          },
+          {
+            "value": "Over 1.25",
+            "odd": "1.40"
+          },
+          {
+            "value": "Under 1.25",
+            "odd": "2.56"
+          },
+          {
+            "value": "Over 3.0",
+            "odd": "5.35"
+          },
+          {
+            "value": "Under 3.0",
+            "odd": "1.09"
+          },
+          {
+            "value": "Over 3.25",
+            "odd": "5.80"
+          },
+          {
+            "value": "Under 3.25",
+            "odd": "1.07"
+          },
+          {
+            "value": "Over 3.75",
+            "odd": "8.20"
+          },
+          {
+            "value": "Under 3.75",
+            "odd": "1.02"
+          }
+        ],
+        "kg_var": [
+          {
+            "value": "Yes",
+            "odd": "2.42"
+          },
+          {
+            "value": "No",
+            "odd": "1.47"
+          }
+        ]
       }
     }
   },
@@ -82474,7 +82832,7 @@
     "deplasman": "Kalamata",
     "ev_logo": "https://media.api-sports.io/football/teams/5050.png",
     "dep_logo": "https://media.api-sports.io/football/teams/5046.png",
-    "hakem": null,
+    "hakem": "D. Moschou",
     "skor_yazi": " - ",
     "iy_skor_yaz": "-",
     "skor": {
@@ -82933,7 +83291,7 @@
     "deplasman": "Asteras Tripolis",
     "ev_logo": "https://media.api-sports.io/football/teams/1124.png",
     "dep_logo": "https://media.api-sports.io/football/teams/955.png",
-    "hakem": null,
+    "hakem": "M. Gioumatzidis",
     "skor_yazi": " - ",
     "iy_skor_yaz": "-",
     "skor": {
@@ -83417,196 +83775,34 @@
       "sakatliklar": null,
       "momentum": null,
       "h2h": null,
-      "oranlar": null
-    }
-  },
-  {
-    "id": 1648565,
-    "kaynak": "apisports",
-    "anahtar": "2026-12-23|comoe|rck",
-    "lig_id": 423,
-    "lig_kodu": "Burkina-Faso",
-    "lig": "Ligue 1",
-    "sezon": 2026,
-    "tarih_tr": "2026-12-23",
-    "saat_tr": "18:30",
-    "tarih_saat_utc": "2026-12-23T18:30:00+03:00",
-    "durum_kod": "NS",
-    "durum": "Baslamadi",
-    "dakika": null,
-    "ev_id": 25180,
-    "dep_id": 8561,
-    "ev_sahibi": "Comoé",
-    "deplasman": "RCK",
-    "ev_logo": "https://media.api-sports.io/football/teams/25180.png",
-    "dep_logo": "https://media.api-sports.io/football/teams/8561.png",
-    "hakem": null,
-    "skor_yazi": " - ",
-    "iy_skor_yaz": "-",
-    "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
-    },
-    "ev_istatistik": null,
-    "dep_istatistik": null,
-    "detay": {
-      "xg_ev": null,
-      "xg_dep": null,
-      "xgot_ev": null,
-      "xgot_dep": null,
-      "istatistik_ozet": null,
-      "istatistik_ham": null,
-      "olay_sayisi": null,
-      "gol_dakikalari": [],
-      "kadrolar": null,
-      "oyuncular": null,
-      "sakatliklar": null,
-      "momentum": null,
-      "h2h": [
-        {
-          "fixture": {
-            "id": 1310345,
-            "referee": null,
-            "timezone": "UTC",
-            "date": "2025-04-06T16:00:00+00:00",
-            "timestamp": 1743955200,
-            "periods": {
-              "first": 1743955200,
-              "second": 1743958800
-            },
-            "venue": {
-              "id": null,
-              "name": "Centre Technique National",
-              "city": "Ouagadougou"
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": 6
-            }
+      "oranlar": {
+        "kaynak": "Bet365",
+        "mac_sonucu": [
+          {
+            "value": "Home",
+            "odd": "2.45"
           },
-          "league": {
-            "id": 423,
-            "name": "Ligue 1",
-            "country": "Burkina-Faso",
-            "logo": "https://media.api-sports.io/football/leagues/423.png",
-            "flag": "https://media.api-sports.io/flags/bf.svg",
-            "season": 2024,
-            "round": "Regular Season - 24",
-            "standings": true
+          {
+            "value": "Draw",
+            "odd": "2.80"
           },
-          "teams": {
-            "home": {
-              "id": 8561,
-              "name": "RCK",
-              "logo": "https://media.api-sports.io/football/teams/8561.png",
-              "winner": false
-            },
-            "away": {
-              "id": 25180,
-              "name": "Comoé",
-              "logo": "https://media.api-sports.io/football/teams/25180.png",
-              "winner": true
-            }
-          },
-          "goals": {
-            "home": 2,
-            "away": 3
-          },
-          "score": {
-            "halftime": {
-              "home": 1,
-              "away": 1
-            },
-            "fulltime": {
-              "home": 2,
-              "away": 3
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
+          {
+            "value": "Away",
+            "odd": "2.80"
           }
-        },
-        {
-          "fixture": {
-            "id": 1310210,
-            "referee": null,
-            "timezone": "UTC",
-            "date": "2024-11-05T15:30:00+00:00",
-            "timestamp": 1730820600,
-            "periods": {
-              "first": 1730820600,
-              "second": 1730824200
-            },
-            "venue": {
-              "id": 21393,
-              "name": "Stade Banfora",
-              "city": "Banfora"
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": 8
-            }
+        ],
+        "alt_ust": [
+          {
+            "value": "Over 2.5",
+            "odd": "2.62"
           },
-          "league": {
-            "id": 423,
-            "name": "Ligue 1",
-            "country": "Burkina-Faso",
-            "logo": "https://media.api-sports.io/football/leagues/423.png",
-            "flag": "https://media.api-sports.io/flags/bf.svg",
-            "season": 2024,
-            "round": "Regular Season - 7",
-            "standings": true
-          },
-          "teams": {
-            "home": {
-              "id": 25180,
-              "name": "Comoé",
-              "logo": "https://media.api-sports.io/football/teams/25180.png",
-              "winner": false
-            },
-            "away": {
-              "id": 8561,
-              "name": "RCK",
-              "logo": "https://media.api-sports.io/football/teams/8561.png",
-              "winner": true
-            }
-          },
-          "goals": {
-            "home": 0,
-            "away": 2
-          },
-          "score": {
-            "halftime": {
-              "home": 0,
-              "away": 1
-            },
-            "fulltime": {
-              "home": 0,
-              "away": 2
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
+          {
+            "value": "Under 2.5",
+            "odd": "1.44"
           }
-        }
-      ],
-      "oranlar": null
+        ],
+        "kg_var": null
+      }
     }
   },
   {
@@ -84005,7 +84201,34 @@
           }
         }
       ],
-      "oranlar": null
+      "oranlar": {
+        "kaynak": "Bet365",
+        "mac_sonucu": [
+          {
+            "value": "Home",
+            "odd": "3.40"
+          },
+          {
+            "value": "Draw",
+            "odd": "2.80"
+          },
+          {
+            "value": "Away",
+            "odd": "2.15"
+          }
+        ],
+        "alt_ust": [
+          {
+            "value": "Over 2.5",
+            "odd": "2.75"
+          },
+          {
+            "value": "Under 2.5",
+            "odd": "1.40"
+          }
+        ],
+        "kg_var": null
+      }
     }
   },
   {
@@ -84334,7 +84557,34 @@
           }
         }
       ],
-      "oranlar": null
+      "oranlar": {
+        "kaynak": "Bet365",
+        "mac_sonucu": [
+          {
+            "value": "Home",
+            "odd": "2.20"
+          },
+          {
+            "value": "Draw",
+            "odd": "2.80"
+          },
+          {
+            "value": "Away",
+            "odd": "3.25"
+          }
+        ],
+        "alt_ust": [
+          {
+            "value": "Over 2.5",
+            "odd": "2.75"
+          },
+          {
+            "value": "Under 2.5",
+            "odd": "1.40"
+          }
+        ],
+        "kg_var": null
+      }
     }
   },
   {
@@ -84733,406 +84983,34 @@
           }
         }
       ],
-      "oranlar": null
-    }
-  },
-  {
-    "id": 1648567,
-    "kaynak": "apisports",
-    "anahtar": "2026-12-23|vitesse|salitas",
-    "lig_id": 423,
-    "lig_kodu": "Burkina-Faso",
-    "lig": "Ligue 1",
-    "sezon": 2026,
-    "tarih_tr": "2026-12-23",
-    "saat_tr": "18:30",
-    "tarih_saat_utc": "2026-12-23T18:30:00+03:00",
-    "durum_kod": "NS",
-    "durum": "Baslamadi",
-    "dakika": null,
-    "ev_id": 17923,
-    "dep_id": 8072,
-    "ev_sahibi": "Vitesse",
-    "deplasman": "Salitas",
-    "ev_logo": "https://media.api-sports.io/football/teams/17923.png",
-    "dep_logo": "https://media.api-sports.io/football/teams/8072.png",
-    "hakem": null,
-    "skor_yazi": " - ",
-    "iy_skor_yaz": "-",
-    "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
-    },
-    "ev_istatistik": null,
-    "dep_istatistik": null,
-    "detay": {
-      "xg_ev": null,
-      "xg_dep": null,
-      "xgot_ev": null,
-      "xgot_dep": null,
-      "istatistik_ozet": null,
-      "istatistik_ham": null,
-      "olay_sayisi": null,
-      "gol_dakikalari": [],
-      "kadrolar": null,
-      "oyuncular": null,
-      "sakatliklar": null,
-      "momentum": null,
-      "h2h": [
-        {
-          "fixture": {
-            "id": 1469488,
-            "referee": null,
-            "timezone": "UTC",
-            "date": "2026-04-26T16:00:00+00:00",
-            "timestamp": 1777219200,
-            "periods": {
-              "first": 1777219200,
-              "second": 1777222800
-            },
-            "venue": {
-              "id": 4740,
-              "name": "Stade Wobi",
-              "city": "Bobo Dioulasso"
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": 5
-            }
+      "oranlar": {
+        "kaynak": "Bet365",
+        "mac_sonucu": [
+          {
+            "value": "Home",
+            "odd": "3.40"
           },
-          "league": {
-            "id": 423,
-            "name": "Ligue 1",
-            "country": "Burkina-Faso",
-            "logo": "https://media.api-sports.io/football/leagues/423.png",
-            "flag": "https://media.api-sports.io/flags/bf.svg",
-            "season": 2025,
-            "round": "Regular Season - 28",
-            "standings": true
+          {
+            "value": "Draw",
+            "odd": "2.90"
           },
-          "teams": {
-            "home": {
-              "id": 17923,
-              "name": "Vitesse",
-              "logo": "https://media.api-sports.io/football/teams/17923.png",
-              "winner": true
-            },
-            "away": {
-              "id": 8072,
-              "name": "Salitas",
-              "logo": "https://media.api-sports.io/football/teams/8072.png",
-              "winner": false
-            }
-          },
-          "goals": {
-            "home": 3,
-            "away": 1
-          },
-          "score": {
-            "halftime": {
-              "home": 3,
-              "away": 1
-            },
-            "fulltime": {
-              "home": 3,
-              "away": 1
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
+          {
+            "value": "Away",
+            "odd": "2.05"
           }
-        },
-        {
-          "fixture": {
-            "id": 1469316,
-            "referee": null,
-            "timezone": "UTC",
-            "date": "2025-10-04T15:30:00+00:00",
-            "timestamp": 1759591800,
-            "periods": {
-              "first": 1759591800,
-              "second": 1759595400
-            },
-            "venue": {
-              "id": 5758,
-              "name": "Stade Dr Issoufou Joseph Conombo",
-              "city": "Ouagadougou"
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": 8
-            }
+        ],
+        "alt_ust": [
+          {
+            "value": "Over 2.5",
+            "odd": "2.50"
           },
-          "league": {
-            "id": 423,
-            "name": "Ligue 1",
-            "country": "Burkina-Faso",
-            "logo": "https://media.api-sports.io/football/leagues/423.png",
-            "flag": "https://media.api-sports.io/flags/bf.svg",
-            "season": 2025,
-            "round": "Regular Season - 3",
-            "standings": true
-          },
-          "teams": {
-            "home": {
-              "id": 8072,
-              "name": "Salitas",
-              "logo": "https://media.api-sports.io/football/teams/8072.png",
-              "winner": true
-            },
-            "away": {
-              "id": 17923,
-              "name": "Vitesse",
-              "logo": "https://media.api-sports.io/football/teams/17923.png",
-              "winner": false
-            }
-          },
-          "goals": {
-            "home": 1,
-            "away": 0
-          },
-          "score": {
-            "halftime": {
-              "home": 1,
-              "away": 0
-            },
-            "fulltime": {
-              "home": 1,
-              "away": 0
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
+          {
+            "value": "Under 2.5",
+            "odd": "1.50"
           }
-        },
-        {
-          "fixture": {
-            "id": 1310311,
-            "referee": null,
-            "timezone": "UTC",
-            "date": "2025-03-08T16:00:00+00:00",
-            "timestamp": 1741449600,
-            "periods": {
-              "first": 1741449600,
-              "second": 1741453200
-            },
-            "venue": {
-              "id": null,
-              "name": "Centre Technique National",
-              "city": "Ouagadougou"
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": 7
-            }
-          },
-          "league": {
-            "id": 423,
-            "name": "Ligue 1",
-            "country": "Burkina-Faso",
-            "logo": "https://media.api-sports.io/football/leagues/423.png",
-            "flag": "https://media.api-sports.io/flags/bf.svg",
-            "season": 2024,
-            "round": "Regular Season - 20",
-            "standings": true
-          },
-          "teams": {
-            "home": {
-              "id": 8072,
-              "name": "Salitas",
-              "logo": "https://media.api-sports.io/football/teams/8072.png",
-              "winner": false
-            },
-            "away": {
-              "id": 17923,
-              "name": "Vitesse",
-              "logo": "https://media.api-sports.io/football/teams/17923.png",
-              "winner": true
-            }
-          },
-          "goals": {
-            "home": 0,
-            "away": 1
-          },
-          "score": {
-            "halftime": {
-              "home": 0,
-              "away": 1
-            },
-            "fulltime": {
-              "home": 0,
-              "away": 1
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
-          }
-        },
-        {
-          "fixture": {
-            "id": 1310243,
-            "referee": null,
-            "timezone": "UTC",
-            "date": "2024-11-27T15:30:00+00:00",
-            "timestamp": 1732721400,
-            "periods": {
-              "first": 1732721400,
-              "second": 1732725000
-            },
-            "venue": {
-              "id": 4740,
-              "name": "Stade Wobi",
-              "city": "Bobo-Dioulasso"
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": null
-            }
-          },
-          "league": {
-            "id": 423,
-            "name": "Ligue 1",
-            "country": "Burkina-Faso",
-            "logo": "https://media.api-sports.io/football/leagues/423.png",
-            "flag": "https://media.api-sports.io/flags/bf.svg",
-            "season": 2024,
-            "round": "Regular Season - 11",
-            "standings": true
-          },
-          "teams": {
-            "home": {
-              "id": 17923,
-              "name": "Vitesse",
-              "logo": "https://media.api-sports.io/football/teams/17923.png",
-              "winner": null
-            },
-            "away": {
-              "id": 8072,
-              "name": "Salitas",
-              "logo": "https://media.api-sports.io/football/teams/8072.png",
-              "winner": null
-            }
-          },
-          "goals": {
-            "home": 1,
-            "away": 1
-          },
-          "score": {
-            "halftime": {
-              "home": null,
-              "away": null
-            },
-            "fulltime": {
-              "home": 1,
-              "away": 1
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
-          }
-        },
-        {
-          "fixture": {
-            "id": 1099323,
-            "referee": null,
-            "timezone": "UTC",
-            "date": "2024-02-09T17:45:00+00:00",
-            "timestamp": 1707500700,
-            "periods": {
-              "first": 1707500700,
-              "second": 1707504300
-            },
-            "venue": {
-              "id": 5758,
-              "name": "Stade Dr Issoufou Joseph Conombo",
-              "city": "Ouagadougou"
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": null
-            }
-          },
-          "league": {
-            "id": 423,
-            "name": "Ligue 1",
-            "country": "Burkina-Faso",
-            "logo": "https://media.api-sports.io/football/leagues/423.png",
-            "flag": "https://media.api-sports.io/flags/bf.svg",
-            "season": 2023,
-            "round": "Regular Season - 16",
-            "standings": true
-          },
-          "teams": {
-            "home": {
-              "id": 8072,
-              "name": "Salitas",
-              "logo": "https://media.api-sports.io/football/teams/8072.png",
-              "winner": true
-            },
-            "away": {
-              "id": 17923,
-              "name": "Vitesse",
-              "logo": "https://media.api-sports.io/football/teams/17923.png",
-              "winner": false
-            }
-          },
-          "goals": {
-            "home": 2,
-            "away": 0
-          },
-          "score": {
-            "halftime": {
-              "home": 0,
-              "away": 0
-            },
-            "fulltime": {
-              "home": 2,
-              "away": 0
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
-          }
-        }
-      ],
-      "oranlar": null
+        ],
+        "kg_var": null
+      }
     }
   },
   {
@@ -86457,7 +86335,59 @@
           }
         }
       ],
-      "oranlar": null
+      "oranlar": {
+        "kaynak": "William Hill",
+        "mac_sonucu": [
+          {
+            "value": "Home",
+            "odd": "5.00"
+          },
+          {
+            "value": "Draw",
+            "odd": "3.00"
+          },
+          {
+            "value": "Away",
+            "odd": "1.73"
+          }
+        ],
+        "alt_ust": [
+          {
+            "value": "Over 1.5",
+            "odd": "3.25"
+          },
+          {
+            "value": "Under 1.5",
+            "odd": "1.33"
+          },
+          {
+            "value": "Over 2.5",
+            "odd": "7.50"
+          },
+          {
+            "value": "Under 2.5",
+            "odd": "1.07"
+          },
+          {
+            "value": "Over 0.5",
+            "odd": "1.40"
+          },
+          {
+            "value": "Under 0.5",
+            "odd": "2.75"
+          }
+        ],
+        "kg_var": [
+          {
+            "value": "Yes",
+            "odd": "2.30"
+          },
+          {
+            "value": "No",
+            "odd": "1.57"
+          }
+        ]
+      }
     }
   },
   {
@@ -86480,7 +86410,7 @@
     "deplasman": "Widad Témara",
     "ev_logo": "https://media.api-sports.io/football/teams/962.png",
     "dep_logo": "https://media.api-sports.io/football/teams/3458.png",
-    "hakem": null,
+    "hakem": "Y. Laoudini",
     "skor_yazi": " - ",
     "iy_skor_yaz": "-",
     "skor": {
@@ -86964,13 +86894,65 @@
           }
         }
       ],
-      "oranlar": null
+      "oranlar": {
+        "kaynak": "William Hill",
+        "mac_sonucu": [
+          {
+            "value": "Home",
+            "odd": "6.00"
+          },
+          {
+            "value": "Draw",
+            "odd": "3.80"
+          },
+          {
+            "value": "Away",
+            "odd": "1.50"
+          }
+        ],
+        "alt_ust": [
+          {
+            "value": "Over 1.5",
+            "odd": "2.62"
+          },
+          {
+            "value": "Under 1.5",
+            "odd": "1.44"
+          },
+          {
+            "value": "Over 2.5",
+            "odd": "6.50"
+          },
+          {
+            "value": "Under 2.5",
+            "odd": "1.10"
+          },
+          {
+            "value": "Over 0.5",
+            "odd": "1.33"
+          },
+          {
+            "value": "Under 0.5",
+            "odd": "3.25"
+          }
+        ],
+        "kg_var": [
+          {
+            "value": "Yes",
+            "odd": "2.10"
+          },
+          {
+            "value": "No",
+            "odd": "1.67"
+          }
+        ]
+      }
     }
   },
   {
     "id": 1660710,
     "kaynak": "apisports",
-    "anahtar": "2026-12-23|al nassr|al ahli jeddah",
+    "anahtar": "2026-12-23|al ahli jeddah|al nassr",
     "lig_id": 826,
     "lig_kodu": "Saudi-Arabia",
     "lig": "Super Cup",
@@ -86981,12 +86963,12 @@
     "durum_kod": "NS",
     "durum": "Baslamadi",
     "dakika": null,
-    "ev_id": 2939,
-    "dep_id": 2929,
-    "ev_sahibi": "Al-Nassr",
-    "deplasman": "Al-Ahli Jeddah",
-    "ev_logo": "https://media.api-sports.io/football/teams/2939.png",
-    "dep_logo": "https://media.api-sports.io/football/teams/2929.png",
+    "ev_id": 2929,
+    "dep_id": 2939,
+    "ev_sahibi": "Al-Ahli Jeddah",
+    "deplasman": "Al-Nassr",
+    "ev_logo": "https://media.api-sports.io/football/teams/2929.png",
+    "dep_logo": "https://media.api-sports.io/football/teams/2939.png",
     "hakem": null,
     "skor_yazi": " - ",
     "iy_skor_yaz": "-",
@@ -87554,7 +87536,7 @@
     "deplasman": "Larisa",
     "ev_logo": "https://media.api-sports.io/football/teams/619.png",
     "dep_logo": "https://media.api-sports.io/football/teams/953.png",
-    "hakem": null,
+    "hakem": "C. Vergetis",
     "skor_yazi": " - ",
     "iy_skor_yaz": "-",
     "skor": {
@@ -90260,7 +90242,7 @@
     "deplasman": "Moghreb Tetouan",
     "ev_logo": "https://media.api-sports.io/football/teams/3453.png",
     "dep_logo": "https://media.api-sports.io/football/teams/965.png",
-    "hakem": null,
+    "hakem": "Y. Bouslim",
     "skor_yazi": " - ",
     "iy_skor_yaz": "-",
     "skor": {
@@ -95294,7 +95276,7 @@
     "deplasman": "Amal Tiznit",
     "ev_logo": "https://media.api-sports.io/football/teams/969.png",
     "dep_logo": "https://media.api-sports.io/football/teams/18753.png",
-    "hakem": null,
+    "hakem": "A. Boulfaid",
     "skor_yazi": " - ",
     "iy_skor_yaz": "-",
     "skor": {
