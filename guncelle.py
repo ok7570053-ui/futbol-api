@@ -223,6 +223,35 @@ def _has_valid_players(players):
     return False
 
 
+def _has_valid_odds(odds):
+    if not isinstance(odds, dict):
+        return False
+    for key in ("mac_sonucu", "alt_ust", "kg_var"):
+        vals = odds.get(key)
+        if isinstance(vals, list) and len(vals) > 0:
+            return True
+    return False
+
+
+def _normalize_odd_values(values):
+    if not isinstance(values, list):
+        return None
+    cleaned = []
+    for item in values:
+        if not isinstance(item, dict):
+            continue
+        label = item.get("value")
+        raw_odd = item.get("odd")
+        try:
+            odd_val = float(str(raw_odd).replace(",", ".").strip())
+        except (TypeError, ValueError):
+            continue
+        if odd_val <= 1.0:
+            continue
+        cleaned.append({"value": label, "odd": odd_val})
+    return cleaned or None
+
+
 def _normalize_form_str(val):
     if not val:
         return ""
@@ -392,21 +421,31 @@ def fetch_odds_internal(fixture_id):
     bookmakers = rows[0].get("bookmakers") or []
     if not bookmakers:
         return None
-    book = bookmakers[0]
-    bets = book.get("bets") or []
 
-    def pick_bet(substr):
+    def pick_bet_from_book(bets, keywords):
         for b in bets:
-            if substr in str(b.get("name") or "").lower():
-                return b.get("values")
+            name = str(b.get("name") or "").lower()
+            if any(k in name for k in keywords) and "1st half" not in name and "half" not in name:
+                norm_vals = _normalize_odd_values(b.get("values"))
+                if norm_vals:
+                    return norm_vals
         return None
 
-    return {
-        "kaynak": book.get("name"),
-        "mac_sonucu": pick_bet("match winner"),
-        "alt_ust": pick_bet("goals over/under"),
-        "kg_var": pick_bet("both teams score"),
-    }
+    for book in bookmakers:
+        bets = book.get("bets") or []
+        if not bets:
+            continue
+        mac_sonucu = pick_bet_from_book(bets, ("match winner", "1x2"))
+        alt_ust = pick_bet_from_book(bets, ("goals over/under", "over/under"))
+        kg_var = pick_bet_from_book(bets, ("both teams score", "btts"))
+        if mac_sonucu or alt_ust or kg_var:
+            return {
+                "kaynak": book.get("name"),
+                "mac_sonucu": mac_sonucu,
+                "alt_ust": alt_ust,
+                "kg_var": kg_var,
+            }
+    return None
 
 
 def format_fixture(item, target_date_str, prev_date_str, forced_day=None):
@@ -701,12 +740,15 @@ def enrich_matches_from_apisports(matches, existing_by_id, standings_map):
             if inj_rows:
                 detay["sakatliklar"] = inj_rows
 
-        if old_detay.get("oranlar") is not None:
-            detay["oranlar"] = old_detay["oranlar"]
-        elif code == "NS":
+        old_odds = old_detay.get("oranlar")
+        if _has_valid_odds(old_odds):
+            detay["oranlar"] = old_odds
+        elif code in {"NS"} | LIVE_CODES:
             odds_payload = fetch_odds_internal(fid)
-            if odds_payload:
+            if _has_valid_odds(odds_payload):
                 detay["oranlar"] = odds_payload
+            elif old_odds is not None:
+                detay["oranlar"] = old_odds
 
         if old_detay.get("h2h") is not None:
             detay["h2h"] = old_detay["h2h"]
@@ -913,6 +955,9 @@ def preserve_finished_data(new_matches, existing_matches):
                     new_detay[k] = v
             elif k == "oyuncular":
                 if not _has_valid_players(new_detay.get("oyuncular")) and _has_valid_players(v):
+                    new_detay[k] = v
+            elif k == "oranlar":
+                if not _has_valid_odds(new_detay.get("oranlar")) and _has_valid_odds(v):
                     new_detay[k] = v
             elif k == "form_son5":
                 nf = new_detay.get("form_son5") if isinstance(new_detay.get("form_son5"), dict) else {}
