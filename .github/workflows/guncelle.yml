@@ -5,6 +5,10 @@ on:
     - cron: "*/15 * * * *"
   workflow_dispatch:
 
+concurrency:
+  group: futbol-api-sync-${{ github.ref }}
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
@@ -14,6 +18,8 @@ jobs:
     steps:
       - name: Repo cek
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Python kur
         uses: actions/setup-python@v5
@@ -26,8 +32,9 @@ jobs:
       - name: Guncelle
         env:
           APISPORTS_KEY: ${{ secrets.APISPORTS_KEY }}
-          FORCE_STANDINGS: ${{ github.event_name == 'workflow_dispatch' }}
+          FORCE_STANDINGS: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
           STANDINGS_MAX_AGE_HOURS: "6"
+          RETENTION_DAYS: "3"
         run: python guncelle.py
 
       - name: Degisiklik varsa pushla
@@ -37,7 +44,14 @@ jobs:
           git add maclar.json standings.json
           if ! git diff --staged --quiet; then
             git commit -m "sync: maclar & standings (api-sports)"
-            git push
+            for i in 1 2 3; do
+              git pull --rebase --autostash origin HEAD
+              if git push; then
+                exit 0
+              fi
+              sleep $((i * 3))
+            done
+            exit 1
           else
             echo "Degisiklik yok, push atlandi."
           fi
