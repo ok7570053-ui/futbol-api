@@ -115872,9 +115872,9 @@
     "tarih_tr": "2026-12-24",
     "saat_tr": "19:00",
     "tarih_saat_utc": "2026-12-24T19:00:00+03:00",
-    "durum_kod": "NS",
-    "durum": "Baslamadi",
-    "dakika": null,
+    "durum_kod": "FT",
+    "durum": "Bitti",
+    "dakika": 90,
     "ev_id": 12431,
     "dep_id": 28679,
     "ev_sahibi": "Al-Tahaddi",
@@ -115882,13 +115882,13 @@
     "ev_logo": "https://media.api-sports.io/football/teams/12431.png",
     "dep_logo": "https://media.api-sports.io/football/teams/28679.png",
     "hakem": null,
-    "skor_yazi": " - ",
-    "iy_skor_yaz": "-",
+    "skor_yazi": "2 - 1",
+    "iy_skor_yaz": "1 - 0",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 2,
+      "deplasman": 1,
+      "iy_ev": 1,
+      "iy_deplasman": 0
     },
     "ev_istatistik": null,
     "dep_istatistik": null,
@@ -115905,7 +115905,10 @@
         "ev": "",
         "deplasman": ""
       },
-      "kadrolar": null,
+      "kadrolar": {
+        "status": "unavailable",
+        "source": "provider_missing"
+      },
       "oyuncular": null,
       "sakatliklar": null,
       "momentum": null,
@@ -120845,14 +120848,10 @@
     "dep_istatistik": null,
     "detay": {
       "xg_ev": 0.76,
-      "xg_dep": 1.77,
+      "xg_dep": 2.09,
       "xgot_ev": null,
       "xgot_dep": null,
       "istatistik_ozet": {
-        "expected_goals": {
-          "ev": 0.76,
-          "deplasman": 1.77
-        },
         "passes_accurate": {
           "ev": 228,
           "deplasman": 409
@@ -120916,14 +120915,14 @@
         "ball_possession": {
           "ev": 45.0,
           "deplasman": 55.0
+        },
+        "expected_goals": {
+          "ev": 0.76,
+          "deplasman": 2.09
         }
       },
       "istatistik_ham": {
         "ev": [
-          {
-            "type": "expected_goals",
-            "value": "0.76"
-          },
           {
             "type": "Passes accurate",
             "value": 228
@@ -120987,13 +120986,13 @@
           {
             "type": "Ball Possession",
             "value": "45%"
+          },
+          {
+            "type": "expected_goals",
+            "value": "0.76"
           }
         ],
         "deplasman": [
-          {
-            "type": "expected_goals",
-            "value": "1.77"
-          },
           {
             "type": "Passes accurate",
             "value": 409
@@ -121057,6 +121056,10 @@
           {
             "type": "Ball Possession",
             "value": "55%"
+          },
+          {
+            "type": "expected_goals",
+            "value": "2.09"
           }
         ]
       },
@@ -129117,8 +129120,8 @@
     "saat_tr": "23:00",
     "tarih_saat_utc": "2026-12-24T23:00:00+03:00",
     "durum_kod": "1H",
-    "durum": "Canli (8')",
-    "dakika": 8,
+    "durum": "Canli (27')",
+    "dakika": 27,
     "ev_id": 3438,
     "dep_id": 3436,
     "ev_sahibi": "Dunbeholden",
@@ -129550,8 +129553,8 @@
     "saat_tr": "23:00",
     "tarih_saat_utc": "2026-12-24T23:00:00+03:00",
     "durum_kod": "1H",
-    "durum": "Canli (6')",
-    "dakika": 6,
+    "durum": "Canli (25')",
+    "dakika": 25,
     "ev_id": 6407,
     "dep_id": 20597,
     "ev_sahibi": "Molynes United",
@@ -129559,12 +129562,12 @@
     "ev_logo": "https://media.api-sports.io/football/teams/6407.png",
     "dep_logo": "https://media.api-sports.io/football/teams/20597.png",
     "hakem": null,
-    "skor_yazi": "0 - 0",
-    "iy_skor_yaz": "0 - 0",
+    "skor_yazi": "2 - 0",
+    "iy_skor_yaz": "2 - 0",
     "skor": {
-      "ev": 0,
+      "ev": 2,
       "deplasman": 0,
-      "iy_ev": 0,
+      "iy_ev": 2,
       "iy_deplasman": 0
     },
     "ev_istatistik": null,
@@ -129576,8 +129579,21 @@
       "xgot_dep": null,
       "istatistik_ozet": null,
       "istatistik_ham": null,
-      "olay_sayisi": null,
-      "gol_dakikalari": [],
+      "olay_sayisi": 2,
+      "gol_dakikalari": [
+        {
+          "dakika": 10,
+          "uzatma": null,
+          "takim": "Molynes United",
+          "tur": "Normal Goal"
+        },
+        {
+          "dakika": 13,
+          "uzatma": null,
+          "takim": "Molynes United",
+          "tur": "Normal Goal"
+        }
+      ],
       "form_son5": {
         "ev": "",
         "deplasman": ""
@@ -130412,9 +130428,9 @@
     "tarih_tr": "2026-12-24",
     "saat_tr": "23:00",
     "tarih_saat_utc": "2026-12-24T23:00:00+03:00",
-    "durum_kod": "NS",
-    "durum": "Baslamadi",
-    "dakika": null,
+    "durum_kod": "1H",
+    "durum": "Canli (13')",
+    "dakika": 13,
     "ev_id": 28416,
     "dep_id": 3441,
     "ev_sahibi": "Tru-Juice",
@@ -130422,13 +130438,13 @@
     "ev_logo": "https://media.api-sports.io/football/teams/28416.png",
     "dep_logo": "https://media.api-sports.io/football/teams/3441.png",
     "hakem": null,
-    "skor_yazi": " - ",
-    "iy_skor_yaz": "-",
+    "skor_yazi": "0 - 0",
+    "iy_skor_yaz": "0 - 0",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 0,
+      "deplasman": 0,
+      "iy_ev": 0,
+      "iy_deplasman": 0
     },
     "ev_istatistik": null,
     "dep_istatistik": null,
@@ -130445,7 +130461,10 @@
         "ev": "",
         "deplasman": ""
       },
-      "kadrolar": null,
+      "kadrolar": {
+        "status": "unavailable",
+        "source": "provider_missing"
+      },
       "oyuncular": null,
       "sakatliklar": null,
       "momentum": null,
