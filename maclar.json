@@ -1,417 +1,5 @@
 [
   {
-    "id": 1659603,
-    "kaynak": "apisports",
-    "anahtar": "2026-12-23|uberlandia|uniao trabalhadores",
-    "lig_id": 667,
-    "lig_kodu": "World",
-    "lig": "Friendlies Clubs",
-    "sezon": 2026,
-    "tarih_tr": "2026-12-23",
-    "saat_tr": "02:00",
-    "tarih_saat_utc": "2026-12-23T02:00:00+03:00",
-    "durum_kod": "FT",
-    "durum": "Bitti",
-    "dakika": 90,
-    "ev_id": 1196,
-    "dep_id": 2228,
-    "ev_sahibi": "Uberlandia",
-    "deplasman": "Uniao Trabalhadores",
-    "ev_logo": "https://media.api-sports.io/football/teams/1196.png",
-    "dep_logo": "https://media.api-sports.io/football/teams/2228.png",
-    "hakem": null,
-    "skor_yazi": "1 - 1",
-    "iy_skor_yaz": "0 - 1",
-    "skor": {
-      "ev": 1,
-      "deplasman": 1,
-      "iy_ev": 0,
-      "iy_deplasman": 1
-    },
-    "ev_istatistik": {
-      "form_son5": "BMBGB",
-      "form_kaynak": "fixtures_last5"
-    },
-    "dep_istatistik": {
-      "form_son5": "BMMMG",
-      "form_kaynak": "fixtures_last5"
-    },
-    "detay": {
-      "xg_ev": null,
-      "xg_dep": null,
-      "xgot_ev": null,
-      "xgot_dep": null,
-      "istatistik_ozet": null,
-      "istatistik_ham": null,
-      "olay_sayisi": null,
-      "gol_dakikalari": [],
-      "form_son5": {
-        "ev": "BMBGB",
-        "deplasman": "BMMMG"
-      },
-      "kadrolar": {
-        "status": "unavailable",
-        "source": "provider_missing"
-      },
-      "oyuncular": null,
-      "sakatliklar": null,
-      "momentum": null,
-      "h2h": [
-        {
-          "fixture": {
-            "id": 1659603,
-            "referee": null,
-            "timezone": "UTC",
-            "date": "2026-12-22T23:00:00+00:00",
-            "timestamp": 1797980400,
-            "periods": {
-              "first": null,
-              "second": null
-            },
-            "venue": {
-              "id": null,
-              "name": null,
-              "city": null
-            },
-            "status": {
-              "long": "Not Started",
-              "short": "NS",
-              "elapsed": null,
-              "extra": null
-            }
-          },
-          "league": {
-            "id": 667,
-            "name": "Friendlies Clubs",
-            "country": "World",
-            "logo": "https://media.api-sports.io/football/leagues/667.png",
-            "flag": null,
-            "season": 2026,
-            "round": "Club Friendlies",
-            "standings": false
-          },
-          "teams": {
-            "home": {
-              "id": 1196,
-              "name": "Uberlandia",
-              "logo": "https://media.api-sports.io/football/teams/1196.png",
-              "winner": null
-            },
-            "away": {
-              "id": 2228,
-              "name": "Uniao Trabalhadores",
-              "logo": "https://media.api-sports.io/football/teams/2228.png",
-              "winner": null
-            }
-          },
-          "goals": {
-            "home": null,
-            "away": null
-          },
-          "score": {
-            "halftime": {
-              "home": null,
-              "away": null
-            },
-            "fulltime": {
-              "home": null,
-              "away": null
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
-          }
-        },
-        {
-          "fixture": {
-            "id": 1036924,
-            "referee": null,
-            "timezone": "UTC",
-            "date": "2023-07-29T18:30:00+00:00",
-            "timestamp": 1690655400,
-            "periods": {
-              "first": 1690655400,
-              "second": 1690659000
-            },
-            "venue": {
-              "id": 1708,
-              "name": "Estádio Zama Maciel",
-              "city": "Patos de Minas, Minas Gerais"
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": null
-            }
-          },
-          "league": {
-            "id": 619,
-            "name": "Mineiro - 2",
-            "country": "Brazil",
-            "logo": "https://media.api-sports.io/football/leagues/619.png",
-            "flag": "https://media.api-sports.io/flags/br.svg",
-            "season": 2023,
-            "round": "Hexagonal Final - 7",
-            "standings": true
-          },
-          "teams": {
-            "home": {
-              "id": 2228,
-              "name": "Uniao Trabalhadores",
-              "logo": "https://media.api-sports.io/football/teams/2228.png",
-              "winner": true
-            },
-            "away": {
-              "id": 1196,
-              "name": "Uberlandia",
-              "logo": "https://media.api-sports.io/football/teams/1196.png",
-              "winner": false
-            }
-          },
-          "goals": {
-            "home": 2,
-            "away": 0
-          },
-          "score": {
-            "halftime": {
-              "home": 1,
-              "away": 0
-            },
-            "fulltime": {
-              "home": 2,
-              "away": 0
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
-          }
-        },
-        {
-          "fixture": {
-            "id": 1036916,
-            "referee": null,
-            "timezone": "UTC",
-            "date": "2023-07-12T22:30:00+00:00",
-            "timestamp": 1689201000,
-            "periods": {
-              "first": 1689201000,
-              "second": 1689204600
-            },
-            "venue": {
-              "id": 278,
-              "name": "Estádio Municipal João Havelange",
-              "city": "Uberlândia, Minas Gerais"
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": null
-            }
-          },
-          "league": {
-            "id": 619,
-            "name": "Mineiro - 2",
-            "country": "Brazil",
-            "logo": "https://media.api-sports.io/football/leagues/619.png",
-            "flag": "https://media.api-sports.io/flags/br.svg",
-            "season": 2023,
-            "round": "Hexagonal Final - 4",
-            "standings": true
-          },
-          "teams": {
-            "home": {
-              "id": 1196,
-              "name": "Uberlandia",
-              "logo": "https://media.api-sports.io/football/teams/1196.png",
-              "winner": true
-            },
-            "away": {
-              "id": 2228,
-              "name": "Uniao Trabalhadores",
-              "logo": "https://media.api-sports.io/football/teams/2228.png",
-              "winner": false
-            }
-          },
-          "goals": {
-            "home": 3,
-            "away": 1
-          },
-          "score": {
-            "halftime": {
-              "home": 0,
-              "away": 0
-            },
-            "fulltime": {
-              "home": 3,
-              "away": 1
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
-          }
-        },
-        {
-          "fixture": {
-            "id": 1016870,
-            "referee": null,
-            "timezone": "UTC",
-            "date": "2023-05-24T18:30:00+00:00",
-            "timestamp": 1684953000,
-            "periods": {
-              "first": 1684953000,
-              "second": 1684956600
-            },
-            "venue": {
-              "id": 1708,
-              "name": "Estádio Zama Maciel",
-              "city": "Patos de Minas, Minas Gerais"
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": null
-            }
-          },
-          "league": {
-            "id": 619,
-            "name": "Mineiro - 2",
-            "country": "Brazil",
-            "logo": "https://media.api-sports.io/football/leagues/619.png",
-            "flag": "https://media.api-sports.io/flags/br.svg",
-            "season": 2023,
-            "round": "Regular Season - 6",
-            "standings": true
-          },
-          "teams": {
-            "home": {
-              "id": 2228,
-              "name": "Uniao Trabalhadores",
-              "logo": "https://media.api-sports.io/football/teams/2228.png",
-              "winner": null
-            },
-            "away": {
-              "id": 1196,
-              "name": "Uberlandia",
-              "logo": "https://media.api-sports.io/football/teams/1196.png",
-              "winner": null
-            }
-          },
-          "goals": {
-            "home": 1,
-            "away": 1
-          },
-          "score": {
-            "halftime": {
-              "home": 0,
-              "away": 1
-            },
-            "fulltime": {
-              "home": 1,
-              "away": 1
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
-          }
-        },
-        {
-          "fixture": {
-            "id": 814290,
-            "referee": "Paulo Cesar Zanovelli",
-            "timezone": "UTC",
-            "date": "2022-02-06T19:00:00+00:00",
-            "timestamp": 1644174000,
-            "periods": {
-              "first": 1644174000,
-              "second": 1644177600
-            },
-            "venue": {
-              "id": 1708,
-              "name": "Estádio Zama Maciel",
-              "city": "Patos de Minas, Minas Gerais"
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": null
-            }
-          },
-          "league": {
-            "id": 629,
-            "name": "Mineiro - 1",
-            "country": "Brazil",
-            "logo": "https://media.api-sports.io/football/leagues/629.png",
-            "flag": "https://media.api-sports.io/flags/br.svg",
-            "season": 2022,
-            "round": "Regular Season - 4",
-            "standings": true
-          },
-          "teams": {
-            "home": {
-              "id": 2228,
-              "name": "Uniao Trabalhadores",
-              "logo": "https://media.api-sports.io/football/teams/2228.png",
-              "winner": null
-            },
-            "away": {
-              "id": 1196,
-              "name": "Uberlandia",
-              "logo": "https://media.api-sports.io/football/teams/1196.png",
-              "winner": null
-            }
-          },
-          "goals": {
-            "home": 1,
-            "away": 1
-          },
-          "score": {
-            "halftime": {
-              "home": 1,
-              "away": 0
-            },
-            "fulltime": {
-              "home": 1,
-              "away": 1
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
-          }
-        }
-      ],
-      "oranlar": null
-    }
-  },
-  {
     "id": 1657653,
     "kaynak": "apisports",
     "anahtar": "2026-12-23|america w|monterrey w",
@@ -28008,6 +27596,10 @@
       "xgot_ev": null,
       "xgot_dep": null,
       "istatistik_ozet": {
+        "expected_goals": {
+          "ev": 0.58,
+          "deplasman": 0.94
+        },
         "passes_accurate": {
           "ev": 449,
           "deplasman": 153
@@ -28071,14 +27663,14 @@
         "ball_possession": {
           "ev": 70.0,
           "deplasman": 30.0
-        },
-        "expected_goals": {
-          "ev": 0.58,
-          "deplasman": 0.94
         }
       },
       "istatistik_ham": {
         "ev": [
+          {
+            "type": "expected_goals",
+            "value": "0.58"
+          },
           {
             "type": "Passes accurate",
             "value": 449
@@ -28142,13 +27734,13 @@
           {
             "type": "Ball Possession",
             "value": "70%"
-          },
-          {
-            "type": "expected_goals",
-            "value": "0.58"
           }
         ],
         "deplasman": [
+          {
+            "type": "expected_goals",
+            "value": "0.94"
+          },
           {
             "type": "Passes accurate",
             "value": 153
@@ -28212,10 +27804,6 @@
           {
             "type": "Ball Possession",
             "value": "30%"
-          },
-          {
-            "type": "expected_goals",
-            "value": "0.94"
           }
         ]
       },
@@ -32122,7 +31710,7 @@
         },
         "passes_accurate": {
           "ev": 392,
-          "deplasman": 271
+          "deplasman": 269
         },
         "shots_insidebox": {
           "ev": 17,
@@ -32158,7 +31746,7 @@
         },
         "total_passes": {
           "ev": 466,
-          "deplasman": 340
+          "deplasman": 338
         },
         "total_shots": {
           "ev": 24,
@@ -32263,7 +31851,7 @@
           },
           {
             "type": "Passes accurate",
-            "value": 271
+            "value": 269
           },
           {
             "type": "Shots insidebox",
@@ -32299,7 +31887,7 @@
           },
           {
             "type": "Total passes",
-            "value": 340
+            "value": 338
           },
           {
             "type": "Total Shots",
@@ -53942,7 +53530,7 @@
           "deplasman": 1.46
         },
         "passes_accurate": {
-          "ev": 253,
+          "ev": 252,
           "deplasman": 387
         },
         "shots_insidebox": {
@@ -53978,7 +53566,7 @@
           "deplasman": 1
         },
         "total_passes": {
-          "ev": 343,
+          "ev": 340,
           "deplasman": 470
         },
         "total_shots": {
@@ -54014,7 +53602,7 @@
           },
           {
             "type": "Passes accurate",
-            "value": 253
+            "value": 252
           },
           {
             "type": "Shots insidebox",
@@ -54050,7 +53638,7 @@
           },
           {
             "type": "Total passes",
-            "value": 343
+            "value": 340
           },
           {
             "type": "Total Shots",
@@ -60962,7 +60550,10 @@
       "form_son5": "MGBGM",
       "form_kaynak": "fixtures_last5"
     },
-    "dep_istatistik": null,
+    "dep_istatistik": {
+      "form_son5": "GBBGM",
+      "form_kaynak": "fixtures_last5"
+    },
     "detay": {
       "xg_ev": null,
       "xg_dep": null,
@@ -60974,7 +60565,7 @@
       "gol_dakikalari": [],
       "form_son5": {
         "ev": "MGBGM",
-        "deplasman": ""
+        "deplasman": "GBBGM"
       },
       "kadrolar": {
         "status": "unavailable",
@@ -61018,7 +60609,7 @@
     },
     "ev_istatistik": {
       "form_son5": "GBBMM",
-      "form_kaynak": "cache"
+      "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
       "form_son5": "MGMMB",
@@ -73604,7 +73195,7 @@
       "olay_sayisi": 14,
       "gol_dakikalari": [
         {
-          "dakika": 7,
+          "dakika": 8,
           "uzatma": null,
           "takim": "Maghreb Fès",
           "tur": "Normal Goal"
@@ -75993,8 +75584,8 @@
     "tarih_tr": "2026-12-23",
     "saat_tr": "22:45",
     "tarih_saat_utc": "2026-12-23T22:45:00+03:00",
-    "durum_kod": "NS",
-    "durum": "Baslamadi",
+    "durum_kod": "PST",
+    "durum": "Ertelendi",
     "dakika": null,
     "ev_id": 26605,
     "dep_id": 27924,
@@ -77553,9 +77144,9 @@
     "tarih_tr": "2026-12-23",
     "saat_tr": "22:45",
     "tarih_saat_utc": "2026-12-23T22:45:00+03:00",
-    "durum_kod": "NS",
-    "durum": "Baslamadi",
-    "dakika": null,
+    "durum_kod": "FT",
+    "durum": "Bitti",
+    "dakika": 90,
     "ev_id": 7443,
     "dep_id": 15602,
     "ev_sahibi": "Gala Fairydean Rovers",
@@ -77563,13 +77154,13 @@
     "ev_logo": "https://media.api-sports.io/football/teams/7443.png",
     "dep_logo": "https://media.api-sports.io/football/teams/15602.png",
     "hakem": null,
-    "skor_yazi": " - ",
-    "iy_skor_yaz": "-",
+    "skor_yazi": "3 - 0",
+    "iy_skor_yaz": "3 - 0",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 3,
+      "deplasman": 0,
+      "iy_ev": 3,
+      "iy_deplasman": 0
     },
     "ev_istatistik": null,
     "dep_istatistik": null,
@@ -77586,7 +77177,10 @@
         "ev": "",
         "deplasman": ""
       },
-      "kadrolar": null,
+      "kadrolar": {
+        "status": "unavailable",
+        "source": "provider_missing"
+      },
       "oyuncular": null,
       "sakatliklar": null,
       "momentum": null,
@@ -78080,8 +77674,8 @@
     "tarih_tr": "2026-12-23",
     "saat_tr": "22:45",
     "tarih_saat_utc": "2026-12-23T22:45:00+03:00",
-    "durum_kod": "NS",
-    "durum": "Baslamadi",
+    "durum_kod": "PST",
+    "durum": "Ertelendi",
     "dakika": null,
     "ev_id": 15600,
     "dep_id": 6759,
@@ -80477,9 +80071,9 @@
     "tarih_tr": "2026-12-23",
     "saat_tr": "23:00",
     "tarih_saat_utc": "2026-12-23T23:00:00+03:00",
-    "durum_kod": "NS",
-    "durum": "Baslamadi",
-    "dakika": null,
+    "durum_kod": "FT",
+    "durum": "Bitti",
+    "dakika": 90,
     "ev_id": 7521,
     "dep_id": 6768,
     "ev_sahibi": "Huntly",
@@ -80487,13 +80081,13 @@
     "ev_logo": "https://media.api-sports.io/football/teams/7521.png",
     "dep_logo": "https://media.api-sports.io/football/teams/6768.png",
     "hakem": null,
-    "skor_yazi": " - ",
-    "iy_skor_yaz": "-",
+    "skor_yazi": "2 - 1",
+    "iy_skor_yaz": "1 - 0",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 2,
+      "deplasman": 1,
+      "iy_ev": 1,
+      "iy_deplasman": 0
     },
     "ev_istatistik": null,
     "dep_istatistik": null,
@@ -80510,7 +80104,10 @@
         "ev": "",
         "deplasman": ""
       },
-      "kadrolar": null,
+      "kadrolar": {
+        "status": "unavailable",
+        "source": "provider_missing"
+      },
       "oyuncular": null,
       "sakatliklar": null,
       "momentum": null,
@@ -81004,9 +80601,9 @@
     "tarih_tr": "2026-12-23",
     "saat_tr": "23:00",
     "tarih_saat_utc": "2026-12-23T23:00:00+03:00",
-    "durum_kod": "NS",
-    "durum": "Baslamadi",
-    "dakika": null,
+    "durum_kod": "FT",
+    "durum": "Bitti",
+    "dakika": 90,
     "ev_id": 7451,
     "dep_id": 6729,
     "ev_sahibi": "Strathspey Thistle",
@@ -81014,13 +80611,13 @@
     "ev_logo": "https://media.api-sports.io/football/teams/7451.png",
     "dep_logo": "https://media.api-sports.io/football/teams/6729.png",
     "hakem": null,
-    "skor_yazi": " - ",
-    "iy_skor_yaz": "-",
+    "skor_yazi": "0 - 2",
+    "iy_skor_yaz": "0 - 0",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 0,
+      "deplasman": 2,
+      "iy_ev": 0,
+      "iy_deplasman": 0
     },
     "ev_istatistik": null,
     "dep_istatistik": null,
@@ -81037,7 +80634,10 @@
         "ev": "",
         "deplasman": ""
       },
-      "kadrolar": null,
+      "kadrolar": {
+        "status": "unavailable",
+        "source": "provider_missing"
+      },
       "oyuncular": null,
       "sakatliklar": null,
       "momentum": null,
@@ -83047,6 +82647,418 @@
     }
   },
   {
+    "id": 1659603,
+    "kaynak": "apisports",
+    "anahtar": "2026-12-24|uberlandia|uniao trabalhadores",
+    "lig_id": 667,
+    "lig_kodu": "World",
+    "lig": "Friendlies Clubs",
+    "sezon": 2026,
+    "tarih_tr": "2026-12-24",
+    "saat_tr": "02:00",
+    "tarih_saat_utc": "2026-12-24T02:00:00+03:00",
+    "durum_kod": "FT",
+    "durum": "Bitti",
+    "dakika": null,
+    "ev_id": 1196,
+    "dep_id": 2228,
+    "ev_sahibi": "Uberlandia",
+    "deplasman": "Uniao Trabalhadores",
+    "ev_logo": "https://media.api-sports.io/football/teams/1196.png",
+    "dep_logo": "https://media.api-sports.io/football/teams/2228.png",
+    "hakem": null,
+    "skor_yazi": "1 - 1",
+    "iy_skor_yaz": "0 - 1",
+    "skor": {
+      "ev": 1,
+      "deplasman": 1,
+      "iy_ev": 0,
+      "iy_deplasman": 1
+    },
+    "ev_istatistik": {
+      "form_son5": "BMBGB",
+      "form_kaynak": "cache"
+    },
+    "dep_istatistik": {
+      "form_son5": "BMMMG",
+      "form_kaynak": "cache"
+    },
+    "detay": {
+      "xg_ev": null,
+      "xg_dep": null,
+      "xgot_ev": null,
+      "xgot_dep": null,
+      "istatistik_ozet": null,
+      "istatistik_ham": null,
+      "olay_sayisi": null,
+      "gol_dakikalari": [],
+      "form_son5": {
+        "ev": "BMBGB",
+        "deplasman": "BMMMG"
+      },
+      "kadrolar": {
+        "status": "unavailable",
+        "source": "provider_missing"
+      },
+      "oyuncular": null,
+      "sakatliklar": null,
+      "momentum": null,
+      "h2h": [
+        {
+          "fixture": {
+            "id": 1659603,
+            "referee": null,
+            "timezone": "UTC",
+            "date": "2026-12-22T23:00:00+00:00",
+            "timestamp": 1797980400,
+            "periods": {
+              "first": null,
+              "second": null
+            },
+            "venue": {
+              "id": null,
+              "name": null,
+              "city": null
+            },
+            "status": {
+              "long": "Not Started",
+              "short": "NS",
+              "elapsed": null,
+              "extra": null
+            }
+          },
+          "league": {
+            "id": 667,
+            "name": "Friendlies Clubs",
+            "country": "World",
+            "logo": "https://media.api-sports.io/football/leagues/667.png",
+            "flag": null,
+            "season": 2026,
+            "round": "Club Friendlies",
+            "standings": false
+          },
+          "teams": {
+            "home": {
+              "id": 1196,
+              "name": "Uberlandia",
+              "logo": "https://media.api-sports.io/football/teams/1196.png",
+              "winner": null
+            },
+            "away": {
+              "id": 2228,
+              "name": "Uniao Trabalhadores",
+              "logo": "https://media.api-sports.io/football/teams/2228.png",
+              "winner": null
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          },
+          "score": {
+            "halftime": {
+              "home": null,
+              "away": null
+            },
+            "fulltime": {
+              "home": null,
+              "away": null
+            },
+            "extratime": {
+              "home": null,
+              "away": null
+            },
+            "penalty": {
+              "home": null,
+              "away": null
+            }
+          }
+        },
+        {
+          "fixture": {
+            "id": 1036924,
+            "referee": null,
+            "timezone": "UTC",
+            "date": "2023-07-29T18:30:00+00:00",
+            "timestamp": 1690655400,
+            "periods": {
+              "first": 1690655400,
+              "second": 1690659000
+            },
+            "venue": {
+              "id": 1708,
+              "name": "Estádio Zama Maciel",
+              "city": "Patos de Minas, Minas Gerais"
+            },
+            "status": {
+              "long": "Match Finished",
+              "short": "FT",
+              "elapsed": 90,
+              "extra": null
+            }
+          },
+          "league": {
+            "id": 619,
+            "name": "Mineiro - 2",
+            "country": "Brazil",
+            "logo": "https://media.api-sports.io/football/leagues/619.png",
+            "flag": "https://media.api-sports.io/flags/br.svg",
+            "season": 2023,
+            "round": "Hexagonal Final - 7",
+            "standings": true
+          },
+          "teams": {
+            "home": {
+              "id": 2228,
+              "name": "Uniao Trabalhadores",
+              "logo": "https://media.api-sports.io/football/teams/2228.png",
+              "winner": true
+            },
+            "away": {
+              "id": 1196,
+              "name": "Uberlandia",
+              "logo": "https://media.api-sports.io/football/teams/1196.png",
+              "winner": false
+            }
+          },
+          "goals": {
+            "home": 2,
+            "away": 0
+          },
+          "score": {
+            "halftime": {
+              "home": 1,
+              "away": 0
+            },
+            "fulltime": {
+              "home": 2,
+              "away": 0
+            },
+            "extratime": {
+              "home": null,
+              "away": null
+            },
+            "penalty": {
+              "home": null,
+              "away": null
+            }
+          }
+        },
+        {
+          "fixture": {
+            "id": 1036916,
+            "referee": null,
+            "timezone": "UTC",
+            "date": "2023-07-12T22:30:00+00:00",
+            "timestamp": 1689201000,
+            "periods": {
+              "first": 1689201000,
+              "second": 1689204600
+            },
+            "venue": {
+              "id": 278,
+              "name": "Estádio Municipal João Havelange",
+              "city": "Uberlândia, Minas Gerais"
+            },
+            "status": {
+              "long": "Match Finished",
+              "short": "FT",
+              "elapsed": 90,
+              "extra": null
+            }
+          },
+          "league": {
+            "id": 619,
+            "name": "Mineiro - 2",
+            "country": "Brazil",
+            "logo": "https://media.api-sports.io/football/leagues/619.png",
+            "flag": "https://media.api-sports.io/flags/br.svg",
+            "season": 2023,
+            "round": "Hexagonal Final - 4",
+            "standings": true
+          },
+          "teams": {
+            "home": {
+              "id": 1196,
+              "name": "Uberlandia",
+              "logo": "https://media.api-sports.io/football/teams/1196.png",
+              "winner": true
+            },
+            "away": {
+              "id": 2228,
+              "name": "Uniao Trabalhadores",
+              "logo": "https://media.api-sports.io/football/teams/2228.png",
+              "winner": false
+            }
+          },
+          "goals": {
+            "home": 3,
+            "away": 1
+          },
+          "score": {
+            "halftime": {
+              "home": 0,
+              "away": 0
+            },
+            "fulltime": {
+              "home": 3,
+              "away": 1
+            },
+            "extratime": {
+              "home": null,
+              "away": null
+            },
+            "penalty": {
+              "home": null,
+              "away": null
+            }
+          }
+        },
+        {
+          "fixture": {
+            "id": 1016870,
+            "referee": null,
+            "timezone": "UTC",
+            "date": "2023-05-24T18:30:00+00:00",
+            "timestamp": 1684953000,
+            "periods": {
+              "first": 1684953000,
+              "second": 1684956600
+            },
+            "venue": {
+              "id": 1708,
+              "name": "Estádio Zama Maciel",
+              "city": "Patos de Minas, Minas Gerais"
+            },
+            "status": {
+              "long": "Match Finished",
+              "short": "FT",
+              "elapsed": 90,
+              "extra": null
+            }
+          },
+          "league": {
+            "id": 619,
+            "name": "Mineiro - 2",
+            "country": "Brazil",
+            "logo": "https://media.api-sports.io/football/leagues/619.png",
+            "flag": "https://media.api-sports.io/flags/br.svg",
+            "season": 2023,
+            "round": "Regular Season - 6",
+            "standings": true
+          },
+          "teams": {
+            "home": {
+              "id": 2228,
+              "name": "Uniao Trabalhadores",
+              "logo": "https://media.api-sports.io/football/teams/2228.png",
+              "winner": null
+            },
+            "away": {
+              "id": 1196,
+              "name": "Uberlandia",
+              "logo": "https://media.api-sports.io/football/teams/1196.png",
+              "winner": null
+            }
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "score": {
+            "halftime": {
+              "home": 0,
+              "away": 1
+            },
+            "fulltime": {
+              "home": 1,
+              "away": 1
+            },
+            "extratime": {
+              "home": null,
+              "away": null
+            },
+            "penalty": {
+              "home": null,
+              "away": null
+            }
+          }
+        },
+        {
+          "fixture": {
+            "id": 814290,
+            "referee": "Paulo Cesar Zanovelli",
+            "timezone": "UTC",
+            "date": "2022-02-06T19:00:00+00:00",
+            "timestamp": 1644174000,
+            "periods": {
+              "first": 1644174000,
+              "second": 1644177600
+            },
+            "venue": {
+              "id": 1708,
+              "name": "Estádio Zama Maciel",
+              "city": "Patos de Minas, Minas Gerais"
+            },
+            "status": {
+              "long": "Match Finished",
+              "short": "FT",
+              "elapsed": 90,
+              "extra": null
+            }
+          },
+          "league": {
+            "id": 629,
+            "name": "Mineiro - 1",
+            "country": "Brazil",
+            "logo": "https://media.api-sports.io/football/leagues/629.png",
+            "flag": "https://media.api-sports.io/flags/br.svg",
+            "season": 2022,
+            "round": "Regular Season - 4",
+            "standings": true
+          },
+          "teams": {
+            "home": {
+              "id": 2228,
+              "name": "Uniao Trabalhadores",
+              "logo": "https://media.api-sports.io/football/teams/2228.png",
+              "winner": null
+            },
+            "away": {
+              "id": 1196,
+              "name": "Uberlandia",
+              "logo": "https://media.api-sports.io/football/teams/1196.png",
+              "winner": null
+            }
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "score": {
+            "halftime": {
+              "home": 1,
+              "away": 0
+            },
+            "fulltime": {
+              "home": 1,
+              "away": 1
+            },
+            "extratime": {
+              "home": null,
+              "away": null
+            },
+            "penalty": {
+              "home": null,
+              "away": null
+            }
+          }
+        }
+      ],
+      "oranlar": null
+    }
+  },
+  {
     "id": 1659619,
     "kaynak": "apisports",
     "anahtar": "2026-12-24|waterhouse|humble lions",
@@ -83057,9 +83069,9 @@
     "tarih_tr": "2026-12-24",
     "saat_tr": "03:00",
     "tarih_saat_utc": "2026-12-24T03:00:00+03:00",
-    "durum_kod": "1H",
-    "durum": "Canli (27')",
-    "dakika": 27,
+    "durum_kod": "FT",
+    "durum": "Bitti",
+    "dakika": 90,
     "ev_id": 3447,
     "dep_id": 3440,
     "ev_sahibi": "Waterhouse",
@@ -83067,12 +83079,12 @@
     "ev_logo": "https://media.api-sports.io/football/teams/3447.png",
     "dep_logo": "https://media.api-sports.io/football/teams/3440.png",
     "hakem": null,
-    "skor_yazi": "0 - 0",
-    "iy_skor_yaz": "0 - 0",
+    "skor_yazi": "6 - 0",
+    "iy_skor_yaz": "2 - 0",
     "skor": {
-      "ev": 0,
+      "ev": 6,
       "deplasman": 0,
-      "iy_ev": 0,
+      "iy_ev": 2,
       "iy_deplasman": 0
     },
     "ev_istatistik": null,
@@ -83084,10 +83096,40 @@
       "xgot_dep": null,
       "istatistik_ozet": null,
       "istatistik_ham": null,
-      "olay_sayisi": 1,
+      "olay_sayisi": 6,
       "gol_dakikalari": [
         {
           "dakika": 28,
+          "uzatma": null,
+          "takim": "Waterhouse",
+          "tur": "Normal Goal"
+        },
+        {
+          "dakika": 45,
+          "uzatma": 1,
+          "takim": "Waterhouse",
+          "tur": "Normal Goal"
+        },
+        {
+          "dakika": 47,
+          "uzatma": null,
+          "takim": "Waterhouse",
+          "tur": "Normal Goal"
+        },
+        {
+          "dakika": 75,
+          "uzatma": null,
+          "takim": "Waterhouse",
+          "tur": "Normal Goal"
+        },
+        {
+          "dakika": 77,
+          "uzatma": null,
+          "takim": "Waterhouse",
+          "tur": "Normal Goal"
+        },
+        {
+          "dakika": 84,
           "uzatma": null,
           "takim": "Waterhouse",
           "tur": "Normal Goal"
@@ -83530,9 +83572,9 @@
     "tarih_tr": "2026-12-24",
     "saat_tr": "04:00",
     "tarih_saat_utc": "2026-12-24T04:00:00+03:00",
-    "durum_kod": "NS",
-    "durum": "Baslamadi",
-    "dakika": null,
+    "durum_kod": "FT",
+    "durum": "Bitti",
+    "dakika": 90,
     "ev_id": 2311,
     "dep_id": 2287,
     "ev_sahibi": "Venados FC",
@@ -83540,13 +83582,13 @@
     "ev_logo": "https://media.api-sports.io/football/teams/2311.png",
     "dep_logo": "https://media.api-sports.io/football/teams/2287.png",
     "hakem": null,
-    "skor_yazi": " - ",
-    "iy_skor_yaz": "-",
+    "skor_yazi": "1 - 2",
+    "iy_skor_yaz": "1 - 0",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 1,
+      "deplasman": 2,
+      "iy_ev": 1,
+      "iy_deplasman": 0
     },
     "ev_istatistik": null,
     "dep_istatistik": null,
@@ -83557,13 +83599,35 @@
       "xgot_dep": null,
       "istatistik_ozet": null,
       "istatistik_ham": null,
-      "olay_sayisi": null,
-      "gol_dakikalari": [],
+      "olay_sayisi": 3,
+      "gol_dakikalari": [
+        {
+          "dakika": 9,
+          "uzatma": null,
+          "takim": "Venados FC",
+          "tur": "Normal Goal"
+        },
+        {
+          "dakika": 70,
+          "uzatma": null,
+          "takim": "Club America",
+          "tur": "Normal Goal"
+        },
+        {
+          "dakika": 89,
+          "uzatma": null,
+          "takim": "Club America",
+          "tur": "Normal Goal"
+        }
+      ],
       "form_son5": {
         "ev": "",
         "deplasman": ""
       },
-      "kadrolar": null,
+      "kadrolar": {
+        "status": "unavailable",
+        "source": "provider_missing"
+      },
       "oyuncular": null,
       "sakatliklar": null,
       "momentum": null,
@@ -83642,9 +83706,9 @@
     "tarih_tr": "2026-12-24",
     "saat_tr": "05:00",
     "tarih_saat_utc": "2026-12-24T05:00:00+03:00",
-    "durum_kod": "NS",
-    "durum": "Baslamadi",
-    "dakika": null,
+    "durum_kod": "FT",
+    "durum": "Bitti",
+    "dakika": 90,
     "ev_id": 822,
     "dep_id": 820,
     "ev_sahibi": "LD Alajuelense",
@@ -83652,13 +83716,13 @@
     "ev_logo": "https://media.api-sports.io/football/teams/822.png",
     "dep_logo": "https://media.api-sports.io/football/teams/820.png",
     "hakem": null,
-    "skor_yazi": " - ",
-    "iy_skor_yaz": "-",
+    "skor_yazi": "1 - 0",
+    "iy_skor_yaz": "0 - 0",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 1,
+      "deplasman": 0,
+      "iy_ev": 0,
+      "iy_deplasman": 0
     },
     "ev_istatistik": null,
     "dep_istatistik": null,
@@ -83669,13 +83733,435 @@
       "xgot_dep": null,
       "istatistik_ozet": null,
       "istatistik_ham": null,
-      "olay_sayisi": null,
-      "gol_dakikalari": [],
+      "olay_sayisi": 16,
+      "gol_dakikalari": [
+        {
+          "dakika": 72,
+          "uzatma": null,
+          "takim": "LD Alajuelense",
+          "tur": "Normal Goal"
+        }
+      ],
       "form_son5": {
         "ev": "",
         "deplasman": ""
       },
-      "kadrolar": null,
+      "kadrolar": [
+        {
+          "team": {
+            "id": 822,
+            "name": "LD Alajuelense",
+            "logo": "https://media.api-sports.io/football/teams/822.png",
+            "colors": null
+          },
+          "formation": "4-5-1",
+          "coach": {
+            "id": 3039,
+            "name": "Ó. Ramírez",
+            "photo": "https://media.api-sports.io/football/coachs/3039.png"
+          },
+          "startXI": [
+            {
+              "player": {
+                "id": 52060,
+                "name": "W. Ortega",
+                "number": 23,
+                "pos": "G",
+                "grid": "1:1"
+              }
+            },
+            {
+              "player": {
+                "id": 2834,
+                "name": "R. Matarrita",
+                "number": 22,
+                "pos": "D",
+                "grid": "2:4"
+              }
+            },
+            {
+              "player": {
+                "id": 126654,
+                "name": "Y. Molina",
+                "number": 21,
+                "pos": "D",
+                "grid": "2:3"
+              }
+            },
+            {
+              "player": {
+                "id": 2833,
+                "name": "G. González",
+                "number": 3,
+                "pos": "D",
+                "grid": "2:2"
+              }
+            },
+            {
+              "player": {
+                "id": 324757,
+                "name": "F. Piñar",
+                "number": 26,
+                "pos": "D",
+                "grid": "2:1"
+              }
+            },
+            {
+              "player": {
+                "id": 599463,
+                "name": "Yerlan Sosa",
+                "number": 28,
+                "pos": "D",
+                "grid": "3:5"
+              }
+            },
+            {
+              "player": {
+                "id": 352348,
+                "name": "John Paul Ruíz",
+                "number": 42,
+                "pos": "D",
+                "grid": "3:4"
+              }
+            },
+            {
+              "player": {
+                "id": 350872,
+                "name": "C. Pérez",
+                "number": 34,
+                "pos": "M",
+                "grid": "3:3"
+              }
+            },
+            {
+              "player": {
+                "id": 14174,
+                "name": "R. Wilson",
+                "number": 14,
+                "pos": "M",
+                "grid": "3:2"
+              }
+            },
+            {
+              "player": {
+                "id": 389124,
+                "name": "K. Michel",
+                "number": 99,
+                "pos": "M",
+                "grid": "3:1"
+              }
+            },
+            {
+              "player": {
+                "id": 35888,
+                "name": "R. Cisneros",
+                "number": 18,
+                "pos": "F",
+                "grid": "4:1"
+              }
+            }
+          ],
+          "substitutes": [
+            {
+              "player": {
+                "id": 35556,
+                "name": "Á. Zaldívar",
+                "number": 9,
+                "pos": "F",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 308198,
+                "name": "S. van der Putten",
+                "number": 25,
+                "pos": "D",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 14163,
+                "name": "R. Parkins",
+                "number": 35,
+                "pos": "M",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 324773,
+                "name": "B. Mora",
+                "number": 1,
+                "pos": "G",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 2446,
+                "name": "J. Añor",
+                "number": 10,
+                "pos": "M",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 375012,
+                "name": "A. Hernández",
+                "number": 7,
+                "pos": "M",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 13942,
+                "name": "L. Díaz",
+                "number": 11,
+                "pos": "M",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 409976,
+                "name": "E. Cruz",
+                "number": 39,
+                "pos": "F",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 2840,
+                "name": "C. Borges",
+                "number": 5,
+                "pos": "M",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 407632,
+                "name": "I. Badilla",
+                "number": 36,
+                "pos": "F",
+                "grid": null
+              }
+            }
+          ]
+        },
+        {
+          "team": {
+            "id": 820,
+            "name": "CS Cartagines",
+            "logo": "https://media.api-sports.io/football/teams/820.png",
+            "colors": null
+          },
+          "formation": "4-2-3-1",
+          "coach": {
+            "id": 330,
+            "name": "M. Villatoro",
+            "photo": "https://media.api-sports.io/football/coachs/330.png"
+          },
+          "startXI": [
+            {
+              "player": {
+                "id": 13870,
+                "name": "K. Briceño",
+                "number": 1,
+                "pos": "G",
+                "grid": "1:1"
+              }
+            },
+            {
+              "player": {
+                "id": 14070,
+                "name": "R. Cordero",
+                "number": 2,
+                "pos": "D",
+                "grid": "2:4"
+              }
+            },
+            {
+              "player": {
+                "id": 297451,
+                "name": "J. Quirós",
+                "number": 12,
+                "pos": "D",
+                "grid": "2:3"
+              }
+            },
+            {
+              "player": {
+                "id": 128206,
+                "name": "C. Barahona",
+                "number": 18,
+                "pos": "D",
+                "grid": "2:2"
+              }
+            },
+            {
+              "player": {
+                "id": 14108,
+                "name": "D. Mesén",
+                "number": 20,
+                "pos": "D",
+                "grid": "2:1"
+              }
+            },
+            {
+              "player": {
+                "id": 57745,
+                "name": "M. Morán",
+                "number": 7,
+                "pos": "M",
+                "grid": "3:2"
+              }
+            },
+            {
+              "player": {
+                "id": 163836,
+                "name": "L. Flores",
+                "number": 15,
+                "pos": "M",
+                "grid": "3:1"
+              }
+            },
+            {
+              "player": {
+                "id": 541197,
+                "name": "A. Hernandez",
+                "number": 22,
+                "pos": "F",
+                "grid": "4:3"
+              }
+            },
+            {
+              "player": {
+                "id": 79681,
+                "name": "A. Mora",
+                "number": 30,
+                "pos": "M",
+                "grid": "4:2"
+              }
+            },
+            {
+              "player": {
+                "id": 541222,
+                "name": "M. Villalobos",
+                "number": 39,
+                "pos": "M",
+                "grid": "4:1"
+              }
+            },
+            {
+              "player": {
+                "id": 119191,
+                "name": "J. González",
+                "number": 9,
+                "pos": "F",
+                "grid": "5:1"
+              }
+            }
+          ],
+          "substitutes": [
+            {
+              "player": {
+                "id": 14217,
+                "name": "Y. López",
+                "number": 17,
+                "pos": "D",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 505499,
+                "name": "D. Hidalgo",
+                "number": 34,
+                "pos": "G",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 119703,
+                "name": "D. González",
+                "number": 19,
+                "pos": "D",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 12256,
+                "name": "J. Gaete",
+                "number": 13,
+                "pos": "M",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 541193,
+                "name": "G. Castro",
+                "number": 16,
+                "pos": "M",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 14200,
+                "name": "B. Alfaro",
+                "number": 26,
+                "pos": "M",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 541191,
+                "name": "J. Mora",
+                "number": 27,
+                "pos": "M",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 541184,
+                "name": "G. M. Morera",
+                "number": 31,
+                "pos": "M",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 146187,
+                "name": "J. Cortés",
+                "number": 21,
+                "pos": "D",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 14106,
+                "name": "D. López",
+                "number": 8,
+                "pos": "M",
+                "grid": null
+              }
+            }
+          ]
+        }
+      ],
       "oyuncular": null,
       "sakatliklar": null,
       "momentum": null,
@@ -94695,409 +95181,6 @@
     }
   },
   {
-    "id": 1600799,
-    "kaynak": "apisports",
-    "anahtar": "2026-12-24|simba|mbeya city",
-    "lig_id": 567,
-    "lig_kodu": "Tanzania",
-    "lig": "Ligi kuu Bara",
-    "sezon": 2026,
-    "tarih_tr": "2026-12-24",
-    "saat_tr": "18:15",
-    "tarih_saat_utc": "2026-12-24T18:15:00+03:00",
-    "durum_kod": "NS",
-    "durum": "Baslamadi",
-    "dakika": null,
-    "ev_id": 6432,
-    "dep_id": 12194,
-    "ev_sahibi": "Simba",
-    "deplasman": "Mbeya City",
-    "ev_logo": "https://media.api-sports.io/football/teams/6432.png",
-    "dep_logo": "https://media.api-sports.io/football/teams/12194.png",
-    "hakem": null,
-    "skor_yazi": " - ",
-    "iy_skor_yaz": "-",
-    "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
-    },
-    "ev_istatistik": null,
-    "dep_istatistik": null,
-    "detay": {
-      "xg_ev": null,
-      "xg_dep": null,
-      "xgot_ev": null,
-      "xgot_dep": null,
-      "istatistik_ozet": null,
-      "istatistik_ham": null,
-      "olay_sayisi": null,
-      "gol_dakikalari": [],
-      "form_son5": {
-        "ev": "",
-        "deplasman": ""
-      },
-      "kadrolar": null,
-      "oyuncular": null,
-      "sakatliklar": null,
-      "momentum": null,
-      "h2h": [
-        {
-          "fixture": {
-            "id": 1477247,
-            "referee": null,
-            "timezone": "UTC",
-            "date": "2026-06-17T11:00:00+00:00",
-            "timestamp": 1781694000,
-            "periods": {
-              "first": 1781694000,
-              "second": 1781697600
-            },
-            "venue": {
-              "id": 7773,
-              "name": "Sokoine Stadium",
-              "city": "Mbeya"
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": 3
-            }
-          },
-          "league": {
-            "id": 567,
-            "name": "Ligi kuu Bara",
-            "country": "Tanzania",
-            "logo": "https://media.api-sports.io/football/leagues/567.png",
-            "flag": "https://media.api-sports.io/flags/tz.svg",
-            "season": 2025,
-            "round": "Regular Season - 27",
-            "standings": true
-          },
-          "teams": {
-            "home": {
-              "id": 12194,
-              "name": "Mbeya City",
-              "logo": "https://media.api-sports.io/football/teams/12194.png",
-              "winner": false
-            },
-            "away": {
-              "id": 6432,
-              "name": "Simba",
-              "logo": "https://media.api-sports.io/football/teams/6432.png",
-              "winner": true
-            }
-          },
-          "goals": {
-            "home": 0,
-            "away": 1
-          },
-          "score": {
-            "halftime": {
-              "home": 0,
-              "away": 1
-            },
-            "fulltime": {
-              "home": 0,
-              "away": 1
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
-          }
-        },
-        {
-          "fixture": {
-            "id": 1457721,
-            "referee": null,
-            "timezone": "UTC",
-            "date": "2025-12-04T16:00:00+00:00",
-            "timestamp": 1764864000,
-            "periods": {
-              "first": 1764864000,
-              "second": 1764867600
-            },
-            "venue": {
-              "id": 22568,
-              "name": "KMC Stadium",
-              "city": "Dar es Salaam"
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": 3
-            }
-          },
-          "league": {
-            "id": 567,
-            "name": "Ligi kuu Bara",
-            "country": "Tanzania",
-            "logo": "https://media.api-sports.io/football/leagues/567.png",
-            "flag": "https://media.api-sports.io/flags/tz.svg",
-            "season": 2025,
-            "round": "Regular Season - 12",
-            "standings": true
-          },
-          "teams": {
-            "home": {
-              "id": 6432,
-              "name": "Simba",
-              "logo": "https://media.api-sports.io/football/teams/6432.png",
-              "winner": true
-            },
-            "away": {
-              "id": 12194,
-              "name": "Mbeya City",
-              "logo": "https://media.api-sports.io/football/teams/12194.png",
-              "winner": false
-            }
-          },
-          "goals": {
-            "home": 3,
-            "away": 0
-          },
-          "score": {
-            "halftime": {
-              "home": 2,
-              "away": 0
-            },
-            "fulltime": {
-              "home": 3,
-              "away": 0
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
-          }
-        },
-        {
-          "fixture": {
-            "id": 931690,
-            "referee": null,
-            "timezone": "UTC",
-            "date": "2023-01-18T16:00:00+00:00",
-            "timestamp": 1674057600,
-            "periods": {
-              "first": 1674057600,
-              "second": 1674061200
-            },
-            "venue": {
-              "id": 1550,
-              "name": "Benjamin Mkapa National Stadium",
-              "city": "Dar-es-Salaam"
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": null
-            }
-          },
-          "league": {
-            "id": 567,
-            "name": "Ligi kuu Bara",
-            "country": "Tanzania",
-            "logo": "https://media.api-sports.io/football/leagues/567.png",
-            "flag": "https://media.api-sports.io/flags/tz.svg",
-            "season": 2022,
-            "round": "Regular Season - 20",
-            "standings": true
-          },
-          "teams": {
-            "home": {
-              "id": 6432,
-              "name": "Simba",
-              "logo": "https://media.api-sports.io/football/teams/6432.png",
-              "winner": true
-            },
-            "away": {
-              "id": 12194,
-              "name": "Mbeya City",
-              "logo": "https://media.api-sports.io/football/teams/12194.png",
-              "winner": false
-            }
-          },
-          "goals": {
-            "home": 3,
-            "away": 2
-          },
-          "score": {
-            "halftime": {
-              "home": 1,
-              "away": 1
-            },
-            "fulltime": {
-              "home": 3,
-              "away": 2
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
-          }
-        },
-        {
-          "fixture": {
-            "id": 931570,
-            "referee": null,
-            "timezone": "UTC",
-            "date": "2022-11-23T13:00:00+00:00",
-            "timestamp": 1669208400,
-            "periods": {
-              "first": 1669208400,
-              "second": 1669212000
-            },
-            "venue": {
-              "id": 7773,
-              "name": "Sokoine Stadium",
-              "city": "Mbeya"
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": null
-            }
-          },
-          "league": {
-            "id": 567,
-            "name": "Ligi kuu Bara",
-            "country": "Tanzania",
-            "logo": "https://media.api-sports.io/football/leagues/567.png",
-            "flag": "https://media.api-sports.io/flags/tz.svg",
-            "season": 2022,
-            "round": "Regular Season - 5",
-            "standings": true
-          },
-          "teams": {
-            "home": {
-              "id": 12194,
-              "name": "Mbeya City",
-              "logo": "https://media.api-sports.io/football/teams/12194.png",
-              "winner": null
-            },
-            "away": {
-              "id": 6432,
-              "name": "Simba",
-              "logo": "https://media.api-sports.io/football/teams/6432.png",
-              "winner": null
-            }
-          },
-          "goals": {
-            "home": 1,
-            "away": 1
-          },
-          "score": {
-            "halftime": {
-              "home": 0,
-              "away": 1
-            },
-            "fulltime": {
-              "home": 1,
-              "away": 1
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
-          }
-        },
-        {
-          "fixture": {
-            "id": 793516,
-            "referee": null,
-            "timezone": "UTC",
-            "date": "2022-06-16T13:00:00+00:00",
-            "timestamp": 1655384400,
-            "periods": {
-              "first": 1655384400,
-              "second": 1655388000
-            },
-            "venue": {
-              "id": 1550,
-              "name": "Benjamin Mkapa National Stadium",
-              "city": "Dar-es-Salaam"
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": null
-            }
-          },
-          "league": {
-            "id": 567,
-            "name": "Ligi kuu Bara",
-            "country": "Tanzania",
-            "logo": "https://media.api-sports.io/football/leagues/567.png",
-            "flag": "https://media.api-sports.io/flags/tz.svg",
-            "season": 2021,
-            "round": "Regular Season - 27",
-            "standings": true
-          },
-          "teams": {
-            "home": {
-              "id": 6432,
-              "name": "Simba",
-              "logo": "https://media.api-sports.io/football/teams/6432.png",
-              "winner": true
-            },
-            "away": {
-              "id": 12194,
-              "name": "Mbeya City",
-              "logo": "https://media.api-sports.io/football/teams/12194.png",
-              "winner": false
-            }
-          },
-          "goals": {
-            "home": 3,
-            "away": 0
-          },
-          "score": {
-            "halftime": {
-              "home": 1,
-              "away": 0
-            },
-            "fulltime": {
-              "home": 3,
-              "away": 0
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
-          }
-        }
-      ],
-      "oranlar": null
-    }
-  },
-  {
     "id": 1648568,
     "kaynak": "apisports",
     "anahtar": "2026-12-24|cffeb|focusport",
@@ -95146,7 +95229,34 @@
       "sakatliklar": null,
       "momentum": null,
       "h2h": null,
-      "oranlar": null
+      "oranlar": {
+        "kaynak": "Bet365",
+        "mac_sonucu": [
+          {
+            "value": "Home",
+            "odd": 2.25
+          },
+          {
+            "value": "Draw",
+            "odd": 2.8
+          },
+          {
+            "value": "Away",
+            "odd": 3.2
+          }
+        ],
+        "alt_ust": [
+          {
+            "value": "Over 2.5",
+            "odd": 2.75
+          },
+          {
+            "value": "Under 2.5",
+            "odd": 1.4
+          }
+        ],
+        "kg_var": null
+      }
     }
   },
   {
@@ -95339,7 +95449,34 @@
           }
         }
       ],
-      "oranlar": null
+      "oranlar": {
+        "kaynak": "Bet365",
+        "mac_sonucu": [
+          {
+            "value": "Home",
+            "odd": 2.55
+          },
+          {
+            "value": "Draw",
+            "odd": 2.8
+          },
+          {
+            "value": "Away",
+            "odd": 2.7
+          }
+        ],
+        "alt_ust": [
+          {
+            "value": "Over 2.5",
+            "odd": 2.62
+          },
+          {
+            "value": "Under 2.5",
+            "odd": 1.44
+          }
+        ],
+        "kg_var": null
+      }
     }
   },
   {
@@ -95742,7 +95879,34 @@
           }
         }
       ],
-      "oranlar": null
+      "oranlar": {
+        "kaynak": "Bet365",
+        "mac_sonucu": [
+          {
+            "value": "Home",
+            "odd": 2.5
+          },
+          {
+            "value": "Draw",
+            "odd": 2.8
+          },
+          {
+            "value": "Away",
+            "odd": 2.8
+          }
+        ],
+        "alt_ust": [
+          {
+            "value": "Over 2.5",
+            "odd": 2.75
+          },
+          {
+            "value": "Under 2.5",
+            "odd": 1.4
+          }
+        ],
+        "kg_var": null
+      }
     }
   },
   {
@@ -96145,7 +96309,34 @@
           }
         }
       ],
-      "oranlar": null
+      "oranlar": {
+        "kaynak": "Bet365",
+        "mac_sonucu": [
+          {
+            "value": "Home",
+            "odd": 1.8
+          },
+          {
+            "value": "Draw",
+            "odd": 3.1
+          },
+          {
+            "value": "Away",
+            "odd": 4.2
+          }
+        ],
+        "alt_ust": [
+          {
+            "value": "Over 2.5",
+            "odd": 2.38
+          },
+          {
+            "value": "Under 2.5",
+            "odd": 1.53
+          }
+        ],
+        "kg_var": null
+      }
     }
   },
   {
@@ -97422,7 +97613,34 @@
       "sakatliklar": null,
       "momentum": null,
       "h2h": null,
-      "oranlar": null
+      "oranlar": {
+        "kaynak": "Bet365",
+        "mac_sonucu": [
+          {
+            "value": "Home",
+            "odd": 2.62
+          },
+          {
+            "value": "Draw",
+            "odd": 2.8
+          },
+          {
+            "value": "Away",
+            "odd": 2.62
+          }
+        ],
+        "alt_ust": [
+          {
+            "value": "Over 2.5",
+            "odd": 3.0
+          },
+          {
+            "value": "Under 2.5",
+            "odd": 1.36
+          }
+        ],
+        "kg_var": null
+      }
     }
   },
   {
@@ -100853,6 +101071,436 @@
     }
   },
   {
+    "id": 1600798,
+    "kaynak": "apisports",
+    "anahtar": "2026-12-24|dodoma jiji|young africans",
+    "lig_id": 567,
+    "lig_kodu": "Tanzania",
+    "lig": "Ligi kuu Bara",
+    "sezon": 2026,
+    "tarih_tr": "2026-12-24",
+    "saat_tr": "20:30",
+    "tarih_saat_utc": "2026-12-24T20:30:00+03:00",
+    "durum_kod": "NS",
+    "durum": "Baslamadi",
+    "dakika": null,
+    "ev_id": 14345,
+    "dep_id": 5370,
+    "ev_sahibi": "Dodoma Jiji",
+    "deplasman": "Young Africans",
+    "ev_logo": "https://media.api-sports.io/football/teams/14345.png",
+    "dep_logo": "https://media.api-sports.io/football/teams/5370.png",
+    "hakem": null,
+    "skor_yazi": " - ",
+    "iy_skor_yaz": "-",
+    "skor": {
+      "ev": null,
+      "deplasman": null,
+      "iy_ev": null,
+      "iy_deplasman": null
+    },
+    "ev_istatistik": null,
+    "dep_istatistik": null,
+    "detay": {
+      "xg_ev": null,
+      "xg_dep": null,
+      "xgot_ev": null,
+      "xgot_dep": null,
+      "istatistik_ozet": null,
+      "istatistik_ham": null,
+      "olay_sayisi": null,
+      "gol_dakikalari": [],
+      "form_son5": {
+        "ev": "",
+        "deplasman": ""
+      },
+      "kadrolar": null,
+      "oyuncular": null,
+      "sakatliklar": null,
+      "momentum": null,
+      "h2h": [
+        {
+          "fixture": {
+            "id": 1477225,
+            "referee": null,
+            "timezone": "UTC",
+            "date": "2026-05-13T13:15:00+00:00",
+            "timestamp": 1778678100,
+            "periods": {
+              "first": 1778678100,
+              "second": 1778681700
+            },
+            "venue": {
+              "id": null,
+              "name": "Jamhuri Stadium",
+              "city": null
+            },
+            "status": {
+              "long": "Match Finished",
+              "short": "FT",
+              "elapsed": 90,
+              "extra": 8
+            }
+          },
+          "league": {
+            "id": 567,
+            "name": "Ligi kuu Bara",
+            "country": "Tanzania",
+            "logo": "https://media.api-sports.io/football/leagues/567.png",
+            "flag": "https://media.api-sports.io/flags/tz.svg",
+            "season": 2025,
+            "round": "Regular Season - 23",
+            "standings": true
+          },
+          "teams": {
+            "home": {
+              "id": 14345,
+              "name": "Dodoma Jiji",
+              "logo": "https://media.api-sports.io/football/teams/14345.png",
+              "winner": true
+            },
+            "away": {
+              "id": 5370,
+              "name": "Young Africans",
+              "logo": "https://media.api-sports.io/football/teams/5370.png",
+              "winner": false
+            }
+          },
+          "goals": {
+            "home": 3,
+            "away": 2
+          },
+          "score": {
+            "halftime": {
+              "home": 1,
+              "away": 2
+            },
+            "fulltime": {
+              "home": 3,
+              "away": 2
+            },
+            "extratime": {
+              "home": null,
+              "away": null
+            },
+            "penalty": {
+              "home": null,
+              "away": null
+            }
+          }
+        },
+        {
+          "fixture": {
+            "id": 1457710,
+            "referee": null,
+            "timezone": "UTC",
+            "date": "2026-01-27T16:00:00+00:00",
+            "timestamp": 1769529600,
+            "periods": {
+              "first": 1769529600,
+              "second": 1769533200
+            },
+            "venue": {
+              "id": 1550,
+              "name": "Benjamin Mkapa National Stadium",
+              "city": "Dar es Salaam"
+            },
+            "status": {
+              "long": "Match Finished",
+              "short": "FT",
+              "elapsed": 90,
+              "extra": 6
+            }
+          },
+          "league": {
+            "id": 567,
+            "name": "Ligi kuu Bara",
+            "country": "Tanzania",
+            "logo": "https://media.api-sports.io/football/leagues/567.png",
+            "flag": "https://media.api-sports.io/flags/tz.svg",
+            "season": 2025,
+            "round": "Regular Season - 8",
+            "standings": true
+          },
+          "teams": {
+            "home": {
+              "id": 5370,
+              "name": "Young Africans",
+              "logo": "https://media.api-sports.io/football/teams/5370.png",
+              "winner": true
+            },
+            "away": {
+              "id": 14345,
+              "name": "Dodoma Jiji",
+              "logo": "https://media.api-sports.io/football/teams/14345.png",
+              "winner": false
+            }
+          },
+          "goals": {
+            "home": 3,
+            "away": 1
+          },
+          "score": {
+            "halftime": {
+              "home": 1,
+              "away": 1
+            },
+            "fulltime": {
+              "home": 3,
+              "away": 1
+            },
+            "extratime": {
+              "home": null,
+              "away": null
+            },
+            "penalty": {
+              "home": null,
+              "away": null
+            }
+          }
+        },
+        {
+          "fixture": {
+            "id": 1286574,
+            "referee": null,
+            "timezone": "UTC",
+            "date": "2025-06-22T13:00:00+00:00",
+            "timestamp": 1750597200,
+            "periods": {
+              "first": 1750597200,
+              "second": 1750600800
+            },
+            "venue": {
+              "id": 12393,
+              "name": "Azam Complex Stadium",
+              "city": "Mbagala"
+            },
+            "status": {
+              "long": "Match Finished",
+              "short": "FT",
+              "elapsed": 90,
+              "extra": 15
+            }
+          },
+          "league": {
+            "id": 567,
+            "name": "Ligi kuu Bara",
+            "country": "Tanzania",
+            "logo": "https://media.api-sports.io/football/leagues/567.png",
+            "flag": "https://media.api-sports.io/flags/tz.svg",
+            "season": 2024,
+            "round": "Regular Season - 30",
+            "standings": true
+          },
+          "teams": {
+            "home": {
+              "id": 5370,
+              "name": "Young Africans",
+              "logo": "https://media.api-sports.io/football/teams/5370.png",
+              "winner": true
+            },
+            "away": {
+              "id": 14345,
+              "name": "Dodoma Jiji",
+              "logo": "https://media.api-sports.io/football/teams/14345.png",
+              "winner": false
+            }
+          },
+          "goals": {
+            "home": 5,
+            "away": 0
+          },
+          "score": {
+            "halftime": {
+              "home": 1,
+              "away": 0
+            },
+            "fulltime": {
+              "home": 5,
+              "away": 0
+            },
+            "extratime": {
+              "home": null,
+              "away": null
+            },
+            "penalty": {
+              "home": null,
+              "away": null
+            }
+          }
+        },
+        {
+          "fixture": {
+            "id": 1286452,
+            "referee": null,
+            "timezone": "UTC",
+            "date": "2024-12-25T13:00:00+00:00",
+            "timestamp": 1735131600,
+            "periods": {
+              "first": 1735131600,
+              "second": 1735135200
+            },
+            "venue": {
+              "id": 20182,
+              "name": "Jamhuri Stadium",
+              "city": "Dodoma"
+            },
+            "status": {
+              "long": "Match Finished",
+              "short": "FT",
+              "elapsed": 90,
+              "extra": 4
+            }
+          },
+          "league": {
+            "id": 567,
+            "name": "Ligi kuu Bara",
+            "country": "Tanzania",
+            "logo": "https://media.api-sports.io/football/leagues/567.png",
+            "flag": "https://media.api-sports.io/flags/tz.svg",
+            "season": 2024,
+            "round": "Regular Season - 15",
+            "standings": true
+          },
+          "teams": {
+            "home": {
+              "id": 14345,
+              "name": "Dodoma Jiji",
+              "logo": "https://media.api-sports.io/football/teams/14345.png",
+              "winner": false
+            },
+            "away": {
+              "id": 5370,
+              "name": "Young Africans",
+              "logo": "https://media.api-sports.io/football/teams/5370.png",
+              "winner": true
+            }
+          },
+          "goals": {
+            "home": 0,
+            "away": 4
+          },
+          "score": {
+            "halftime": {
+              "home": 0,
+              "away": 3
+            },
+            "fulltime": {
+              "home": 0,
+              "away": 4
+            },
+            "extratime": {
+              "home": null,
+              "away": null
+            },
+            "penalty": {
+              "home": null,
+              "away": null
+            }
+          }
+        },
+        {
+          "fixture": {
+            "id": 1116123,
+            "referee": null,
+            "timezone": "UTC",
+            "date": "2024-05-22T13:00:00+00:00",
+            "timestamp": 1716382800,
+            "periods": {
+              "first": 1716382800,
+              "second": 1716386400
+            },
+            "venue": {
+              "id": 20182,
+              "name": "Jamhuri Stadium",
+              "city": "Dodoma"
+            },
+            "status": {
+              "long": "Match Finished",
+              "short": "FT",
+              "elapsed": 90,
+              "extra": null
+            }
+          },
+          "league": {
+            "id": 567,
+            "name": "Ligi kuu Bara",
+            "country": "Tanzania",
+            "logo": "https://media.api-sports.io/football/leagues/567.png",
+            "flag": "https://media.api-sports.io/flags/tz.svg",
+            "season": 2023,
+            "round": "Regular Season - 28",
+            "standings": true
+          },
+          "teams": {
+            "home": {
+              "id": 14345,
+              "name": "Dodoma Jiji",
+              "logo": "https://media.api-sports.io/football/teams/14345.png",
+              "winner": false
+            },
+            "away": {
+              "id": 5370,
+              "name": "Young Africans",
+              "logo": "https://media.api-sports.io/football/teams/5370.png",
+              "winner": true
+            }
+          },
+          "goals": {
+            "home": 0,
+            "away": 4
+          },
+          "score": {
+            "halftime": {
+              "home": 0,
+              "away": 2
+            },
+            "fulltime": {
+              "home": 0,
+              "away": 4
+            },
+            "extratime": {
+              "home": null,
+              "away": null
+            },
+            "penalty": {
+              "home": null,
+              "away": null
+            }
+          }
+        }
+      ],
+      "oranlar": {
+        "kaynak": "Bet365",
+        "mac_sonucu": [
+          {
+            "value": "Home",
+            "odd": 17.0
+          },
+          {
+            "value": "Draw",
+            "odd": 7.0
+          },
+          {
+            "value": "Away",
+            "odd": 1.14
+          }
+        ],
+        "alt_ust": [
+          {
+            "value": "Over 2.5",
+            "odd": 1.53
+          },
+          {
+            "value": "Under 2.5",
+            "odd": 2.38
+          }
+        ],
+        "kg_var": null
+      }
+    }
+  },
+  {
     "id": 1654399,
     "kaynak": "apisports",
     "anahtar": "2026-12-24|besiktas|eskisehirspor",
@@ -103754,7 +104402,34 @@
           }
         }
       ],
-      "oranlar": null
+      "oranlar": {
+        "kaynak": "William Hill",
+        "mac_sonucu": [
+          {
+            "value": "Home",
+            "odd": 2.15
+          },
+          {
+            "value": "Draw",
+            "odd": 3.2
+          },
+          {
+            "value": "Away",
+            "odd": 2.88
+          }
+        ],
+        "alt_ust": null,
+        "kg_var": [
+          {
+            "value": "Yes",
+            "odd": 1.5
+          },
+          {
+            "value": "No",
+            "odd": 2.5
+          }
+        ]
+      }
     }
   },
   {
