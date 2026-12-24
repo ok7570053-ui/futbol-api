@@ -1073,6 +1073,11 @@ def print_match_summary(matches):
         )
 
 
+def print_run_artifacts_summary(match_count):
+    files_present = [f for f in (OUTPUT_FILE, STANDINGS_FILE, FORM_CACHE_FILE) if os.path.exists(f)]
+    print(f"[SYNC_HINT] retention_days={RETENTION_DAYS} matches={match_count} files={','.join(files_present)}")
+
+
 def main():
     target_date_str, prev_date_str, now_tr = get_tr_window()
     print(f"API-Sports cekimi basladi | Bugun (TR): {target_date_str} | Dun (TR): {prev_date_str}")
@@ -1099,6 +1104,7 @@ def main():
 
     if result is None:
         print(f"API hatasi nedeniyle mevcut {OUTPUT_FILE} korundu ({len(existing_matches)} mac).")
+        print_run_artifacts_summary(len(existing_matches))
         return
 
     result = preserve_finished_data(result, existing_matches)
@@ -1108,13 +1114,16 @@ def main():
         print_match_summary(result)
         save_matches(OUTPUT_FILE, result)
         print(f"{OUTPUT_FILE} guncellendi ({len(result)} mac).")
+        print_run_artifacts_summary(len(result))
     else:
         if existing_matches:
             save_matches(OUTPUT_FILE, existing_matches)
             print(f"Yeni mac 0 geldi; mevcut {OUTPUT_FILE} korundu.")
+            print_run_artifacts_summary(len(existing_matches))
         else:
             save_matches(OUTPUT_FILE, [])
             print(f"Mac yok; {OUTPUT_FILE} bos liste [] olarak kaydedildi.")
+            print_run_artifacts_summary(0)
 
 
 if __name__ == "__main__":
