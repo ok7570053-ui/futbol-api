@@ -109821,7 +109821,7 @@
       "xgot_dep": null,
       "istatistik_ozet": null,
       "istatistik_ham": null,
-      "olay_sayisi": 21,
+      "olay_sayisi": 22,
       "gol_dakikalari": [
         {
           "dakika": 97,
@@ -117336,8 +117336,8 @@
     "tarih_tr": "2026-12-24",
     "saat_tr": "20:00",
     "tarih_saat_utc": "2026-12-24T20:00:00+03:00",
-    "durum_kod": "ET",
-    "durum": "Canli (120')",
+    "durum_kod": "AET",
+    "durum": "Bitti",
     "dakika": 120,
     "ev_id": 6146,
     "dep_id": 6194,
@@ -118192,9 +118192,9 @@
     "tarih_tr": "2026-12-24",
     "saat_tr": "20:00",
     "tarih_saat_utc": "2026-12-24T20:00:00+03:00",
-    "durum_kod": "P",
-    "durum": "Canli",
-    "dakika": null,
+    "durum_kod": "PEN",
+    "durum": "Bitti",
+    "dakika": 120,
     "ev_id": 6195,
     "dep_id": 6181,
     "ev_sahibi": "Maccabi Kiryat Malachi",
@@ -119854,8 +119854,8 @@
     "tarih_tr": "2026-12-24",
     "saat_tr": "20:30",
     "tarih_saat_utc": "2026-12-24T20:30:00+03:00",
-    "durum_kod": "2H",
-    "durum": "Canli (90')",
+    "durum_kod": "FT",
+    "durum": "Bitti",
     "dakika": 90,
     "ev_id": 14345,
     "dep_id": 5370,
@@ -119864,11 +119864,11 @@
     "ev_logo": "https://media.api-sports.io/football/teams/14345.png",
     "dep_logo": "https://media.api-sports.io/football/teams/5370.png",
     "hakem": null,
-    "skor_yazi": "0 - 4",
+    "skor_yazi": "0 - 5",
     "iy_skor_yaz": "0 - 2",
     "skor": {
       "ev": 0,
-      "deplasman": 4,
+      "deplasman": 5,
       "iy_ev": 0,
       "iy_deplasman": 2
     },
@@ -119881,7 +119881,7 @@
       "xgot_dep": null,
       "istatistik_ozet": null,
       "istatistik_ham": null,
-      "olay_sayisi": 5,
+      "olay_sayisi": 6,
       "gol_dakikalari": [
         {
           "dakika": 6,
@@ -119902,8 +119902,14 @@
           "tur": "Normal Goal"
         },
         {
-          "dakika": 74,
+          "dakika": 73,
           "uzatma": null,
+          "takim": "Young Africans",
+          "tur": "Normal Goal"
+        },
+        {
+          "dakika": 90,
+          "uzatma": 7,
           "takim": "Young Africans",
           "tur": "Normal Goal"
         }
@@ -120817,9 +120823,9 @@
     "tarih_tr": "2026-12-24",
     "saat_tr": "21:00",
     "tarih_saat_utc": "2026-12-24T21:00:00+03:00",
-    "durum_kod": "2H",
-    "durum": "Canli (69')",
-    "dakika": 69,
+    "durum_kod": "FT",
+    "durum": "Bitti",
+    "dakika": 90,
     "ev_id": 14651,
     "dep_id": 1577,
     "ev_sahibi": "Ceramica Cleopatra",
@@ -120827,100 +120833,100 @@
     "ev_logo": "https://media.api-sports.io/football/teams/14651.png",
     "dep_logo": "https://media.api-sports.io/football/teams/1577.png",
     "hakem": null,
-    "skor_yazi": "2 - 1",
+    "skor_yazi": "2 - 2",
     "iy_skor_yaz": "2 - 0",
     "skor": {
       "ev": 2,
-      "deplasman": 1,
+      "deplasman": 2,
       "iy_ev": 2,
       "iy_deplasman": 0
     },
     "ev_istatistik": null,
     "dep_istatistik": null,
     "detay": {
-      "xg_ev": 0.75,
-      "xg_dep": 1.27,
+      "xg_ev": 0.76,
+      "xg_dep": 1.77,
       "xgot_ev": null,
       "xgot_dep": null,
       "istatistik_ozet": {
         "expected_goals": {
-          "ev": 0.75,
-          "deplasman": 1.27
+          "ev": 0.76,
+          "deplasman": 1.77
         },
         "passes_accurate": {
-          "ev": 196,
-          "deplasman": 338
+          "ev": 228,
+          "deplasman": 409
         },
         "shots_insidebox": {
           "ev": 5,
-          "deplasman": 11
+          "deplasman": 20
         },
         "shots_outsidebox": {
-          "ev": 3,
-          "deplasman": 6
+          "ev": 4,
+          "deplasman": 7
         },
         "blocked_shots": {
           "ev": 1,
-          "deplasman": 4
+          "deplasman": 6
         },
         "free_kicks": {
-          "ev": 8,
+          "ev": 12,
           "deplasman": 8
         },
         "shots_on_goal": {
           "ev": 5,
-          "deplasman": 7
+          "deplasman": 11
         },
         "goalkeeper_saves": {
-          "ev": 5,
+          "ev": 9,
           "deplasman": 3
         },
         "shots_off_goal": {
-          "ev": 2,
-          "deplasman": 6
+          "ev": 3,
+          "deplasman": 10
         },
         "offsides": {
           "ev": 1,
           "deplasman": 1
         },
         "total_passes": {
-          "ev": 259,
-          "deplasman": 397
+          "ev": 315,
+          "deplasman": 495
+        },
+        "red_cards": {
+          "ev": 1,
+          "deplasman": 0
         },
         "total_shots": {
-          "ev": 8,
-          "deplasman": 17
+          "ev": 9,
+          "deplasman": 27
         },
         "yellow_cards": {
           "ev": 2,
-          "deplasman": 0
+          "deplasman": 2
         },
         "corner_kicks": {
           "ev": 1,
-          "deplasman": 3
+          "deplasman": 5
         },
         "fouls": {
           "ev": 8,
-          "deplasman": 12
-        },
-        "red_cards": {
-          "ev": 0,
-          "deplasman": 0
+          "deplasman": 16
         },
         "ball_possession": {
-          "ev": 51.0,
-          "deplasman": 49.0
+          "ev": 45.0,
+          "deplasman": 55.0
         }
       },
       "istatistik_ham": {
         "ev": [
           {
             "type": "expected_goals",
-            "value": "0.75"
+            "value": "0.76"
           },
           {
             "type": "Passes accurate",
-            "value": 196
+            "value": 228
           },
           {
             "type": "Shots insidebox",
@@ -120928,7 +120934,7 @@
           },
           {
             "type": "Shots outsidebox",
-            "value": 3
+            "value": 4
           },
           {
             "type": "Blocked Shots",
@@ -120936,7 +120942,7 @@
           },
           {
             "type": "Free Kicks",
-            "value": 8
+            "value": 12
           },
           {
             "type": "Shots on Goal",
@@ -120944,11 +120950,11 @@
           },
           {
             "type": "Goalkeeper Saves",
-            "value": 5
+            "value": 9
           },
           {
             "type": "Shots off Goal",
-            "value": 2
+            "value": 3
           },
           {
             "type": "Offsides",
@@ -120956,11 +120962,15 @@
           },
           {
             "type": "Total passes",
-            "value": 259
+            "value": 315
+          },
+          {
+            "type": "Red Cards",
+            "value": 1
           },
           {
             "type": "Total Shots",
-            "value": 8
+            "value": 9
           },
           {
             "type": "Yellow Cards",
@@ -120975,34 +120985,30 @@
             "value": 8
           },
           {
-            "type": "Red Cards",
-            "value": 0
-          },
-          {
             "type": "Ball Possession",
-            "value": "51%"
+            "value": "45%"
           }
         ],
         "deplasman": [
           {
             "type": "expected_goals",
-            "value": "1.27"
+            "value": "1.77"
           },
           {
             "type": "Passes accurate",
-            "value": 338
+            "value": 409
           },
           {
             "type": "Shots insidebox",
-            "value": 11
+            "value": 20
           },
           {
             "type": "Shots outsidebox",
-            "value": 6
+            "value": 7
           },
           {
             "type": "Blocked Shots",
-            "value": 4
+            "value": 6
           },
           {
             "type": "Free Kicks",
@@ -121010,7 +121016,7 @@
           },
           {
             "type": "Shots on Goal",
-            "value": 7
+            "value": 11
           },
           {
             "type": "Goalkeeper Saves",
@@ -121018,7 +121024,7 @@
           },
           {
             "type": "Shots off Goal",
-            "value": 6
+            "value": 10
           },
           {
             "type": "Offsides",
@@ -121026,35 +121032,35 @@
           },
           {
             "type": "Total passes",
-            "value": 397
-          },
-          {
-            "type": "Total Shots",
-            "value": 17
-          },
-          {
-            "type": "Yellow Cards",
-            "value": 0
-          },
-          {
-            "type": "Corner Kicks",
-            "value": 3
-          },
-          {
-            "type": "Fouls",
-            "value": 12
+            "value": 495
           },
           {
             "type": "Red Cards",
             "value": 0
           },
           {
+            "type": "Total Shots",
+            "value": 27
+          },
+          {
+            "type": "Yellow Cards",
+            "value": 2
+          },
+          {
+            "type": "Corner Kicks",
+            "value": 5
+          },
+          {
+            "type": "Fouls",
+            "value": 16
+          },
+          {
             "type": "Ball Possession",
-            "value": "49%"
+            "value": "55%"
           }
         ]
       },
-      "olay_sayisi": 12,
+      "olay_sayisi": 19,
       "gol_dakikalari": [
         {
           "dakika": 24,
@@ -124493,9 +124499,9 @@
     "tarih_tr": "2026-12-24",
     "saat_tr": "21:00",
     "tarih_saat_utc": "2026-12-24T21:00:00+03:00",
-    "durum_kod": "2H",
-    "durum": "Canli (66')",
-    "dakika": 66,
+    "durum_kod": "FT",
+    "durum": "Bitti",
+    "dakika": 90,
     "ev_id": 1041,
     "dep_id": 16431,
     "ev_sahibi": "Petrojet",
@@ -124514,30 +124520,34 @@
     "ev_istatistik": null,
     "dep_istatistik": null,
     "detay": {
-      "xg_ev": 0.72,
-      "xg_dep": 0.58,
+      "xg_ev": 1.11,
+      "xg_dep": 0.69,
       "xgot_ev": null,
       "xgot_dep": null,
       "istatistik_ozet": {
+        "expected_goals": {
+          "ev": 1.11,
+          "deplasman": 0.69
+        },
         "passes_accurate": {
-          "ev": 247,
-          "deplasman": 185
+          "ev": 410,
+          "deplasman": 195
         },
         "shots_insidebox": {
-          "ev": 5,
-          "deplasman": 3
+          "ev": 9,
+          "deplasman": 4
         },
         "shots_outsidebox": {
           "ev": 3,
-          "deplasman": 2
+          "deplasman": 3
         },
         "blocked_shots": {
-          "ev": 3,
+          "ev": 5,
           "deplasman": 0
         },
         "free_kicks": {
-          "ev": 12,
-          "deplasman": 14
+          "ev": 17,
+          "deplasman": 20
         },
         "shots_on_goal": {
           "ev": 1,
@@ -124548,51 +124558,51 @@
           "deplasman": 1
         },
         "shots_off_goal": {
-          "ev": 4,
-          "deplasman": 2
+          "ev": 6,
+          "deplasman": 4
         },
         "total_passes": {
-          "ev": 307,
-          "deplasman": 243
+          "ev": 489,
+          "deplasman": 281
         },
         "total_shots": {
-          "ev": 8,
-          "deplasman": 5
+          "ev": 12,
+          "deplasman": 7
         },
         "yellow_cards": {
-          "ev": 1,
-          "deplasman": 1
+          "ev": 3,
+          "deplasman": 0
         },
         "corner_kicks": {
-          "ev": 3,
+          "ev": 4,
           "deplasman": 1
-        },
-        "fouls": {
-          "ev": 14,
-          "deplasman": 12
         },
         "red_cards": {
           "ev": 0,
-          "deplasman": 0
+          "deplasman": 1
+        },
+        "fouls": {
+          "ev": 20,
+          "deplasman": 17
         },
         "ball_possession": {
-          "ev": 41.0,
-          "deplasman": 59.0
-        },
-        "expected_goals": {
-          "ev": 0.72,
-          "deplasman": 0.58
+          "ev": 43.0,
+          "deplasman": 57.0
         }
       },
       "istatistik_ham": {
         "ev": [
           {
+            "type": "expected_goals",
+            "value": "1.11"
+          },
+          {
             "type": "Passes accurate",
-            "value": 247
+            "value": 410
           },
           {
             "type": "Shots insidebox",
-            "value": 5
+            "value": 9
           },
           {
             "type": "Shots outsidebox",
@@ -124600,11 +124610,11 @@
           },
           {
             "type": "Blocked Shots",
-            "value": 3
+            "value": 5
           },
           {
             "type": "Free Kicks",
-            "value": 12
+            "value": 17
           },
           {
             "type": "Shots on Goal",
@@ -124613,6 +124623,72 @@
           {
             "type": "Goalkeeper Saves",
             "value": 2
+          },
+          {
+            "type": "Shots off Goal",
+            "value": 6
+          },
+          {
+            "type": "Total passes",
+            "value": 489
+          },
+          {
+            "type": "Total Shots",
+            "value": 12
+          },
+          {
+            "type": "Yellow Cards",
+            "value": 3
+          },
+          {
+            "type": "Corner Kicks",
+            "value": 4
+          },
+          {
+            "type": "Red Cards",
+            "value": 0
+          },
+          {
+            "type": "Fouls",
+            "value": 20
+          },
+          {
+            "type": "Ball Possession",
+            "value": "43%"
+          }
+        ],
+        "deplasman": [
+          {
+            "type": "expected_goals",
+            "value": "0.69"
+          },
+          {
+            "type": "Passes accurate",
+            "value": 195
+          },
+          {
+            "type": "Shots insidebox",
+            "value": 4
+          },
+          {
+            "type": "Shots outsidebox",
+            "value": 3
+          },
+          {
+            "type": "Blocked Shots",
+            "value": 0
+          },
+          {
+            "type": "Free Kicks",
+            "value": 20
+          },
+          {
+            "type": "Shots on Goal",
+            "value": 3
+          },
+          {
+            "type": "Goalkeeper Saves",
+            "value": 1
           },
           {
             "type": "Shots off Goal",
@@ -124620,105 +124696,35 @@
           },
           {
             "type": "Total passes",
-            "value": 307
+            "value": 281
           },
           {
             "type": "Total Shots",
-            "value": 8
+            "value": 7
           },
           {
             "type": "Yellow Cards",
-            "value": 1
-          },
-          {
-            "type": "Corner Kicks",
-            "value": 3
-          },
-          {
-            "type": "Fouls",
-            "value": 14
-          },
-          {
-            "type": "Red Cards",
             "value": 0
-          },
-          {
-            "type": "Ball Possession",
-            "value": "41%"
-          },
-          {
-            "type": "expected_goals",
-            "value": "0.72"
-          }
-        ],
-        "deplasman": [
-          {
-            "type": "Passes accurate",
-            "value": 185
-          },
-          {
-            "type": "Shots insidebox",
-            "value": 3
-          },
-          {
-            "type": "Shots outsidebox",
-            "value": 2
-          },
-          {
-            "type": "Blocked Shots",
-            "value": 0
-          },
-          {
-            "type": "Free Kicks",
-            "value": 14
-          },
-          {
-            "type": "Shots on Goal",
-            "value": 3
-          },
-          {
-            "type": "Goalkeeper Saves",
-            "value": 1
-          },
-          {
-            "type": "Shots off Goal",
-            "value": 2
-          },
-          {
-            "type": "Total passes",
-            "value": 243
-          },
-          {
-            "type": "Total Shots",
-            "value": 5
-          },
-          {
-            "type": "Yellow Cards",
-            "value": 1
           },
           {
             "type": "Corner Kicks",
             "value": 1
           },
           {
-            "type": "Fouls",
-            "value": 12
+            "type": "Red Cards",
+            "value": 1
           },
           {
-            "type": "Red Cards",
-            "value": 0
+            "type": "Fouls",
+            "value": 17
           },
           {
             "type": "Ball Possession",
-            "value": "59%"
-          },
-          {
-            "type": "expected_goals",
-            "value": "0.58"
+            "value": "57%"
           }
         ]
       },
-      "olay_sayisi": 6,
+      "olay_sayisi": 16,
       "gol_dakikalari": [
         {
           "dakika": 38,
@@ -128131,9 +128137,9 @@
     "tarih_tr": "2026-12-24",
     "saat_tr": "21:00",
     "tarih_saat_utc": "2026-12-24T21:00:00+03:00",
-    "durum_kod": "2H",
-    "durum": "Canli (65')",
-    "dakika": 65,
+    "durum_kod": "FT",
+    "durum": "Bitti",
+    "dakika": 90,
     "ev_id": 24788,
     "dep_id": 6142,
     "ev_sahibi": "Kfar Saba 1928",
@@ -128385,9 +128391,9 @@
     "tarih_tr": "2026-12-24",
     "saat_tr": "21:00",
     "tarih_saat_utc": "2026-12-24T21:00:00+03:00",
-    "durum_kod": "2H",
-    "durum": "Canli (59')",
-    "dakika": 59,
+    "durum_kod": "FT",
+    "durum": "Bitti",
+    "dakika": 90,
     "ev_id": 976,
     "dep_id": 968,
     "ev_sahibi": "Raja Casablanca",
@@ -128395,10 +128401,10 @@
     "ev_logo": "https://media.api-sports.io/football/teams/976.png",
     "dep_logo": "https://media.api-sports.io/football/teams/968.png",
     "hakem": "M. El Baroudi",
-    "skor_yazi": "2 - 2",
+    "skor_yazi": "3 - 2",
     "iy_skor_yaz": "2 - 2",
     "skor": {
-      "ev": 2,
+      "ev": 3,
       "deplasman": 2,
       "iy_ev": 2,
       "iy_deplasman": 2
@@ -128634,7 +128640,7 @@
           }
         ]
       },
-      "olay_sayisi": 7,
+      "olay_sayisi": 21,
       "gol_dakikalari": [
         {
           "dakika": 8,
@@ -128657,6 +128663,18 @@
         {
           "dakika": 42,
           "uzatma": null,
+          "takim": "Raja Casablanca",
+          "tur": "Normal Goal"
+        },
+        {
+          "dakika": 86,
+          "uzatma": null,
+          "takim": "Wydad AC",
+          "tur": "Missed Penalty"
+        },
+        {
+          "dakika": 90,
+          "uzatma": 1,
           "takim": "Raja Casablanca",
           "tur": "Normal Goal"
         }
@@ -129098,9 +129116,9 @@
     "tarih_tr": "2026-12-24",
     "saat_tr": "23:00",
     "tarih_saat_utc": "2026-12-24T23:00:00+03:00",
-    "durum_kod": "NS",
-    "durum": "Baslamadi",
-    "dakika": null,
+    "durum_kod": "1H",
+    "durum": "Canli (8')",
+    "dakika": 8,
     "ev_id": 3438,
     "dep_id": 3436,
     "ev_sahibi": "Dunbeholden",
@@ -129108,13 +129126,13 @@
     "ev_logo": "https://media.api-sports.io/football/teams/3438.png",
     "dep_logo": "https://media.api-sports.io/football/teams/3436.png",
     "hakem": null,
-    "skor_yazi": " - ",
-    "iy_skor_yaz": "-",
+    "skor_yazi": "0 - 0",
+    "iy_skor_yaz": "0 - 0",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 0,
+      "deplasman": 0,
+      "iy_ev": 0,
+      "iy_deplasman": 0
     },
     "ev_istatistik": null,
     "dep_istatistik": null,
@@ -129131,7 +129149,10 @@
         "ev": "",
         "deplasman": ""
       },
-      "kadrolar": null,
+      "kadrolar": {
+        "status": "unavailable",
+        "source": "provider_missing"
+      },
       "oyuncular": null,
       "sakatliklar": null,
       "momentum": null,
@@ -129528,9 +129549,9 @@
     "tarih_tr": "2026-12-24",
     "saat_tr": "23:00",
     "tarih_saat_utc": "2026-12-24T23:00:00+03:00",
-    "durum_kod": "NS",
-    "durum": "Baslamadi",
-    "dakika": null,
+    "durum_kod": "1H",
+    "durum": "Canli (6')",
+    "dakika": 6,
     "ev_id": 6407,
     "dep_id": 20597,
     "ev_sahibi": "Molynes United",
@@ -129538,13 +129559,13 @@
     "ev_logo": "https://media.api-sports.io/football/teams/6407.png",
     "dep_logo": "https://media.api-sports.io/football/teams/20597.png",
     "hakem": null,
-    "skor_yazi": " - ",
-    "iy_skor_yaz": "-",
+    "skor_yazi": "0 - 0",
+    "iy_skor_yaz": "0 - 0",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 0,
+      "deplasman": 0,
+      "iy_ev": 0,
+      "iy_deplasman": 0
     },
     "ev_istatistik": null,
     "dep_istatistik": null,
@@ -129561,7 +129582,10 @@
         "ev": "",
         "deplasman": ""
       },
-      "kadrolar": null,
+      "kadrolar": {
+        "status": "unavailable",
+        "source": "provider_missing"
+      },
       "oyuncular": null,
       "sakatliklar": null,
       "momentum": null,
