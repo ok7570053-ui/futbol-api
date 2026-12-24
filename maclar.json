@@ -44741,9 +44741,9 @@
     "tarih_tr": "2026-12-23",
     "saat_tr": "17:30",
     "tarih_saat_utc": "2026-12-23T17:30:00+03:00",
-    "durum_kod": "NS",
-    "durum": "Baslamadi",
-    "dakika": null,
+    "durum_kod": "FT",
+    "durum": "Bitti",
+    "dakika": 90,
     "ev_id": 25430,
     "dep_id": 28568,
     "ev_sahibi": "Union Abong-Mbang",
@@ -44751,20 +44751,20 @@
     "ev_logo": "https://media.api-sports.io/football/teams/25430.png",
     "dep_logo": "https://media.api-sports.io/football/teams/28568.png",
     "hakem": null,
-    "skor_yazi": " - ",
-    "iy_skor_yaz": "-",
+    "skor_yazi": "4 - 2",
+    "iy_skor_yaz": "2 - 1",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 4,
+      "deplasman": 2,
+      "iy_ev": 2,
+      "iy_deplasman": 1
     },
     "ev_istatistik": {
-      "form_son5": "GMMMM",
+      "form_son5": "GGMMM",
       "form_kaynak": "fixtures_last5"
     },
     "dep_istatistik": {
-      "form_son5": "BGMMG",
+      "form_son5": "MBGMM",
       "form_kaynak": "fixtures_last5"
     },
     "detay": {
@@ -44777,10 +44777,13 @@
       "olay_sayisi": null,
       "gol_dakikalari": [],
       "form_son5": {
-        "ev": "GMMMM",
-        "deplasman": "BGMMG"
+        "ev": "GGMMM",
+        "deplasman": "MBGMM"
       },
-      "kadrolar": null,
+      "kadrolar": {
+        "status": "unavailable",
+        "source": "provider_missing"
+      },
       "oyuncular": null,
       "sakatliklar": null,
       "momentum": null,
@@ -81791,8 +81794,8 @@
     "tarih_tr": "2026-12-23",
     "saat_tr": "23:15",
     "tarih_saat_utc": "2026-12-23T23:15:00+03:00",
-    "durum_kod": "2H",
-    "durum": "Canli (90')",
+    "durum_kod": "FT",
+    "durum": "Bitti",
     "dakika": 90,
     "ev_id": 218,
     "dep_id": 229,
@@ -83054,9 +83057,9 @@
     "tarih_tr": "2026-12-24",
     "saat_tr": "03:00",
     "tarih_saat_utc": "2026-12-24T03:00:00+03:00",
-    "durum_kod": "NS",
-    "durum": "Baslamadi",
-    "dakika": null,
+    "durum_kod": "1H",
+    "durum": "Canli (27')",
+    "dakika": 27,
     "ev_id": 3447,
     "dep_id": 3440,
     "ev_sahibi": "Waterhouse",
@@ -83064,13 +83067,13 @@
     "ev_logo": "https://media.api-sports.io/football/teams/3447.png",
     "dep_logo": "https://media.api-sports.io/football/teams/3440.png",
     "hakem": null,
-    "skor_yazi": " - ",
-    "iy_skor_yaz": "-",
+    "skor_yazi": "0 - 0",
+    "iy_skor_yaz": "0 - 0",
     "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
+      "ev": 0,
+      "deplasman": 0,
+      "iy_ev": 0,
+      "iy_deplasman": 0
     },
     "ev_istatistik": null,
     "dep_istatistik": null,
@@ -83081,13 +83084,23 @@
       "xgot_dep": null,
       "istatistik_ozet": null,
       "istatistik_ham": null,
-      "olay_sayisi": null,
-      "gol_dakikalari": [],
+      "olay_sayisi": 1,
+      "gol_dakikalari": [
+        {
+          "dakika": 28,
+          "uzatma": null,
+          "takim": "Waterhouse",
+          "tur": "Normal Goal"
+        }
+      ],
       "form_son5": {
         "ev": "",
         "deplasman": ""
       },
-      "kadrolar": null,
+      "kadrolar": {
+        "status": "unavailable",
+        "source": "provider_missing"
+      },
       "oyuncular": null,
       "sakatliklar": null,
       "momentum": null,
@@ -86408,323 +86421,6 @@
     }
   },
   {
-    "id": 1651181,
-    "kaynak": "apisports",
-    "anahtar": "2026-12-24|shenavarsazi qeshm|ario eslamshahr",
-    "lig_id": 291,
-    "lig_kodu": "Iran",
-    "lig": "Azadegan League",
-    "sezon": 2026,
-    "tarih_tr": "2026-12-24",
-    "saat_tr": "14:45",
-    "tarih_saat_utc": "2026-12-24T14:45:00+03:00",
-    "durum_kod": "NS",
-    "durum": "Baslamadi",
-    "dakika": null,
-    "ev_id": 22890,
-    "dep_id": 20801,
-    "ev_sahibi": "Shenavarsazi Qeshm",
-    "deplasman": "Ario Eslamshahr",
-    "ev_logo": "https://media.api-sports.io/football/teams/22890.png",
-    "dep_logo": "https://media.api-sports.io/football/teams/20801.png",
-    "hakem": null,
-    "skor_yazi": " - ",
-    "iy_skor_yaz": "-",
-    "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
-    },
-    "ev_istatistik": null,
-    "dep_istatistik": null,
-    "detay": {
-      "xg_ev": null,
-      "xg_dep": null,
-      "xgot_ev": null,
-      "xgot_dep": null,
-      "istatistik_ozet": null,
-      "istatistik_ham": null,
-      "olay_sayisi": null,
-      "gol_dakikalari": [],
-      "form_son5": {
-        "ev": "",
-        "deplasman": ""
-      },
-      "kadrolar": null,
-      "oyuncular": null,
-      "sakatliklar": null,
-      "momentum": null,
-      "h2h": [
-        {
-          "fixture": {
-            "id": 1554078,
-            "referee": null,
-            "timezone": "UTC",
-            "date": "2026-07-11T16:00:00+00:00",
-            "timestamp": 1783785600,
-            "periods": {
-              "first": 1783785600,
-              "second": 1783789200
-            },
-            "venue": {
-              "id": null,
-              "name": null,
-              "city": null
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": 7
-            }
-          },
-          "league": {
-            "id": 291,
-            "name": "Azadegan League",
-            "country": "Iran",
-            "logo": "https://media.api-sports.io/football/leagues/291.png",
-            "flag": "https://media.api-sports.io/flags/ir.svg",
-            "season": 2025,
-            "round": "Regular Season - 33",
-            "standings": true
-          },
-          "teams": {
-            "home": {
-              "id": 20801,
-              "name": "Ario Eslamshahr",
-              "logo": "https://media.api-sports.io/football/teams/20801.png",
-              "winner": null
-            },
-            "away": {
-              "id": 22890,
-              "name": "Shenavarsazi Qeshm",
-              "logo": "https://media.api-sports.io/football/teams/22890.png",
-              "winner": null
-            }
-          },
-          "goals": {
-            "home": 1,
-            "away": 1
-          },
-          "score": {
-            "halftime": {
-              "home": 0,
-              "away": 0
-            },
-            "fulltime": {
-              "home": 1,
-              "away": 1
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
-          }
-        },
-        {
-          "fixture": {
-            "id": 1488812,
-            "referee": null,
-            "timezone": "UTC",
-            "date": "2026-01-03T10:30:00+00:00",
-            "timestamp": 1767436200,
-            "periods": {
-              "first": 1767436200,
-              "second": 1767439800
-            },
-            "venue": {
-              "id": null,
-              "name": null,
-              "city": null
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": 14
-            }
-          },
-          "league": {
-            "id": 291,
-            "name": "Azadegan League",
-            "country": "Iran",
-            "logo": "https://media.api-sports.io/football/leagues/291.png",
-            "flag": "https://media.api-sports.io/flags/ir.svg",
-            "season": 2025,
-            "round": "Regular Season - 16",
-            "standings": true
-          },
-          "teams": {
-            "home": {
-              "id": 22890,
-              "name": "Shenavarsazi Qeshm",
-              "logo": "https://media.api-sports.io/football/teams/22890.png",
-              "winner": true
-            },
-            "away": {
-              "id": 20801,
-              "name": "Ario Eslamshahr",
-              "logo": "https://media.api-sports.io/football/teams/20801.png",
-              "winner": false
-            }
-          },
-          "goals": {
-            "home": 1,
-            "away": 0
-          },
-          "score": {
-            "halftime": {
-              "home": 0,
-              "away": 0
-            },
-            "fulltime": {
-              "home": 1,
-              "away": 0
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
-          }
-        }
-      ],
-      "oranlar": {
-        "kaynak": "Marathonbet",
-        "mac_sonucu": [
-          {
-            "value": "Home",
-            "odd": "1.96"
-          },
-          {
-            "value": "Draw",
-            "odd": "2.66"
-          },
-          {
-            "value": "Away",
-            "odd": "4.25"
-          }
-        ],
-        "alt_ust": [
-          {
-            "value": "Over 1.5",
-            "odd": "1.83"
-          },
-          {
-            "value": "Under 1.5",
-            "odd": "1.83"
-          },
-          {
-            "value": "Over 1.75",
-            "odd": "2.10"
-          },
-          {
-            "value": "Under 1.75",
-            "odd": "1.59"
-          },
-          {
-            "value": "Over 2.0",
-            "odd": "2.70"
-          },
-          {
-            "value": "Under 2.0",
-            "odd": "1.36"
-          },
-          {
-            "value": "Over 2.25",
-            "odd": "3.08"
-          },
-          {
-            "value": "Under 2.25",
-            "odd": "1.28"
-          },
-          {
-            "value": "Over 2.5",
-            "odd": "3.50"
-          },
-          {
-            "value": "Under 2.5",
-            "odd": "1.22"
-          },
-          {
-            "value": "Over 2.75",
-            "odd": "4.50"
-          },
-          {
-            "value": "Under 2.75",
-            "odd": "1.13"
-          },
-          {
-            "value": "Over 3.5",
-            "odd": "7.50"
-          },
-          {
-            "value": "Under 3.5",
-            "odd": "1.03"
-          },
-          {
-            "value": "Over 0.5",
-            "odd": "1.14"
-          },
-          {
-            "value": "Under 0.5",
-            "odd": "4.33"
-          },
-          {
-            "value": "Over 0.75",
-            "odd": "1.19"
-          },
-          {
-            "value": "Under 0.75",
-            "odd": "3.74"
-          },
-          {
-            "value": "Over 1.0",
-            "odd": "1.28"
-          },
-          {
-            "value": "Under 1.0",
-            "odd": "3.08"
-          },
-          {
-            "value": "Over 1.25",
-            "odd": "1.55"
-          },
-          {
-            "value": "Under 1.25",
-            "odd": "2.17"
-          },
-          {
-            "value": "Over 3.0",
-            "odd": "6.75"
-          },
-          {
-            "value": "Under 3.0",
-            "odd": "1.04"
-          }
-        ],
-        "kg_var": [
-          {
-            "value": "Yes",
-            "odd": "2.83"
-          },
-          {
-            "value": "No",
-            "odd": "1.34"
-          }
-        ]
-      }
-    }
-  },
-  {
     "id": 1634514,
     "kaynak": "apisports",
     "anahtar": "2026-12-24|al taraji|al rayan",
@@ -88982,6 +88678,323 @@
           {
             "value": "No",
             "odd": "1.57"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 1651181,
+    "kaynak": "apisports",
+    "anahtar": "2026-12-24|shenavarsazi qeshm|ario eslamshahr",
+    "lig_id": 291,
+    "lig_kodu": "Iran",
+    "lig": "Azadegan League",
+    "sezon": 2026,
+    "tarih_tr": "2026-12-24",
+    "saat_tr": "15:45",
+    "tarih_saat_utc": "2026-12-24T15:45:00+03:00",
+    "durum_kod": "NS",
+    "durum": "Baslamadi",
+    "dakika": null,
+    "ev_id": 22890,
+    "dep_id": 20801,
+    "ev_sahibi": "Shenavarsazi Qeshm",
+    "deplasman": "Ario Eslamshahr",
+    "ev_logo": "https://media.api-sports.io/football/teams/22890.png",
+    "dep_logo": "https://media.api-sports.io/football/teams/20801.png",
+    "hakem": null,
+    "skor_yazi": " - ",
+    "iy_skor_yaz": "-",
+    "skor": {
+      "ev": null,
+      "deplasman": null,
+      "iy_ev": null,
+      "iy_deplasman": null
+    },
+    "ev_istatistik": null,
+    "dep_istatistik": null,
+    "detay": {
+      "xg_ev": null,
+      "xg_dep": null,
+      "xgot_ev": null,
+      "xgot_dep": null,
+      "istatistik_ozet": null,
+      "istatistik_ham": null,
+      "olay_sayisi": null,
+      "gol_dakikalari": [],
+      "form_son5": {
+        "ev": "",
+        "deplasman": ""
+      },
+      "kadrolar": null,
+      "oyuncular": null,
+      "sakatliklar": null,
+      "momentum": null,
+      "h2h": [
+        {
+          "fixture": {
+            "id": 1554078,
+            "referee": null,
+            "timezone": "UTC",
+            "date": "2026-07-11T16:00:00+00:00",
+            "timestamp": 1783785600,
+            "periods": {
+              "first": 1783785600,
+              "second": 1783789200
+            },
+            "venue": {
+              "id": null,
+              "name": null,
+              "city": null
+            },
+            "status": {
+              "long": "Match Finished",
+              "short": "FT",
+              "elapsed": 90,
+              "extra": 7
+            }
+          },
+          "league": {
+            "id": 291,
+            "name": "Azadegan League",
+            "country": "Iran",
+            "logo": "https://media.api-sports.io/football/leagues/291.png",
+            "flag": "https://media.api-sports.io/flags/ir.svg",
+            "season": 2025,
+            "round": "Regular Season - 33",
+            "standings": true
+          },
+          "teams": {
+            "home": {
+              "id": 20801,
+              "name": "Ario Eslamshahr",
+              "logo": "https://media.api-sports.io/football/teams/20801.png",
+              "winner": null
+            },
+            "away": {
+              "id": 22890,
+              "name": "Shenavarsazi Qeshm",
+              "logo": "https://media.api-sports.io/football/teams/22890.png",
+              "winner": null
+            }
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "score": {
+            "halftime": {
+              "home": 0,
+              "away": 0
+            },
+            "fulltime": {
+              "home": 1,
+              "away": 1
+            },
+            "extratime": {
+              "home": null,
+              "away": null
+            },
+            "penalty": {
+              "home": null,
+              "away": null
+            }
+          }
+        },
+        {
+          "fixture": {
+            "id": 1488812,
+            "referee": null,
+            "timezone": "UTC",
+            "date": "2026-01-03T10:30:00+00:00",
+            "timestamp": 1767436200,
+            "periods": {
+              "first": 1767436200,
+              "second": 1767439800
+            },
+            "venue": {
+              "id": null,
+              "name": null,
+              "city": null
+            },
+            "status": {
+              "long": "Match Finished",
+              "short": "FT",
+              "elapsed": 90,
+              "extra": 14
+            }
+          },
+          "league": {
+            "id": 291,
+            "name": "Azadegan League",
+            "country": "Iran",
+            "logo": "https://media.api-sports.io/football/leagues/291.png",
+            "flag": "https://media.api-sports.io/flags/ir.svg",
+            "season": 2025,
+            "round": "Regular Season - 16",
+            "standings": true
+          },
+          "teams": {
+            "home": {
+              "id": 22890,
+              "name": "Shenavarsazi Qeshm",
+              "logo": "https://media.api-sports.io/football/teams/22890.png",
+              "winner": true
+            },
+            "away": {
+              "id": 20801,
+              "name": "Ario Eslamshahr",
+              "logo": "https://media.api-sports.io/football/teams/20801.png",
+              "winner": false
+            }
+          },
+          "goals": {
+            "home": 1,
+            "away": 0
+          },
+          "score": {
+            "halftime": {
+              "home": 0,
+              "away": 0
+            },
+            "fulltime": {
+              "home": 1,
+              "away": 0
+            },
+            "extratime": {
+              "home": null,
+              "away": null
+            },
+            "penalty": {
+              "home": null,
+              "away": null
+            }
+          }
+        }
+      ],
+      "oranlar": {
+        "kaynak": "Marathonbet",
+        "mac_sonucu": [
+          {
+            "value": "Home",
+            "odd": "1.96"
+          },
+          {
+            "value": "Draw",
+            "odd": "2.66"
+          },
+          {
+            "value": "Away",
+            "odd": "4.25"
+          }
+        ],
+        "alt_ust": [
+          {
+            "value": "Over 1.5",
+            "odd": "1.83"
+          },
+          {
+            "value": "Under 1.5",
+            "odd": "1.83"
+          },
+          {
+            "value": "Over 1.75",
+            "odd": "2.10"
+          },
+          {
+            "value": "Under 1.75",
+            "odd": "1.59"
+          },
+          {
+            "value": "Over 2.0",
+            "odd": "2.70"
+          },
+          {
+            "value": "Under 2.0",
+            "odd": "1.36"
+          },
+          {
+            "value": "Over 2.25",
+            "odd": "3.08"
+          },
+          {
+            "value": "Under 2.25",
+            "odd": "1.28"
+          },
+          {
+            "value": "Over 2.5",
+            "odd": "3.50"
+          },
+          {
+            "value": "Under 2.5",
+            "odd": "1.22"
+          },
+          {
+            "value": "Over 2.75",
+            "odd": "4.50"
+          },
+          {
+            "value": "Under 2.75",
+            "odd": "1.13"
+          },
+          {
+            "value": "Over 3.5",
+            "odd": "7.50"
+          },
+          {
+            "value": "Under 3.5",
+            "odd": "1.03"
+          },
+          {
+            "value": "Over 0.5",
+            "odd": "1.14"
+          },
+          {
+            "value": "Under 0.5",
+            "odd": "4.33"
+          },
+          {
+            "value": "Over 0.75",
+            "odd": "1.19"
+          },
+          {
+            "value": "Under 0.75",
+            "odd": "3.74"
+          },
+          {
+            "value": "Over 1.0",
+            "odd": "1.28"
+          },
+          {
+            "value": "Under 1.0",
+            "odd": "3.08"
+          },
+          {
+            "value": "Over 1.25",
+            "odd": "1.55"
+          },
+          {
+            "value": "Under 1.25",
+            "odd": "2.17"
+          },
+          {
+            "value": "Over 3.0",
+            "odd": "6.75"
+          },
+          {
+            "value": "Under 3.0",
+            "odd": "1.04"
+          }
+        ],
+        "kg_var": [
+          {
+            "value": "Yes",
+            "odd": "2.83"
+          },
+          {
+            "value": "No",
+            "odd": "1.34"
           }
         ]
       }
@@ -91379,8 +91392,8 @@
     "tarih_tr": "2026-12-24",
     "saat_tr": "16:00",
     "tarih_saat_utc": "2026-12-24T16:00:00+03:00",
-    "durum_kod": "NS",
-    "durum": "Baslamadi",
+    "durum_kod": "PST",
+    "durum": "Ertelendi",
     "dakika": null,
     "ev_id": 5199,
     "dep_id": 5201,
@@ -103342,6 +103355,409 @@
     }
   },
   {
+    "id": 1659623,
+    "kaynak": "apisports",
+    "anahtar": "2026-12-24|molynes united|chapelton",
+    "lig_id": 322,
+    "lig_kodu": "Jamaica",
+    "lig": "Premier League",
+    "sezon": 2026,
+    "tarih_tr": "2026-12-24",
+    "saat_tr": "23:00",
+    "tarih_saat_utc": "2026-12-24T23:00:00+03:00",
+    "durum_kod": "NS",
+    "durum": "Baslamadi",
+    "dakika": null,
+    "ev_id": 6407,
+    "dep_id": 20597,
+    "ev_sahibi": "Molynes United",
+    "deplasman": "Chapelton",
+    "ev_logo": "https://media.api-sports.io/football/teams/6407.png",
+    "dep_logo": "https://media.api-sports.io/football/teams/20597.png",
+    "hakem": null,
+    "skor_yazi": " - ",
+    "iy_skor_yaz": "-",
+    "skor": {
+      "ev": null,
+      "deplasman": null,
+      "iy_ev": null,
+      "iy_deplasman": null
+    },
+    "ev_istatistik": null,
+    "dep_istatistik": null,
+    "detay": {
+      "xg_ev": null,
+      "xg_dep": null,
+      "xgot_ev": null,
+      "xgot_dep": null,
+      "istatistik_ozet": null,
+      "istatistik_ham": null,
+      "olay_sayisi": null,
+      "gol_dakikalari": [],
+      "form_son5": {
+        "ev": "",
+        "deplasman": ""
+      },
+      "kadrolar": null,
+      "oyuncular": null,
+      "sakatliklar": null,
+      "momentum": null,
+      "h2h": [
+        {
+          "fixture": {
+            "id": 1639887,
+            "referee": null,
+            "timezone": "UTC",
+            "date": "2026-09-20T20:30:00+00:00",
+            "timestamp": 1789936200,
+            "periods": {
+              "first": 1789936200,
+              "second": 1789939800
+            },
+            "venue": {
+              "id": 2240,
+              "name": "Anthony Spaulding Sports Complex",
+              "city": "Kingston"
+            },
+            "status": {
+              "long": "Match Finished",
+              "short": "FT",
+              "elapsed": 90,
+              "extra": 6
+            }
+          },
+          "league": {
+            "id": 322,
+            "name": "Premier League",
+            "country": "Jamaica",
+            "logo": "https://media.api-sports.io/football/leagues/322.png",
+            "flag": "https://media.api-sports.io/flags/jm.svg",
+            "season": 2026,
+            "round": "Regular Season - 2",
+            "standings": true
+          },
+          "teams": {
+            "home": {
+              "id": 20597,
+              "name": "Chapelton",
+              "logo": "https://media.api-sports.io/football/teams/20597.png",
+              "winner": true
+            },
+            "away": {
+              "id": 6407,
+              "name": "Molynes United",
+              "logo": "https://media.api-sports.io/football/teams/6407.png",
+              "winner": false
+            }
+          },
+          "goals": {
+            "home": 2,
+            "away": 1
+          },
+          "score": {
+            "halftime": {
+              "home": 1,
+              "away": 0
+            },
+            "fulltime": {
+              "home": 2,
+              "away": 1
+            },
+            "extratime": {
+              "home": null,
+              "away": null
+            },
+            "penalty": {
+              "home": null,
+              "away": null
+            }
+          }
+        },
+        {
+          "fixture": {
+            "id": 1533559,
+            "referee": null,
+            "timezone": "UTC",
+            "date": "2026-03-29T20:30:00+00:00",
+            "timestamp": 1774816200,
+            "periods": {
+              "first": 1774816200,
+              "second": 1774819800
+            },
+            "venue": {
+              "id": 2240,
+              "name": "Anthony Spaulding Sports Complex",
+              "city": "Kingston"
+            },
+            "status": {
+              "long": "Match Finished",
+              "short": "FT",
+              "elapsed": 90,
+              "extra": 5
+            }
+          },
+          "league": {
+            "id": 322,
+            "name": "Premier League",
+            "country": "Jamaica",
+            "logo": "https://media.api-sports.io/football/leagues/322.png",
+            "flag": "https://media.api-sports.io/flags/jm.svg",
+            "season": 2025,
+            "round": "Regular Season - 31",
+            "standings": true
+          },
+          "teams": {
+            "home": {
+              "id": 20597,
+              "name": "Chapelton",
+              "logo": "https://media.api-sports.io/football/teams/20597.png",
+              "winner": null
+            },
+            "away": {
+              "id": 6407,
+              "name": "Molynes United",
+              "logo": "https://media.api-sports.io/football/teams/6407.png",
+              "winner": null
+            }
+          },
+          "goals": {
+            "home": 2,
+            "away": 2
+          },
+          "score": {
+            "halftime": {
+              "home": 2,
+              "away": 0
+            },
+            "fulltime": {
+              "home": 2,
+              "away": 2
+            },
+            "extratime": {
+              "home": null,
+              "away": null
+            },
+            "penalty": {
+              "home": null,
+              "away": null
+            }
+          }
+        },
+        {
+          "fixture": {
+            "id": 1467587,
+            "referee": null,
+            "timezone": "UTC",
+            "date": "2026-02-11T20:00:00+00:00",
+            "timestamp": 1770840000,
+            "periods": {
+              "first": 1770840000,
+              "second": 1770843600
+            },
+            "venue": {
+              "id": 2240,
+              "name": "Anthony Spaulding Sports Complex",
+              "city": "Kingston"
+            },
+            "status": {
+              "long": "Match Finished",
+              "short": "FT",
+              "elapsed": 90,
+              "extra": 9
+            }
+          },
+          "league": {
+            "id": 322,
+            "name": "Premier League",
+            "country": "Jamaica",
+            "logo": "https://media.api-sports.io/football/leagues/322.png",
+            "flag": "https://media.api-sports.io/flags/jm.svg",
+            "season": 2025,
+            "round": "Regular Season - 9",
+            "standings": true
+          },
+          "teams": {
+            "home": {
+              "id": 20597,
+              "name": "Chapelton",
+              "logo": "https://media.api-sports.io/football/teams/20597.png",
+              "winner": true
+            },
+            "away": {
+              "id": 6407,
+              "name": "Molynes United",
+              "logo": "https://media.api-sports.io/football/teams/6407.png",
+              "winner": false
+            }
+          },
+          "goals": {
+            "home": 1,
+            "away": 0
+          },
+          "score": {
+            "halftime": {
+              "home": 0,
+              "away": 0
+            },
+            "fulltime": {
+              "home": 1,
+              "away": 0
+            },
+            "extratime": {
+              "home": null,
+              "away": null
+            },
+            "penalty": {
+              "home": null,
+              "away": null
+            }
+          }
+        },
+        {
+          "fixture": {
+            "id": 1501558,
+            "referee": null,
+            "timezone": "UTC",
+            "date": "2026-02-08T20:00:00+00:00",
+            "timestamp": 1770580800,
+            "periods": {
+              "first": 1770580800,
+              "second": 1770584400
+            },
+            "venue": {
+              "id": null,
+              "name": "Jasceria Park Recreational Center",
+              "city": "Kingston"
+            },
+            "status": {
+              "long": "Match Finished",
+              "short": "FT",
+              "elapsed": 90,
+              "extra": 10
+            }
+          },
+          "league": {
+            "id": 322,
+            "name": "Premier League",
+            "country": "Jamaica",
+            "logo": "https://media.api-sports.io/football/leagues/322.png",
+            "flag": "https://media.api-sports.io/flags/jm.svg",
+            "season": 2025,
+            "round": "Regular Season - 22",
+            "standings": true
+          },
+          "teams": {
+            "home": {
+              "id": 6407,
+              "name": "Molynes United",
+              "logo": "https://media.api-sports.io/football/teams/6407.png",
+              "winner": null
+            },
+            "away": {
+              "id": 20597,
+              "name": "Chapelton",
+              "logo": "https://media.api-sports.io/football/teams/20597.png",
+              "winner": null
+            }
+          },
+          "goals": {
+            "home": 0,
+            "away": 0
+          },
+          "score": {
+            "halftime": {
+              "home": 0,
+              "away": 0
+            },
+            "fulltime": {
+              "home": 0,
+              "away": 0
+            },
+            "extratime": {
+              "home": null,
+              "away": null
+            },
+            "penalty": {
+              "home": null,
+              "away": null
+            }
+          }
+        },
+        {
+          "fixture": {
+            "id": 1304812,
+            "referee": "K. Anderson",
+            "timezone": "UTC",
+            "date": "2025-03-16T20:00:00+00:00",
+            "timestamp": 1742155200,
+            "periods": {
+              "first": 1742155200,
+              "second": 1742158800
+            },
+            "venue": {
+              "id": 2240,
+              "name": "Anthony Spaulding Sports Complex",
+              "city": "Kingston"
+            },
+            "status": {
+              "long": "Match Finished",
+              "short": "FT",
+              "elapsed": 90,
+              "extra": 5
+            }
+          },
+          "league": {
+            "id": 322,
+            "name": "Premier League",
+            "country": "Jamaica",
+            "logo": "https://media.api-sports.io/football/leagues/322.png",
+            "flag": "https://media.api-sports.io/flags/jm.svg",
+            "season": 2024,
+            "round": "Regular Season - 30",
+            "standings": true
+          },
+          "teams": {
+            "home": {
+              "id": 6407,
+              "name": "Molynes United",
+              "logo": "https://media.api-sports.io/football/teams/6407.png",
+              "winner": null
+            },
+            "away": {
+              "id": 20597,
+              "name": "Chapelton",
+              "logo": "https://media.api-sports.io/football/teams/20597.png",
+              "winner": null
+            }
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "score": {
+            "halftime": {
+              "home": 0,
+              "away": 0
+            },
+            "fulltime": {
+              "home": 1,
+              "away": 1
+            },
+            "extratime": {
+              "home": null,
+              "away": null
+            },
+            "penalty": {
+              "home": null,
+              "away": null
+            }
+          }
+        }
+      ],
+      "oranlar": null
+    }
+  },
+  {
     "id": 1659621,
     "kaynak": "apisports",
     "anahtar": "2026-12-24|racing united|mount pleasant academy",
@@ -103919,409 +104335,6 @@
         ],
         "kg_var": null
       }
-    }
-  },
-  {
-    "id": 1659623,
-    "kaynak": "apisports",
-    "anahtar": "2026-12-24|molynes united|chapelton",
-    "lig_id": 322,
-    "lig_kodu": "Jamaica",
-    "lig": "Premier League",
-    "sezon": 2026,
-    "tarih_tr": "2026-12-24",
-    "saat_tr": "23:30",
-    "tarih_saat_utc": "2026-12-24T23:30:00+03:00",
-    "durum_kod": "NS",
-    "durum": "Baslamadi",
-    "dakika": null,
-    "ev_id": 6407,
-    "dep_id": 20597,
-    "ev_sahibi": "Molynes United",
-    "deplasman": "Chapelton",
-    "ev_logo": "https://media.api-sports.io/football/teams/6407.png",
-    "dep_logo": "https://media.api-sports.io/football/teams/20597.png",
-    "hakem": null,
-    "skor_yazi": " - ",
-    "iy_skor_yaz": "-",
-    "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
-    },
-    "ev_istatistik": null,
-    "dep_istatistik": null,
-    "detay": {
-      "xg_ev": null,
-      "xg_dep": null,
-      "xgot_ev": null,
-      "xgot_dep": null,
-      "istatistik_ozet": null,
-      "istatistik_ham": null,
-      "olay_sayisi": null,
-      "gol_dakikalari": [],
-      "form_son5": {
-        "ev": "",
-        "deplasman": ""
-      },
-      "kadrolar": null,
-      "oyuncular": null,
-      "sakatliklar": null,
-      "momentum": null,
-      "h2h": [
-        {
-          "fixture": {
-            "id": 1639887,
-            "referee": null,
-            "timezone": "UTC",
-            "date": "2026-09-20T20:30:00+00:00",
-            "timestamp": 1789936200,
-            "periods": {
-              "first": 1789936200,
-              "second": 1789939800
-            },
-            "venue": {
-              "id": 2240,
-              "name": "Anthony Spaulding Sports Complex",
-              "city": "Kingston"
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": 6
-            }
-          },
-          "league": {
-            "id": 322,
-            "name": "Premier League",
-            "country": "Jamaica",
-            "logo": "https://media.api-sports.io/football/leagues/322.png",
-            "flag": "https://media.api-sports.io/flags/jm.svg",
-            "season": 2026,
-            "round": "Regular Season - 2",
-            "standings": true
-          },
-          "teams": {
-            "home": {
-              "id": 20597,
-              "name": "Chapelton",
-              "logo": "https://media.api-sports.io/football/teams/20597.png",
-              "winner": true
-            },
-            "away": {
-              "id": 6407,
-              "name": "Molynes United",
-              "logo": "https://media.api-sports.io/football/teams/6407.png",
-              "winner": false
-            }
-          },
-          "goals": {
-            "home": 2,
-            "away": 1
-          },
-          "score": {
-            "halftime": {
-              "home": 1,
-              "away": 0
-            },
-            "fulltime": {
-              "home": 2,
-              "away": 1
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
-          }
-        },
-        {
-          "fixture": {
-            "id": 1533559,
-            "referee": null,
-            "timezone": "UTC",
-            "date": "2026-03-29T20:30:00+00:00",
-            "timestamp": 1774816200,
-            "periods": {
-              "first": 1774816200,
-              "second": 1774819800
-            },
-            "venue": {
-              "id": 2240,
-              "name": "Anthony Spaulding Sports Complex",
-              "city": "Kingston"
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": 5
-            }
-          },
-          "league": {
-            "id": 322,
-            "name": "Premier League",
-            "country": "Jamaica",
-            "logo": "https://media.api-sports.io/football/leagues/322.png",
-            "flag": "https://media.api-sports.io/flags/jm.svg",
-            "season": 2025,
-            "round": "Regular Season - 31",
-            "standings": true
-          },
-          "teams": {
-            "home": {
-              "id": 20597,
-              "name": "Chapelton",
-              "logo": "https://media.api-sports.io/football/teams/20597.png",
-              "winner": null
-            },
-            "away": {
-              "id": 6407,
-              "name": "Molynes United",
-              "logo": "https://media.api-sports.io/football/teams/6407.png",
-              "winner": null
-            }
-          },
-          "goals": {
-            "home": 2,
-            "away": 2
-          },
-          "score": {
-            "halftime": {
-              "home": 2,
-              "away": 0
-            },
-            "fulltime": {
-              "home": 2,
-              "away": 2
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
-          }
-        },
-        {
-          "fixture": {
-            "id": 1467587,
-            "referee": null,
-            "timezone": "UTC",
-            "date": "2026-02-11T20:00:00+00:00",
-            "timestamp": 1770840000,
-            "periods": {
-              "first": 1770840000,
-              "second": 1770843600
-            },
-            "venue": {
-              "id": 2240,
-              "name": "Anthony Spaulding Sports Complex",
-              "city": "Kingston"
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": 9
-            }
-          },
-          "league": {
-            "id": 322,
-            "name": "Premier League",
-            "country": "Jamaica",
-            "logo": "https://media.api-sports.io/football/leagues/322.png",
-            "flag": "https://media.api-sports.io/flags/jm.svg",
-            "season": 2025,
-            "round": "Regular Season - 9",
-            "standings": true
-          },
-          "teams": {
-            "home": {
-              "id": 20597,
-              "name": "Chapelton",
-              "logo": "https://media.api-sports.io/football/teams/20597.png",
-              "winner": true
-            },
-            "away": {
-              "id": 6407,
-              "name": "Molynes United",
-              "logo": "https://media.api-sports.io/football/teams/6407.png",
-              "winner": false
-            }
-          },
-          "goals": {
-            "home": 1,
-            "away": 0
-          },
-          "score": {
-            "halftime": {
-              "home": 0,
-              "away": 0
-            },
-            "fulltime": {
-              "home": 1,
-              "away": 0
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
-          }
-        },
-        {
-          "fixture": {
-            "id": 1501558,
-            "referee": null,
-            "timezone": "UTC",
-            "date": "2026-02-08T20:00:00+00:00",
-            "timestamp": 1770580800,
-            "periods": {
-              "first": 1770580800,
-              "second": 1770584400
-            },
-            "venue": {
-              "id": null,
-              "name": "Jasceria Park Recreational Center",
-              "city": "Kingston"
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": 10
-            }
-          },
-          "league": {
-            "id": 322,
-            "name": "Premier League",
-            "country": "Jamaica",
-            "logo": "https://media.api-sports.io/football/leagues/322.png",
-            "flag": "https://media.api-sports.io/flags/jm.svg",
-            "season": 2025,
-            "round": "Regular Season - 22",
-            "standings": true
-          },
-          "teams": {
-            "home": {
-              "id": 6407,
-              "name": "Molynes United",
-              "logo": "https://media.api-sports.io/football/teams/6407.png",
-              "winner": null
-            },
-            "away": {
-              "id": 20597,
-              "name": "Chapelton",
-              "logo": "https://media.api-sports.io/football/teams/20597.png",
-              "winner": null
-            }
-          },
-          "goals": {
-            "home": 0,
-            "away": 0
-          },
-          "score": {
-            "halftime": {
-              "home": 0,
-              "away": 0
-            },
-            "fulltime": {
-              "home": 0,
-              "away": 0
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
-          }
-        },
-        {
-          "fixture": {
-            "id": 1304812,
-            "referee": "K. Anderson",
-            "timezone": "UTC",
-            "date": "2025-03-16T20:00:00+00:00",
-            "timestamp": 1742155200,
-            "periods": {
-              "first": 1742155200,
-              "second": 1742158800
-            },
-            "venue": {
-              "id": 2240,
-              "name": "Anthony Spaulding Sports Complex",
-              "city": "Kingston"
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": 5
-            }
-          },
-          "league": {
-            "id": 322,
-            "name": "Premier League",
-            "country": "Jamaica",
-            "logo": "https://media.api-sports.io/football/leagues/322.png",
-            "flag": "https://media.api-sports.io/flags/jm.svg",
-            "season": 2024,
-            "round": "Regular Season - 30",
-            "standings": true
-          },
-          "teams": {
-            "home": {
-              "id": 6407,
-              "name": "Molynes United",
-              "logo": "https://media.api-sports.io/football/teams/6407.png",
-              "winner": null
-            },
-            "away": {
-              "id": 20597,
-              "name": "Chapelton",
-              "logo": "https://media.api-sports.io/football/teams/20597.png",
-              "winner": null
-            }
-          },
-          "goals": {
-            "home": 1,
-            "away": 1
-          },
-          "score": {
-            "halftime": {
-              "home": 0,
-              "away": 0
-            },
-            "fulltime": {
-              "home": 1,
-              "away": 1
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
-          }
-        }
-      ],
-      "oranlar": null
     }
   }
 ]
