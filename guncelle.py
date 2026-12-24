@@ -2,6 +2,7 @@ from collections import Counter, deque
 import json
 import os
 import re
+import tempfile
 import time
 import unicodedata
 from datetime import datetime, timedelta, timezone
@@ -21,6 +22,8 @@ TR_TZ = ZoneInfo("Europe/Istanbul")
 TARGET_LEAGUES = []
 
 DEFAULT_STANDINGS_LEAGUES = [203, 39, 140, 135, 78, 61, 2, 3]
+SYNC_ACTIVE_LEAGUES = os.environ.get("SYNC_ACTIVE_LEAGUES", "0").lower() in {"1", "true", "yes"}
+MAX_ACTIVE_STANDINGS_PER_RUN = int(os.environ.get("MAX_ACTIVE_STANDINGS_PER_RUN", "25"))
 STANDINGS_MAX_AGE_HOURS = float(os.environ.get("STANDINGS_MAX_AGE_HOURS", "6"))
 APISPORTS_SEASON = int(os.environ.get("APISPORTS_SEASON", "2026"))
 
@@ -294,10 +297,25 @@ def save_form_cache(form_cache, filepath=FORM_CACHE_FILE):
             for k, v in (form_cache or {}).items()
             if _normalize_form_str(v)
         }
-        with open(filepath, "w", encoding="utf-8") as f:
-            json.dump(payload, f, ensure_ascii=False, indent=2)
+        _atomic_json_write(filepath, payload)
     except Exception as exc:
         print(f"[WARN] {filepath} kaydedilemedi: {exc}")
+
+
+def _atomic_json_write(filepath, data):
+    directory = os.path.dirname(os.path.abspath(filepath)) or "."
+    fd, tmp_path = tempfile.mkstemp(prefix=".tmp_", suffix=".json", dir=directory)
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as f:
+            json.dump(data, f, ensure_ascii=False, indent=2)
+        os.replace(tmp_path, filepath)
+    except Exception:
+        if os.path.exists(tmp_path):
+            try:
+                os.remove(tmp_path)
+            except OSError:
+                pass
+        raise
 
 
 def fetch_team_last5_form(team_id, form_cache):
@@ -369,6 +387,8 @@ def build_stats_payload(stat_rows):
 
     home_stats = stat_rows[0].get("statistics") or []
     away_stats = stat_rows[1].get("statistics") or []
+    if not home_stats and not away_stats:
+        return None, None, None, None
 
     ozet = {}
     for row in home_stats:
@@ -431,20 +451,39 @@ def fetch_odds_internal(fixture_id):
                     return norm_vals
         return None
 
+    sources = []
+    mac_sonucu = None
+    alt_ust = None
+    kg_var = None
+
     for book in bookmakers:
         bets = book.get("bets") or []
         if not bets:
             continue
-        mac_sonucu = pick_bet_from_book(bets, ("match winner", "1x2"))
-        alt_ust = pick_bet_from_book(bets, ("goals over/under", "over/under"))
-        kg_var = pick_bet_from_book(bets, ("both teams score", "btts"))
-        if mac_sonucu or alt_ust or kg_var:
-            return {
-                "kaynak": book.get("name"),
-                "mac_sonucu": mac_sonucu,
-                "alt_ust": alt_ust,
-                "kg_var": kg_var,
-            }
+        ms = pick_bet_from_book(bets, ("match winner", "1x2"))
+        au = pick_bet_from_book(bets, ("goals over/under", "over/under"))
+        kg = pick_bet_from_book(bets, ("both teams score", "btts"))
+
+        if ms or au or kg:
+            b_name = book.get("name")
+            if b_name and b_name not in sources:
+                sources.append(b_name)
+            if mac_sonucu is None and ms:
+                mac_sonucu = ms
+            if alt_ust is None and au:
+                alt_ust = au
+            if kg_var is None and kg:
+                kg_var = kg
+            if mac_sonucu and alt_ust and kg_var:
+                break
+
+    if mac_sonucu or alt_ust or kg_var:
+        return {
+            "kaynak": ", ".join(sources) if sources else None,
+            "mac_sonucu": mac_sonucu,
+            "alt_ust": alt_ust,
+            "kg_var": kg_var,
+        }
     return None
 
 
@@ -802,18 +841,29 @@ def load_standings_map(filepath=STANDINGS_FILE):
     return {}
 
 
-def sync_standings(now_tr):
+def sync_standings(now_tr, extra_league_ids=None):
     leagues_env = os.environ.get("STANDINGS_LEAGUES", "").strip()
     if leagues_env:
         league_ids = [int(x.strip()) for x in leagues_env.split(",") if x.strip().isdigit()]
     else:
-        league_ids = DEFAULT_STANDINGS_LEAGUES
+        league_ids = list(DEFAULT_STANDINGS_LEAGUES)
+
+    if SYNC_ACTIVE_LEAGUES and extra_league_ids:
+        existing_set = set(league_ids)
+        added = 0
+        for lid in extra_league_ids:
+            if lid not in existing_set and added < MAX_ACTIVE_STANDINGS_PER_RUN:
+                league_ids.append(lid)
+                existing_set.add(lid)
+                added += 1
 
     season = get_season_year(now_tr)
-    leagues_out = {}
+    leagues_out = load_standings_map(STANDINGS_FILE)
 
     for lid in league_ids:
         resp = _safe_get_response("/standings", {"league": lid, "season": season})
+        if resp is None:
+            continue
         rows_out = []
         if resp:
             groups = ((resp[0].get("league") or {}).get("standings")) or []
@@ -848,9 +898,8 @@ def sync_standings(now_tr):
         "season": season,
         "leagues": leagues_out,
     }
-    with open(STANDINGS_FILE, "w", encoding="utf-8") as f:
-        json.dump(payload, f, ensure_ascii=False, indent=2)
-    print(f"{STANDINGS_FILE} guncellendi ({len(league_ids)} lig).")
+    _atomic_json_write(STANDINGS_FILE, payload)
+    print(f"{STANDINGS_FILE} guncellendi ({len(leagues_out)} lig).")
     return leagues_out
 
 
@@ -891,13 +940,10 @@ def fetch_matches(target_date_str, prev_date_str, now_tr, existing_by_id, standi
 
 
 def preserve_finished_data(new_matches, existing_matches):
-    if not existing_matches:
-        return new_matches
-
     cutoff_date = (datetime.now(TR_TZ) - timedelta(days=RETENTION_DAYS)).strftime("%Y-%m-%d")
 
     by_id = {}
-    for old_m in existing_matches:
+    for old_m in (existing_matches or []):
         if isinstance(old_m, dict) and old_m.get("id") is not None:
             old_date = str(old_m.get("tarih_tr") or "")
             if old_date and old_date < cutoff_date:
@@ -905,8 +951,12 @@ def preserve_finished_data(new_matches, existing_matches):
             by_id[str(old_m["id"])] = old_m
 
     merged = []
+    seen_ids = set()
+
     for m in new_matches:
-        old_m = by_id.get(str(m.get("id")))
+        mid = str(m.get("id"))
+        seen_ids.add(mid)
+        old_m = by_id.get(mid)
         if not old_m:
             merged.append(m)
             continue
@@ -972,6 +1022,12 @@ def preserve_finished_data(new_matches, existing_matches):
 
         merged.append(m)
 
+    # Saklama penceresi (RETENTION_DAYS) içindeki eski gün maçlarını düşürmeden koru
+    for mid, old_m in by_id.items():
+        if mid not in seen_ids:
+            merged.append(old_m)
+
+    merged.sort(key=lambda x: (x.get("tarih_tr") or "", x.get("saat_tr") or "", str(x.get("lig_kodu") or ""), x.get("ev_sahibi") or ""))
     return merged
 
 
@@ -991,8 +1047,7 @@ def load_existing_matches(filepath):
 
 
 def save_matches(filepath, matches):
-    with open(filepath, "w", encoding="utf-8") as f:
-        json.dump(matches, f, ensure_ascii=False, indent=2)
+    _atomic_json_write(filepath, matches)
 
 
 def print_match_summary(matches):
@@ -1022,17 +1077,23 @@ def main():
     target_date_str, prev_date_str, now_tr = get_tr_window()
     print(f"API-Sports cekimi basladi | Bugun (TR): {target_date_str} | Dun (TR): {prev_date_str}")
 
-    if should_sync_standings(STANDINGS_FILE):
-        standings_map = sync_standings(now_tr)
-    else:
-        standings_map = load_standings_map(STANDINGS_FILE)
-
     existing_matches = load_existing_matches(OUTPUT_FILE)
     existing_by_id = {
         str(m["id"]): m
         for m in existing_matches
         if isinstance(m, dict) and m.get("id") is not None
     }
+
+    extra_leagues = sorted({
+        int(m["lig_id"])
+        for m in existing_matches
+        if isinstance(m, dict) and m.get("lig_id") is not None
+    }) if SYNC_ACTIVE_LEAGUES else None
+
+    if should_sync_standings(STANDINGS_FILE):
+        standings_map = sync_standings(now_tr, extra_league_ids=extra_leagues)
+    else:
+        standings_map = load_standings_map(STANDINGS_FILE)
 
     result = fetch_matches(target_date_str, prev_date_str, now_tr, existing_by_id, standings_map)
 
