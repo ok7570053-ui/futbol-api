@@ -82081,8 +82081,8 @@
     "tarih_tr": "2026-12-24",
     "saat_tr": "00:00",
     "tarih_saat_utc": "2026-12-24T00:00:00+03:00",
-    "durum_kod": "NS",
-    "durum": "Baslamadi",
+    "durum_kod": "CANC",
+    "durum": "Iptal",
     "dakika": null,
     "ev_id": 7770,
     "dep_id": 21233,
@@ -82210,8 +82210,8 @@
     "tarih_tr": "2026-12-24",
     "saat_tr": "00:00",
     "tarih_saat_utc": "2026-12-24T00:00:00+03:00",
-    "durum_kod": "NS",
-    "durum": "Baslamadi",
+    "durum_kod": "CANC",
+    "durum": "Iptal",
     "dakika": null,
     "ev_id": 2290,
     "dep_id": 2312,
@@ -82896,7 +82896,7 @@
           "tur": "Normal Goal"
         },
         {
-          "dakika": 88,
+          "dakika": 89,
           "uzatma": null,
           "takim": "Club America",
           "tur": "Normal Goal"
@@ -99282,6 +99282,384 @@
           {
             "value": "No",
             "odd": "2.30"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 1594954,
+    "kaynak": "apisports",
+    "anahtar": "2026-12-24|al nasr sc|itesalat",
+    "lig_id": 887,
+    "lig_kodu": "Egypt",
+    "lig": "Second League",
+    "sezon": 2026,
+    "tarih_tr": "2026-12-24",
+    "saat_tr": "15:30",
+    "tarih_saat_utc": "2026-12-24T15:30:00+03:00",
+    "durum_kod": "FT",
+    "durum": "Bitti",
+    "dakika": 90,
+    "ev_id": 2617,
+    "dep_id": 18032,
+    "ev_sahibi": "AL Nasr SC",
+    "deplasman": "Itesalat",
+    "ev_logo": "https://media.api-sports.io/football/teams/2617.png",
+    "dep_logo": "https://media.api-sports.io/football/teams/18032.png",
+    "hakem": null,
+    "skor_yazi": "1 - 1",
+    "iy_skor_yaz": "1 - 0",
+    "skor": {
+      "ev": 1,
+      "deplasman": 1,
+      "iy_ev": 1,
+      "iy_deplasman": 0
+    },
+    "ev_istatistik": {
+      "form_son5": "BMBGM",
+      "form_kaynak": "fixtures_last5"
+    },
+    "dep_istatistik": {
+      "form_son5": "BBBMM",
+      "form_kaynak": "fixtures_last5"
+    },
+    "detay": {
+      "xg_ev": null,
+      "xg_dep": null,
+      "xgot_ev": null,
+      "xgot_dep": null,
+      "istatistik_ozet": null,
+      "istatistik_ham": null,
+      "olay_sayisi": null,
+      "gol_dakikalari": [],
+      "form_son5": {
+        "ev": "BMBGM",
+        "deplasman": "BBBMM"
+      },
+      "kadrolar": {
+        "status": "unavailable",
+        "source": "provider_missing"
+      },
+      "oyuncular": null,
+      "sakatliklar": null,
+      "momentum": null,
+      "h2h": [
+        {
+          "fixture": {
+            "id": 965021,
+            "referee": null,
+            "timezone": "UTC",
+            "date": "2023-03-11T13:00:00+00:00",
+            "timestamp": 1678539600,
+            "periods": {
+              "first": 1678539600,
+              "second": 1678543200
+            },
+            "venue": {
+              "id": 20789,
+              "name": "Al Nasr Club Stadium",
+              "city": "El Nozha"
+            },
+            "status": {
+              "long": "Match Finished",
+              "short": "FT",
+              "elapsed": 90,
+              "extra": null
+            }
+          },
+          "league": {
+            "id": 888,
+            "name": "Second League - Group B",
+            "country": "Egypt",
+            "logo": "https://media.api-sports.io/football/leagues/888.png",
+            "flag": "https://media.api-sports.io/flags/eg.svg",
+            "season": 2022,
+            "round": "Group B - 21",
+            "standings": true
+          },
+          "teams": {
+            "home": {
+              "id": 2617,
+              "name": "AL Nasr SC",
+              "logo": "https://media.api-sports.io/football/teams/2617.png",
+              "winner": false
+            },
+            "away": {
+              "id": 18032,
+              "name": "Itesalat",
+              "logo": "https://media.api-sports.io/football/teams/18032.png",
+              "winner": true
+            }
+          },
+          "goals": {
+            "home": 2,
+            "away": 5
+          },
+          "score": {
+            "halftime": {
+              "home": 1,
+              "away": 3
+            },
+            "fulltime": {
+              "home": 2,
+              "away": 5
+            },
+            "extratime": {
+              "home": null,
+              "away": null
+            },
+            "penalty": {
+              "home": null,
+              "away": null
+            }
+          }
+        },
+        {
+          "fixture": {
+            "id": 964902,
+            "referee": null,
+            "timezone": "UTC",
+            "date": "2022-11-18T12:30:00+00:00",
+            "timestamp": 1668774600,
+            "periods": {
+              "first": 1668774600,
+              "second": 1668778200
+            },
+            "venue": {
+              "id": 10635,
+              "name": "WE Al-Ahly Stadium",
+              "city": "Cairo"
+            },
+            "status": {
+              "long": "Match Finished",
+              "short": "FT",
+              "elapsed": 90,
+              "extra": null
+            }
+          },
+          "league": {
+            "id": 888,
+            "name": "Second League - Group B",
+            "country": "Egypt",
+            "logo": "https://media.api-sports.io/football/leagues/888.png",
+            "flag": "https://media.api-sports.io/flags/eg.svg",
+            "season": 2022,
+            "round": "Group B - 6",
+            "standings": true
+          },
+          "teams": {
+            "home": {
+              "id": 18032,
+              "name": "Itesalat",
+              "logo": "https://media.api-sports.io/football/teams/18032.png",
+              "winner": true
+            },
+            "away": {
+              "id": 2617,
+              "name": "AL Nasr SC",
+              "logo": "https://media.api-sports.io/football/teams/2617.png",
+              "winner": false
+            }
+          },
+          "goals": {
+            "home": 2,
+            "away": 0
+          },
+          "score": {
+            "halftime": {
+              "home": 2,
+              "away": 0
+            },
+            "fulltime": {
+              "home": 2,
+              "away": 0
+            },
+            "extratime": {
+              "home": null,
+              "away": null
+            },
+            "penalty": {
+              "home": null,
+              "away": null
+            }
+          }
+        },
+        {
+          "fixture": {
+            "id": 804110,
+            "referee": null,
+            "timezone": "UTC",
+            "date": "2022-02-11T12:30:00+00:00",
+            "timestamp": 1644582600,
+            "periods": {
+              "first": 1644582600,
+              "second": 1644586200
+            },
+            "venue": {
+              "id": 20789,
+              "name": "Al Nasr Club Stadium",
+              "city": "El Nozha"
+            },
+            "status": {
+              "long": "Match Finished",
+              "short": "FT",
+              "elapsed": 90,
+              "extra": null
+            }
+          },
+          "league": {
+            "id": 888,
+            "name": "Second League - Group B",
+            "country": "Egypt",
+            "logo": "https://media.api-sports.io/football/leagues/888.png",
+            "flag": "https://media.api-sports.io/flags/eg.svg",
+            "season": 2021,
+            "round": "Group B - 18",
+            "standings": true
+          },
+          "teams": {
+            "home": {
+              "id": 2617,
+              "name": "AL Nasr SC",
+              "logo": "https://media.api-sports.io/football/teams/2617.png",
+              "winner": false
+            },
+            "away": {
+              "id": 18032,
+              "name": "Itesalat",
+              "logo": "https://media.api-sports.io/football/teams/18032.png",
+              "winner": true
+            }
+          },
+          "goals": {
+            "home": 0,
+            "away": 2
+          },
+          "score": {
+            "halftime": {
+              "home": 0,
+              "away": 0
+            },
+            "fulltime": {
+              "home": 0,
+              "away": 2
+            },
+            "extratime": {
+              "home": null,
+              "away": null
+            },
+            "penalty": {
+              "home": null,
+              "away": null
+            }
+          }
+        },
+        {
+          "fixture": {
+            "id": 804005,
+            "referee": null,
+            "timezone": "UTC",
+            "date": "2021-10-15T12:30:00+00:00",
+            "timestamp": 1634301000,
+            "periods": {
+              "first": 1634301000,
+              "second": 1634304600
+            },
+            "venue": {
+              "id": null,
+              "name": "Olympic Sports Center Maadi",
+              "city": "Cairo"
+            },
+            "status": {
+              "long": "Match Finished",
+              "short": "FT",
+              "elapsed": 90,
+              "extra": null
+            }
+          },
+          "league": {
+            "id": 888,
+            "name": "Second League - Group B",
+            "country": "Egypt",
+            "logo": "https://media.api-sports.io/football/leagues/888.png",
+            "flag": "https://media.api-sports.io/flags/eg.svg",
+            "season": 2021,
+            "round": "Group B - 3",
+            "standings": true
+          },
+          "teams": {
+            "home": {
+              "id": 18032,
+              "name": "Itesalat",
+              "logo": "https://media.api-sports.io/football/teams/18032.png",
+              "winner": null
+            },
+            "away": {
+              "id": 2617,
+              "name": "AL Nasr SC",
+              "logo": "https://media.api-sports.io/football/teams/2617.png",
+              "winner": null
+            }
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "score": {
+            "halftime": {
+              "home": null,
+              "away": null
+            },
+            "fulltime": {
+              "home": 1,
+              "away": 1
+            },
+            "extratime": {
+              "home": null,
+              "away": null
+            },
+            "penalty": {
+              "home": null,
+              "away": null
+            }
+          }
+        }
+      ],
+      "oranlar": {
+        "kaynak": "William Hill, Bet365",
+        "mac_sonucu": [
+          {
+            "value": "Home",
+            "odd": 2.45
+          },
+          {
+            "value": "Draw",
+            "odd": 2.62
+          },
+          {
+            "value": "Away",
+            "odd": 3.0
+          }
+        ],
+        "alt_ust": [
+          {
+            "value": "Over 2.5",
+            "odd": 2.5
+          },
+          {
+            "value": "Under 2.5",
+            "odd": 1.5
+          }
+        ],
+        "kg_var": [
+          {
+            "value": "Yes",
+            "odd": 2.0
+          },
+          {
+            "value": "No",
+            "odd": 1.73
           }
         ]
       }
@@ -134460,7 +134838,7 @@
           }
         ]
       },
-      "olay_sayisi": 21,
+      "olay_sayisi": 12,
       "gol_dakikalari": [
         {
           "dakika": 8,
@@ -134478,7 +134856,7 @@
           "dakika": 23,
           "uzatma": null,
           "takim": "Wydad AC",
-          "tur": "Penalty"
+          "tur": "Normal Goal"
         },
         {
           "dakika": 42,
@@ -145844,11 +146222,11 @@
     },
     "ev_istatistik": {
       "form_son5": "BBMMG",
-      "form_kaynak": "fixtures_last5"
+      "form_kaynak": "cache"
     },
     "dep_istatistik": {
       "form_son5": "BBBBM",
-      "form_kaynak": "fixtures_last5"
+      "form_kaynak": "cache"
     },
     "detay": {
       "xg_ev": null,
@@ -146453,375 +146831,6 @@
           {
             "value": "No",
             "odd": 2.0
-          }
-        ]
-      }
-    }
-  },
-  {
-    "id": 1594954,
-    "kaynak": "apisports",
-    "anahtar": "2026-12-25|al nasr sc|itesalat",
-    "lig_id": 887,
-    "lig_kodu": "Egypt",
-    "lig": "Second League",
-    "sezon": 2026,
-    "tarih_tr": "2026-12-25",
-    "saat_tr": "15:30",
-    "tarih_saat_utc": "2026-12-25T15:30:00+03:00",
-    "durum_kod": "NS",
-    "durum": "Baslamadi",
-    "dakika": null,
-    "ev_id": 2617,
-    "dep_id": 18032,
-    "ev_sahibi": "AL Nasr SC",
-    "deplasman": "Itesalat",
-    "ev_logo": "https://media.api-sports.io/football/teams/2617.png",
-    "dep_logo": "https://media.api-sports.io/football/teams/18032.png",
-    "hakem": null,
-    "skor_yazi": " - ",
-    "iy_skor_yaz": "-",
-    "skor": {
-      "ev": null,
-      "deplasman": null,
-      "iy_ev": null,
-      "iy_deplasman": null
-    },
-    "ev_istatistik": null,
-    "dep_istatistik": null,
-    "detay": {
-      "xg_ev": null,
-      "xg_dep": null,
-      "xgot_ev": null,
-      "xgot_dep": null,
-      "istatistik_ozet": null,
-      "istatistik_ham": null,
-      "olay_sayisi": null,
-      "gol_dakikalari": [],
-      "form_son5": {
-        "ev": "",
-        "deplasman": ""
-      },
-      "kadrolar": null,
-      "oyuncular": null,
-      "sakatliklar": null,
-      "momentum": null,
-      "h2h": [
-        {
-          "fixture": {
-            "id": 965021,
-            "referee": null,
-            "timezone": "UTC",
-            "date": "2023-03-11T13:00:00+00:00",
-            "timestamp": 1678539600,
-            "periods": {
-              "first": 1678539600,
-              "second": 1678543200
-            },
-            "venue": {
-              "id": 20789,
-              "name": "Al Nasr Club Stadium",
-              "city": "El Nozha"
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": null
-            }
-          },
-          "league": {
-            "id": 888,
-            "name": "Second League - Group B",
-            "country": "Egypt",
-            "logo": "https://media.api-sports.io/football/leagues/888.png",
-            "flag": "https://media.api-sports.io/flags/eg.svg",
-            "season": 2022,
-            "round": "Group B - 21",
-            "standings": true
-          },
-          "teams": {
-            "home": {
-              "id": 2617,
-              "name": "AL Nasr SC",
-              "logo": "https://media.api-sports.io/football/teams/2617.png",
-              "winner": false
-            },
-            "away": {
-              "id": 18032,
-              "name": "Itesalat",
-              "logo": "https://media.api-sports.io/football/teams/18032.png",
-              "winner": true
-            }
-          },
-          "goals": {
-            "home": 2,
-            "away": 5
-          },
-          "score": {
-            "halftime": {
-              "home": 1,
-              "away": 3
-            },
-            "fulltime": {
-              "home": 2,
-              "away": 5
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
-          }
-        },
-        {
-          "fixture": {
-            "id": 964902,
-            "referee": null,
-            "timezone": "UTC",
-            "date": "2022-11-18T12:30:00+00:00",
-            "timestamp": 1668774600,
-            "periods": {
-              "first": 1668774600,
-              "second": 1668778200
-            },
-            "venue": {
-              "id": 10635,
-              "name": "WE Al-Ahly Stadium",
-              "city": "Cairo"
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": null
-            }
-          },
-          "league": {
-            "id": 888,
-            "name": "Second League - Group B",
-            "country": "Egypt",
-            "logo": "https://media.api-sports.io/football/leagues/888.png",
-            "flag": "https://media.api-sports.io/flags/eg.svg",
-            "season": 2022,
-            "round": "Group B - 6",
-            "standings": true
-          },
-          "teams": {
-            "home": {
-              "id": 18032,
-              "name": "Itesalat",
-              "logo": "https://media.api-sports.io/football/teams/18032.png",
-              "winner": true
-            },
-            "away": {
-              "id": 2617,
-              "name": "AL Nasr SC",
-              "logo": "https://media.api-sports.io/football/teams/2617.png",
-              "winner": false
-            }
-          },
-          "goals": {
-            "home": 2,
-            "away": 0
-          },
-          "score": {
-            "halftime": {
-              "home": 2,
-              "away": 0
-            },
-            "fulltime": {
-              "home": 2,
-              "away": 0
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
-          }
-        },
-        {
-          "fixture": {
-            "id": 804110,
-            "referee": null,
-            "timezone": "UTC",
-            "date": "2022-02-11T12:30:00+00:00",
-            "timestamp": 1644582600,
-            "periods": {
-              "first": 1644582600,
-              "second": 1644586200
-            },
-            "venue": {
-              "id": 20789,
-              "name": "Al Nasr Club Stadium",
-              "city": "El Nozha"
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": null
-            }
-          },
-          "league": {
-            "id": 888,
-            "name": "Second League - Group B",
-            "country": "Egypt",
-            "logo": "https://media.api-sports.io/football/leagues/888.png",
-            "flag": "https://media.api-sports.io/flags/eg.svg",
-            "season": 2021,
-            "round": "Group B - 18",
-            "standings": true
-          },
-          "teams": {
-            "home": {
-              "id": 2617,
-              "name": "AL Nasr SC",
-              "logo": "https://media.api-sports.io/football/teams/2617.png",
-              "winner": false
-            },
-            "away": {
-              "id": 18032,
-              "name": "Itesalat",
-              "logo": "https://media.api-sports.io/football/teams/18032.png",
-              "winner": true
-            }
-          },
-          "goals": {
-            "home": 0,
-            "away": 2
-          },
-          "score": {
-            "halftime": {
-              "home": 0,
-              "away": 0
-            },
-            "fulltime": {
-              "home": 0,
-              "away": 2
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
-          }
-        },
-        {
-          "fixture": {
-            "id": 804005,
-            "referee": null,
-            "timezone": "UTC",
-            "date": "2021-10-15T12:30:00+00:00",
-            "timestamp": 1634301000,
-            "periods": {
-              "first": 1634301000,
-              "second": 1634304600
-            },
-            "venue": {
-              "id": null,
-              "name": "Olympic Sports Center Maadi",
-              "city": "Cairo"
-            },
-            "status": {
-              "long": "Match Finished",
-              "short": "FT",
-              "elapsed": 90,
-              "extra": null
-            }
-          },
-          "league": {
-            "id": 888,
-            "name": "Second League - Group B",
-            "country": "Egypt",
-            "logo": "https://media.api-sports.io/football/leagues/888.png",
-            "flag": "https://media.api-sports.io/flags/eg.svg",
-            "season": 2021,
-            "round": "Group B - 3",
-            "standings": true
-          },
-          "teams": {
-            "home": {
-              "id": 18032,
-              "name": "Itesalat",
-              "logo": "https://media.api-sports.io/football/teams/18032.png",
-              "winner": null
-            },
-            "away": {
-              "id": 2617,
-              "name": "AL Nasr SC",
-              "logo": "https://media.api-sports.io/football/teams/2617.png",
-              "winner": null
-            }
-          },
-          "goals": {
-            "home": 1,
-            "away": 1
-          },
-          "score": {
-            "halftime": {
-              "home": null,
-              "away": null
-            },
-            "fulltime": {
-              "home": 1,
-              "away": 1
-            },
-            "extratime": {
-              "home": null,
-              "away": null
-            },
-            "penalty": {
-              "home": null,
-              "away": null
-            }
-          }
-        }
-      ],
-      "oranlar": {
-        "kaynak": "William Hill, Bet365",
-        "mac_sonucu": [
-          {
-            "value": "Home",
-            "odd": 2.45
-          },
-          {
-            "value": "Draw",
-            "odd": 2.62
-          },
-          {
-            "value": "Away",
-            "odd": 3.0
-          }
-        ],
-        "alt_ust": [
-          {
-            "value": "Over 2.5",
-            "odd": 2.5
-          },
-          {
-            "value": "Under 2.5",
-            "odd": 1.5
-          }
-        ],
-        "kg_var": [
-          {
-            "value": "Yes",
-            "odd": 2.0
-          },
-          {
-            "value": "No",
-            "odd": 1.73
           }
         ]
       }
@@ -153113,7 +153122,131 @@
           }
         }
       ],
-      "oranlar": null
+      "oranlar": {
+        "kaynak": "William Hill, Marathonbet",
+        "mac_sonucu": [
+          {
+            "value": "Home",
+            "odd": 2.62
+          },
+          {
+            "value": "Draw",
+            "odd": 2.5
+          },
+          {
+            "value": "Away",
+            "odd": 2.9
+          }
+        ],
+        "alt_ust": [
+          {
+            "value": "Over 1.5",
+            "odd": 1.63
+          },
+          {
+            "value": "Under 1.5",
+            "odd": 2.1
+          },
+          {
+            "value": "Over 1.75",
+            "odd": 1.81
+          },
+          {
+            "value": "Under 1.75",
+            "odd": 1.81
+          },
+          {
+            "value": "Over 2.0",
+            "odd": 2.21
+          },
+          {
+            "value": "Under 2.0",
+            "odd": 1.53
+          },
+          {
+            "value": "Over 2.25",
+            "odd": 2.59
+          },
+          {
+            "value": "Under 2.25",
+            "odd": 1.39
+          },
+          {
+            "value": "Over 2.5",
+            "odd": 2.97
+          },
+          {
+            "value": "Under 2.5",
+            "odd": 1.3
+          },
+          {
+            "value": "Over 2.75",
+            "odd": 3.74
+          },
+          {
+            "value": "Under 2.75",
+            "odd": 1.19
+          },
+          {
+            "value": "Over 3.5",
+            "odd": 6.35
+          },
+          {
+            "value": "Under 3.5",
+            "odd": 1.06
+          },
+          {
+            "value": "Over 0.5",
+            "odd": 1.1
+          },
+          {
+            "value": "Under 0.5",
+            "odd": 5.2
+          },
+          {
+            "value": "Over 0.75",
+            "odd": 1.13
+          },
+          {
+            "value": "Under 0.75",
+            "odd": 4.55
+          },
+          {
+            "value": "Over 1.0",
+            "odd": 1.18
+          },
+          {
+            "value": "Under 1.0",
+            "odd": 3.9
+          },
+          {
+            "value": "Over 1.25",
+            "odd": 1.4
+          },
+          {
+            "value": "Under 1.25",
+            "odd": 2.56
+          },
+          {
+            "value": "Over 3.0",
+            "odd": 5.4
+          },
+          {
+            "value": "Under 3.0",
+            "odd": 1.09
+          }
+        ],
+        "kg_var": [
+          {
+            "value": "Yes",
+            "odd": 2.25
+          },
+          {
+            "value": "No",
+            "odd": 1.6
+          }
+        ]
+      }
     }
   },
   {
@@ -153974,7 +154107,131 @@
           }
         }
       ],
-      "oranlar": null
+      "oranlar": {
+        "kaynak": "William Hill, Marathonbet",
+        "mac_sonucu": [
+          {
+            "value": "Home",
+            "odd": 1.6
+          },
+          {
+            "value": "Draw",
+            "odd": 3.0
+          },
+          {
+            "value": "Away",
+            "odd": 7.0
+          }
+        ],
+        "alt_ust": [
+          {
+            "value": "Over 1.5",
+            "odd": 1.56
+          },
+          {
+            "value": "Under 1.5",
+            "odd": 2.22
+          },
+          {
+            "value": "Over 1.75",
+            "odd": 1.71
+          },
+          {
+            "value": "Under 1.75",
+            "odd": 1.92
+          },
+          {
+            "value": "Over 2.0",
+            "odd": 2.0
+          },
+          {
+            "value": "Under 2.0",
+            "odd": 1.65
+          },
+          {
+            "value": "Over 2.25",
+            "odd": 2.33
+          },
+          {
+            "value": "Under 2.25",
+            "odd": 1.48
+          },
+          {
+            "value": "Over 2.5",
+            "odd": 2.66
+          },
+          {
+            "value": "Under 2.5",
+            "odd": 1.37
+          },
+          {
+            "value": "Over 2.75",
+            "odd": 3.28
+          },
+          {
+            "value": "Under 2.75",
+            "odd": 1.25
+          },
+          {
+            "value": "Over 3.5",
+            "odd": 5.4
+          },
+          {
+            "value": "Under 3.5",
+            "odd": 1.09
+          },
+          {
+            "value": "Over 0.5",
+            "odd": 1.08
+          },
+          {
+            "value": "Under 0.5",
+            "odd": 5.6
+          },
+          {
+            "value": "Over 0.75",
+            "odd": 1.1
+          },
+          {
+            "value": "Under 0.75",
+            "odd": 5.0
+          },
+          {
+            "value": "Over 1.0",
+            "odd": 1.14
+          },
+          {
+            "value": "Under 1.0",
+            "odd": 4.33
+          },
+          {
+            "value": "Over 1.25",
+            "odd": 1.34
+          },
+          {
+            "value": "Under 1.25",
+            "odd": 2.78
+          },
+          {
+            "value": "Over 3.0",
+            "odd": 4.6
+          },
+          {
+            "value": "Under 3.0",
+            "odd": 1.13
+          }
+        ],
+        "kg_var": [
+          {
+            "value": "Yes",
+            "odd": 2.5
+          },
+          {
+            "value": "No",
+            "odd": 1.5
+          }
+        ]
+      }
     }
   },
   {
@@ -157645,7 +157902,43 @@
       "sakatliklar": null,
       "momentum": null,
       "h2h": null,
-      "oranlar": null
+      "oranlar": {
+        "kaynak": "Bet365, Marathonbet",
+        "mac_sonucu": [
+          {
+            "value": "Home",
+            "odd": 1.62
+          },
+          {
+            "value": "Draw",
+            "odd": 3.1
+          },
+          {
+            "value": "Away",
+            "odd": 5.5
+          }
+        ],
+        "alt_ust": [
+          {
+            "value": "Over 2.5",
+            "odd": 2.5
+          },
+          {
+            "value": "Under 2.5",
+            "odd": 1.5
+          }
+        ],
+        "kg_var": [
+          {
+            "value": "Yes",
+            "odd": 2.29
+          },
+          {
+            "value": "No",
+            "odd": 1.51
+          }
+        ]
+      }
     }
   },
   {
