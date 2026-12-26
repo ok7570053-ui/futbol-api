@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T00:22:34.200981+00:00",
-  "generatedAt": "2026-12-26T00:22:34.200981+00:00",
+  "updatedAt": "2026-12-26T06:35:40.402970+00:00",
+  "generatedAt": "2026-12-26T06:35:40.402970+00:00",
   "retentionDays": 3,
   "count": 582,
   "matches": [
@@ -180791,9 +180791,9 @@
       "tarih_tr": "2026-12-25",
       "saat_tr": "18:00",
       "tarih_saat_utc": "2026-12-25T18:00:00+03:00",
-      "durum_kod": "NS",
-      "durum": "Baslamadi",
-      "dakika": null,
+      "durum_kod": "FT",
+      "durum": "Bitti",
+      "dakika": 90,
       "ev_id": 22761,
       "dep_id": 22768,
       "ev_sahibi": "Attram de Visser",
@@ -180801,20 +180801,20 @@
       "ev_logo": "https://media.api-sports.io/football/teams/22761.png",
       "dep_logo": "https://media.api-sports.io/football/teams/22768.png",
       "hakem": null,
-      "skor_yazi": " - ",
-      "iy_skor_yaz": "-",
+      "skor_yazi": "1 - 0",
+      "iy_skor_yaz": "0 - 0",
       "skor": {
-        "ev": null,
-        "deplasman": null,
-        "iy_ev": null,
-        "iy_deplasman": null
+        "ev": 1,
+        "deplasman": 0,
+        "iy_ev": 0,
+        "iy_deplasman": 0
       },
       "ev_istatistik": {
-        "form_son5": "GGMGM",
+        "form_son5": "GGGMG",
         "form_kaynak": "fixtures_last5"
       },
       "dep_istatistik": {
-        "form_son5": "GMGBG",
+        "form_son5": "MGMGB",
         "form_kaynak": "fixtures_last5"
       },
       "detay": {
@@ -180827,10 +180827,13 @@
         "olay_sayisi": null,
         "gol_dakikalari": [],
         "form_son5": {
-          "ev": "GGMGM",
-          "deplasman": "GMGBG"
+          "ev": "GGGMG",
+          "deplasman": "MGMGB"
         },
-        "kadrolar": null,
+        "kadrolar": {
+          "status": "unavailable",
+          "source": "provider_missing"
+        },
         "oyuncular": null,
         "sakatliklar": null,
         "momentum": null,
@@ -180947,6 +180950,388 @@
             "score": {
               "halftime": {
                 "home": 1,
+                "away": 0
+              },
+              "fulltime": {
+                "home": 1,
+                "away": 0
+              },
+              "extratime": {
+                "home": null,
+                "away": null
+              },
+              "penalty": {
+                "home": null,
+                "away": null
+              }
+            }
+          }
+        ],
+        "oranlar": null
+      }
+    },
+    {
+      "id": 1631081,
+      "kaynak": "apisports",
+      "anahtar": "2026-12-25|northern city|wa power",
+      "lig_id": 1196,
+      "lig_kodu": "Ghana",
+      "lig": "Division One League",
+      "sezon": 2026,
+      "tarih_tr": "2026-12-25",
+      "saat_tr": "18:00",
+      "tarih_saat_utc": "2026-12-25T18:00:00+03:00",
+      "durum_kod": "FT",
+      "durum": "Bitti",
+      "dakika": 90,
+      "ev_id": 22775,
+      "dep_id": 21098,
+      "ev_sahibi": "Northern City",
+      "deplasman": "Wa Power",
+      "ev_logo": "https://media.api-sports.io/football/teams/22775.png",
+      "dep_logo": "https://media.api-sports.io/football/teams/21098.png",
+      "hakem": null,
+      "skor_yazi": "1 - 0",
+      "iy_skor_yaz": "0 - 0",
+      "skor": {
+        "ev": 1,
+        "deplasman": 0,
+        "iy_ev": 0,
+        "iy_deplasman": 0
+      },
+      "ev_istatistik": {
+        "form_son5": "GBMGG",
+        "form_kaynak": "fixtures_last5"
+      },
+      "dep_istatistik": {
+        "form_son5": "MGGBM",
+        "form_kaynak": "fixtures_last5"
+      },
+      "detay": {
+        "xg_ev": null,
+        "xg_dep": null,
+        "xgot_ev": null,
+        "xgot_dep": null,
+        "istatistik_ozet": null,
+        "istatistik_ham": null,
+        "olay_sayisi": null,
+        "gol_dakikalari": [],
+        "form_son5": {
+          "ev": "GBMGG",
+          "deplasman": "MGGBM"
+        },
+        "kadrolar": {
+          "status": "unavailable",
+          "source": "provider_missing"
+        },
+        "oyuncular": null,
+        "sakatliklar": null,
+        "momentum": null,
+        "h2h": [
+          {
+            "fixture": {
+              "id": 1630923,
+              "referee": null,
+              "timezone": "UTC",
+              "date": "2026-11-01T15:00:00+00:00",
+              "timestamp": 1793545200,
+              "periods": {
+                "first": null,
+                "second": null
+              },
+              "venue": {
+                "id": null,
+                "name": null,
+                "city": null
+              }
+            },
+            "league": {
+              "id": 1196,
+              "name": "Division One League",
+              "country": "Ghana",
+              "logo": "https://media.api-sports.io/football/leagues/1196.png",
+              "flag": "https://media.api-sports.io/flags/gh.svg",
+              "season": 2026,
+              "round": "Regular Season - 6",
+              "standings": true
+            },
+            "teams": {
+              "home": {
+                "id": 21098,
+                "name": "Wa Power",
+                "logo": "https://media.api-sports.io/football/teams/21098.png",
+                "winner": false
+              },
+              "away": {
+                "id": 22775,
+                "name": "Northern City",
+                "logo": "https://media.api-sports.io/football/teams/22775.png",
+                "winner": true
+              }
+            },
+            "goals": {
+              "home": 0,
+              "away": 2
+            },
+            "score": {
+              "halftime": {
+                "home": 0,
+                "away": 0
+              },
+              "fulltime": {
+                "home": 0,
+                "away": 2
+              },
+              "extratime": {
+                "home": null,
+                "away": null
+              },
+              "penalty": {
+                "home": null,
+                "away": null
+              }
+            }
+          },
+          {
+            "fixture": {
+              "id": 1479039,
+              "referee": null,
+              "timezone": "UTC",
+              "date": "2026-03-06T15:00:00+00:00",
+              "timestamp": 1772809200,
+              "periods": {
+                "first": 1772809200,
+                "second": 1772812800
+              },
+              "venue": {
+                "id": null,
+                "name": null,
+                "city": null
+              }
+            },
+            "league": {
+              "id": 1196,
+              "name": "Division One League",
+              "country": "Ghana",
+              "logo": "https://media.api-sports.io/football/leagues/1196.png",
+              "flag": "https://media.api-sports.io/flags/gh.svg",
+              "season": 2025,
+              "round": "Regular Season - 22",
+              "standings": true
+            },
+            "teams": {
+              "home": {
+                "id": 22775,
+                "name": "Northern City",
+                "logo": "https://media.api-sports.io/football/teams/22775.png",
+                "winner": false
+              },
+              "away": {
+                "id": 21098,
+                "name": "Wa Power",
+                "logo": "https://media.api-sports.io/football/teams/21098.png",
+                "winner": true
+              }
+            },
+            "goals": {
+              "home": 1,
+              "away": 2
+            },
+            "score": {
+              "halftime": {
+                "home": 1,
+                "away": 1
+              },
+              "fulltime": {
+                "home": 1,
+                "away": 2
+              },
+              "extratime": {
+                "home": null,
+                "away": null
+              },
+              "penalty": {
+                "home": null,
+                "away": null
+              }
+            }
+          },
+          {
+            "fixture": {
+              "id": 1479024,
+              "referee": null,
+              "timezone": "UTC",
+              "date": "2026-03-01T15:00:00+00:00",
+              "timestamp": 1772377200,
+              "periods": {
+                "first": 1772377200,
+                "second": 1772380800
+              },
+              "venue": {
+                "id": null,
+                "name": null,
+                "city": null
+              }
+            },
+            "league": {
+              "id": 1196,
+              "name": "Division One League",
+              "country": "Ghana",
+              "logo": "https://media.api-sports.io/football/leagues/1196.png",
+              "flag": "https://media.api-sports.io/flags/gh.svg",
+              "season": 2025,
+              "round": "Regular Season - 21",
+              "standings": true
+            },
+            "teams": {
+              "home": {
+                "id": 21098,
+                "name": "Wa Power",
+                "logo": "https://media.api-sports.io/football/teams/21098.png",
+                "winner": false
+              },
+              "away": {
+                "id": 22775,
+                "name": "Northern City",
+                "logo": "https://media.api-sports.io/football/teams/22775.png",
+                "winner": true
+              }
+            },
+            "goals": {
+              "home": 1,
+              "away": 2
+            },
+            "score": {
+              "halftime": {
+                "home": 1,
+                "away": 2
+              },
+              "fulltime": {
+                "home": 1,
+                "away": 2
+              },
+              "extratime": {
+                "home": null,
+                "away": null
+              },
+              "penalty": {
+                "home": null,
+                "away": null
+              }
+            }
+          },
+          {
+            "fixture": {
+              "id": 1478703,
+              "referee": null,
+              "timezone": "UTC",
+              "date": "2025-11-21T15:00:00+00:00",
+              "timestamp": 1763737200,
+              "periods": {
+                "first": 1763737200,
+                "second": 1763740800
+              },
+              "venue": {
+                "id": null,
+                "name": null,
+                "city": null
+              }
+            },
+            "league": {
+              "id": 1196,
+              "name": "Division One League",
+              "country": "Ghana",
+              "logo": "https://media.api-sports.io/football/leagues/1196.png",
+              "flag": "https://media.api-sports.io/flags/gh.svg",
+              "season": 2025,
+              "round": "Regular Season - 8",
+              "standings": true
+            },
+            "teams": {
+              "home": {
+                "id": 22775,
+                "name": "Northern City",
+                "logo": "https://media.api-sports.io/football/teams/22775.png",
+                "winner": false
+              },
+              "away": {
+                "id": 21098,
+                "name": "Wa Power",
+                "logo": "https://media.api-sports.io/football/teams/21098.png",
+                "winner": true
+              }
+            },
+            "goals": {
+              "home": 1,
+              "away": 2
+            },
+            "score": {
+              "halftime": {
+                "home": 0,
+                "away": 1
+              },
+              "fulltime": {
+                "home": 1,
+                "away": 2
+              },
+              "extratime": {
+                "home": null,
+                "away": null
+              },
+              "penalty": {
+                "home": null,
+                "away": null
+              }
+            }
+          },
+          {
+            "fixture": {
+              "id": 1478688,
+              "referee": null,
+              "timezone": "UTC",
+              "date": "2025-11-16T15:00:00+00:00",
+              "timestamp": 1763305200,
+              "periods": {
+                "first": 1763305200,
+                "second": 1763308800
+              },
+              "venue": {
+                "id": null,
+                "name": null,
+                "city": null
+              }
+            },
+            "league": {
+              "id": 1196,
+              "name": "Division One League",
+              "country": "Ghana",
+              "logo": "https://media.api-sports.io/football/leagues/1196.png",
+              "flag": "https://media.api-sports.io/flags/gh.svg",
+              "season": 2025,
+              "round": "Regular Season - 7",
+              "standings": true
+            },
+            "teams": {
+              "home": {
+                "id": 21098,
+                "name": "Wa Power",
+                "logo": "https://media.api-sports.io/football/teams/21098.png",
+                "winner": true
+              },
+              "away": {
+                "id": 22775,
+                "name": "Northern City",
+                "logo": "https://media.api-sports.io/football/teams/22775.png",
+                "winner": false
+              }
+            },
+            "goals": {
+              "home": 1,
+              "away": 0
+            },
+            "score": {
+              "halftime": {
+                "home": 0,
                 "away": 0
               },
               "fulltime": {
@@ -191167,11 +191552,11 @@
       },
       "ev_istatistik": {
         "form_son5": "GMMMG",
-        "form_kaynak": "fixtures_last5"
+        "form_kaynak": "cache"
       },
       "dep_istatistik": {
         "form_son5": "GBGGM",
-        "form_kaynak": "fixtures_last5"
+        "form_kaynak": "cache"
       },
       "detay": {
         "xg_ev": null,
@@ -213749,7 +214134,43 @@
             }
           }
         ],
-        "oranlar": null
+        "oranlar": {
+          "kaynak": "William Hill, Bet365",
+          "mac_sonucu": [
+            {
+              "value": "Home",
+              "odd": 1.83
+            },
+            {
+              "value": "Draw",
+              "odd": 3.1
+            },
+            {
+              "value": "Away",
+              "odd": 4.0
+            }
+          ],
+          "alt_ust": [
+            {
+              "value": "Over 2.5",
+              "odd": 2.05
+            },
+            {
+              "value": "Under 2.5",
+              "odd": 1.75
+            }
+          ],
+          "kg_var": [
+            {
+              "value": "Yes",
+              "odd": 2.0
+            },
+            {
+              "value": "No",
+              "odd": 1.73
+            }
+          ]
+        }
       }
     },
     {
@@ -214122,7 +214543,43 @@
             }
           }
         ],
-        "oranlar": null
+        "oranlar": {
+          "kaynak": "William Hill, Bet365",
+          "mac_sonucu": [
+            {
+              "value": "Home",
+              "odd": 2.5
+            },
+            {
+              "value": "Draw",
+              "odd": 2.8
+            },
+            {
+              "value": "Away",
+              "odd": 2.8
+            }
+          ],
+          "alt_ust": [
+            {
+              "value": "Over 2.5",
+              "odd": 2.75
+            },
+            {
+              "value": "Under 2.5",
+              "odd": 1.4
+            }
+          ],
+          "kg_var": [
+            {
+              "value": "Yes",
+              "odd": 2.3
+            },
+            {
+              "value": "No",
+              "odd": 1.57
+            }
+          ]
+        }
       }
     },
     {
@@ -214495,7 +214952,43 @@
             }
           }
         ],
-        "oranlar": null
+        "oranlar": {
+          "kaynak": "William Hill, Bet365",
+          "mac_sonucu": [
+            {
+              "value": "Home",
+              "odd": 5.5
+            },
+            {
+              "value": "Draw",
+              "odd": 3.8
+            },
+            {
+              "value": "Away",
+              "odd": 1.5
+            }
+          ],
+          "alt_ust": [
+            {
+              "value": "Over 2.5",
+              "odd": 2.05
+            },
+            {
+              "value": "Under 2.5",
+              "odd": 1.75
+            }
+          ],
+          "kg_var": [
+            {
+              "value": "Yes",
+              "odd": 2.05
+            },
+            {
+              "value": "No",
+              "odd": 1.7
+            }
+          ]
+        }
       }
     },
     {
@@ -214547,7 +215040,43 @@
         "sakatliklar": null,
         "momentum": null,
         "h2h": null,
-        "oranlar": null
+        "oranlar": {
+          "kaynak": "William Hill, Bet365",
+          "mac_sonucu": [
+            {
+              "value": "Home",
+              "odd": 7.5
+            },
+            {
+              "value": "Draw",
+              "odd": 4.0
+            },
+            {
+              "value": "Away",
+              "odd": 1.36
+            }
+          ],
+          "alt_ust": [
+            {
+              "value": "Over 2.5",
+              "odd": 2.05
+            },
+            {
+              "value": "Under 2.5",
+              "odd": 1.75
+            }
+          ],
+          "kg_var": [
+            {
+              "value": "Yes",
+              "odd": 2.38
+            },
+            {
+              "value": "No",
+              "odd": 1.53
+            }
+          ]
+        }
       }
     },
     {
@@ -272657,379 +273186,6 @@
       }
     },
     {
-      "id": 1631081,
-      "kaynak": "apisports",
-      "anahtar": "2026-12-26|northern city|wa power",
-      "lig_id": 1196,
-      "lig_kodu": "Ghana",
-      "lig": "Division One League",
-      "sezon": 2026,
-      "tarih_tr": "2026-12-26",
-      "saat_tr": "18:00",
-      "tarih_saat_utc": "2026-12-26T18:00:00+03:00",
-      "durum_kod": "NS",
-      "durum": "Baslamadi",
-      "dakika": null,
-      "ev_id": 22775,
-      "dep_id": 21098,
-      "ev_sahibi": "Northern City",
-      "deplasman": "Wa Power",
-      "ev_logo": "https://media.api-sports.io/football/teams/22775.png",
-      "dep_logo": "https://media.api-sports.io/football/teams/21098.png",
-      "hakem": null,
-      "skor_yazi": " - ",
-      "iy_skor_yaz": "-",
-      "skor": {
-        "ev": null,
-        "deplasman": null,
-        "iy_ev": null,
-        "iy_deplasman": null
-      },
-      "ev_istatistik": null,
-      "dep_istatistik": null,
-      "detay": {
-        "xg_ev": null,
-        "xg_dep": null,
-        "xgot_ev": null,
-        "xgot_dep": null,
-        "istatistik_ozet": null,
-        "istatistik_ham": null,
-        "olay_sayisi": null,
-        "gol_dakikalari": [],
-        "form_son5": {
-          "ev": "",
-          "deplasman": ""
-        },
-        "kadrolar": null,
-        "oyuncular": null,
-        "sakatliklar": null,
-        "momentum": null,
-        "h2h": [
-          {
-            "fixture": {
-              "id": 1630923,
-              "referee": null,
-              "timezone": "UTC",
-              "date": "2026-11-01T15:00:00+00:00",
-              "timestamp": 1793545200,
-              "periods": {
-                "first": null,
-                "second": null
-              },
-              "venue": {
-                "id": null,
-                "name": null,
-                "city": null
-              }
-            },
-            "league": {
-              "id": 1196,
-              "name": "Division One League",
-              "country": "Ghana",
-              "logo": "https://media.api-sports.io/football/leagues/1196.png",
-              "flag": "https://media.api-sports.io/flags/gh.svg",
-              "season": 2026,
-              "round": "Regular Season - 6",
-              "standings": true
-            },
-            "teams": {
-              "home": {
-                "id": 21098,
-                "name": "Wa Power",
-                "logo": "https://media.api-sports.io/football/teams/21098.png",
-                "winner": false
-              },
-              "away": {
-                "id": 22775,
-                "name": "Northern City",
-                "logo": "https://media.api-sports.io/football/teams/22775.png",
-                "winner": true
-              }
-            },
-            "goals": {
-              "home": 0,
-              "away": 2
-            },
-            "score": {
-              "halftime": {
-                "home": 0,
-                "away": 0
-              },
-              "fulltime": {
-                "home": 0,
-                "away": 2
-              },
-              "extratime": {
-                "home": null,
-                "away": null
-              },
-              "penalty": {
-                "home": null,
-                "away": null
-              }
-            }
-          },
-          {
-            "fixture": {
-              "id": 1479039,
-              "referee": null,
-              "timezone": "UTC",
-              "date": "2026-03-06T15:00:00+00:00",
-              "timestamp": 1772809200,
-              "periods": {
-                "first": 1772809200,
-                "second": 1772812800
-              },
-              "venue": {
-                "id": null,
-                "name": null,
-                "city": null
-              }
-            },
-            "league": {
-              "id": 1196,
-              "name": "Division One League",
-              "country": "Ghana",
-              "logo": "https://media.api-sports.io/football/leagues/1196.png",
-              "flag": "https://media.api-sports.io/flags/gh.svg",
-              "season": 2025,
-              "round": "Regular Season - 22",
-              "standings": true
-            },
-            "teams": {
-              "home": {
-                "id": 22775,
-                "name": "Northern City",
-                "logo": "https://media.api-sports.io/football/teams/22775.png",
-                "winner": false
-              },
-              "away": {
-                "id": 21098,
-                "name": "Wa Power",
-                "logo": "https://media.api-sports.io/football/teams/21098.png",
-                "winner": true
-              }
-            },
-            "goals": {
-              "home": 1,
-              "away": 2
-            },
-            "score": {
-              "halftime": {
-                "home": 1,
-                "away": 1
-              },
-              "fulltime": {
-                "home": 1,
-                "away": 2
-              },
-              "extratime": {
-                "home": null,
-                "away": null
-              },
-              "penalty": {
-                "home": null,
-                "away": null
-              }
-            }
-          },
-          {
-            "fixture": {
-              "id": 1479024,
-              "referee": null,
-              "timezone": "UTC",
-              "date": "2026-03-01T15:00:00+00:00",
-              "timestamp": 1772377200,
-              "periods": {
-                "first": 1772377200,
-                "second": 1772380800
-              },
-              "venue": {
-                "id": null,
-                "name": null,
-                "city": null
-              }
-            },
-            "league": {
-              "id": 1196,
-              "name": "Division One League",
-              "country": "Ghana",
-              "logo": "https://media.api-sports.io/football/leagues/1196.png",
-              "flag": "https://media.api-sports.io/flags/gh.svg",
-              "season": 2025,
-              "round": "Regular Season - 21",
-              "standings": true
-            },
-            "teams": {
-              "home": {
-                "id": 21098,
-                "name": "Wa Power",
-                "logo": "https://media.api-sports.io/football/teams/21098.png",
-                "winner": false
-              },
-              "away": {
-                "id": 22775,
-                "name": "Northern City",
-                "logo": "https://media.api-sports.io/football/teams/22775.png",
-                "winner": true
-              }
-            },
-            "goals": {
-              "home": 1,
-              "away": 2
-            },
-            "score": {
-              "halftime": {
-                "home": 1,
-                "away": 2
-              },
-              "fulltime": {
-                "home": 1,
-                "away": 2
-              },
-              "extratime": {
-                "home": null,
-                "away": null
-              },
-              "penalty": {
-                "home": null,
-                "away": null
-              }
-            }
-          },
-          {
-            "fixture": {
-              "id": 1478703,
-              "referee": null,
-              "timezone": "UTC",
-              "date": "2025-11-21T15:00:00+00:00",
-              "timestamp": 1763737200,
-              "periods": {
-                "first": 1763737200,
-                "second": 1763740800
-              },
-              "venue": {
-                "id": null,
-                "name": null,
-                "city": null
-              }
-            },
-            "league": {
-              "id": 1196,
-              "name": "Division One League",
-              "country": "Ghana",
-              "logo": "https://media.api-sports.io/football/leagues/1196.png",
-              "flag": "https://media.api-sports.io/flags/gh.svg",
-              "season": 2025,
-              "round": "Regular Season - 8",
-              "standings": true
-            },
-            "teams": {
-              "home": {
-                "id": 22775,
-                "name": "Northern City",
-                "logo": "https://media.api-sports.io/football/teams/22775.png",
-                "winner": false
-              },
-              "away": {
-                "id": 21098,
-                "name": "Wa Power",
-                "logo": "https://media.api-sports.io/football/teams/21098.png",
-                "winner": true
-              }
-            },
-            "goals": {
-              "home": 1,
-              "away": 2
-            },
-            "score": {
-              "halftime": {
-                "home": 0,
-                "away": 1
-              },
-              "fulltime": {
-                "home": 1,
-                "away": 2
-              },
-              "extratime": {
-                "home": null,
-                "away": null
-              },
-              "penalty": {
-                "home": null,
-                "away": null
-              }
-            }
-          },
-          {
-            "fixture": {
-              "id": 1478688,
-              "referee": null,
-              "timezone": "UTC",
-              "date": "2025-11-16T15:00:00+00:00",
-              "timestamp": 1763305200,
-              "periods": {
-                "first": 1763305200,
-                "second": 1763308800
-              },
-              "venue": {
-                "id": null,
-                "name": null,
-                "city": null
-              }
-            },
-            "league": {
-              "id": 1196,
-              "name": "Division One League",
-              "country": "Ghana",
-              "logo": "https://media.api-sports.io/football/leagues/1196.png",
-              "flag": "https://media.api-sports.io/flags/gh.svg",
-              "season": 2025,
-              "round": "Regular Season - 7",
-              "standings": true
-            },
-            "teams": {
-              "home": {
-                "id": 21098,
-                "name": "Wa Power",
-                "logo": "https://media.api-sports.io/football/teams/21098.png",
-                "winner": true
-              },
-              "away": {
-                "id": 22775,
-                "name": "Northern City",
-                "logo": "https://media.api-sports.io/football/teams/22775.png",
-                "winner": false
-              }
-            },
-            "goals": {
-              "home": 1,
-              "away": 0
-            },
-            "score": {
-              "halftime": {
-                "home": 0,
-                "away": 0
-              },
-              "fulltime": {
-                "home": 1,
-                "away": 0
-              },
-              "extratime": {
-                "home": null,
-                "away": null
-              },
-              "penalty": {
-                "home": null,
-                "away": null
-              }
-            }
-          }
-        ],
-        "oranlar": null
-      }
-    },
-    {
       "id": 1631084,
       "kaynak": "apisports",
       "anahtar": "2026-12-26|real tamale|steadfast",
@@ -273749,7 +273905,43 @@
             }
           }
         ],
-        "oranlar": null
+        "oranlar": {
+          "kaynak": "William Hill, Bet365",
+          "mac_sonucu": [
+            {
+              "value": "Home",
+              "odd": 2.1
+            },
+            {
+              "value": "Draw",
+              "odd": 2.75
+            },
+            {
+              "value": "Away",
+              "odd": 3.5
+            }
+          ],
+          "alt_ust": [
+            {
+              "value": "Over 2.5",
+              "odd": 2.75
+            },
+            {
+              "value": "Under 2.5",
+              "odd": 1.4
+            }
+          ],
+          "kg_var": [
+            {
+              "value": "Yes",
+              "odd": 2.25
+            },
+            {
+              "value": "No",
+              "odd": 1.6
+            }
+          ]
+        }
       }
     },
     {
@@ -289791,7 +289983,43 @@
             }
           }
         ],
-        "oranlar": null
+        "oranlar": {
+          "kaynak": "William Hill, Bet365",
+          "mac_sonucu": [
+            {
+              "value": "Home",
+              "odd": 3.0
+            },
+            {
+              "value": "Draw",
+              "odd": 3.0
+            },
+            {
+              "value": "Away",
+              "odd": 2.25
+            }
+          ],
+          "alt_ust": [
+            {
+              "value": "Over 2.5",
+              "odd": 2.3
+            },
+            {
+              "value": "Under 2.5",
+              "odd": 1.6
+            }
+          ],
+          "kg_var": [
+            {
+              "value": "Yes",
+              "odd": 1.95
+            },
+            {
+              "value": "No",
+              "odd": 1.8
+            }
+          ]
+        }
       }
     },
     {
@@ -291094,7 +291322,43 @@
             }
           }
         ],
-        "oranlar": null
+        "oranlar": {
+          "kaynak": "William Hill, Bet365",
+          "mac_sonucu": [
+            {
+              "value": "Home",
+              "odd": 2.15
+            },
+            {
+              "value": "Draw",
+              "odd": 3.1
+            },
+            {
+              "value": "Away",
+              "odd": 3.1
+            }
+          ],
+          "alt_ust": [
+            {
+              "value": "Over 2.5",
+              "odd": 2.35
+            },
+            {
+              "value": "Under 2.5",
+              "odd": 1.57
+            }
+          ],
+          "kg_var": [
+            {
+              "value": "Yes",
+              "odd": 1.95
+            },
+            {
+              "value": "No",
+              "odd": 1.8
+            }
+          ]
+        }
       }
     },
     {
@@ -291467,7 +291731,43 @@
             }
           }
         ],
-        "oranlar": null
+        "oranlar": {
+          "kaynak": "William Hill, Bet365",
+          "mac_sonucu": [
+            {
+              "value": "Home",
+              "odd": 2.4
+            },
+            {
+              "value": "Draw",
+              "odd": 2.8
+            },
+            {
+              "value": "Away",
+              "odd": 2.8
+            }
+          ],
+          "alt_ust": [
+            {
+              "value": "Over 2.5",
+              "odd": 3.25
+            },
+            {
+              "value": "Under 2.5",
+              "odd": 1.33
+            }
+          ],
+          "kg_var": [
+            {
+              "value": "Yes",
+              "odd": 2.38
+            },
+            {
+              "value": "No",
+              "odd": 1.53
+            }
+          ]
+        }
       }
     },
     {
@@ -298205,7 +298505,43 @@
             }
           }
         ],
-        "oranlar": null
+        "oranlar": {
+          "kaynak": "William Hill, Bet365",
+          "mac_sonucu": [
+            {
+              "value": "Home",
+              "odd": 2.0
+            },
+            {
+              "value": "Draw",
+              "odd": 2.8
+            },
+            {
+              "value": "Away",
+              "odd": 3.8
+            }
+          ],
+          "alt_ust": [
+            {
+              "value": "Over 2.5",
+              "odd": 3.25
+            },
+            {
+              "value": "Under 2.5",
+              "odd": 1.33
+            }
+          ],
+          "kg_var": [
+            {
+              "value": "Yes",
+              "odd": 2.5
+            },
+            {
+              "value": "No",
+              "odd": 1.5
+            }
+          ]
+        }
       }
     },
     {
