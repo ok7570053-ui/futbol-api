@@ -4,6 +4,12 @@ on:
   schedule:
     - cron: "*/15 * * * *"
   workflow_dispatch:
+    inputs:
+      force_standings:
+        description: "Puan durumlarini zorla guncelle"
+        type: boolean
+        default: true
+        required: false
 
 concurrency:
   group: futbol-api-sync-${{ github.ref }}
@@ -14,11 +20,18 @@ permissions:
 
 jobs:
   sync:
+    # Elle calistirilan tag'lere degil, yalnizca dallara yayinla.
+    if: github.ref_type == 'branch'
     runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        shell: bash
     steps:
       - name: Repo cek
         uses: actions/checkout@v4
         with:
+          ref: ${{ github.ref }}
           fetch-depth: 0
 
       - name: Python kur
@@ -27,33 +40,112 @@ jobs:
           python-version: "3.11"
 
       - name: Bagimliliklari kur
-        run: python -m pip install --upgrade pip requests
+        run: python -m pip install requests
+
+      - name: Kaynak ve secret kontrolu
+        env:
+          APISPORTS_KEY: ${{ secrets.APISPORTS_KEY }}
+        run: |
+          if [[ -z "${APISPORTS_KEY//[[:space:]]/}" ]]; then
+            echo "::error::APISPORTS_KEY secret bulunamadi veya bos."
+            exit 1
+          fi
+          python -m py_compile guncelle.py
 
       - name: Guncelle
         env:
           APISPORTS_KEY: ${{ secrets.APISPORTS_KEY }}
-          FORCE_STANDINGS: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
-          STANDINGS_MAX_AGE_HOURS: "6"
+          FORCE_STANDINGS: ${{ (github.event_name == 'workflow_dispatch' && inputs.force_standings) && '1' || '0' }}
+          STANDINGS_MAX_AGE_HOURS: ${{ vars.STANDINGS_MAX_AGE_HOURS || '6' }}
           RETENTION_DAYS: "3"
-        run: python guncelle.py
-
-      - name: Degisiklik varsa pushla
+          # Bunlar abonelik limitleri degil, yerel istek butcesi ve sinirlaridir.
+          RUN_MAX_REQUESTS: ${{ vars.RUN_MAX_REQUESTS || '500' }}
+          DAILY_RESERVE: ${{ vars.DAILY_RESERVE || '20' }}
+          MAX_REQ_PER_MIN: ${{ vars.MAX_REQ_PER_MIN || '240' }}
+          MIN_REQ_INTERVAL: ${{ vars.MIN_REQ_INTERVAL || '0.15' }}
+          SYNC_ACTIVE_LEAGUES: ${{ vars.SYNC_ACTIVE_LEAGUES || '1' }}
+          MAX_ACTIVE_STANDINGS_PER_RUN: ${{ vars.MAX_ACTIVE_STANDINGS_PER_RUN || '25' }}
+          MAX_TEAM_STATS_PER_RUN: ${{ vars.MAX_TEAM_STATS_PER_RUN || '180' }}
+          MAX_TEAM_FORM_PER_RUN: ${{ vars.MAX_TEAM_FORM_PER_RUN || '180' }}
+          MAX_PLAYER_BACKFILL_PER_RUN: ${{ vars.MAX_PLAYER_BACKFILL_PER_RUN || '120' }}
+          FORM_CACHE_TTL_HOURS: ${{ vars.FORM_CACHE_TTL_HOURS || '12' }}
+          SQUAD_CACHE_TTL_HOURS: ${{ vars.SQUAD_CACHE_TTL_HOURS || '168' }}
+          LINEUP_WINDOW_MIN: ${{ vars.LINEUP_WINDOW_MIN || '90' }}
+          ENABLE_PLAYERS: ${{ vars.ENABLE_PLAYERS || '1' }}
+          ENABLE_TEAM_FORM: ${{ vars.ENABLE_TEAM_FORM || '1' }}
         run: |
+          set -euo pipefail
+          python -u guncelle.py | tee "$RUNNER_TEMP/futbol-sync.log"
+          if grep -Eq '"(QUOTA_EXHAUSTED|RATE_LIMITED|PLAN_RESTRICTED|API_ERROR|NETWORK_ERROR|REQUEST_TIMEOUT|HTTP_ERROR|INVALID_API_KEY|MALFORMED_RESPONSE)"[[:space:]]*:[[:space:]]*[1-9]' "$RUNNER_TEMP/futbol-sync.log"; then
+            echo "::warning::Mac bulteni alindi; bazi detay istekleri eksik veya basarisiz. Veri kalite raporunu inceleyin."
+          fi
+
+      - name: JSON dogrula
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          def reject_constant(value):
+              raise ValueError(f"Gecersiz JSON sayisi: {value}")
+
+          def load(path):
+              return json.loads(Path(path).read_text(encoding="utf-8"), parse_constant=reject_constant)
+
+          payload = load("maclar.json")
+          if isinstance(payload, list):
+              matches = payload  # Eski v14 formatini koru.
+          elif isinstance(payload, dict) and isinstance(payload.get("matches"), list):
+              matches = payload["matches"]
+              if "count" in payload and payload["count"] != len(matches):
+                  raise ValueError("maclar.json count uyusmazligi")
+          else:
+              raise ValueError("maclar.json semasi gecersiz")
+          seen = set()
+          for match in matches:
+              if not isinstance(match, dict):
+                  raise ValueError("Gecersiz mac kaydi")
+              fid = match.get("id")
+              if fid is None or not str(fid).strip() or str(fid) in seen:
+                  raise ValueError("Bos veya tekrar eden fixture ID")
+              if match.get("fixture_id") is not None and str(match["fixture_id"]) != str(fid):
+                  raise ValueError("Fixture ID uyusmazligi")
+              if not match.get("ev_sahibi") or not match.get("deplasman"):
+                  raise ValueError("Takim bilgisi eksik")
+              seen.add(str(fid))
+          print(f"[OK] maclar.json: {len(matches)} benzersiz mac")
+          if Path("standings.json").exists():
+              standings = load("standings.json")
+              if not isinstance(standings, dict) or not isinstance(standings.get("leagues", standings.get("ligler")), dict):
+                  raise ValueError("standings.json semasi gecersiz")
+              print("[OK] standings.json")
+          else:
+              print("::warning::standings.json yok; puan durumu verisi henuz olusmamis olabilir.")
+          PY
+
+      - name: Degisiklik varsa guvenli pushla
+        run: |
+          set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for f in maclar.json standings.json; do
-            [ -f "$f" ] && git add "$f"
+            if [[ -f "$f" ]]; then
+              git add -- "$f"
+            elif git ls-files --error-unmatch "$f" >/dev/null 2>&1; then
+              echo "::error::Takip edilen veri dosyasi kayip: $f"
+              exit 1
+            fi
           done
           if git diff --cached --quiet; then
             echo "Degisiklik yok, push atlandi."
             exit 0
           fi
+          # Veri uretilirken uzak dal degismisse eski snapshot'i rebase etme.
+          git fetch --no-tags origin "$GITHUB_REF"
+          if [[ "$(git rev-parse HEAD)" != "$(git rev-parse FETCH_HEAD)" ]]; then
+            echo "::error::Uzak dal degisti; eski snapshot yayinlanmadi. Workflow'u yeniden calistirin."
+            exit 1
+          fi
           git commit -m "sync: maclar & standings (api-sports)"
-          for i in 1 2 3; do
-            git pull --rebase --autostash origin HEAD
-            if git push origin HEAD; then
-              exit 0
-            fi
-            sleep $((i * 3))
-          done
-          exit 1
+          # Normal push; aradaki yaris durumunda Git non-fast-forward ile reddeder.
+          git push origin "HEAD:${GITHUB_REF}"
