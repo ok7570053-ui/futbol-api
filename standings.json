@@ -1,5 +1,7 @@
 {
-  "updated_at": "2026-12-25T14:39:45.848526+00:00",
+  "updatedAt": "2026-12-26T00:16:58.112131+00:00",
+  "generatedAt": "2026-12-26T00:16:58.112131+00:00",
+  "updated_at": "2026-12-26T00:16:58.112131+00:00",
   "season": 2026,
   "leagues": {
     "203": [
@@ -17,7 +19,7 @@
         "goals_against": 20,
         "goal_diff": 18,
         "points": 39,
-        "form": "DWWDW"
+        "form": "BGGBG"
       },
       {
         "rank": 2,
@@ -33,7 +35,7 @@
         "goals_against": 18,
         "goal_diff": 22,
         "points": 35,
-        "form": "WWWDW"
+        "form": "GGGBG"
       },
       {
         "rank": 3,
@@ -49,7 +51,7 @@
         "goals_against": 12,
         "goal_diff": 20,
         "points": 34,
-        "form": "LLWWW"
+        "form": "MMGGG"
       },
       {
         "rank": 4,
@@ -65,7 +67,7 @@
         "goals_against": 19,
         "goal_diff": 19,
         "points": 33,
-        "form": "WWDWL"
+        "form": "GGBGM"
       },
       {
         "rank": 5,
@@ -81,7 +83,7 @@
         "goals_against": 14,
         "goal_diff": 7,
         "points": 30,
-        "form": "WWDWD"
+        "form": "GGBGB"
       },
       {
         "rank": 6,
@@ -97,7 +99,7 @@
         "goals_against": 15,
         "goal_diff": 24,
         "points": 28,
-        "form": "DWDWD"
+        "form": "BGBGB"
       },
       {
         "rank": 7,
@@ -113,7 +115,7 @@
         "goals_against": 16,
         "goal_diff": 7,
         "points": 28,
-        "form": "DWDLW"
+        "form": "BGBMG"
       },
       {
         "rank": 8,
@@ -129,7 +131,7 @@
         "goals_against": 25,
         "goal_diff": 6,
         "points": 25,
-        "form": "DLDWW"
+        "form": "BMBGG"
       },
       {
         "rank": 9,
@@ -145,7 +147,7 @@
         "goals_against": 24,
         "goal_diff": -2,
         "points": 23,
-        "form": "LWLWW"
+        "form": "MGMGG"
       },
       {
         "rank": 10,
@@ -161,7 +163,7 @@
         "goals_against": 25,
         "goal_diff": 2,
         "points": 22,
-        "form": "LWDLW"
+        "form": "MGBMG"
       },
       {
         "rank": 11,
@@ -177,7 +179,7 @@
         "goals_against": 27,
         "goal_diff": -10,
         "points": 18,
-        "form": "WLDLW"
+        "form": "GMBMG"
       },
       {
         "rank": 12,
@@ -193,7 +195,7 @@
         "goals_against": 22,
         "goal_diff": -8,
         "points": 17,
-        "form": "WLWWL"
+        "form": "GMGGM"
       },
       {
         "rank": 13,
@@ -209,7 +211,7 @@
         "goals_against": 35,
         "goal_diff": -11,
         "points": 16,
-        "form": "LLLLL"
+        "form": "MMMMM"
       },
       {
         "rank": 14,
@@ -225,7 +227,7 @@
         "goals_against": 25,
         "goal_diff": -12,
         "points": 16,
-        "form": "DLDLL"
+        "form": "BMBMM"
       },
       {
         "rank": 15,
@@ -241,7 +243,7 @@
         "goals_against": 26,
         "goal_diff": -12,
         "points": 14,
-        "form": "DLDLL"
+        "form": "BMBMM"
       },
       {
         "rank": 16,
@@ -257,7 +259,7 @@
         "goals_against": 37,
         "goal_diff": -17,
         "points": 14,
-        "form": "DWLWL"
+        "form": "BGMGM"
       },
       {
         "rank": 17,
@@ -273,7 +275,7 @@
         "goals_against": 28,
         "goal_diff": -16,
         "points": 9,
-        "form": "DLLLL"
+        "form": "BMMMM"
       },
       {
         "rank": 18,
@@ -289,7 +291,7 @@
         "goals_against": 41,
         "goal_diff": -37,
         "points": 4,
-        "form": "LLDLL"
+        "form": "MMBMM"
       }
     ],
     "39": [
@@ -307,7 +309,7 @@
         "goals_against": 14,
         "goal_diff": 14,
         "points": 37,
-        "form": "WWDDD"
+        "form": "GGBBB"
       },
       {
         "rank": 2,
@@ -323,7 +325,7 @@
         "goals_against": 21,
         "goal_diff": 11,
         "points": 31,
-        "form": "WDDWD"
+        "form": "GBBGB"
       },
       {
         "rank": 3,
@@ -339,7 +341,7 @@
         "goals_against": 11,
         "goal_diff": 21,
         "points": 30,
-        "form": "WWDDL"
+        "form": "GGBBM"
       },
       {
         "rank": 4,
@@ -355,7 +357,7 @@
         "goals_against": 16,
         "goal_diff": 7,
         "points": 29,
-        "form": "WDLWD"
+        "form": "GBMGB"
       },
       {
         "rank": 5,
@@ -371,7 +373,7 @@
         "goals_against": 12,
         "goal_diff": 10,
         "points": 27,
-        "form": "WDWLW"
+        "form": "GBGMG"
       },
       {
         "rank": 6,
@@ -387,7 +389,7 @@
         "goals_against": 17,
         "goal_diff": 12,
         "points": 25,
-        "form": "LWDDW"
+        "form": "MGBBG"
       },
       {
         "rank": 7,
@@ -403,7 +405,7 @@
         "goals_against": 23,
         "goal_diff": 6,
         "points": 25,
-        "form": "WWDWD"
+        "form": "GGBGB"
       },
       {
         "rank": 8,
@@ -419,7 +421,7 @@
         "goals_against": 21,
         "goal_diff": 4,
         "points": 25,
-        "form": "WWLWW"
+        "form": "GGMGG"
       },
       {
         "rank": 9,
@@ -435,7 +437,7 @@
         "goals_against": 16,
         "goal_diff": 6,
         "points": 24,
-        "form": "LWWDW"
+        "form": "MGGBG"
       },
       {
         "rank": 10,
@@ -451,7 +453,7 @@
         "goals_against": 29,
         "goal_diff": 1,
         "points": 23,
-        "form": "LDWWL"
+        "form": "MBGGM"
       },
       {
         "rank": 11,
@@ -467,7 +469,7 @@
         "goals_against": 22,
         "goal_diff": 0,
         "points": 23,
-        "form": "DLLDW"
+        "form": "BMMBG"
       },
       {
         "rank": 12,
@@ -483,7 +485,7 @@
         "goals_against": 17,
         "goal_diff": 0,
         "points": 20,
-        "form": "LLDDW"
+        "form": "MMBBG"
       },
       {
         "rank": 13,
@@ -499,7 +501,7 @@
         "goals_against": 21,
         "goal_diff": -4,
         "points": 18,
-        "form": "WDDDW"
+        "form": "GBBBG"
       },
       {
         "rank": 14,
@@ -515,7 +517,7 @@
         "goals_against": 23,
         "goal_diff": -5,
         "points": 18,
-        "form": "LLDLD"
+        "form": "MMBMB"
       },
       {
         "rank": 15,
@@ -531,7 +533,7 @@
         "goals_against": 34,
         "goal_diff": -17,
         "points": 16,
-        "form": "DLLWL"
+        "form": "BMMGM"
       },
       {
         "rank": 16,
@@ -547,7 +549,7 @@
         "goals_against": 25,
         "goal_diff": -11,
         "points": 14,
-        "form": "DDWLL"
+        "form": "BBGMM"
       },
       {
         "rank": 17,
@@ -563,7 +565,7 @@
         "goals_against": 23,
         "goal_diff": -8,
         "points": 13,
-        "form": "LLDDL"
+        "form": "MMBBM"
       },
       {
         "rank": 18,
@@ -579,7 +581,7 @@
         "goals_against": 38,
         "goal_diff": -16,
         "points": 12,
-        "form": "DWDLL"
+        "form": "BGBMM"
       },
       {
         "rank": 19,
@@ -595,7 +597,7 @@
         "goals_against": 35,
         "goal_diff": -17,
         "points": 12,
-        "form": "LLLLD"
+        "form": "MMMMB"
       },
       {
         "rank": 20,
@@ -611,7 +613,7 @@
         "goals_against": 35,
         "goal_diff": -14,
         "points": 11,
-        "form": "LLWLL"
+        "form": "MMGMM"
       }
     ],
     "140": [
@@ -629,7 +631,7 @@
         "goals_against": 18,
         "goal_diff": 53,
         "points": 51,
-        "form": "WWWWW"
+        "form": "GGGGG"
       },
       {
         "rank": 2,
@@ -645,7 +647,7 @@
         "goals_against": 14,
         "goal_diff": 33,
         "points": 43,
-        "form": "WWDWL"
+        "form": "GGBGM"
       },
       {
         "rank": 3,
@@ -661,7 +663,7 @@
         "goals_against": 22,
         "goal_diff": 17,
         "points": 38,
-        "form": "WDLLW"
+        "form": "GBMMG"
       },
       {
         "rank": 4,
@@ -677,7 +679,7 @@
         "goals_against": 25,
         "goal_diff": 4,
         "points": 31,
-        "form": "LDWLD"
+        "form": "MBGMB"
       },
       {
         "rank": 5,
@@ -693,7 +695,7 @@
         "goals_against": 23,
         "goal_diff": 9,
         "points": 29,
-        "form": "WDWWD"
+        "form": "GBGGB"
       },
       {
         "rank": 6,
@@ -709,7 +711,7 @@
         "goals_against": 18,
         "goal_diff": 10,
         "points": 27,
-        "form": "WDWDW"
+        "form": "GBGBG"
       },
       {
         "rank": 7,
@@ -725,7 +727,7 @@
         "goals_against": 21,
         "goal_diff": 8,
         "points": 27,
-        "form": "WWWWL"
+        "form": "GGGGM"
       },
       {
         "rank": 8,
@@ -741,7 +743,7 @@
         "goals_against": 37,
         "goal_diff": -9,
         "points": 25,
-        "form": "LWLLL"
+        "form": "MGMMM"
       },
       {
         "rank": 9,
@@ -757,7 +759,7 @@
         "goals_against": 24,
         "goal_diff": 3,
         "points": 24,
-        "form": "WDDWW"
+        "form": "GBBGG"
       },
       {
         "rank": 10,
@@ -773,7 +775,7 @@
         "goals_against": 17,
         "goal_diff": 2,
         "points": 21,
-        "form": "WDDDW"
+        "form": "GBBBG"
       },
       {
         "rank": 11,
@@ -789,7 +791,7 @@
         "goals_against": 32,
         "goal_diff": -11,
         "points": 21,
-        "form": "WLLWW"
+        "form": "GMMGG"
       },
       {
         "rank": 12,
@@ -805,7 +807,7 @@
         "goals_against": 40,
         "goal_diff": -15,
         "points": 21,
-        "form": "LDLWW"
+        "form": "MBMGG"
       },
       {
         "rank": 13,
@@ -821,7 +823,7 @@
         "goals_against": 27,
         "goal_diff": -7,
         "points": 19,
-        "form": "LDWLL"
+        "form": "MBGMM"
       },
       {
         "rank": 14,
@@ -837,7 +839,7 @@
         "goals_against": 32,
         "goal_diff": -15,
         "points": 19,
-        "form": "LLWDW"
+        "form": "MMGBG"
       },
       {
         "rank": 15,
@@ -853,7 +855,7 @@
         "goals_against": 25,
         "goal_diff": -10,
         "points": 17,
-        "form": "LDWDW"
+        "form": "MBGBG"
       },
       {
         "rank": 16,
@@ -869,7 +871,7 @@
         "goals_against": 26,
         "goal_diff": -17,
         "points": 16,
-        "form": "WLLDL"
+        "form": "GMMBM"
       },
       {
         "rank": 17,
@@ -885,7 +887,7 @@
         "goals_against": 21,
         "goal_diff": -7,
         "points": 14,
-        "form": "LDLLL"
+        "form": "MBMMM"
       },
       {
         "rank": 18,
@@ -901,7 +903,7 @@
         "goals_against": 31,
         "goal_diff": -9,
         "points": 13,
-        "form": "LDLLD"
+        "form": "MBMMB"
       },
       {
         "rank": 19,
@@ -917,7 +919,7 @@
         "goals_against": 28,
         "goal_diff": -11,
         "points": 12,
-        "form": "LDLLD"
+        "form": "MBMMB"
       },
       {
         "rank": 20,
@@ -933,7 +935,7 @@
         "goals_against": 43,
         "goal_diff": -28,
         "points": 5,
-        "form": "LLLLL"
+        "form": "MMMMM"
       }
     ],
     "135": [
@@ -951,7 +953,7 @@
         "goals_against": 15,
         "goal_diff": 25,
         "points": 42,
-        "form": "WWDWW"
+        "form": "GGBGG"
       },
       {
         "rank": 2,
@@ -967,7 +969,7 @@
         "goals_against": 25,
         "goal_diff": 23,
         "points": 37,
-        "form": "WDDWD"
+        "form": "GBBGB"
       },
       {
         "rank": 3,
@@ -983,7 +985,7 @@
         "goals_against": 16,
         "goal_diff": 16,
         "points": 35,
-        "form": "DDWWW"
+        "form": "BBGGG"
       },
       {
         "rank": 4,
@@ -999,7 +1001,7 @@
         "goals_against": 17,
         "goal_diff": 24,
         "points": 33,
-        "form": "LLLWW"
+        "form": "MMMGG"
       },
       {
         "rank": 5,
@@ -1015,7 +1017,7 @@
         "goals_against": 14,
         "goal_diff": 12,
         "points": 33,
-        "form": "DWLWW"
+        "form": "BGMGG"
       },
       {
         "rank": 6,
@@ -1031,7 +1033,7 @@
         "goals_against": 17,
         "goal_diff": 10,
         "points": 27,
-        "form": "WLWLW"
+        "form": "GMGMG"
       },
       {
         "rank": 7,
@@ -1047,7 +1049,7 @@
         "goals_against": 32,
         "goal_diff": 5,
         "points": 27,
-        "form": "LWDWL"
+        "form": "MGBGM"
       },
       {
         "rank": 8,
@@ -1063,7 +1065,7 @@
         "goals_against": 18,
         "goal_diff": 4,
         "points": 25,
-        "form": "WLWDD"
+        "form": "GMGBB"
       },
       {
         "rank": 9,
@@ -1079,7 +1081,7 @@
         "goals_against": 29,
         "goal_diff": 1,
         "points": 23,
-        "form": "DWDWD"
+        "form": "BGBGB"
       },
       {
         "rank": 10,
@@ -1095,7 +1097,7 @@
         "goals_against": 18,
         "goal_diff": 4,
         "points": 21,
-        "form": "DDLDW"
+        "form": "BBMBG"
       },
       {
         "rank": 11,
@@ -1111,7 +1113,7 @@
         "goals_against": 25,
         "goal_diff": -3,
         "points": 19,
-        "form": "WDDLL"
+        "form": "GBBMM"
       },
       {
         "rank": 12,
@@ -1127,7 +1129,7 @@
         "goals_against": 31,
         "goal_diff": -5,
         "points": 19,
-        "form": "WWWLW"
+        "form": "GGGMG"
       },
       {
         "rank": 13,
@@ -1143,7 +1145,7 @@
         "goals_against": 22,
         "goal_diff": -11,
         "points": 17,
-        "form": "LDLLL"
+        "form": "MBMMM"
       },
       {
         "rank": 14,
@@ -1159,7 +1161,7 @@
         "goals_against": 27,
         "goal_diff": -12,
         "points": 17,
-        "form": "LLDLW"
+        "form": "MMBMG"
       },
       {
         "rank": 15,
@@ -1175,7 +1177,7 @@
         "goals_against": 34,
         "goal_diff": -12,
         "points": 15,
-        "form": "WWLDL"
+        "form": "GGMBM"
       },
       {
         "rank": 16,
@@ -1191,7 +1193,7 @@
         "goals_against": 33,
         "goal_diff": -18,
         "points": 13,
-        "form": "LLWLL"
+        "form": "MMGMM"
       },
       {
         "rank": 17,
@@ -1207,7 +1209,7 @@
         "goals_against": 34,
         "goal_diff": -13,
         "points": 12,
-        "form": "LLWLL"
+        "form": "MMGMM"
       },
       {
         "rank": 18,
@@ -1223,7 +1225,7 @@
         "goals_against": 33,
         "goal_diff": -15,
         "points": 12,
-        "form": "WLLWD"
+        "form": "GMMGB"
       },
       {
         "rank": 19,
@@ -1239,7 +1241,7 @@
         "goals_against": 28,
         "goal_diff": -17,
         "points": 11,
-        "form": "LDWDL"
+        "form": "MBGBM"
       },
       {
         "rank": 20,
@@ -1255,7 +1257,7 @@
         "goals_against": 30,
         "goal_diff": -18,
         "points": 11,
-        "form": "LWLLL"
+        "form": "MGMMM"
       }
     ],
     "78": [
@@ -1273,7 +1275,7 @@
         "goals_against": 20,
         "goal_diff": 16,
         "points": 31,
-        "form": "WWWWW"
+        "form": "GGGGG"
       },
       {
         "rank": 2,
@@ -1289,7 +1291,7 @@
         "goals_against": 15,
         "goal_diff": 15,
         "points": 30,
-        "form": "WWDDW"
+        "form": "GGBBG"
       },
       {
         "rank": 3,
@@ -1305,7 +1307,7 @@
         "goals_against": 13,
         "goal_diff": 10,
         "points": 30,
-        "form": "LWWLW"
+        "form": "MGGMG"
       },
       {
         "rank": 4,
@@ -1321,7 +1323,7 @@
         "goals_against": 13,
         "goal_diff": 21,
         "points": 29,
-        "form": "WLWDD"
+        "form": "GMGBB"
       },
       {
         "rank": 5,
@@ -1337,7 +1339,7 @@
         "goals_against": 23,
         "goal_diff": 15,
         "points": 25,
-        "form": "WLLDW"
+        "form": "GMMBG"
       },
       {
         "rank": 6,
@@ -1353,7 +1355,7 @@
         "goals_against": 27,
         "goal_diff": 7,
         "points": 21,
-        "form": "WLWWW"
+        "form": "GMGGG"
       },
       {
         "rank": 7,
@@ -1369,7 +1371,7 @@
         "goals_against": 28,
         "goal_diff": -1,
         "points": 20,
-        "form": "DWWLL"
+        "form": "BGGMM"
       },
       {
         "rank": 8,
@@ -1385,7 +1387,7 @@
         "goals_against": 29,
         "goal_diff": -6,
         "points": 20,
-        "form": "LDWDW"
+        "form": "MBGBG"
       },
       {
         "rank": 9,
@@ -1401,7 +1403,7 @@
         "goals_against": 25,
         "goal_diff": 0,
         "points": 19,
-        "form": "WWDLL"
+        "form": "GGBMM"
       },
       {
         "rank": 10,
@@ -1417,7 +1419,7 @@
         "goals_against": 25,
         "goal_diff": 0,
         "points": 19,
-        "form": "LLLDW"
+        "form": "MMMBG"
       },
       {
         "rank": 11,
@@ -1433,7 +1435,7 @@
         "goals_against": 20,
         "goal_diff": 2,
         "points": 17,
-        "form": "DWLWD"
+        "form": "BGMGB"
       },
       {
         "rank": 12,
@@ -1449,7 +1451,7 @@
         "goals_against": 30,
         "goal_diff": -3,
         "points": 17,
-        "form": "DLWWL"
+        "form": "BMGGM"
       },
       {
         "rank": 13,
@@ -1465,7 +1467,7 @@
         "goals_against": 25,
         "goal_diff": -3,
         "points": 17,
-        "form": "LWLDD"
+        "form": "MGMBB"
       },
       {
         "rank": 14,
@@ -1481,7 +1483,7 @@
         "goals_against": 29,
         "goal_diff": -15,
         "points": 17,
-        "form": "DLWDL"
+        "form": "BMGBM"
       },
       {
         "rank": 15,
@@ -1497,7 +1499,7 @@
         "goals_against": 24,
         "goal_diff": -5,
         "points": 13,
-        "form": "LLLWL"
+        "form": "MMMGM"
       },
       {
         "rank": 16,
@@ -1513,7 +1515,7 @@
         "goals_against": 22,
         "goal_diff": -11,
         "points": 13,
-        "form": "WWLLD"
+        "form": "GGMMB"
       },
       {
         "rank": 17,
@@ -1529,7 +1531,7 @@
         "goals_against": 37,
         "goal_diff": -25,
         "points": 7,
-        "form": "LLLLL"
+        "form": "MMMMM"
       },
       {
         "rank": 18,
@@ -1545,7 +1547,7 @@
         "goals_against": 36,
         "goal_diff": -17,
         "points": 6,
-        "form": "LDLDL"
+        "form": "MBMBM"
       }
     ],
     "61": [
@@ -1563,7 +1565,7 @@
         "goals_against": 12,
         "goal_diff": 19,
         "points": 35,
-        "form": "WWWWW"
+        "form": "GGGGG"
       },
       {
         "rank": 2,
@@ -1579,7 +1581,7 @@
         "goals_against": 18,
         "goal_diff": 11,
         "points": 27,
-        "form": "WWWLW"
+        "form": "GGGMG"
       },
       {
         "rank": 3,
@@ -1595,7 +1597,7 @@
         "goals_against": 13,
         "goal_diff": 8,
         "points": 24,
-        "form": "LDLWW"
+        "form": "MBMGG"
       },
       {
         "rank": 4,
@@ -1611,7 +1613,7 @@
         "goals_against": 15,
         "goal_diff": 5,
         "points": 23,
-        "form": "LWLWL"
+        "form": "MGMGM"
       },
       {
         "rank": 5,
@@ -1627,7 +1629,7 @@
         "goals_against": 18,
         "goal_diff": 3,
         "points": 23,
-        "form": "LWWDD"
+        "form": "MGGBB"
       },
       {
         "rank": 6,
@@ -1643,7 +1645,7 @@
         "goals_against": 30,
         "goal_diff": 2,
         "points": 23,
-        "form": "WWLDL"
+        "form": "GGMBM"
       },
       {
         "rank": 7,
@@ -1659,7 +1661,7 @@
         "goals_against": 13,
         "goal_diff": 3,
         "points": 22,
-        "form": "LDLLW"
+        "form": "MBMMG"
       },
       {
         "rank": 8,
@@ -1675,7 +1677,7 @@
         "goals_against": 11,
         "goal_diff": 3,
         "points": 22,
-        "form": "WWLDW"
+        "form": "GGMBG"
       },
       {
         "rank": 9,
@@ -1691,7 +1693,7 @@
         "goals_against": 17,
         "goal_diff": 6,
         "points": 21,
-        "form": "LLWWW"
+        "form": "MMGGG"
       },
       {
         "rank": 10,
@@ -1707,7 +1709,7 @@
         "goals_against": 20,
         "goal_diff": 5,
         "points": 20,
-        "form": "WLWDL"
+        "form": "GMGBM"
       },
       {
         "rank": 11,
@@ -1723,7 +1725,7 @@
         "goals_against": 19,
         "goal_diff": 3,
         "points": 20,
-        "form": "LLWLW"
+        "form": "MMGMG"
       },
       {
         "rank": 12,
@@ -1739,7 +1741,7 @@
         "goals_against": 20,
         "goal_diff": 0,
         "points": 18,
-        "form": "DLWDW"
+        "form": "BMGBG"
       },
       {
         "rank": 13,
@@ -1755,7 +1757,7 @@
         "goals_against": 24,
         "goal_diff": -7,
         "points": 15,
-        "form": "LDWWD"
+        "form": "MBGGB"
       },
       {
         "rank": 14,
@@ -1771,7 +1773,7 @@
         "goals_against": 24,
         "goal_diff": -11,
         "points": 14,
-        "form": "WLLWL"
+        "form": "GMMGM"
       },
       {
         "rank": 15,
@@ -1787,7 +1789,7 @@
         "goals_against": 27,
         "goal_diff": -6,
         "points": 13,
-        "form": "LLWLL"
+        "form": "MMGMM"
       },
       {
         "rank": 16,
@@ -1803,7 +1805,7 @@
         "goals_against": 29,
         "goal_diff": -13,
         "points": 13,
-        "form": "DDLDL"
+        "form": "BBMBM"
       },
       {
         "rank": 17,
@@ -1819,7 +1821,7 @@
         "goals_against": 30,
         "goal_diff": -17,
         "points": 11,
-        "form": "WLLLL"
+        "form": "GMMMM"
       },
       {
         "rank": 18,
@@ -1835,7 +1837,7 @@
         "goals_against": 28,
         "goal_diff": -14,
         "points": 8,
-        "form": "WWLLL"
+        "form": "GGMMM"
       }
     ],
     "2": [
@@ -1853,7 +1855,7 @@
         "goals_against": 10,
         "goal_diff": 12,
         "points": 18,
-        "form": "WWWWW"
+        "form": "GGGGG"
       },
       {
         "rank": 2,
@@ -1869,7 +1871,7 @@
         "goals_against": 8,
         "goal_diff": 12,
         "points": 15,
-        "form": "WWWLW"
+        "form": "GGGMG"
       },
       {
         "rank": 3,
@@ -1885,7 +1887,7 @@
         "goals_against": 8,
         "goal_diff": 15,
         "points": 14,
-        "form": "DDWWW"
+        "form": "BBGGG"
       },
       {
         "rank": 4,
@@ -1901,7 +1903,7 @@
         "goals_against": 6,
         "goal_diff": 14,
         "points": 13,
-        "form": "DWWWL"
+        "form": "BGGGM"
       },
       {
         "rank": 5,
@@ -1917,7 +1919,7 @@
         "goals_against": 6,
         "goal_diff": 4,
         "points": 13,
-        "form": "DWLWW"
+        "form": "BGMGG"
       },
       {
         "rank": 6,
@@ -1933,7 +1935,7 @@
         "goals_against": 7,
         "goal_diff": 3,
         "points": 13,
-        "form": "WDWWL"
+        "form": "GBGGM"
       },
       {
         "rank": 7,
@@ -1949,7 +1951,7 @@
         "goals_against": 12,
         "goal_diff": 6,
         "points": 12,
-        "form": "LWLWW"
+        "form": "MGMGG"
       },
       {
         "rank": 8,
@@ -1965,7 +1967,7 @@
         "goals_against": 6,
         "goal_diff": 4,
         "points": 11,
-        "form": "DDWLW"
+        "form": "BBGMG"
       },
       {
         "rank": 9,
@@ -1981,7 +1983,7 @@
         "goals_against": 8,
         "goal_diff": 3,
         "points": 11,
-        "form": "LDWDW"
+        "form": "MBGBG"
       },
       {
         "rank": 10,
@@ -1997,7 +1999,7 @@
         "goals_against": 8,
         "goal_diff": 5,
         "points": 10,
-        "form": "DLLWW"
+        "form": "BMMGG"
       },
       {
         "rank": 11,
@@ -2013,7 +2015,7 @@
         "goals_against": 11,
         "goal_diff": 4,
         "points": 10,
-        "form": "LDWWL"
+        "form": "MBGGM"
       },
       {
         "rank": 12,
@@ -2029,7 +2031,7 @@
         "goals_against": 12,
         "goal_diff": 0,
         "points": 10,
-        "form": "DWWWL"
+        "form": "BGGGM"
       },
       {
         "rank": 13,
@@ -2045,7 +2047,7 @@
         "goals_against": 8,
         "goal_diff": 3,
         "points": 9,
-        "form": "LWWWL"
+        "form": "MGGGM"
       },
       {
         "rank": 14,
@@ -2061,7 +2063,7 @@
         "goals_against": 8,
         "goal_diff": 1,
         "points": 9,
-        "form": "WWWLL"
+        "form": "GGGMM"
       },
       {
         "rank": 15,
@@ -2077,7 +2079,7 @@
         "goals_against": 12,
         "goal_diff": 0,
         "points": 9,
-        "form": "LLWWW"
+        "form": "MMGGG"
       },
       {
         "rank": 16,
@@ -2093,7 +2095,7 @@
         "goals_against": 16,
         "goal_diff": -3,
         "points": 9,
-        "form": "WWLLW"
+        "form": "GGMMG"
       },
       {
         "rank": 17,
@@ -2109,7 +2111,7 @@
         "goals_against": 13,
         "goal_diff": -4,
         "points": 9,
-        "form": "DWWDL"
+        "form": "BGGBM"
       },
       {
         "rank": 18,
@@ -2125,7 +2127,7 @@
         "goals_against": 12,
         "goal_diff": 4,
         "points": 8,
-        "form": "LLWDD"
+        "form": "MMGBB"
       },
       {
         "rank": 19,
@@ -2141,7 +2143,7 @@
         "goals_against": 6,
         "goal_diff": 1,
         "points": 8,
-        "form": "DWLDW"
+        "form": "BGMBG"
       },
       {
         "rank": 20,
@@ -2157,7 +2159,7 @@
         "goals_against": 11,
         "goal_diff": 0,
         "points": 8,
-        "form": "DDWLL"
+        "form": "BBGMM"
       },
       {
         "rank": 21,
@@ -2173,7 +2175,7 @@
         "goals_against": 5,
         "goal_diff": 2,
         "points": 7,
-        "form": "WLLLW"
+        "form": "GMMMG"
       },
       {
         "rank": 22,
@@ -2189,7 +2191,7 @@
         "goals_against": 12,
         "goal_diff": 0,
         "points": 7,
-        "form": "DLWWL"
+        "form": "BMGGM"
       },
       {
         "rank": 23,
@@ -2205,7 +2207,7 @@
         "goals_against": 7,
         "goal_diff": 0,
         "points": 7,
-        "form": "LLLDW"
+        "form": "MMMBG"
       },
       {
         "rank": 24,
@@ -2221,7 +2223,7 @@
         "goals_against": 14,
         "goal_diff": -2,
         "points": 7,
-        "form": "WLWLD"
+        "form": "GMGMB"
       },
       {
         "rank": 25,
@@ -2237,7 +2239,7 @@
         "goals_against": 14,
         "goal_diff": -4,
         "points": 7,
-        "form": "WDLWL"
+        "form": "GBMGM"
       },
       {
         "rank": 26,
@@ -2253,7 +2255,7 @@
         "goals_against": 13,
         "goal_diff": -4,
         "points": 7,
-        "form": "DWLLW"
+        "form": "BGMMG"
       },
       {
         "rank": 27,
@@ -2269,7 +2271,7 @@
         "goals_against": 11,
         "goal_diff": -4,
         "points": 7,
-        "form": "WWDLL"
+        "form": "GGBMM"
       },
       {
         "rank": 28,
@@ -2285,7 +2287,7 @@
         "goals_against": 13,
         "goal_diff": -8,
         "points": 7,
-        "form": "LWDLW"
+        "form": "MGBMG"
       },
       {
         "rank": 29,
@@ -2301,7 +2303,7 @@
         "goals_against": 10,
         "goal_diff": 2,
         "points": 6,
-        "form": "DDLWL"
+        "form": "BBMGM"
       },
       {
         "rank": 30,
@@ -2317,7 +2319,7 @@
         "goals_against": 19,
         "goal_diff": -10,
         "points": 6,
-        "form": "WLLLL"
+        "form": "GMMMM"
       },
       {
         "rank": 31,
@@ -2333,7 +2335,7 @@
         "goals_against": 10,
         "goal_diff": -5,
         "points": 5,
-        "form": "DLLWL"
+        "form": "BMMGM"
       },
       {
         "rank": 32,
@@ -2349,7 +2351,7 @@
         "goals_against": 13,
         "goal_diff": -3,
         "points": 4,
-        "form": "WLLDL"
+        "form": "GMMBM"
       },
       {
         "rank": 33,
@@ -2365,7 +2367,7 @@
         "goals_against": 15,
         "goal_diff": -7,
         "points": 4,
-        "form": "DLLLL"
+        "form": "BMMMM"
       },
       {
         "rank": 34,
@@ -2381,7 +2383,7 @@
         "goals_against": 15,
         "goal_diff": -9,
         "points": 3,
-        "form": "LLLLW"
+        "form": "MMMMG"
       },
       {
         "rank": 35,
@@ -2397,7 +2399,7 @@
         "goals_against": 18,
         "goal_diff": -11,
         "points": 3,
-        "form": "LLLLW"
+        "form": "MMMMG"
       },
       {
         "rank": 36,
@@ -2413,7 +2415,7 @@
         "goals_against": 22,
         "goal_diff": -21,
         "points": 0,
-        "form": "LLLLL"
+        "form": "MMMMM"
       }
     ],
     "3": [
@@ -2431,7 +2433,7 @@
         "goals_against": 6,
         "goal_diff": 14,
         "points": 16,
-        "form": "WWWDW"
+        "form": "GGGBG"
       },
       {
         "rank": 2,
@@ -2447,7 +2449,7 @@
         "goals_against": 1,
         "goal_diff": 13,
         "points": 15,
-        "form": "WWLWW"
+        "form": "GGMGG"
       },
       {
         "rank": 3,
@@ -2463,7 +2465,7 @@
         "goals_against": 8,
         "goal_diff": 11,
         "points": 15,
-        "form": "WLWWW"
+        "form": "GMGGG"
       },
       {
         "rank": 4,
@@ -2479,7 +2481,7 @@
         "goals_against": 6,
         "goal_diff": 9,
         "points": 15,
-        "form": "LWWWW"
+        "form": "MGGGG"
       },
       {
         "rank": 5,
@@ -2495,7 +2497,7 @@
         "goals_against": 5,
         "goal_diff": 7,
         "points": 13,
-        "form": "LDWWW"
+        "form": "MBGGG"
       },
       {
         "rank": 6,
@@ -2511,7 +2513,7 @@
         "goals_against": 12,
         "goal_diff": 2,
         "points": 13,
-        "form": "WWWWD"
+        "form": "GGGGB"
       },
       {
         "rank": 7,
@@ -2527,7 +2529,7 @@
         "goals_against": 6,
         "goal_diff": 8,
         "points": 12,
-        "form": "DDWWD"
+        "form": "BBGGB"
       },
       {
         "rank": 8,
@@ -2543,7 +2545,7 @@
         "goals_against": 6,
         "goal_diff": 6,
         "points": 12,
-        "form": "WWLWW"
+        "form": "GGMGG"
       },
       {
         "rank": 9,
@@ -2559,7 +2561,7 @@
         "goals_against": 6,
         "goal_diff": 1,
         "points": 11,
-        "form": "DLDWW"
+        "form": "BMBGG"
       },
       {
         "rank": 10,
@@ -2575,7 +2577,7 @@
         "goals_against": 8,
         "goal_diff": 5,
         "points": 10,
-        "form": "WWDWL"
+        "form": "GGBGM"
       },
       {
         "rank": 11,
@@ -2591,7 +2593,7 @@
         "goals_against": 13,
         "goal_diff": 0,
         "points": 10,
-        "form": "LWLDW"
+        "form": "MGMBG"
       },
       {
         "rank": 12,
@@ -2607,7 +2609,7 @@
         "goals_against": 8,
         "goal_diff": -2,
         "points": 10,
-        "form": "WWLDL"
+        "form": "GGMBM"
       },
       {
         "rank": 13,
@@ -2623,7 +2625,7 @@
         "goals_against": 9,
         "goal_diff": 4,
         "points": 9,
-        "form": "DWDDL"
+        "form": "BGBBM"
       },
       {
         "rank": 14,
@@ -2639,7 +2641,7 @@
         "goals_against": 9,
         "goal_diff": 2,
         "points": 9,
-        "form": "WWLLW"
+        "form": "GGMMG"
       },
       {
         "rank": 15,
@@ -2655,7 +2657,7 @@
         "goals_against": 8,
         "goal_diff": 2,
         "points": 9,
-        "form": "LWWWL"
+        "form": "MGGGM"
       },
       {
         "rank": 16,
@@ -2671,7 +2673,7 @@
         "goals_against": 9,
         "goal_diff": 1,
         "points": 9,
-        "form": "WWWLL"
+        "form": "GGGMM"
       },
       {
         "rank": 17,
@@ -2687,7 +2689,7 @@
         "goals_against": 7,
         "goal_diff": 0,
         "points": 9,
-        "form": "WLDDW"
+        "form": "GMBBG"
       },
       {
         "rank": 18,
@@ -2703,7 +2705,7 @@
         "goals_against": 9,
         "goal_diff": -1,
         "points": 9,
-        "form": "DDDLW"
+        "form": "BBBMG"
       },
       {
         "rank": 19,
@@ -2719,7 +2721,7 @@
         "goals_against": 14,
         "goal_diff": -3,
         "points": 9,
-        "form": "WWWLL"
+        "form": "GGGMM"
       },
       {
         "rank": 20,
@@ -2735,7 +2737,7 @@
         "goals_against": 8,
         "goal_diff": 5,
         "points": 8,
-        "form": "WLDWD"
+        "form": "GMBGB"
       },
       {
         "rank": 21,
@@ -2751,7 +2753,7 @@
         "goals_against": 7,
         "goal_diff": 0,
         "points": 8,
-        "form": "DLWWD"
+        "form": "BMGGB"
       },
       {
         "rank": 22,
@@ -2767,7 +2769,7 @@
         "goals_against": 8,
         "goal_diff": -3,
         "points": 8,
-        "form": "LDLDW"
+        "form": "MBMBG"
       },
       {
         "rank": 23,
@@ -2783,7 +2785,7 @@
         "goals_against": 8,
         "goal_diff": -2,
         "points": 7,
-        "form": "LLWLW"
+        "form": "MMGMG"
       },
       {
         "rank": 24,
@@ -2799,7 +2801,7 @@
         "goals_against": 7,
         "goal_diff": -3,
         "points": 7,
-        "form": "DWWLL"
+        "form": "BGGMM"
       },
       {
         "rank": 25,
@@ -2815,7 +2817,7 @@
         "goals_against": 14,
         "goal_diff": -4,
         "points": 6,
-        "form": "LLWLL"
+        "form": "MMGMM"
       },
       {
         "rank": 26,
@@ -2831,7 +2833,7 @@
         "goals_against": 10,
         "goal_diff": -4,
         "points": 6,
-        "form": "DDWDL"
+        "form": "BBGBM"
       },
       {
         "rank": 27,
@@ -2847,7 +2849,7 @@
         "goals_against": 14,
         "goal_diff": -5,
         "points": 6,
-        "form": "LLLLW"
+        "form": "MMMMG"
       },
       {
         "rank": 28,
@@ -2863,7 +2865,7 @@
         "goals_against": 13,
         "goal_diff": -6,
         "points": 6,
-        "form": "LLWLL"
+        "form": "MMGMM"
       },
       {
         "rank": 29,
@@ -2879,7 +2881,7 @@
         "goals_against": 10,
         "goal_diff": -3,
         "points": 5,
-        "form": "DDLLW"
+        "form": "BBMMG"
       },
       {
         "rank": 30,
@@ -2895,7 +2897,7 @@
         "goals_against": 15,
         "goal_diff": -9,
         "points": 5,
-        "form": "WDLDL"
+        "form": "GBMBM"
       },
       {
         "rank": 31,
@@ -2911,7 +2913,7 @@
         "goals_against": 11,
         "goal_diff": -3,
         "points": 4,
-        "form": "LLLLD"
+        "form": "MMMMB"
       },
       {
         "rank": 32,
@@ -2927,7 +2929,7 @@
         "goals_against": 9,
         "goal_diff": -3,
         "points": 4,
-        "form": "DLLWL"
+        "form": "BMMGM"
       },
       {
         "rank": 33,
@@ -2943,7 +2945,7 @@
         "goals_against": 10,
         "goal_diff": -6,
         "points": 4,
-        "form": "LLLWL"
+        "form": "MMMGM"
       },
       {
         "rank": 34,
@@ -2959,7 +2961,7 @@
         "goals_against": 13,
         "goal_diff": -8,
         "points": 3,
-        "form": "DDLLD"
+        "form": "BBMMB"
       },
       {
         "rank": 35,
@@ -2975,7 +2977,7 @@
         "goals_against": 15,
         "goal_diff": -12,
         "points": 1,
-        "form": "LLLLL"
+        "form": "MMMMM"
       },
       {
         "rank": 36,
@@ -2991,7 +2993,7 @@
         "goals_against": 19,
         "goal_diff": -13,
         "points": 0,
-        "form": "LLLLL"
+        "form": "MMMMM"
       }
     ]
   }
