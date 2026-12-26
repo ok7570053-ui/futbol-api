@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-26T20:05:33.480925+00:00",
-  "generatedAt": "2026-12-26T20:05:33.480925+00:00",
-  "generated_at": "2026-12-26T20:05:33.480925+00:00",
-  "updated_at": "2026-12-26T20:05:33.480925+00:00",
+  "updatedAt": "2026-12-26T20:44:24.179352+00:00",
+  "generatedAt": "2026-12-26T20:44:24.179352+00:00",
+  "generated_at": "2026-12-26T20:44:24.179352+00:00",
+  "updated_at": "2026-12-26T20:44:24.179352+00:00",
   "season": 2026,
   "leagues": {
     "203": [
@@ -393,15 +393,15 @@
         "team_name": "Liverpool",
         "norm_team": "liverpool",
         "logo": "https://media.api-sports.io/football/teams/40.png",
-        "played": 16,
+        "played": 17,
         "win": 8,
-        "draw": 5,
+        "draw": 6,
         "lose": 3,
-        "goals_for": 23,
-        "goals_against": 16,
+        "goals_for": 24,
+        "goals_against": 17,
         "goal_diff": 7,
-        "points": 29,
-        "form": "GBMGB",
+        "points": 30,
+        "form": "BGBMG",
         "season": 2026
       },
       {
@@ -461,6 +461,24 @@
       {
         "rank": 8,
         "group": "Premier League",
+        "team_id": 64,
+        "team_name": "Hull City",
+        "norm_team": "hull city",
+        "logo": "https://media.api-sports.io/football/teams/64.png",
+        "played": 17,
+        "win": 6,
+        "draw": 7,
+        "lose": 4,
+        "goals_for": 23,
+        "goals_against": 17,
+        "goal_diff": 6,
+        "points": 25,
+        "form": "BMGGB",
+        "season": 2026
+      },
+      {
+        "rank": 9,
+        "group": "Premier League",
         "team_id": 34,
         "team_name": "Newcastle",
         "norm_team": "newcastle",
@@ -474,24 +492,6 @@
         "goal_diff": 4,
         "points": 25,
         "form": "GGMGG",
-        "season": 2026
-      },
-      {
-        "rank": 9,
-        "group": "Premier League",
-        "team_id": 64,
-        "team_name": "Hull City",
-        "norm_team": "hull city",
-        "logo": "https://media.api-sports.io/football/teams/64.png",
-        "played": 16,
-        "win": 6,
-        "draw": 6,
-        "lose": 4,
-        "goals_for": 22,
-        "goals_against": 16,
-        "goal_diff": 6,
-        "points": 24,
-        "form": "MGGBG",
         "season": 2026
       },
       {
@@ -3757,15 +3757,15 @@
         "team_name": "Liverpool",
         "norm_team": "liverpool",
         "logo": "https://media.api-sports.io/football/teams/40.png",
-        "played": 16,
+        "played": 17,
         "win": 8,
-        "draw": 5,
+        "draw": 6,
         "lose": 3,
-        "goals_for": 23,
-        "goals_against": 16,
+        "goals_for": 24,
+        "goals_against": 17,
         "goal_diff": 7,
-        "points": 29,
-        "form": "GBMGB",
+        "points": 30,
+        "form": "BGBMG",
         "season": 2026
       },
       {
@@ -3825,6 +3825,24 @@
       {
         "rank": 8,
         "group": "Premier League",
+        "team_id": 64,
+        "team_name": "Hull City",
+        "norm_team": "hull city",
+        "logo": "https://media.api-sports.io/football/teams/64.png",
+        "played": 17,
+        "win": 6,
+        "draw": 7,
+        "lose": 4,
+        "goals_for": 23,
+        "goals_against": 17,
+        "goal_diff": 6,
+        "points": 25,
+        "form": "BMGGB",
+        "season": 2026
+      },
+      {
+        "rank": 9,
+        "group": "Premier League",
         "team_id": 34,
         "team_name": "Newcastle",
         "norm_team": "newcastle",
@@ -3838,24 +3856,6 @@
         "goal_diff": 4,
         "points": 25,
         "form": "GGMGG",
-        "season": 2026
-      },
-      {
-        "rank": 9,
-        "group": "Premier League",
-        "team_id": 64,
-        "team_name": "Hull City",
-        "norm_team": "hull city",
-        "logo": "https://media.api-sports.io/football/teams/64.png",
-        "played": 16,
-        "win": 6,
-        "draw": 6,
-        "lose": 4,
-        "goals_for": 22,
-        "goals_against": 16,
-        "goal_diff": 6,
-        "points": 24,
-        "form": "MGGBG",
         "season": 2026
       },
       {
@@ -16653,14 +16653,14 @@
         "team_name": "Rangers",
         "norm_team": "rangers",
         "logo": "https://media.api-sports.io/football/teams/257.png",
-        "played": 18,
-        "win": 14,
+        "played": 19,
+        "win": 15,
         "draw": 3,
         "lose": 1,
-        "goals_for": 37,
-        "goals_against": 15,
-        "goal_diff": 22,
-        "points": 45,
+        "goals_for": 41,
+        "goals_against": 16,
+        "goal_diff": 25,
+        "points": 48,
         "form": "GGGGG",
         "season": 2026
       },
@@ -16851,15 +16851,15 @@
         "team_name": "Kilmarnock",
         "norm_team": "kilmarnock",
         "logo": "https://media.api-sports.io/football/teams/250.png",
-        "played": 19,
+        "played": 20,
         "win": 5,
         "draw": 3,
-        "lose": 11,
-        "goals_for": 24,
-        "goals_against": 38,
-        "goal_diff": -14,
+        "lose": 12,
+        "goals_for": 25,
+        "goals_against": 42,
+        "goal_diff": -17,
         "points": 18,
-        "form": "MGGMG",
+        "form": "MMGGM",
         "season": 2026
       }
     ],
@@ -16871,14 +16871,14 @@
         "team_name": "Rangers",
         "norm_team": "rangers",
         "logo": "https://media.api-sports.io/football/teams/257.png",
-        "played": 18,
-        "win": 14,
+        "played": 19,
+        "win": 15,
         "draw": 3,
         "lose": 1,
-        "goals_for": 37,
-        "goals_against": 15,
-        "goal_diff": 22,
-        "points": 45,
+        "goals_for": 41,
+        "goals_against": 16,
+        "goal_diff": 25,
+        "points": 48,
         "form": "GGGGG",
         "season": 2026
       },
@@ -17069,15 +17069,15 @@
         "team_name": "Kilmarnock",
         "norm_team": "kilmarnock",
         "logo": "https://media.api-sports.io/football/teams/250.png",
-        "played": 19,
+        "played": 20,
         "win": 5,
         "draw": 3,
-        "lose": 11,
-        "goals_for": 24,
-        "goals_against": 38,
-        "goal_diff": -14,
+        "lose": 12,
+        "goals_for": 25,
+        "goals_against": 42,
+        "goal_diff": -17,
         "points": 18,
-        "form": "MGGMG",
+        "form": "MMGGM",
         "season": 2026
       }
     ],
@@ -21005,15 +21005,15 @@
         "team_name": "Yacoub El Mansour",
         "norm_team": "yacoub el mansour",
         "logo": "https://media.api-sports.io/football/teams/25058.png",
-        "played": 13,
-        "win": 6,
+        "played": 14,
+        "win": 7,
         "draw": 3,
         "lose": 4,
-        "goals_for": 15,
-        "goals_against": 14,
-        "goal_diff": 1,
-        "points": 21,
-        "form": "MGBMM",
+        "goals_for": 17,
+        "goals_against": 15,
+        "goal_diff": 2,
+        "points": 24,
+        "form": "GMGBM",
         "season": 2026
       },
       {
@@ -21077,15 +21077,15 @@
         "team_name": "Olympique Safi",
         "norm_team": "olympique safi",
         "logo": "https://media.api-sports.io/football/teams/975.png",
-        "played": 13,
+        "played": 14,
         "win": 4,
         "draw": 6,
-        "lose": 3,
-        "goals_for": 12,
-        "goals_against": 11,
-        "goal_diff": 1,
+        "lose": 4,
+        "goals_for": 13,
+        "goals_against": 13,
+        "goal_diff": 0,
         "points": 18,
-        "form": "BBMGB",
+        "form": "MBBMG",
         "season": 2026
       },
       {
@@ -21295,15 +21295,15 @@
         "team_name": "Yacoub El Mansour",
         "norm_team": "yacoub el mansour",
         "logo": "https://media.api-sports.io/football/teams/25058.png",
-        "played": 13,
-        "win": 6,
+        "played": 14,
+        "win": 7,
         "draw": 3,
         "lose": 4,
-        "goals_for": 15,
-        "goals_against": 14,
-        "goal_diff": 1,
-        "points": 21,
-        "form": "MGBMM",
+        "goals_for": 17,
+        "goals_against": 15,
+        "goal_diff": 2,
+        "points": 24,
+        "form": "GMGBM",
         "season": 2026
       },
       {
@@ -21367,15 +21367,15 @@
         "team_name": "Olympique Safi",
         "norm_team": "olympique safi",
         "logo": "https://media.api-sports.io/football/teams/975.png",
-        "played": 13,
+        "played": 14,
         "win": 4,
         "draw": 6,
-        "lose": 3,
-        "goals_for": 12,
-        "goals_against": 11,
-        "goal_diff": 1,
+        "lose": 4,
+        "goals_for": 13,
+        "goals_against": 13,
+        "goal_diff": 0,
         "points": 18,
-        "form": "BBMGB",
+        "form": "MBBMG",
         "season": 2026
       },
       {
@@ -23973,168 +23973,168 @@
   "league_meta": {
     "203:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T20:05:26.780091+00:00",
-      "fetched_at": "2026-12-26T20:05:26.780315+00:00"
+      "attempted_at": "2026-12-26T20:44:19.376502+00:00",
+      "fetched_at": "2026-12-26T20:44:19.376742+00:00"
     },
     "39:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T20:05:26.992213+00:00",
-      "fetched_at": "2026-12-26T20:05:26.992358+00:00"
+      "attempted_at": "2026-12-26T20:44:19.540512+00:00",
+      "fetched_at": "2026-12-26T20:44:19.540679+00:00"
     },
     "140:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T20:05:27.196082+00:00",
-      "fetched_at": "2026-12-26T20:05:27.196216+00:00"
+      "attempted_at": "2026-12-26T20:44:19.672033+00:00",
+      "fetched_at": "2026-12-26T20:44:19.672199+00:00"
     },
     "135:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T20:05:27.407059+00:00",
-      "fetched_at": "2026-12-26T20:05:27.407174+00:00"
+      "attempted_at": "2026-12-26T20:44:19.825056+00:00",
+      "fetched_at": "2026-12-26T20:44:19.825220+00:00"
     },
     "78:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T20:05:27.630056+00:00",
-      "fetched_at": "2026-12-26T20:05:27.630198+00:00"
+      "attempted_at": "2026-12-26T20:44:19.988511+00:00",
+      "fetched_at": "2026-12-26T20:44:19.988686+00:00"
     },
     "61:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T20:05:27.843728+00:00",
-      "fetched_at": "2026-12-26T20:05:27.843842+00:00"
+      "attempted_at": "2026-12-26T20:44:20.126122+00:00",
+      "fetched_at": "2026-12-26T20:44:20.126283+00:00"
     },
     "2:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T20:05:28.056517+00:00",
-      "fetched_at": "2026-12-26T20:05:28.056728+00:00"
+      "attempted_at": "2026-12-26T20:44:20.277873+00:00",
+      "fetched_at": "2026-12-26T20:44:20.278151+00:00"
     },
     "3:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T20:05:28.266920+00:00",
-      "fetched_at": "2026-12-26T20:05:28.267150+00:00"
+      "attempted_at": "2026-12-26T20:44:20.435857+00:00",
+      "fetched_at": "2026-12-26T20:44:20.436154+00:00"
     },
     "40:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T20:05:28.474072+00:00",
-      "fetched_at": "2026-12-26T20:05:28.474223+00:00"
+      "attempted_at": "2026-12-26T20:44:20.583615+00:00",
+      "fetched_at": "2026-12-26T20:44:20.583819+00:00"
     },
     "41:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T20:05:28.676892+00:00",
-      "fetched_at": "2026-12-26T20:05:28.677047+00:00"
+      "attempted_at": "2026-12-26T20:44:20.722655+00:00",
+      "fetched_at": "2026-12-26T20:44:20.722939+00:00"
     },
     "42:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T20:05:28.871463+00:00",
-      "fetched_at": "2026-12-26T20:05:28.871616+00:00"
+      "attempted_at": "2026-12-26T20:44:20.884295+00:00",
+      "fetched_at": "2026-12-26T20:44:20.884486+00:00"
     },
     "43:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T20:05:29.075691+00:00",
-      "fetched_at": "2026-12-26T20:05:29.075853+00:00"
+      "attempted_at": "2026-12-26T20:44:21.028634+00:00",
+      "fetched_at": "2026-12-26T20:44:21.028831+00:00"
     },
     "50:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T20:05:29.292297+00:00",
-      "fetched_at": "2026-12-26T20:05:29.292487+00:00"
+      "attempted_at": "2026-12-26T20:44:21.179715+00:00",
+      "fetched_at": "2026-12-26T20:44:21.179920+00:00"
     },
     "51:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T20:05:29.502842+00:00",
-      "fetched_at": "2026-12-26T20:05:29.503000+00:00"
+      "attempted_at": "2026-12-26T20:44:21.323677+00:00",
+      "fetched_at": "2026-12-26T20:44:21.323883+00:00"
     },
     "59:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T20:05:29.708697+00:00",
-      "fetched_at": "2026-12-26T20:05:29.708851+00:00"
+      "attempted_at": "2026-12-26T20:44:21.472777+00:00",
+      "fetched_at": "2026-12-26T20:44:21.472979+00:00"
     },
     "60:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T20:05:29.930367+00:00",
-      "fetched_at": "2026-12-26T20:05:29.930534+00:00"
+      "attempted_at": "2026-12-26T20:44:21.622635+00:00",
+      "fetched_at": "2026-12-26T20:44:21.622820+00:00"
     },
     "110:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T20:05:30.127714+00:00",
-      "fetched_at": "2026-12-26T20:05:30.127844+00:00"
+      "attempted_at": "2026-12-26T20:44:21.782736+00:00",
+      "fetched_at": "2026-12-26T20:44:21.782897+00:00"
     },
     "111:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T20:05:30.331696+00:00",
-      "fetched_at": "2026-12-26T20:05:30.331885+00:00"
+      "attempted_at": "2026-12-26T20:44:21.936503+00:00",
+      "fetched_at": "2026-12-26T20:44:21.936743+00:00"
     },
     "136:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T20:05:30.539181+00:00",
-      "fetched_at": "2026-12-26T20:05:30.539327+00:00"
+      "attempted_at": "2026-12-26T20:44:22.081172+00:00",
+      "fetched_at": "2026-12-26T20:44:22.081359+00:00"
     },
     "144:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T20:05:30.748519+00:00",
-      "fetched_at": "2026-12-26T20:05:30.748670+00:00"
+      "attempted_at": "2026-12-26T20:44:22.222363+00:00",
+      "fetched_at": "2026-12-26T20:44:22.222534+00:00"
     },
     "179:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T20:05:30.977674+00:00",
-      "fetched_at": "2026-12-26T20:05:30.977784+00:00"
+      "attempted_at": "2026-12-26T20:44:22.377397+00:00",
+      "fetched_at": "2026-12-26T20:44:22.377534+00:00"
     },
     "180:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T20:05:31.190037+00:00",
-      "fetched_at": "2026-12-26T20:05:31.190130+00:00"
+      "attempted_at": "2026-12-26T20:44:22.526379+00:00",
+      "fetched_at": "2026-12-26T20:44:22.526490+00:00"
     },
     "183:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T20:05:31.391889+00:00",
-      "fetched_at": "2026-12-26T20:05:31.391983+00:00"
+      "attempted_at": "2026-12-26T20:44:22.680058+00:00",
+      "fetched_at": "2026-12-26T20:44:22.680170+00:00"
     },
     "184:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T20:05:31.608353+00:00",
-      "fetched_at": "2026-12-26T20:05:31.608483+00:00"
+      "attempted_at": "2026-12-26T20:44:22.818740+00:00",
+      "fetched_at": "2026-12-26T20:44:22.818851+00:00"
     },
     "186:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T20:05:31.812935+00:00",
-      "fetched_at": "2026-12-26T20:05:31.813056+00:00"
+      "attempted_at": "2026-12-26T20:44:22.978853+00:00",
+      "fetched_at": "2026-12-26T20:44:22.979018+00:00"
     },
     "187:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T20:05:32.019245+00:00",
-      "fetched_at": "2026-12-26T20:05:32.019455+00:00"
+      "attempted_at": "2026-12-26T20:44:23.121627+00:00",
+      "fetched_at": "2026-12-26T20:44:23.121845+00:00"
     },
     "188:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T20:05:32.226222+00:00",
-      "fetched_at": "2026-12-26T20:05:32.226350+00:00"
+      "attempted_at": "2026-12-26T20:44:23.280340+00:00",
+      "fetched_at": "2026-12-26T20:44:23.280501+00:00"
     },
     "200:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T20:05:32.433023+00:00",
-      "fetched_at": "2026-12-26T20:05:32.433172+00:00"
+      "attempted_at": "2026-12-26T20:44:23.429468+00:00",
+      "fetched_at": "2026-12-26T20:44:23.429629+00:00"
     },
     "201:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T20:05:32.633148+00:00",
-      "fetched_at": "2026-12-26T20:05:32.633295+00:00"
+      "attempted_at": "2026-12-26T20:44:23.576375+00:00",
+      "fetched_at": "2026-12-26T20:44:23.576541+00:00"
     },
     "202:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T20:05:32.831979+00:00",
-      "fetched_at": "2026-12-26T20:05:32.832118+00:00"
+      "attempted_at": "2026-12-26T20:44:23.725087+00:00",
+      "fetched_at": "2026-12-26T20:44:23.725253+00:00"
     },
     "274:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T20:05:33.050340+00:00",
-      "fetched_at": "2026-12-26T20:05:33.050515+00:00"
+      "attempted_at": "2026-12-26T20:44:23.875133+00:00",
+      "fetched_at": "2026-12-26T20:44:23.875296+00:00"
     },
     "288:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T20:05:33.253084+00:00",
-      "fetched_at": "2026-12-26T20:05:33.253238+00:00"
+      "attempted_at": "2026-12-26T20:44:24.029944+00:00",
+      "fetched_at": "2026-12-26T20:44:24.030117+00:00"
     },
     "290:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T20:05:33.480769+00:00",
-      "fetched_at": "2026-12-26T20:05:33.480921+00:00"
+      "attempted_at": "2026-12-26T20:44:24.179188+00:00",
+      "fetched_at": "2026-12-26T20:44:24.179348+00:00"
     }
   }
 }
