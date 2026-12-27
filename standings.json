@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-27T08:37:35.723923+00:00",
-  "generatedAt": "2026-12-27T08:37:35.723923+00:00",
-  "generated_at": "2026-12-27T08:37:35.723923+00:00",
-  "updated_at": "2026-12-27T08:37:35.723923+00:00",
+  "updatedAt": "2026-12-27T15:42:36.548294+00:00",
+  "generatedAt": "2026-12-27T15:42:36.548294+00:00",
+  "generated_at": "2026-12-27T15:42:36.548294+00:00",
+  "updated_at": "2026-12-27T15:42:36.548294+00:00",
   "season": 2026,
   "leagues": {
     "203": [
@@ -15277,15 +15277,15 @@
         "team_name": "Palermo",
         "norm_team": "palermo",
         "logo": "https://media.api-sports.io/football/teams/522.png",
-        "played": 18,
+        "played": 19,
         "win": 12,
-        "draw": 5,
+        "draw": 6,
         "lose": 1,
-        "goals_for": 43,
-        "goals_against": 21,
+        "goals_for": 44,
+        "goals_against": 22,
         "goal_diff": 22,
-        "points": 41,
-        "form": "GGBBG",
+        "points": 42,
+        "form": "BGGBB",
         "season": 2026
       },
       {
@@ -15295,15 +15295,15 @@
         "team_name": "Modena",
         "norm_team": "modena",
         "logo": "https://media.api-sports.io/football/teams/899.png",
-        "played": 18,
+        "played": 19,
         "win": 12,
-        "draw": 3,
+        "draw": 4,
         "lose": 3,
-        "goals_for": 32,
-        "goals_against": 12,
+        "goals_for": 33,
+        "goals_against": 13,
         "goal_diff": 20,
-        "points": 39,
-        "form": "GGMGG",
+        "points": 40,
+        "form": "BGGMG",
         "season": 2026
       },
       {
@@ -15639,15 +15639,15 @@
         "team_name": "Palermo",
         "norm_team": "palermo",
         "logo": "https://media.api-sports.io/football/teams/522.png",
-        "played": 18,
+        "played": 19,
         "win": 12,
-        "draw": 5,
+        "draw": 6,
         "lose": 1,
-        "goals_for": 43,
-        "goals_against": 21,
+        "goals_for": 44,
+        "goals_against": 22,
         "goal_diff": 22,
-        "points": 41,
-        "form": "GGBBG",
+        "points": 42,
+        "form": "BGGBB",
         "season": 2026
       },
       {
@@ -15657,15 +15657,15 @@
         "team_name": "Modena",
         "norm_team": "modena",
         "logo": "https://media.api-sports.io/football/teams/899.png",
-        "played": 18,
+        "played": 19,
         "win": 12,
-        "draw": 3,
+        "draw": 4,
         "lose": 3,
-        "goals_for": 32,
-        "goals_against": 12,
+        "goals_for": 33,
+        "goals_against": 13,
         "goal_diff": 20,
-        "points": 39,
-        "form": "GGMGG",
+        "points": 40,
+        "form": "BGGMG",
         "season": 2026
       },
       {
@@ -16037,15 +16037,15 @@
         "team_name": "Anderlecht",
         "norm_team": "anderlecht",
         "logo": "https://media.api-sports.io/football/teams/554.png",
-        "played": 15,
+        "played": 16,
         "win": 10,
-        "draw": 2,
+        "draw": 3,
         "lose": 3,
-        "goals_for": 21,
-        "goals_against": 12,
+        "goals_for": 23,
+        "goals_against": 14,
         "goal_diff": 9,
-        "points": 31,
-        "form": "GGGGB",
+        "points": 32,
+        "form": "BGGGG",
         "season": 2026
       },
       {
@@ -16195,6 +16195,24 @@
       {
         "rank": 12,
         "group": "Pro League",
+        "team_id": 735,
+        "team_name": "St. Truiden",
+        "norm_team": "st truiden",
+        "logo": "https://media.api-sports.io/football/teams/735.png",
+        "played": 16,
+        "win": 4,
+        "draw": 6,
+        "lose": 6,
+        "goals_for": 36,
+        "goals_against": 32,
+        "goal_diff": 4,
+        "points": 18,
+        "form": "BGBBB",
+        "season": 2026
+      },
+      {
+        "rank": 13,
+        "group": "Pro League",
         "team_id": 259,
         "team_name": "Lommel United",
         "norm_team": "lommel united",
@@ -16208,24 +16226,6 @@
         "goal_diff": 0,
         "points": 18,
         "form": "BBMMB",
-        "season": 2026
-      },
-      {
-        "rank": 13,
-        "group": "Pro League",
-        "team_id": 735,
-        "team_name": "St. Truiden",
-        "norm_team": "st truiden",
-        "logo": "https://media.api-sports.io/football/teams/735.png",
-        "played": 15,
-        "win": 4,
-        "draw": 5,
-        "lose": 6,
-        "goals_for": 34,
-        "goals_against": 30,
-        "goal_diff": 4,
-        "points": 17,
-        "form": "GBBBG",
         "season": 2026
       },
       {
@@ -16363,15 +16363,15 @@
         "team_name": "Anderlecht",
         "norm_team": "anderlecht",
         "logo": "https://media.api-sports.io/football/teams/554.png",
-        "played": 15,
+        "played": 16,
         "win": 10,
-        "draw": 2,
+        "draw": 3,
         "lose": 3,
-        "goals_for": 21,
-        "goals_against": 12,
+        "goals_for": 23,
+        "goals_against": 14,
         "goal_diff": 9,
-        "points": 31,
-        "form": "GGGGB",
+        "points": 32,
+        "form": "BGGGG",
         "season": 2026
       },
       {
@@ -16521,6 +16521,24 @@
       {
         "rank": 12,
         "group": "Pro League",
+        "team_id": 735,
+        "team_name": "St. Truiden",
+        "norm_team": "st truiden",
+        "logo": "https://media.api-sports.io/football/teams/735.png",
+        "played": 16,
+        "win": 4,
+        "draw": 6,
+        "lose": 6,
+        "goals_for": 36,
+        "goals_against": 32,
+        "goal_diff": 4,
+        "points": 18,
+        "form": "BGBBB",
+        "season": 2026
+      },
+      {
+        "rank": 13,
+        "group": "Pro League",
         "team_id": 259,
         "team_name": "Lommel United",
         "norm_team": "lommel united",
@@ -16534,24 +16552,6 @@
         "goal_diff": 0,
         "points": 18,
         "form": "BBMMB",
-        "season": 2026
-      },
-      {
-        "rank": 13,
-        "group": "Pro League",
-        "team_id": 735,
-        "team_name": "St. Truiden",
-        "norm_team": "st truiden",
-        "logo": "https://media.api-sports.io/football/teams/735.png",
-        "played": 15,
-        "win": 4,
-        "draw": 5,
-        "lose": 6,
-        "goals_for": 34,
-        "goals_against": 30,
-        "goal_diff": 4,
-        "points": 17,
-        "form": "GBBBG",
         "season": 2026
       },
       {
@@ -19985,6 +19985,24 @@
       {
         "rank": 5,
         "group": "A-League",
+        "team_id": 945,
+        "team_name": "Melbourne City",
+        "norm_team": "melbourne city",
+        "logo": "https://media.api-sports.io/football/teams/945.png",
+        "played": 8,
+        "win": 4,
+        "draw": 2,
+        "lose": 2,
+        "goals_for": 10,
+        "goals_against": 8,
+        "goal_diff": 2,
+        "points": 14,
+        "form": "GBGMG",
+        "season": 2026
+      },
+      {
+        "rank": 6,
+        "group": "A-League",
         "team_id": 947,
         "team_name": "Brisbane Roar",
         "norm_team": "brisbane roar",
@@ -20001,39 +20019,21 @@
         "season": 2026
       },
       {
-        "rank": 6,
+        "rank": 7,
         "group": "A-League",
         "team_id": 24608,
         "team_name": "Auckland",
         "norm_team": "auckland",
         "logo": "https://media.api-sports.io/football/teams/24608.png",
-        "played": 8,
+        "played": 9,
         "win": 3,
         "draw": 3,
-        "lose": 2,
+        "lose": 3,
         "goals_for": 13,
-        "goals_against": 12,
-        "goal_diff": 1,
+        "goals_against": 15,
+        "goal_diff": -2,
         "points": 12,
-        "form": "GMGBB",
-        "season": 2026
-      },
-      {
-        "rank": 7,
-        "group": "A-League",
-        "team_id": 945,
-        "team_name": "Melbourne City",
-        "norm_team": "melbourne city",
-        "logo": "https://media.api-sports.io/football/teams/945.png",
-        "played": 7,
-        "win": 3,
-        "draw": 2,
-        "lose": 2,
-        "goals_for": 7,
-        "goals_against": 8,
-        "goal_diff": -1,
-        "points": 11,
-        "form": "BGMGG",
+        "form": "MGMGB",
         "season": 2026
       },
       {
@@ -20079,19 +20079,37 @@
         "team_name": "Central Coast Mariners",
         "norm_team": "central coast mariners",
         "logo": "https://media.api-sports.io/football/teams/941.png",
-        "played": 8,
+        "played": 9,
         "win": 1,
         "draw": 3,
-        "lose": 4,
+        "lose": 5,
         "goals_for": 9,
-        "goals_against": 15,
-        "goal_diff": -6,
+        "goals_against": 18,
+        "goal_diff": -9,
         "points": 6,
-        "form": "GMMBM",
+        "form": "MGMMB",
         "season": 2026
       },
       {
         "rank": 11,
+        "group": "A-League",
+        "team_id": 948,
+        "team_name": "Adelaide United",
+        "norm_team": "adelaide united",
+        "logo": "https://media.api-sports.io/football/teams/948.png",
+        "played": 9,
+        "win": 1,
+        "draw": 2,
+        "lose": 6,
+        "goals_for": 10,
+        "goals_against": 17,
+        "goal_diff": -7,
+        "points": 5,
+        "form": "GBMMM",
+        "season": 2026
+      },
+      {
+        "rank": 12,
         "group": "A-League",
         "team_id": 946,
         "team_name": "Newcastle Jets",
@@ -20106,24 +20124,6 @@
         "goal_diff": -7,
         "points": 3,
         "form": "MBMMM",
-        "season": 2026
-      },
-      {
-        "rank": 12,
-        "group": "A-League",
-        "team_id": 948,
-        "team_name": "Adelaide United",
-        "norm_team": "adelaide united",
-        "logo": "https://media.api-sports.io/football/teams/948.png",
-        "played": 8,
-        "win": 0,
-        "draw": 2,
-        "lose": 6,
-        "goals_for": 7,
-        "goals_against": 17,
-        "goal_diff": -10,
-        "points": 2,
-        "form": "BMMMM",
         "season": 2026
       }
     ],
@@ -20203,6 +20203,24 @@
       {
         "rank": 5,
         "group": "A-League",
+        "team_id": 945,
+        "team_name": "Melbourne City",
+        "norm_team": "melbourne city",
+        "logo": "https://media.api-sports.io/football/teams/945.png",
+        "played": 8,
+        "win": 4,
+        "draw": 2,
+        "lose": 2,
+        "goals_for": 10,
+        "goals_against": 8,
+        "goal_diff": 2,
+        "points": 14,
+        "form": "GBGMG",
+        "season": 2026
+      },
+      {
+        "rank": 6,
+        "group": "A-League",
         "team_id": 947,
         "team_name": "Brisbane Roar",
         "norm_team": "brisbane roar",
@@ -20219,39 +20237,21 @@
         "season": 2026
       },
       {
-        "rank": 6,
+        "rank": 7,
         "group": "A-League",
         "team_id": 24608,
         "team_name": "Auckland",
         "norm_team": "auckland",
         "logo": "https://media.api-sports.io/football/teams/24608.png",
-        "played": 8,
+        "played": 9,
         "win": 3,
         "draw": 3,
-        "lose": 2,
+        "lose": 3,
         "goals_for": 13,
-        "goals_against": 12,
-        "goal_diff": 1,
+        "goals_against": 15,
+        "goal_diff": -2,
         "points": 12,
-        "form": "GMGBB",
-        "season": 2026
-      },
-      {
-        "rank": 7,
-        "group": "A-League",
-        "team_id": 945,
-        "team_name": "Melbourne City",
-        "norm_team": "melbourne city",
-        "logo": "https://media.api-sports.io/football/teams/945.png",
-        "played": 7,
-        "win": 3,
-        "draw": 2,
-        "lose": 2,
-        "goals_for": 7,
-        "goals_against": 8,
-        "goal_diff": -1,
-        "points": 11,
-        "form": "BGMGG",
+        "form": "MGMGB",
         "season": 2026
       },
       {
@@ -20297,19 +20297,37 @@
         "team_name": "Central Coast Mariners",
         "norm_team": "central coast mariners",
         "logo": "https://media.api-sports.io/football/teams/941.png",
-        "played": 8,
+        "played": 9,
         "win": 1,
         "draw": 3,
-        "lose": 4,
+        "lose": 5,
         "goals_for": 9,
-        "goals_against": 15,
-        "goal_diff": -6,
+        "goals_against": 18,
+        "goal_diff": -9,
         "points": 6,
-        "form": "GMMBM",
+        "form": "MGMMB",
         "season": 2026
       },
       {
         "rank": 11,
+        "group": "A-League",
+        "team_id": 948,
+        "team_name": "Adelaide United",
+        "norm_team": "adelaide united",
+        "logo": "https://media.api-sports.io/football/teams/948.png",
+        "played": 9,
+        "win": 1,
+        "draw": 2,
+        "lose": 6,
+        "goals_for": 10,
+        "goals_against": 17,
+        "goal_diff": -7,
+        "points": 5,
+        "form": "GBMMM",
+        "season": 2026
+      },
+      {
+        "rank": 12,
         "group": "A-League",
         "team_id": 946,
         "team_name": "Newcastle Jets",
@@ -20324,24 +20342,6 @@
         "goal_diff": -7,
         "points": 3,
         "form": "MBMMM",
-        "season": 2026
-      },
-      {
-        "rank": 12,
-        "group": "A-League",
-        "team_id": 948,
-        "team_name": "Adelaide United",
-        "norm_team": "adelaide united",
-        "logo": "https://media.api-sports.io/football/teams/948.png",
-        "played": 8,
-        "win": 0,
-        "draw": 2,
-        "lose": 6,
-        "goals_for": 7,
-        "goals_against": 17,
-        "goal_diff": -10,
-        "points": 2,
-        "form": "BMMMM",
         "season": 2026
       }
     ],
@@ -26001,15 +26001,15 @@
         "team_name": "Torreense",
         "norm_team": "torreense",
         "logo": "https://media.api-sports.io/football/teams/4799.png",
-        "played": 14,
-        "win": 3,
+        "played": 15,
+        "win": 4,
         "draw": 7,
         "lose": 4,
-        "goals_for": 15,
+        "goals_for": 17,
         "goals_against": 17,
-        "goal_diff": -2,
-        "points": 16,
-        "form": "BBGBM",
+        "goal_diff": 0,
+        "points": 19,
+        "form": "GBBGB",
         "season": 2026
       },
       {
@@ -26019,15 +26019,15 @@
         "team_name": "Chaves",
         "norm_team": "chaves",
         "logo": "https://media.api-sports.io/football/teams/223.png",
-        "played": 15,
+        "played": 16,
         "win": 4,
         "draw": 3,
-        "lose": 8,
+        "lose": 9,
         "goals_for": 18,
-        "goals_against": 27,
-        "goal_diff": -9,
+        "goals_against": 29,
+        "goal_diff": -11,
         "points": 15,
-        "form": "GMGBM",
+        "form": "MGMGB",
         "season": 2026
       },
       {
@@ -26327,15 +26327,15 @@
         "team_name": "Torreense",
         "norm_team": "torreense",
         "logo": "https://media.api-sports.io/football/teams/4799.png",
-        "played": 14,
-        "win": 3,
+        "played": 15,
+        "win": 4,
         "draw": 7,
         "lose": 4,
-        "goals_for": 15,
+        "goals_for": 17,
         "goals_against": 17,
-        "goal_diff": -2,
-        "points": 16,
-        "form": "BBGBM",
+        "goal_diff": 0,
+        "points": 19,
+        "form": "GBBGB",
         "season": 2026
       },
       {
@@ -26345,15 +26345,15 @@
         "team_name": "Chaves",
         "norm_team": "chaves",
         "logo": "https://media.api-sports.io/football/teams/223.png",
-        "played": 15,
+        "played": 16,
         "win": 4,
         "draw": 3,
-        "lose": 8,
+        "lose": 9,
         "goals_for": 18,
-        "goals_against": 27,
-        "goal_diff": -9,
+        "goals_against": 29,
+        "goal_diff": -11,
         "points": 15,
-        "form": "GMGBM",
+        "form": "MGMGB",
         "season": 2026
       },
       {
@@ -27233,15 +27233,15 @@
         "team_name": "Central Coast Mariners W",
         "norm_team": "central coast mariners w",
         "logo": "https://media.api-sports.io/football/teams/22292.png",
-        "played": 7,
+        "played": 8,
         "win": 4,
         "draw": 1,
-        "lose": 2,
-        "goals_for": 15,
-        "goals_against": 8,
-        "goal_diff": 7,
+        "lose": 3,
+        "goals_for": 16,
+        "goals_against": 10,
+        "goal_diff": 6,
         "points": 13,
-        "form": "GMMBG",
+        "form": "MGMMB",
         "season": 2026
       },
       {
@@ -27355,6 +27355,24 @@
       {
         "rank": 10,
         "group": "W-League Women",
+        "team_id": 1972,
+        "team_name": "Adelaide United W",
+        "norm_team": "adelaide united w",
+        "logo": "https://media.api-sports.io/football/teams/1972.png",
+        "played": 7,
+        "win": 1,
+        "draw": 3,
+        "lose": 3,
+        "goals_for": 6,
+        "goals_against": 10,
+        "goal_diff": -4,
+        "points": 6,
+        "form": "GMBMM",
+        "season": 2026
+      },
+      {
+        "rank": 11,
+        "group": "W-League Women",
         "team_id": 1975,
         "team_name": "Newcastle Jets FC W",
         "norm_team": "newcastle jets fc w",
@@ -27368,24 +27386,6 @@
         "goal_diff": -2,
         "points": 5,
         "form": "MGBBM",
-        "season": 2026
-      },
-      {
-        "rank": 11,
-        "group": "W-League Women",
-        "team_id": 1972,
-        "team_name": "Adelaide United W",
-        "norm_team": "adelaide united w",
-        "logo": "https://media.api-sports.io/football/teams/1972.png",
-        "played": 6,
-        "win": 0,
-        "draw": 3,
-        "lose": 3,
-        "goals_for": 4,
-        "goals_against": 9,
-        "goal_diff": -5,
-        "points": 3,
-        "form": "MBMMB",
         "season": 2026
       }
     ],
@@ -27433,15 +27433,15 @@
         "team_name": "Central Coast Mariners W",
         "norm_team": "central coast mariners w",
         "logo": "https://media.api-sports.io/football/teams/22292.png",
-        "played": 7,
+        "played": 8,
         "win": 4,
         "draw": 1,
-        "lose": 2,
-        "goals_for": 15,
-        "goals_against": 8,
-        "goal_diff": 7,
+        "lose": 3,
+        "goals_for": 16,
+        "goals_against": 10,
+        "goal_diff": 6,
         "points": 13,
-        "form": "GMMBG",
+        "form": "MGMMB",
         "season": 2026
       },
       {
@@ -27555,6 +27555,24 @@
       {
         "rank": 10,
         "group": "W-League Women",
+        "team_id": 1972,
+        "team_name": "Adelaide United W",
+        "norm_team": "adelaide united w",
+        "logo": "https://media.api-sports.io/football/teams/1972.png",
+        "played": 7,
+        "win": 1,
+        "draw": 3,
+        "lose": 3,
+        "goals_for": 6,
+        "goals_against": 10,
+        "goal_diff": -4,
+        "points": 6,
+        "form": "GMBMM",
+        "season": 2026
+      },
+      {
+        "rank": 11,
+        "group": "W-League Women",
         "team_id": 1975,
         "team_name": "Newcastle Jets FC W",
         "norm_team": "newcastle jets fc w",
@@ -27569,162 +27587,144 @@
         "points": 5,
         "form": "MGBBM",
         "season": 2026
-      },
-      {
-        "rank": 11,
-        "group": "W-League Women",
-        "team_id": 1972,
-        "team_name": "Adelaide United W",
-        "norm_team": "adelaide united w",
-        "logo": "https://media.api-sports.io/football/teams/1972.png",
-        "played": 6,
-        "win": 0,
-        "draw": 3,
-        "lose": 3,
-        "goals_for": 4,
-        "goals_against": 9,
-        "goal_diff": -5,
-        "points": 3,
-        "form": "MBMMB",
-        "season": 2026
       }
     ]
   },
   "league_meta": {
     "203:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-27T08:37:28.924745+00:00",
-      "fetched_at": "2026-12-27T08:37:28.924997+00:00"
+      "attempted_at": "2026-12-27T15:42:30.272732+00:00",
+      "fetched_at": "2026-12-27T15:42:30.273021+00:00"
     },
     "39:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-27T08:37:29.138826+00:00",
-      "fetched_at": "2026-12-27T08:37:29.138992+00:00"
+      "attempted_at": "2026-12-27T15:42:30.465774+00:00",
+      "fetched_at": "2026-12-27T15:42:30.465976+00:00"
     },
     "140:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-27T08:37:29.341684+00:00",
-      "fetched_at": "2026-12-27T08:37:29.341850+00:00"
+      "attempted_at": "2026-12-27T15:42:30.660115+00:00",
+      "fetched_at": "2026-12-27T15:42:30.660344+00:00"
     },
     "135:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-27T08:37:29.560354+00:00",
-      "fetched_at": "2026-12-27T08:37:29.560521+00:00"
+      "attempted_at": "2026-12-27T15:42:30.855594+00:00",
+      "fetched_at": "2026-12-27T15:42:30.855811+00:00"
     },
     "78:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-27T08:37:29.866878+00:00",
-      "fetched_at": "2026-12-27T08:37:29.867070+00:00"
+      "attempted_at": "2026-12-27T15:42:31.051754+00:00",
+      "fetched_at": "2026-12-27T15:42:31.051977+00:00"
     },
     "61:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-27T08:37:30.083541+00:00",
-      "fetched_at": "2026-12-27T08:37:30.083728+00:00"
+      "attempted_at": "2026-12-27T15:42:31.256191+00:00",
+      "fetched_at": "2026-12-27T15:42:31.256387+00:00"
     },
     "2:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-27T08:37:30.313856+00:00",
-      "fetched_at": "2026-12-27T08:37:30.314111+00:00"
+      "attempted_at": "2026-12-27T15:42:31.446837+00:00",
+      "fetched_at": "2026-12-27T15:42:31.447148+00:00"
     },
     "3:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-27T08:37:30.518973+00:00",
-      "fetched_at": "2026-12-27T08:37:30.519251+00:00"
+      "attempted_at": "2026-12-27T15:42:31.644439+00:00",
+      "fetched_at": "2026-12-27T15:42:31.644772+00:00"
     },
     "40:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-27T08:37:30.931472+00:00",
-      "fetched_at": "2026-12-27T08:37:30.931698+00:00"
+      "attempted_at": "2026-12-27T15:42:32.027871+00:00",
+      "fetched_at": "2026-12-27T15:42:32.028116+00:00"
     },
     "41:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-27T08:37:31.144074+00:00",
-      "fetched_at": "2026-12-27T08:37:31.144273+00:00"
+      "attempted_at": "2026-12-27T15:42:32.225236+00:00",
+      "fetched_at": "2026-12-27T15:42:32.225487+00:00"
     },
     "42:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-27T08:37:31.359809+00:00",
-      "fetched_at": "2026-12-27T08:37:31.359999+00:00"
+      "attempted_at": "2026-12-27T15:42:32.427587+00:00",
+      "fetched_at": "2026-12-27T15:42:32.427837+00:00"
     },
     "43:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-27T08:37:31.563249+00:00",
-      "fetched_at": "2026-12-27T08:37:31.563462+00:00"
+      "attempted_at": "2026-12-27T15:42:32.615926+00:00",
+      "fetched_at": "2026-12-27T15:42:32.616196+00:00"
     },
     "50:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-27T08:37:31.767921+00:00",
-      "fetched_at": "2026-12-27T08:37:31.768123+00:00"
+      "attempted_at": "2026-12-27T15:42:32.805971+00:00",
+      "fetched_at": "2026-12-27T15:42:32.806266+00:00"
     },
     "51:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-27T08:37:31.970978+00:00",
-      "fetched_at": "2026-12-27T08:37:31.971183+00:00"
+      "attempted_at": "2026-12-27T15:42:32.996266+00:00",
+      "fetched_at": "2026-12-27T15:42:32.996521+00:00"
     },
     "59:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-27T08:37:32.190330+00:00",
-      "fetched_at": "2026-12-27T08:37:32.190519+00:00"
+      "attempted_at": "2026-12-27T15:42:33.193042+00:00",
+      "fetched_at": "2026-12-27T15:42:33.193301+00:00"
     },
     "60:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-27T08:37:32.399603+00:00",
-      "fetched_at": "2026-12-27T08:37:32.399795+00:00"
+      "attempted_at": "2026-12-27T15:42:33.402164+00:00",
+      "fetched_at": "2026-12-27T15:42:33.402380+00:00"
     },
     "110:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-27T08:37:33.238294+00:00",
-      "fetched_at": "2026-12-27T08:37:33.238460+00:00"
+      "attempted_at": "2026-12-27T15:42:34.182146+00:00",
+      "fetched_at": "2026-12-27T15:42:34.182324+00:00"
     },
     "111:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-27T08:37:33.455056+00:00",
-      "fetched_at": "2026-12-27T08:37:33.455287+00:00"
+      "attempted_at": "2026-12-27T15:42:34.377191+00:00",
+      "fetched_at": "2026-12-27T15:42:34.377490+00:00"
     },
     "136:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-27T08:37:33.657098+00:00",
-      "fetched_at": "2026-12-27T08:37:33.657279+00:00"
+      "attempted_at": "2026-12-27T15:42:34.573646+00:00",
+      "fetched_at": "2026-12-27T15:42:34.573871+00:00"
     },
     "144:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-27T08:37:33.857047+00:00",
-      "fetched_at": "2026-12-27T08:37:33.857217+00:00"
+      "attempted_at": "2026-12-27T15:42:34.766269+00:00",
+      "fetched_at": "2026-12-27T15:42:34.766463+00:00"
     },
     "179:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-27T08:37:34.285471+00:00",
-      "fetched_at": "2026-12-27T08:37:34.285633+00:00"
+      "attempted_at": "2026-12-27T15:42:35.172537+00:00",
+      "fetched_at": "2026-12-27T15:42:35.172699+00:00"
     },
     "180:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-27T08:37:34.488693+00:00",
-      "fetched_at": "2026-12-27T08:37:34.488817+00:00"
+      "attempted_at": "2026-12-27T15:42:35.377781+00:00",
+      "fetched_at": "2026-12-27T15:42:35.377915+00:00"
     },
     "183:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-27T08:37:34.696464+00:00",
-      "fetched_at": "2026-12-27T08:37:34.696595+00:00"
+      "attempted_at": "2026-12-27T15:42:35.570542+00:00",
+      "fetched_at": "2026-12-27T15:42:35.570673+00:00"
     },
     "184:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-27T08:37:34.899599+00:00",
-      "fetched_at": "2026-12-27T08:37:34.899716+00:00"
+      "attempted_at": "2026-12-27T15:42:35.764548+00:00",
+      "fetched_at": "2026-12-27T15:42:35.764677+00:00"
     },
     "186:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-27T08:37:35.098826+00:00",
-      "fetched_at": "2026-12-27T08:37:35.098967+00:00"
+      "attempted_at": "2026-12-27T15:42:35.969337+00:00",
+      "fetched_at": "2026-12-27T15:42:35.969514+00:00"
     },
     "187:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-27T08:37:35.304209+00:00",
-      "fetched_at": "2026-12-27T08:37:35.304428+00:00"
+      "attempted_at": "2026-12-27T15:42:36.166893+00:00",
+      "fetched_at": "2026-12-27T15:42:36.167177+00:00"
     },
     "188:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-27T08:37:35.515125+00:00",
-      "fetched_at": "2026-12-27T08:37:35.515274+00:00"
+      "attempted_at": "2026-12-27T15:42:36.359075+00:00",
+      "fetched_at": "2026-12-27T15:42:36.359264+00:00"
     },
     "200:2026": {
       "status": "SUCCESS",
@@ -27758,32 +27758,32 @@
     },
     "17:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-27T08:37:30.723491+00:00",
-      "fetched_at": "2026-12-27T08:37:30.723779+00:00"
+      "attempted_at": "2026-12-27T15:42:31.836686+00:00",
+      "fetched_at": "2026-12-27T15:42:31.836988+00:00"
     },
     "94:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-27T08:37:32.611800+00:00",
-      "fetched_at": "2026-12-27T08:37:32.611971+00:00"
+      "attempted_at": "2026-12-27T15:42:33.594484+00:00",
+      "fetched_at": "2026-12-27T15:42:33.594684+00:00"
     },
     "95:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-27T08:37:32.818729+00:00",
-      "fetched_at": "2026-12-27T08:37:32.818896+00:00"
+      "attempted_at": "2026-12-27T15:42:33.786337+00:00",
+      "fetched_at": "2026-12-27T15:42:33.786527+00:00"
     },
     "102:2026": {
       "status": "SUCCESS_EMPTY",
-      "attempted_at": "2026-12-27T08:37:33.033911+00:00"
+      "attempted_at": "2026-12-27T15:42:33.986981+00:00"
     },
     "162:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-27T08:37:34.076084+00:00",
-      "fetched_at": "2026-12-27T08:37:34.076265+00:00"
+      "attempted_at": "2026-12-27T15:42:34.979364+00:00",
+      "fetched_at": "2026-12-27T15:42:34.979581+00:00"
     },
     "190:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-27T08:37:35.723781+00:00",
-      "fetched_at": "2026-12-27T08:37:35.723919+00:00"
+      "attempted_at": "2026-12-27T15:42:36.548117+00:00",
+      "fetched_at": "2026-12-27T15:42:36.548290+00:00"
     }
   }
 }
