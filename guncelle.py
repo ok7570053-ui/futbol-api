@@ -19,6 +19,8 @@ STANDINGS_FILE = "standings.json"
 FORM_CACHE_TTL_HOURS = float(os.environ.get("FORM_CACHE_TTL_HOURS", "12"))
 SQUAD_CACHE_TTL_HOURS = float(os.environ.get("SQUAD_CACHE_TTL_HOURS", "168"))
 RETENTION_DAYS = int(os.environ.get("RETENTION_DAYS", "3"))
+# Optional next-day bulletin, not a new historical retention period.
+LOOKAHEAD_DAYS = max(0,min(1,int(os.getenv("LOOKAHEAD_DAYS","1"))))
 TR_TZ = ZoneInfo("Europe/Istanbul")
 
 # İstersen lig filtreleme için kullanabilirsin; boş bırakırsan gelen tüm maçları alır
@@ -46,6 +48,9 @@ RUN_MAX_REQUESTS = int(os.getenv("RUN_MAX_REQUESTS", "500"))
 DAILY_RESERVE = int(os.getenv("DAILY_RESERVE", "20"))
 LINEUP_WINDOW_MIN = int(os.getenv("LINEUP_WINDOW_MIN", "90"))
 MAX_TEAM_STATS_PER_RUN = int(os.getenv("MAX_TEAM_STATS_PER_RUN", "180"))
+ODDS_CHECK_INTERVAL_HOURS = float(os.getenv("ODDS_CHECK_INTERVAL_HOURS", "0.25"))
+MAX_PRIORITY_ODDS_PER_RUN = max(0, int(os.getenv("MAX_PRIORITY_ODDS_PER_RUN", "100")))
+MAX_RESULT_BACKFILL_PER_RUN = max(0, int(os.getenv("MAX_RESULT_BACKFILL_PER_RUN", "30")))
 _LAST_API_STATUS = "NOT_REQUESTED"
 _DAILY_REMAINING = None
 _REQUEST_COUNT = 0
@@ -134,7 +139,8 @@ def get_season_year(dt_tr):
 
 
 def should_include_match(dt_tr, target_date_str, prev_date_str):
-    return dt_tr.strftime("%Y-%m-%d") in (target_date_str, prev_date_str)
+    next_day = (datetime.fromisoformat(target_date_str) + timedelta(days=1)).date().isoformat()
+    return dt_tr.strftime("%Y-%m-%d") in ({target_date_str,prev_date_str,next_day} if LOOKAHEAD_DAYS else {target_date_str,prev_date_str})
 
 
 def _headers():
@@ -387,11 +393,20 @@ def _has_valid_players(players):
 def _has_valid_odds(odds):
     if not isinstance(odds, dict):
         return False
-    for key in ("mac_sonucu", "alt_ust", "kg_var"):
-        vals = odds.get(key)
-        if isinstance(vals, list) and len(vals) > 0:
-            return True
-    return False
+    if odds.get("fetch_status") in {"SUCCESS", "SUCCESS_EMPTY", "ERROR", "UNSUPPORTED"}:
+        return True  # snapshot state, not proof of an open individual market
+    return bool(odds.get("bookmakers")) or any(isinstance(odds.get(k), list) and odds[k]
+               for k in ("mac_sonucu", "alt_ust", "kg_var"))
+
+
+def _quote_blocked(row):
+    if not isinstance(row, dict):
+        return False
+    truth = lambda x: x is True or str(x).lower() in {"true", "1"}
+    return any(truth(row.get(k)) for k in ("suspended", "blocked", "closed", "stopped", "is_suspended", "is_closed",
+                                           "isSuspended", "isClosed", "isBlocked")) or any(row.get(k) is False for k in
+            ("active", "available", "enabled", "open", "is_open")) or str(row.get("status") or "").lower() in {
+            "suspended", "closed", "blocked", "inactive", "disabled", "stopped", "unavailable"}
 
 
 def _normalize_odd_values(values):
@@ -399,19 +414,16 @@ def _normalize_odd_values(values):
         return None
     cleaned = []
     for item in values:
-        if not isinstance(item, dict):
+        if not isinstance(item, dict) or _quote_blocked(item):
             continue
-        label = item.get("value")
-        raw_odd = item.get("odd")
         try:
-            odd_val = float(str(raw_odd).replace(",", ".").strip())
+            odd_val = float(str(item.get("odd")).replace(",", ".").strip())
         except (TypeError, ValueError):
             continue
         if not math.isfinite(odd_val) or odd_val <= 1.0:
             continue
-        cleaned.append({"value": label, "odd": odd_val})
+        cleaned.append({"value": item.get("value"), "odd": odd_val})
     return cleaned or None
-
 
 def _normalize_form_str(val):
     if not val:
@@ -634,60 +646,97 @@ def extract_goal_minutes(events_rows):
 
 
 def fetch_odds_internal(fixture_id):
+    """Retain complete, timestamped provider market snapshots. No inference of a Turkish market."""
     rows = _safe_get_response("/odds", {"fixture": fixture_id})
+    stamp = utc_now()
+    if not isinstance(rows, list):
+        return {"fetch_status": "ERROR", "checked_at": stamp, "fetched_at": stamp,
+                "is_live": False, "bookmakers": [], "provider_updated_at": None}
     if not rows:
-        return None
-    bookmakers = rows[0].get("bookmakers") or []
-    if not bookmakers:
-        return None
-
+        return {"fetch_status": "SUCCESS_EMPTY", "checked_at": stamp, "fetched_at": stamp,
+                "is_live": False, "bookmakers": [], "provider_updated_at": None}
+    # Keep the source timestamp with each bookmaker. Do not combine two updates
+    # of a feed or let a different fixture supply the other side of a market.
+    books_by_source = {}
+    for row in rows:
+        if not isinstance(row, dict):
+            continue
+        fixture = row.get("fixture") or {}
+        if not isinstance(fixture, dict) or str(fixture.get("id", fixture_id)) != str(fixture_id):
+            continue
+        if row.get("is_live") or row.get("live") is True:
+            continue
+        for book in row.get("bookmakers") or []:
+            if not isinstance(book, dict) or not isinstance(book.get("bets"), list):
+                continue
+            source = str(book.get("id") or book.get("name") or "").strip()
+            if not source:
+                continue
+            stamp_raw = book.get("update") or row.get("update")
+            try:
+                updated = datetime.fromisoformat(str(stamp_raw).replace("Z", "+00:00"))
+                if updated.tzinfo is None:
+                    raise ValueError("Missing timezone")
+                updated = updated.astimezone(timezone.utc).isoformat()
+            except (TypeError, ValueError, OverflowError):
+                updated = None
+            previous = books_by_source.get(source)
+            if previous and (previous["provider_updated_at"] or "") > (updated or ""):
+                continue
+            item = {**book, "provider_updated_at": updated}
+            if _quote_blocked(row):
+                item["closed"] = True
+            books_by_source[source] = item
+    bookmakers = list(books_by_source.values())
+    timestamps = [b["provider_updated_at"] for b in bookmakers if b["provider_updated_at"]]
     def pick_bet_from_book(bets, keywords):
         for b in bets:
-            name = str(b.get("name") or "").lower()
-            if name in keywords:
-                norm_vals = _normalize_odd_values(b.get("values"))
-                if norm_vals:
-                    return norm_vals
+            if not isinstance(b, dict) or _quote_blocked(b):
+                continue
+            if str(b.get("name") or "").lower() in keywords:
+                vals = _normalize_odd_values(b.get("values"))
+                if vals:
+                    return vals
         return None
-
     sources = []
-    mac_sonucu = None
-    alt_ust = None
-    kg_var = None
-
+    ms = au = kg = None
     for book in bookmakers:
-        bets = book.get("bets") or []
-        if not bets:
+        if _quote_blocked(book):
             continue
-        ms = pick_bet_from_book(bets, ("match winner", "1x2"))
-        au = pick_bet_from_book(bets, ("goals over/under",))
-        kg = pick_bet_from_book(bets, ("both teams score", "btts"))
+        bets = book.get("bets") or []
+        q1 = pick_bet_from_book(bets, ("match winner", "1x2"))
+        q2 = pick_bet_from_book(bets, ("goals over/under",))
+        q3 = pick_bet_from_book(bets, ("both teams score", "both teams to score", "btts"))
+        if q1 or q2 or q3:
+            if book.get("name") and book["name"] not in sources:
+                sources.append(book["name"])
+            ms = ms or q1
+            au = au or q2
+            kg = kg or q3
+    return {"fetch_status": "SUCCESS" if bookmakers else "SUCCESS_EMPTY", "checked_at": stamp,
+            "fetched_at": stamp, "is_live": False, "provider_updated_at": max(timestamps) if timestamps else None,
+            "fixture_id": fixture_id, "quote_schema": 2,
+            "kaynak": ", ".join(sources) or None, "bookmakers": bookmakers,
+            "mac_sonucu": ms, "alt_ust": au, "kg_var": kg}
 
-        if ms or au or kg:
-            b_name = book.get("name")
-            if b_name and b_name not in sources:
-                sources.append(b_name)
-            if mac_sonucu is None and ms:
-                mac_sonucu = ms
-            if alt_ust is None and au:
-                alt_ust = au
-            if kg_var is None and kg:
-                kg_var = kg
-            if mac_sonucu and alt_ust and kg_var:
-                break
 
-    if mac_sonucu or alt_ust or kg_var:
-        return {
-            "kaynak": ", ".join(sources) if sources else None,
-            "fetched_at": utc_now(), "is_live": False,
-            "provider_updated_at": rows[0].get("update"),
-            "bookmakers": bookmakers,
-            "mac_sonucu": mac_sonucu,
-            "alt_ust": alt_ust,
-            "kg_var": kg_var,
-        }
-    return None
-
+def refresh_prematch_odds(match, previous, now):
+    d = match.setdefault("detay", {})
+    old = (previous or {}).get("detay") or {}
+    current = d.get("oranlar") or old.get("oranlar") or {}
+    d["oranlar"] = current or None
+    if age_hours(current.get("checked_at") or current.get("fetched_at")) < ODDS_CHECK_INTERVAL_HOURS:
+        return False
+    cov = ((d.get("coverage") or old.get("coverage") or {}).get("coverage") or {})
+    if cov.get("odds") is False:
+        return False
+    latest = fetch_odds_internal(match["id"])
+    # Even an empty or failed response is an explicit snapshot state; old quotes must not
+    # silently return as open, but their previous timestamp is retained for audit.
+    if latest.get("fetch_status") == "ERROR":
+        latest["previous_fetched_at"] = current.get("fetched_at")
+    d["oranlar"] = latest
+    return True
 
 def _sanitize_h2h_rows(h2h_rows):
     if not isinstance(h2h_rows,list): return h2h_rows
@@ -743,8 +792,11 @@ def format_fixture(item, target_date_str, prev_date_str, forced_day=None):
     if status_raw in LIVE_CODES and elapsed is not None and status_raw != "HT":
         durum = f"Canli ({elapsed}')"
 
+    fulltime = score.get("fulltime") or {}
     ev_skor = goals.get("home")
     dep_skor = goals.get("away")
+    if status_raw == "FT" and (ev_skor is None or dep_skor is None) and fulltime.get("home") is not None and fulltime.get("away") is not None:
+        ev_skor, dep_skor = fulltime.get("home"), fulltime.get("away")
     iy_ev_skor = halftime.get("home")
     iy_dep_skor = halftime.get("away")
 
@@ -980,6 +1032,7 @@ def enrich_matches_from_apisports(matches, existing_by_id, standings_map):
         d=m["detay"];meta=d.setdefault("data_meta",{});old=meta.get(key) or {};current=d.get(key)
         if not eligible:return None,False
         if final and old.get("is_final") and age_hours(old.get("fetched_at"))<72:return current,False
+        if final and old.get("status")=="SUCCESS_EMPTY" and old.get("match_status_at_fetch")==m.get("durum_kod") and age_hours(old.get("attempted_at"))<12 and age_hours(m.get("tarih_saat_utc"))>3:return current,False
         if not final and age_hours(old.get("attempted_at") or old.get("fetched_at"))<ttl:return current,False
         if final and old.get("match_status_at_fetch")==m.get("durum_kod") and age_hours(old.get("attempted_at"))<0.25:return current,False
         value=_safe_get_response(path,params);status=_LAST_API_STATUS
@@ -991,10 +1044,51 @@ def enrich_matches_from_apisports(matches, existing_by_id, standings_map):
     # prioritize live fixtures, then imminent NS, then completed fixtures
     def priority(m):
         code=m.get("durum_kod");return (0 if code in LIVE_CODES else 1 if code=="NS" else 2,m.get("tarih_saat_utc") or "")
+    # Prepare the upcoming-team inputs before costly optional details and old match backfills.
+    # A budgeted first pass prevents one fixture's squad/odds/H2H from starving other forecasts.
+    initial_budget=max(0,RUN_MAX_REQUESTS-_REQUEST_COUNT)
+    if _DAILY_REMAINING is not None:initial_budget=min(initial_budget,max(0,_DAILY_REMAINING-DAILY_RESERVE))
+    core_budget=int(initial_budget*0.60)
+    for upcoming in sorted(matches,key=lambda x:x.get("tarih_saat_utc") or ""):
+        if core_budget<=0:break
+        if upcoming.get("durum_kod")!="NS":continue
+        try:
+            if datetime.fromisoformat(upcoming["tarih_saat_utc"].replace("Z","+00:00"))<=now:continue
+        except (KeyError,TypeError,ValueError):continue
+        lid=upcoming.get("lig_id");season=upcoming.get("sezon")
+        for tid in (upcoming.get("ev_id"),upcoming.get("dep_id")):
+            if not tid or core_budget<=0:continue
+            key=(str(lid),str(season),str(tid))
+            if lid and season and key not in team_cache and calls["team"]<MAX_TEAM_STATS_PER_RUN:
+                calls["team"]+=1;core_budget-=1
+                raw=_safe_get_response("/teams/statistics",{"team":tid,"league":lid,"season":season});team_cache[key]=team_stats_payload(raw)
+            if ENABLE_TEAM_FORM and core_budget>0 and str(tid) not in recent_cache and calls["recent"]<MAX_TEAM_FORM_PER_RUN:
+                calls["recent"]+=1;core_budget-=1
+                rows=_safe_get_response("/fixtures",{"team":tid,"last":20,"status":"FT-AET-PEN"});recent_cache[str(tid)]=(rows,utc_now()) if isinstance(rows,list) else (None,None)
+    # Check imminent fixtures before expensive squads/H2H/finished detail calls.
+    # Budget is bounded, including daily reserve; no invented/placeholder prices.
+    priority_odds_budget = min(MAX_PRIORITY_ODDS_PER_RUN, max(0, int(initial_budget * .25)))
+    for upcoming in sorted(matches, key=lambda x: x.get("tarih_saat_utc") or ""):
+        if priority_odds_budget <= 0:
+            break
+        if upcoming.get("durum_kod") != "NS" or not upcoming.get("id"):
+            continue
+        try:
+            mins = (datetime.fromisoformat(upcoming["tarih_saat_utc"].replace("Z", "+00:00")) - now).total_seconds()/60
+        except (KeyError, ValueError, TypeError):
+            continue
+        if 0 < mins <= 300:
+            if refresh_prematch_odds(upcoming, existing_by_id.get(str(upcoming["id"])), now):
+                priority_odds_budget -= 1
     for m in sorted(matches,key=priority):
         fid=m.get("id");old=existing_by_id.get(str(fid)) or {};code=m.get("durum_kod")
         if not fid:continue
-        d=merge_present(old.get("detay") or {},m.get("detay") or {});m["detay"]=d
+        incoming_detail=m.get("detay") or {}
+        latest_odds=incoming_detail.get("oranlar")
+        d=merge_present(old.get("detay") or {},incoming_detail)
+        if isinstance(latest_odds,dict) and latest_odds.get("fetch_status"):
+            d["oranlar"]=latest_odds
+        m["detay"]=d
         try:kickoff=datetime.fromisoformat(m["tarih_saat_utc"].replace("Z","+00:00"));mins=(kickoff-now).total_seconds()/60
         except (KeyError,ValueError,TypeError):continue
         finished=code in SPORTING_DONE; live=code in LIVE_CODES;prematch=code=="NS" and mins>0
@@ -1049,9 +1143,8 @@ def enrich_matches_from_apisports(matches, existing_by_id, standings_map):
                 if squad_cache[tid]:squads[tid]=squad_cache[tid]
             rows,ok=request_detail(m,"sakatliklar","/injuries",{"fixture":fid},1,cov.get("injuries") is not False)
             if ok:d["sakatliklar"]=rows
-            if cov.get("odds") is not False and age_hours((d.get("oranlar") or {}).get("fetched_at"))>=0.25:
-                odds=fetch_odds_internal(fid)
-                if odds:d["oranlar"]=odds
+            if cov.get("odds") is not False:
+                refresh_prematch_odds(m,old,now)
             if m.get("ev_id") and m.get("dep_id"):
                 rows,ok=request_detail(m,"h2h","/fixtures/headtohead",{"h2h":f"{m['ev_id']}-{m['dep_id']}","last":10},24)
                 if ok:d["h2h"]=[r for r in rows if str((r.get("fixture") or {}).get("id"))!=str(fid) and ((r.get("fixture") or {}).get("status") or {}).get("short") in SPORTING_DONE]
@@ -1184,7 +1277,10 @@ def fetch_matches(target_date_str, prev_date_str, now_tr, existing_by_id, standi
     seen_ids = set()
     successful_days = set()
 
-    for d_str in (prev_date_str, target_date_str):
+    required_days = (prev_date_str,target_date_str)
+    next_day = (datetime.fromisoformat(target_date_str)+timedelta(days=1)).date().isoformat()
+    requested_days = (*required_days,next_day) if LOOKAHEAD_DAYS else required_days
+    for d_str in requested_days:
         day_fixtures = _safe_get_response("/fixtures", {"date": d_str, "timezone": "Europe/Istanbul"})
         raw_count = 0 if day_fixtures is None else len(day_fixtures)
         print(f"[DEBUG] {d_str} -> {raw_count} raw fixture")
@@ -1206,17 +1302,40 @@ def fetch_matches(target_date_str, prev_date_str, now_tr, existing_by_id, standi
 
     # Iki gunluk kaynak penceresi eksiksiz cekilmeden snapshot yayinlama.
     # Kismi bulten eski kayitlarin guvenilirligini bozmamali.
-    if successful_days != {prev_date_str, target_date_str}:
+    if not set(required_days).issubset(successful_days):
         print("[ERROR] Eksik mac bulteni; onceki snapshot korunacak.")
         return None
 
-    for old in existing_by_id.values():
+    if LOOKAHEAD_DAYS and next_day not in successful_days:
+        print("[WARN] Yarin bulteni alinamadi; varsa onceki kayitlar korunacak.")
+    backfills = 0
+    for old in sorted(existing_by_id.values(),key=lambda m: str(m.get("tarih_tr") or ""), reverse=True):
+        if backfills >= MAX_RESULT_BACKFILL_PER_RUN:
+            break
         fid=old.get("id");code=old.get("durum_kod")
-        if str(fid) in seen_ids or code in FINISHED_CODES or not fid:continue
+        # Avoid per-fixture retries for an unavailable optional future bulletin.
+        if str(old.get("tarih_tr") or "")>target_date_str:continue
+        if not fid or str(old.get("tarih_tr") or "") < (now_tr-timedelta(days=RETENTION_DAYS)).strftime("%Y-%m-%d"):
+            continue
+        # For returned fixtures, retry only when terminal scores needed for settlement are incomplete.
+        found = next((m for m in matches if str(m.get("id")) == str(fid)), None)
+        target = found or old
+        sc = target.get("skor") or {}
+        missing_terminal = target.get("durum_kod") in SPORTING_DONE and (
+            sc.get("ev") is None or sc.get("deplasman") is None or sc.get("iy_ev") is None or sc.get("iy_deplasman") is None
+            or (target.get("durum_kod") in {"AET","PEN"} and any(((target.get("score") or {}).get("fulltime") or {}).get(k) is None for k in ("home","away"))))
+        if (found and not missing_terminal) or (not found and code in FINISHED_CODES and not missing_terminal):
+            continue
+        backfills += 1
         rows=_safe_get_response("/fixtures",{"id":fid})
         if isinstance(rows,list) and rows:
             formatted=format_fixture(rows[0],target_date_str,prev_date_str,forced_day="existing")
-            if formatted:matches.append(formatted);seen_ids.add(str(fid))
+            if formatted:
+                if found:
+                    matches[matches.index(found)] = formatted
+                else:
+                    matches.append(formatted)
+                seen_ids.add(str(fid))
     if enrich: enrich_matches_from_apisports(matches, existing_by_id, standings_map)
     matches.sort(key=lambda x: (x["tarih_tr"], x["saat_tr"], str(x["lig_kodu"] or ""), x["ev_sahibi"] or ""))
     return matches
@@ -1252,7 +1371,7 @@ def preserve_finished_data(new_matches, existing_matches):
         new_has_ft = new_skor.get("ev") is not None and new_skor.get("deplasman") is not None
         old_has_ft = old_skor.get("ev") is not None and old_skor.get("deplasman") is not None
 
-        if old_code in DONE_MATCH_CODES and old_has_ft and new_code not in DONE_MATCH_CODES:
+        if old_code in FINISHED_CODES and (old_has_ft or old_code in {"CANC","ABD","AWD","WO"}) and new_code not in FINISHED_CODES:
             m["durum_kod"] = old_m.get("durum_kod")
             m["durum"] = old_m.get("durum")
             m["dakika"] = old_m.get("dakika")
@@ -1261,6 +1380,31 @@ def preserve_finished_data(new_matches, existing_matches):
             m["skor_yazi"] = old_m.get("skor_yazi")
             m["iy_skor_yaz"] = old_m.get("iy_skor_yaz")
 
+        # An updated terminal snapshot may omit halftime / regulation score. Keep only
+        # explicitly supplied score pairs; never infer period scores from the final total.
+        ms = m.get("skor") or {}
+        prev_score = old_m.get("score") or {}
+        current_score = m.get("score") or {}
+        def valid_pair(obj, a="home", b="away"):
+            return isinstance(obj, dict) and obj.get(a) is not None and obj.get(b) is not None
+        for period in ("halftime", "fulltime", "extratime", "penalty"):
+            if not valid_pair(current_score.get(period)) and valid_pair(prev_score.get(period)):
+                # Don't import pre-match empty score, nor a live fulltime field into a finished score.
+                if period == "halftime" or old_code in SPORTING_DONE:
+                    current_score[period] = prev_score[period]
+        ht = current_score.get("halftime") or {}
+        if not valid_pair(ms, "iy_ev", "iy_deplasman"):
+            if valid_pair(ht):
+                ms["iy_ev"],ms["iy_deplasman"]=ht["home"],ht["away"]
+            elif valid_pair(old_skor,"iy_ev","iy_deplasman"):
+                ms["iy_ev"],ms["iy_deplasman"]=old_skor["iy_ev"],old_skor["iy_deplasman"]
+        if not valid_pair(ms,"ev","deplasman") and old_code in SPORTING_DONE and old_has_ft:
+            ms["ev"],ms["deplasman"]=old_skor["ev"],old_skor["deplasman"]
+        m["skor"],m["score"]=ms,current_score
+        if valid_pair(ms,"iy_ev","iy_deplasman"):
+            m["iy_skor_yaz"]=f"{ms['iy_ev']} - {ms['iy_deplasman']}"
+        if valid_pair(ms,"ev","deplasman"):
+            m["skor_yazi"]=f"{ms['ev']} - {ms['deplasman']}"
         if not m.get("hakem") and old_m.get("hakem"):
             m["hakem"] = old_m["hakem"]
 
