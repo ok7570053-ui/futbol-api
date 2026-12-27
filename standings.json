@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-26T21:27:11.321593+00:00",
-  "generatedAt": "2026-12-26T21:27:11.321593+00:00",
-  "generated_at": "2026-12-26T21:27:11.321593+00:00",
-  "updated_at": "2026-12-26T21:27:11.321593+00:00",
+  "updatedAt": "2026-12-27T08:37:35.723923+00:00",
+  "generatedAt": "2026-12-27T08:37:35.723923+00:00",
+  "generated_at": "2026-12-27T08:37:35.723923+00:00",
+  "updated_at": "2026-12-27T08:37:35.723923+00:00",
   "season": 2026,
   "leagues": {
     "203": [
@@ -353,6 +353,24 @@
       {
         "rank": 2,
         "group": "Premier League",
+        "team_id": 50,
+        "team_name": "Manchester City",
+        "norm_team": "manchester city",
+        "logo": "https://media.api-sports.io/football/teams/50.png",
+        "played": 17,
+        "win": 10,
+        "draw": 4,
+        "lose": 3,
+        "goals_for": 34,
+        "goals_against": 22,
+        "goal_diff": 12,
+        "points": 34,
+        "form": "GGBBG",
+        "season": 2026
+      },
+      {
+        "rank": 3,
+        "group": "Premier League",
         "team_id": 51,
         "team_name": "Brighton",
         "norm_team": "brighton",
@@ -366,24 +384,6 @@
         "goal_diff": 25,
         "points": 33,
         "form": "GGGBB",
-        "season": 2026
-      },
-      {
-        "rank": 3,
-        "group": "Premier League",
-        "team_id": 50,
-        "team_name": "Manchester City",
-        "norm_team": "manchester city",
-        "logo": "https://media.api-sports.io/football/teams/50.png",
-        "played": 16,
-        "win": 9,
-        "draw": 4,
-        "lose": 3,
-        "goals_for": 32,
-        "goals_against": 21,
-        "goal_diff": 11,
-        "points": 31,
-        "form": "GBBGB",
         "season": 2026
       },
       {
@@ -483,15 +483,15 @@
         "team_name": "Newcastle",
         "norm_team": "newcastle",
         "logo": "https://media.api-sports.io/football/teams/34.png",
-        "played": 16,
+        "played": 17,
         "win": 7,
         "draw": 4,
-        "lose": 5,
-        "goals_for": 25,
-        "goals_against": 21,
-        "goal_diff": 4,
+        "lose": 6,
+        "goals_for": 26,
+        "goals_against": 23,
+        "goal_diff": 3,
         "points": 25,
-        "form": "GGMGG",
+        "form": "MGGMG",
         "season": 2026
       },
       {
@@ -3717,6 +3717,24 @@
       {
         "rank": 2,
         "group": "Premier League",
+        "team_id": 50,
+        "team_name": "Manchester City",
+        "norm_team": "manchester city",
+        "logo": "https://media.api-sports.io/football/teams/50.png",
+        "played": 17,
+        "win": 10,
+        "draw": 4,
+        "lose": 3,
+        "goals_for": 34,
+        "goals_against": 22,
+        "goal_diff": 12,
+        "points": 34,
+        "form": "GGBBG",
+        "season": 2026
+      },
+      {
+        "rank": 3,
+        "group": "Premier League",
         "team_id": 51,
         "team_name": "Brighton",
         "norm_team": "brighton",
@@ -3730,24 +3748,6 @@
         "goal_diff": 25,
         "points": 33,
         "form": "GGGBB",
-        "season": 2026
-      },
-      {
-        "rank": 3,
-        "group": "Premier League",
-        "team_id": 50,
-        "team_name": "Manchester City",
-        "norm_team": "manchester city",
-        "logo": "https://media.api-sports.io/football/teams/50.png",
-        "played": 16,
-        "win": 9,
-        "draw": 4,
-        "lose": 3,
-        "goals_for": 32,
-        "goals_against": 21,
-        "goal_diff": 11,
-        "points": 31,
-        "form": "GBBGB",
         "season": 2026
       },
       {
@@ -3847,15 +3847,15 @@
         "team_name": "Newcastle",
         "norm_team": "newcastle",
         "logo": "https://media.api-sports.io/football/teams/34.png",
-        "played": 16,
+        "played": 17,
         "win": 7,
         "draw": 4,
-        "lose": 5,
-        "goals_for": 25,
-        "goals_against": 21,
-        "goal_diff": 4,
+        "lose": 6,
+        "goals_for": 26,
+        "goals_against": 23,
+        "goal_diff": 3,
         "points": 25,
-        "form": "GGMGG",
+        "form": "MGGMG",
         "season": 2026
       },
       {
@@ -16001,15 +16001,15 @@
         "team_name": "Union St. Gilloise",
         "norm_team": "union st gilloise",
         "logo": "https://media.api-sports.io/football/teams/1393.png",
-        "played": 15,
-        "win": 12,
+        "played": 16,
+        "win": 13,
         "draw": 3,
         "lose": 0,
-        "goals_for": 40,
+        "goals_for": 43,
         "goals_against": 10,
-        "goal_diff": 30,
-        "points": 39,
-        "form": "BGGGG",
+        "goal_diff": 33,
+        "points": 42,
+        "form": "GBGGG",
         "season": 2026
       },
       {
@@ -16109,19 +16109,37 @@
         "team_name": "Standard Liege",
         "norm_team": "standard liege",
         "logo": "https://media.api-sports.io/football/teams/733.png",
-        "played": 15,
+        "played": 16,
         "win": 6,
         "draw": 3,
-        "lose": 6,
+        "lose": 7,
         "goals_for": 25,
-        "goals_against": 24,
-        "goal_diff": 1,
+        "goals_against": 27,
+        "goal_diff": -2,
         "points": 21,
-        "form": "MMGGG",
+        "form": "MMMGG",
         "season": 2026
       },
       {
         "rank": 8,
+        "group": "Pro League",
+        "team_id": 738,
+        "team_name": "SK Beveren",
+        "norm_team": "sk beveren",
+        "logo": "https://media.api-sports.io/football/teams/738.png",
+        "played": 16,
+        "win": 6,
+        "draw": 3,
+        "lose": 7,
+        "goals_for": 19,
+        "goals_against": 24,
+        "goal_diff": -5,
+        "points": 21,
+        "form": "GBGBG",
+        "season": 2026
+      },
+      {
+        "rank": 9,
         "group": "Pro League",
         "team_id": 600,
         "team_name": "Zulte Waregem",
@@ -16139,7 +16157,7 @@
         "season": 2026
       },
       {
-        "rank": 9,
+        "rank": 10,
         "group": "Pro League",
         "team_id": 741,
         "team_name": "Cercle Brugge",
@@ -16154,24 +16172,6 @@
         "goal_diff": -7,
         "points": 19,
         "form": "GBMGG",
-        "season": 2026
-      },
-      {
-        "rank": 10,
-        "group": "Pro League",
-        "team_id": 738,
-        "team_name": "SK Beveren",
-        "norm_team": "sk beveren",
-        "logo": "https://media.api-sports.io/football/teams/738.png",
-        "played": 15,
-        "win": 5,
-        "draw": 3,
-        "lose": 7,
-        "goals_for": 18,
-        "goals_against": 24,
-        "goal_diff": -6,
-        "points": 18,
-        "form": "BGBGM",
         "season": 2026
       },
       {
@@ -16289,15 +16289,15 @@
         "team_name": "RAAL La Louvière",
         "norm_team": "raal la louviere",
         "logo": "https://media.api-sports.io/football/teams/5902.png",
-        "played": 15,
+        "played": 16,
         "win": 3,
         "draw": 3,
-        "lose": 9,
+        "lose": 10,
         "goals_for": 20,
-        "goals_against": 32,
-        "goal_diff": -12,
+        "goals_against": 33,
+        "goal_diff": -13,
         "points": 12,
-        "form": "BBGMM",
+        "form": "MBBGM",
         "season": 2026
       },
       {
@@ -16327,15 +16327,15 @@
         "team_name": "Union St. Gilloise",
         "norm_team": "union st gilloise",
         "logo": "https://media.api-sports.io/football/teams/1393.png",
-        "played": 15,
-        "win": 12,
+        "played": 16,
+        "win": 13,
         "draw": 3,
         "lose": 0,
-        "goals_for": 40,
+        "goals_for": 43,
         "goals_against": 10,
-        "goal_diff": 30,
-        "points": 39,
-        "form": "BGGGG",
+        "goal_diff": 33,
+        "points": 42,
+        "form": "GBGGG",
         "season": 2026
       },
       {
@@ -16435,19 +16435,37 @@
         "team_name": "Standard Liege",
         "norm_team": "standard liege",
         "logo": "https://media.api-sports.io/football/teams/733.png",
-        "played": 15,
+        "played": 16,
         "win": 6,
         "draw": 3,
-        "lose": 6,
+        "lose": 7,
         "goals_for": 25,
-        "goals_against": 24,
-        "goal_diff": 1,
+        "goals_against": 27,
+        "goal_diff": -2,
         "points": 21,
-        "form": "MMGGG",
+        "form": "MMMGG",
         "season": 2026
       },
       {
         "rank": 8,
+        "group": "Pro League",
+        "team_id": 738,
+        "team_name": "SK Beveren",
+        "norm_team": "sk beveren",
+        "logo": "https://media.api-sports.io/football/teams/738.png",
+        "played": 16,
+        "win": 6,
+        "draw": 3,
+        "lose": 7,
+        "goals_for": 19,
+        "goals_against": 24,
+        "goal_diff": -5,
+        "points": 21,
+        "form": "GBGBG",
+        "season": 2026
+      },
+      {
+        "rank": 9,
         "group": "Pro League",
         "team_id": 600,
         "team_name": "Zulte Waregem",
@@ -16465,7 +16483,7 @@
         "season": 2026
       },
       {
-        "rank": 9,
+        "rank": 10,
         "group": "Pro League",
         "team_id": 741,
         "team_name": "Cercle Brugge",
@@ -16480,24 +16498,6 @@
         "goal_diff": -7,
         "points": 19,
         "form": "GBMGG",
-        "season": 2026
-      },
-      {
-        "rank": 10,
-        "group": "Pro League",
-        "team_id": 738,
-        "team_name": "SK Beveren",
-        "norm_team": "sk beveren",
-        "logo": "https://media.api-sports.io/football/teams/738.png",
-        "played": 15,
-        "win": 5,
-        "draw": 3,
-        "lose": 7,
-        "goals_for": 18,
-        "goals_against": 24,
-        "goal_diff": -6,
-        "points": 18,
-        "form": "BGBGM",
         "season": 2026
       },
       {
@@ -16615,15 +16615,15 @@
         "team_name": "RAAL La Louvière",
         "norm_team": "raal la louviere",
         "logo": "https://media.api-sports.io/football/teams/5902.png",
-        "played": 15,
+        "played": 16,
         "win": 3,
         "draw": 3,
-        "lose": 9,
+        "lose": 10,
         "goals_for": 20,
-        "goals_against": 32,
-        "goal_diff": -12,
+        "goals_against": 33,
+        "goal_diff": -13,
         "points": 12,
-        "form": "BBGMM",
+        "form": "MBBGM",
         "season": 2026
       },
       {
@@ -27283,6 +27283,24 @@
       {
         "rank": 6,
         "group": "W-League Women",
+        "team_id": 1971,
+        "team_name": "Melbourne City W",
+        "norm_team": "melbourne city w",
+        "logo": "https://media.api-sports.io/football/teams/1971.png",
+        "played": 7,
+        "win": 3,
+        "draw": 2,
+        "lose": 2,
+        "goals_for": 13,
+        "goals_against": 4,
+        "goal_diff": 9,
+        "points": 11,
+        "form": "GMBMB",
+        "season": 2026
+      },
+      {
+        "rank": 7,
+        "group": "W-League Women",
         "team_id": 1973,
         "team_name": "Brisbane Roar FC W",
         "norm_team": "brisbane roar fc w",
@@ -27299,39 +27317,21 @@
         "season": 2026
       },
       {
-        "rank": 7,
-        "group": "W-League Women",
-        "team_id": 1971,
-        "team_name": "Melbourne City W",
-        "norm_team": "melbourne city w",
-        "logo": "https://media.api-sports.io/football/teams/1971.png",
-        "played": 6,
-        "win": 2,
-        "draw": 2,
-        "lose": 2,
-        "goals_for": 8,
-        "goals_against": 4,
-        "goal_diff": 4,
-        "points": 8,
-        "form": "MBMBG",
-        "season": 2026
-      },
-      {
         "rank": 8,
         "group": "W-League Women",
         "team_id": 1968,
         "team_name": "Sydney FC W",
         "norm_team": "sydney fc w",
         "logo": "https://media.api-sports.io/football/teams/1968.png",
-        "played": 7,
+        "played": 8,
         "win": 2,
         "draw": 1,
-        "lose": 4,
+        "lose": 5,
         "goals_for": 7,
-        "goals_against": 15,
-        "goal_diff": -8,
+        "goals_against": 20,
+        "goal_diff": -13,
         "points": 7,
-        "form": "MGMMG",
+        "form": "MMGMM",
         "season": 2026
       },
       {
@@ -27483,6 +27483,24 @@
       {
         "rank": 6,
         "group": "W-League Women",
+        "team_id": 1971,
+        "team_name": "Melbourne City W",
+        "norm_team": "melbourne city w",
+        "logo": "https://media.api-sports.io/football/teams/1971.png",
+        "played": 7,
+        "win": 3,
+        "draw": 2,
+        "lose": 2,
+        "goals_for": 13,
+        "goals_against": 4,
+        "goal_diff": 9,
+        "points": 11,
+        "form": "GMBMB",
+        "season": 2026
+      },
+      {
+        "rank": 7,
+        "group": "W-League Women",
         "team_id": 1973,
         "team_name": "Brisbane Roar FC W",
         "norm_team": "brisbane roar fc w",
@@ -27499,39 +27517,21 @@
         "season": 2026
       },
       {
-        "rank": 7,
-        "group": "W-League Women",
-        "team_id": 1971,
-        "team_name": "Melbourne City W",
-        "norm_team": "melbourne city w",
-        "logo": "https://media.api-sports.io/football/teams/1971.png",
-        "played": 6,
-        "win": 2,
-        "draw": 2,
-        "lose": 2,
-        "goals_for": 8,
-        "goals_against": 4,
-        "goal_diff": 4,
-        "points": 8,
-        "form": "MBMBG",
-        "season": 2026
-      },
-      {
         "rank": 8,
         "group": "W-League Women",
         "team_id": 1968,
         "team_name": "Sydney FC W",
         "norm_team": "sydney fc w",
         "logo": "https://media.api-sports.io/football/teams/1968.png",
-        "played": 7,
+        "played": 8,
         "win": 2,
         "draw": 1,
-        "lose": 4,
+        "lose": 5,
         "goals_for": 7,
-        "goals_against": 15,
-        "goal_diff": -8,
+        "goals_against": 20,
+        "goal_diff": -13,
         "points": 7,
-        "form": "MGMMG",
+        "form": "MMGMM",
         "season": 2026
       },
       {
@@ -27593,138 +27593,138 @@
   "league_meta": {
     "203:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T21:27:04.892529+00:00",
-      "fetched_at": "2026-12-26T21:27:04.892757+00:00"
+      "attempted_at": "2026-12-27T08:37:28.924745+00:00",
+      "fetched_at": "2026-12-27T08:37:28.924997+00:00"
     },
     "39:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T21:27:05.100640+00:00",
-      "fetched_at": "2026-12-26T21:27:05.100798+00:00"
+      "attempted_at": "2026-12-27T08:37:29.138826+00:00",
+      "fetched_at": "2026-12-27T08:37:29.138992+00:00"
     },
     "140:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T21:27:05.311973+00:00",
-      "fetched_at": "2026-12-26T21:27:05.312123+00:00"
+      "attempted_at": "2026-12-27T08:37:29.341684+00:00",
+      "fetched_at": "2026-12-27T08:37:29.341850+00:00"
     },
     "135:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T21:27:05.520677+00:00",
-      "fetched_at": "2026-12-26T21:27:05.520833+00:00"
+      "attempted_at": "2026-12-27T08:37:29.560354+00:00",
+      "fetched_at": "2026-12-27T08:37:29.560521+00:00"
     },
     "78:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T21:27:05.715591+00:00",
-      "fetched_at": "2026-12-26T21:27:05.715756+00:00"
+      "attempted_at": "2026-12-27T08:37:29.866878+00:00",
+      "fetched_at": "2026-12-27T08:37:29.867070+00:00"
     },
     "61:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T21:27:05.927889+00:00",
-      "fetched_at": "2026-12-26T21:27:05.928038+00:00"
+      "attempted_at": "2026-12-27T08:37:30.083541+00:00",
+      "fetched_at": "2026-12-27T08:37:30.083728+00:00"
     },
     "2:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T21:27:06.126075+00:00",
-      "fetched_at": "2026-12-26T21:27:06.126321+00:00"
+      "attempted_at": "2026-12-27T08:37:30.313856+00:00",
+      "fetched_at": "2026-12-27T08:37:30.314111+00:00"
     },
     "3:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T21:27:06.320752+00:00",
-      "fetched_at": "2026-12-26T21:27:06.321007+00:00"
+      "attempted_at": "2026-12-27T08:37:30.518973+00:00",
+      "fetched_at": "2026-12-27T08:37:30.519251+00:00"
     },
     "40:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T21:27:06.732133+00:00",
-      "fetched_at": "2026-12-26T21:27:06.732341+00:00"
+      "attempted_at": "2026-12-27T08:37:30.931472+00:00",
+      "fetched_at": "2026-12-27T08:37:30.931698+00:00"
     },
     "41:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T21:27:06.929687+00:00",
-      "fetched_at": "2026-12-26T21:27:06.929873+00:00"
+      "attempted_at": "2026-12-27T08:37:31.144074+00:00",
+      "fetched_at": "2026-12-27T08:37:31.144273+00:00"
     },
     "42:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T21:27:07.123745+00:00",
-      "fetched_at": "2026-12-26T21:27:07.123925+00:00"
+      "attempted_at": "2026-12-27T08:37:31.359809+00:00",
+      "fetched_at": "2026-12-27T08:37:31.359999+00:00"
     },
     "43:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T21:27:07.320758+00:00",
-      "fetched_at": "2026-12-26T21:27:07.320940+00:00"
+      "attempted_at": "2026-12-27T08:37:31.563249+00:00",
+      "fetched_at": "2026-12-27T08:37:31.563462+00:00"
     },
     "50:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T21:27:07.515424+00:00",
-      "fetched_at": "2026-12-26T21:27:07.515604+00:00"
+      "attempted_at": "2026-12-27T08:37:31.767921+00:00",
+      "fetched_at": "2026-12-27T08:37:31.768123+00:00"
     },
     "51:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T21:27:07.710927+00:00",
-      "fetched_at": "2026-12-26T21:27:07.711122+00:00"
+      "attempted_at": "2026-12-27T08:37:31.970978+00:00",
+      "fetched_at": "2026-12-27T08:37:31.971183+00:00"
     },
     "59:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T21:27:07.911467+00:00",
-      "fetched_at": "2026-12-26T21:27:07.911651+00:00"
+      "attempted_at": "2026-12-27T08:37:32.190330+00:00",
+      "fetched_at": "2026-12-27T08:37:32.190519+00:00"
     },
     "60:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T21:27:08.107979+00:00",
-      "fetched_at": "2026-12-26T21:27:08.108173+00:00"
+      "attempted_at": "2026-12-27T08:37:32.399603+00:00",
+      "fetched_at": "2026-12-27T08:37:32.399795+00:00"
     },
     "110:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T21:27:08.909322+00:00",
-      "fetched_at": "2026-12-26T21:27:08.909474+00:00"
+      "attempted_at": "2026-12-27T08:37:33.238294+00:00",
+      "fetched_at": "2026-12-27T08:37:33.238460+00:00"
     },
     "111:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T21:27:09.110765+00:00",
-      "fetched_at": "2026-12-26T21:27:09.110975+00:00"
+      "attempted_at": "2026-12-27T08:37:33.455056+00:00",
+      "fetched_at": "2026-12-27T08:37:33.455287+00:00"
     },
     "136:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T21:27:09.309238+00:00",
-      "fetched_at": "2026-12-26T21:27:09.309413+00:00"
+      "attempted_at": "2026-12-27T08:37:33.657098+00:00",
+      "fetched_at": "2026-12-27T08:37:33.657279+00:00"
     },
     "144:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T21:27:09.506946+00:00",
-      "fetched_at": "2026-12-26T21:27:09.507107+00:00"
+      "attempted_at": "2026-12-27T08:37:33.857047+00:00",
+      "fetched_at": "2026-12-27T08:37:33.857217+00:00"
     },
     "179:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T21:27:09.906172+00:00",
-      "fetched_at": "2026-12-26T21:27:09.906303+00:00"
+      "attempted_at": "2026-12-27T08:37:34.285471+00:00",
+      "fetched_at": "2026-12-27T08:37:34.285633+00:00"
     },
     "180:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T21:27:10.111483+00:00",
-      "fetched_at": "2026-12-26T21:27:10.111595+00:00"
+      "attempted_at": "2026-12-27T08:37:34.488693+00:00",
+      "fetched_at": "2026-12-27T08:37:34.488817+00:00"
     },
     "183:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T21:27:10.321833+00:00",
-      "fetched_at": "2026-12-26T21:27:10.321940+00:00"
+      "attempted_at": "2026-12-27T08:37:34.696464+00:00",
+      "fetched_at": "2026-12-27T08:37:34.696595+00:00"
     },
     "184:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T21:27:10.523057+00:00",
-      "fetched_at": "2026-12-26T21:27:10.523183+00:00"
+      "attempted_at": "2026-12-27T08:37:34.899599+00:00",
+      "fetched_at": "2026-12-27T08:37:34.899716+00:00"
     },
     "186:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T21:27:10.725367+00:00",
-      "fetched_at": "2026-12-26T21:27:10.725499+00:00"
+      "attempted_at": "2026-12-27T08:37:35.098826+00:00",
+      "fetched_at": "2026-12-27T08:37:35.098967+00:00"
     },
     "187:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T21:27:10.925567+00:00",
-      "fetched_at": "2026-12-26T21:27:10.925765+00:00"
+      "attempted_at": "2026-12-27T08:37:35.304209+00:00",
+      "fetched_at": "2026-12-27T08:37:35.304428+00:00"
     },
     "188:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T21:27:11.122995+00:00",
-      "fetched_at": "2026-12-26T21:27:11.123143+00:00"
+      "attempted_at": "2026-12-27T08:37:35.515125+00:00",
+      "fetched_at": "2026-12-27T08:37:35.515274+00:00"
     },
     "200:2026": {
       "status": "SUCCESS",
@@ -27758,32 +27758,32 @@
     },
     "17:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T21:27:06.526102+00:00",
-      "fetched_at": "2026-12-26T21:27:06.526613+00:00"
+      "attempted_at": "2026-12-27T08:37:30.723491+00:00",
+      "fetched_at": "2026-12-27T08:37:30.723779+00:00"
     },
     "94:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T21:27:08.305920+00:00",
-      "fetched_at": "2026-12-26T21:27:08.306062+00:00"
+      "attempted_at": "2026-12-27T08:37:32.611800+00:00",
+      "fetched_at": "2026-12-27T08:37:32.611971+00:00"
     },
     "95:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T21:27:08.505776+00:00",
-      "fetched_at": "2026-12-26T21:27:08.505912+00:00"
+      "attempted_at": "2026-12-27T08:37:32.818729+00:00",
+      "fetched_at": "2026-12-27T08:37:32.818896+00:00"
     },
     "102:2026": {
       "status": "SUCCESS_EMPTY",
-      "attempted_at": "2026-12-26T21:27:08.712507+00:00"
+      "attempted_at": "2026-12-27T08:37:33.033911+00:00"
     },
     "162:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T21:27:09.709302+00:00",
-      "fetched_at": "2026-12-26T21:27:09.709452+00:00"
+      "attempted_at": "2026-12-27T08:37:34.076084+00:00",
+      "fetched_at": "2026-12-27T08:37:34.076265+00:00"
     },
     "190:2026": {
       "status": "SUCCESS",
-      "attempted_at": "2026-12-26T21:27:11.321480+00:00",
-      "fetched_at": "2026-12-26T21:27:11.321590+00:00"
+      "attempted_at": "2026-12-27T08:37:35.723781+00:00",
+      "fetched_at": "2026-12-27T08:37:35.723919+00:00"
     }
   }
 }
