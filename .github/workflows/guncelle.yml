@@ -2,7 +2,7 @@ name: Guncelle
 
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "3-58/5 * * * *"
   workflow_dispatch:
     inputs:
       force_standings:
