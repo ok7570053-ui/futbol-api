@@ -50,6 +50,8 @@ LINEUP_WINDOW_MIN = int(os.getenv("LINEUP_WINDOW_MIN", "90"))
 MAX_TEAM_STATS_PER_RUN = int(os.getenv("MAX_TEAM_STATS_PER_RUN", "180"))
 ODDS_CHECK_INTERVAL_HOURS = float(os.getenv("ODDS_CHECK_INTERVAL_HOURS", "0.25"))
 MAX_PRIORITY_ODDS_PER_RUN = max(0, int(os.getenv("MAX_PRIORITY_ODDS_PER_RUN", "100")))
+# Give today/near-tomorrow matches a price-reference opportunity before optional detail calls.
+PRIORITY_ODDS_WINDOW_MIN = max(300, min(1440, int(os.getenv("PRIORITY_ODDS_WINDOW_MIN", "1440"))))
 MAX_RESULT_BACKFILL_PER_RUN = max(0, int(os.getenv("MAX_RESULT_BACKFILL_PER_RUN", "30")))
 _LAST_API_STATUS = "NOT_REQUESTED"
 _DAILY_REMAINING = None
@@ -537,7 +539,8 @@ def _atomic_json_write(filepath, data):
     fd, tmp_path = tempfile.mkstemp(prefix=".tmp_", suffix=".json", dir=directory)
     try:
         with os.fdopen(fd, "w", encoding="utf-8") as f:
-            json.dump(data, f, ensure_ascii=False, indent=2, allow_nan=False)
+            # Compact JSON reduces transfer size and parse allocation without losing data.
+            json.dump(data, f, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
         os.replace(tmp_path, filepath)
     except Exception:
         if os.path.exists(tmp_path):
@@ -651,10 +654,12 @@ def fetch_odds_internal(fixture_id):
     stamp = utc_now()
     if not isinstance(rows, list):
         return {"fetch_status": "ERROR", "checked_at": stamp, "fetched_at": stamp,
-                "is_live": False, "bookmakers": [], "provider_updated_at": None}
+                "is_live": False, "bookmakers": [], "provider_updated_at": None,
+                "fixture_id": fixture_id, "quote_schema": 2, "request_status": _LAST_API_STATUS}
     if not rows:
         return {"fetch_status": "SUCCESS_EMPTY", "checked_at": stamp, "fetched_at": stamp,
-                "is_live": False, "bookmakers": [], "provider_updated_at": None}
+                "is_live": False, "bookmakers": [], "provider_updated_at": None,
+                "fixture_id": fixture_id, "quote_schema": 2, "request_status": _LAST_API_STATUS}
     # Keep the source timestamp with each bookmaker. Do not combine two updates
     # of a feed or let a different fixture supply the other side of a market.
     books_by_source = {}
@@ -1048,6 +1053,21 @@ def enrich_matches_from_apisports(matches, existing_by_id, standings_map):
     # A budgeted first pass prevents one fixture's squad/odds/H2H from starving other forecasts.
     initial_budget=max(0,RUN_MAX_REQUESTS-_REQUEST_COUNT)
     if _DAILY_REMAINING is not None:initial_budget=min(initial_budget,max(0,_DAILY_REMAINING-DAILY_RESERVE))
+    # Check upcoming prices before team/squad/H2H requests can consume the available quota.
+    # Budget is bounded, including daily reserve; no invented/placeholder prices.
+    priority_odds_budget = min(MAX_PRIORITY_ODDS_PER_RUN, max(0, int(initial_budget * .25)))
+    for upcoming in sorted(matches, key=lambda x: x.get("tarih_saat_utc") or ""):
+        if priority_odds_budget <= 0:
+            break
+        if upcoming.get("durum_kod") != "NS" or not upcoming.get("id"):
+            continue
+        try:
+            mins = (datetime.fromisoformat(upcoming["tarih_saat_utc"].replace("Z", "+00:00")) - now).total_seconds()/60
+        except (KeyError, ValueError, TypeError):
+            continue
+        if 0 < mins <= PRIORITY_ODDS_WINDOW_MIN:
+            if refresh_prematch_odds(upcoming, existing_by_id.get(str(upcoming["id"])), now):
+                priority_odds_budget -= 1
     core_budget=int(initial_budget*0.60)
     for upcoming in sorted(matches,key=lambda x:x.get("tarih_saat_utc") or ""):
         if core_budget<=0:break
@@ -1065,21 +1085,6 @@ def enrich_matches_from_apisports(matches, existing_by_id, standings_map):
             if ENABLE_TEAM_FORM and core_budget>0 and str(tid) not in recent_cache and calls["recent"]<MAX_TEAM_FORM_PER_RUN:
                 calls["recent"]+=1;core_budget-=1
                 rows=_safe_get_response("/fixtures",{"team":tid,"last":20,"status":"FT-AET-PEN"});recent_cache[str(tid)]=(rows,utc_now()) if isinstance(rows,list) else (None,None)
-    # Check imminent fixtures before expensive squads/H2H/finished detail calls.
-    # Budget is bounded, including daily reserve; no invented/placeholder prices.
-    priority_odds_budget = min(MAX_PRIORITY_ODDS_PER_RUN, max(0, int(initial_budget * .25)))
-    for upcoming in sorted(matches, key=lambda x: x.get("tarih_saat_utc") or ""):
-        if priority_odds_budget <= 0:
-            break
-        if upcoming.get("durum_kod") != "NS" or not upcoming.get("id"):
-            continue
-        try:
-            mins = (datetime.fromisoformat(upcoming["tarih_saat_utc"].replace("Z", "+00:00")) - now).total_seconds()/60
-        except (KeyError, ValueError, TypeError):
-            continue
-        if 0 < mins <= 300:
-            if refresh_prematch_odds(upcoming, existing_by_id.get(str(upcoming["id"])), now):
-                priority_odds_budget -= 1
     for m in sorted(matches,key=priority):
         fid=m.get("id");old=existing_by_id.get(str(fid)) or {};code=m.get("durum_kod")
         if not fid:continue
