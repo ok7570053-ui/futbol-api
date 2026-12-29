@@ -1507,6 +1507,164 @@ def load_existing_matches(filepath):
     return []
 
 
+# Small, immutable pre-match input record. This is NOT a second prediction engine.
+# Freeze at the existing T-5h lock window, if usable inputs have arrived.
+# Keep the last genuine pre-kickoff draft as a separately labelled reference.
+PREMATCH_MODEL_SCHEMA = 1
+PREMATCH_LOCK_HOURS = 5
+
+def _prematch_team_input(stat):
+    if not isinstance(stat, dict):
+        return {}
+    keys = ("oynanan", "atilan", "yenilen", "atilan_ort", "yenilen_ort", "form_son5")
+    out = {k: stat[k] for k in keys if k in stat}
+    for side in ("ic_saha", "deplasman"):
+        if isinstance(stat.get(side), dict):
+            out[side] = {k: stat[side][k] for k in keys if k in stat[side]}
+    if isinstance(stat.get("son_mac_analizi"), dict):
+        fields = ("n", "atilan_ort", "yenilen_ort", "ht_goals_for", "sh_goals_for")
+        out["son_mac_analizi"] = {str(k): {f:v[f] for f in fields if f in v}
+            for k,v in stat["son_mac_analizi"].items() if str(k) in {"5","10","20"} and isinstance(v,dict)}
+    if isinstance(stat.get("son_maclar"), list):
+        fields = ("goals_for", "goals_against", "ht_for", "ht_against")
+        out["son_maclar"] = [{k:r[k] for k in fields if k in r}
+            for r in stat["son_maclar"][-20:] if isinstance(r,dict)]
+    return out
+
+def _prematch_compact_odds(odds):
+    # Only the families understood by the existing 29-market model; no duplicate
+    # exact score, handicap, player, corners, or other unused provider payload.
+    if not isinstance(odds, dict):
+        return None
+    fields=("fixture_id","quote_schema","kaynak","fetch_status","checked_at","fetched_at",
+            "provider_updated_at","is_live","previous_fetched_at","suspended","blocked","closed",
+            "stopped","is_suspended","is_closed","isSuspended","isClosed","isBlocked",
+            "active","available","enabled","open","status")
+    out={k:odds[k] for k in fields if k in odds}
+    # Mirror the current HTML's supported labels exactly. Keep timestamps and
+    # availability flags, not unrelated raw provider markets.
+    allowed={'match winner': 'MS', '1x2': 'MS', 'full time result': 'MS', 'double chance': 'DC', 'both teams score': 'BTTS', 'both teams to score': 'BTTS', 'btts': 'BTTS', 'goals over/under': 'OU', 'total goals over/under': 'OU', 'total home': 'HOME', 'home team total goals': 'HOME', 'home goals over/under': 'HOME', 'home team goals over/under': 'HOME', 'total away': 'AWAY', 'away team total goals': 'AWAY', 'away goals over/under': 'AWAY', 'away team goals over/under': 'AWAY', 'first half winner': 'İY_MS', 'first half result': 'İY_MS', '1st half winner': 'İY_MS', 'second half winner': '2Y_MS', 'second half result': '2Y_MS', '2nd half winner': '2Y_MS', 'goals over/under first half': 'İY_OU', 'first half goals over/under': 'İY_OU', 'goals over/under 1st half': 'İY_OU', 'goals over/under second half': '2Y_OU', 'second half goals over/under': '2Y_OU', 'goals over/under 2nd half': '2Y_OU', 'both teams score first half': 'İY_BTTS', 'both teams to score first half': 'İY_BTTS', 'first half both teams to score': 'İY_BTTS', 'both teams score second half': '2Y_BTTS', 'both teams to score second half': '2Y_BTTS', 'second half both teams to score': '2Y_BTTS', 'home team total goals first half': 'İY_H05', 'home goals over/under first half': 'İY_H05', 'first half home team goals over/under': 'İY_H05', 'away team total goals first half': 'İY_A05', 'away goals over/under first half': 'İY_A05', 'first half away team goals over/under': 'İY_A05', 'home team total goals second half': '2Y_H05', 'home goals over/under second half': '2Y_H05', 'second half home team goals over/under': '2Y_H05', 'away team total goals second half': '2Y_A05', 'away goals over/under second half': '2Y_A05', 'second half away team goals over/under': '2Y_A05', 'ht/ft double': 'HTFT', 'half time/full time': 'HTFT', 'halftime/fulltime': 'HTFT', 'half time/full time result': 'HTFT', 'ht/ft': 'HTFT'}
+    meta=("id","name","provider_updated_at","update","is_live","suspended","blocked","closed","stopped","is_suspended","is_closed","isSuspended","isClosed","isBlocked","active","available","enabled","open","is_open","status")
+    books=[]
+    for b in odds.get("bookmakers") or []:
+        if not isinstance(b,dict):continue
+        bets=[]
+        for bet in b.get("bets") or []:
+            if not isinstance(bet,dict):continue
+            name=re.sub(r"\s*/\s*","/",re.sub(r"\s+"," ",str(bet.get("name") or "").strip().lower().replace("-"," ").replace("_"," ")))
+            family=allowed.get(name)
+            if not family:continue
+            values=[]
+            for q in bet.get("values") or []:
+                if not isinstance(q,dict):continue
+                v=str(q.get("value") or "").strip().lower().replace(",",".")
+                if family in ("OU","HOME","AWAY") or family.endswith(("_OU","_H05","_A05")):
+                    line=re.fullmatch(r"(over|under)\s+([0-4]\.5)",v)
+                    if not line:continue
+                    if family.endswith(("_H05","_A05")) and line[2]!="0.5":continue
+                    if family.endswith("_OU") and line[2] not in ("0.5","1.5","2.5"):continue
+                    if family in ("HOME","AWAY") and line[2] not in ("0.5","1.5","2.5"):continue
+                values.append({k:q[k] for k in ("value","odd")+meta if k in q})
+            if values:bets.append({**{k:bet[k] for k in meta if k in bet},"values":values})
+        if bets:books.append({**{k:b[k] for k in meta if k in b},"bets":bets})
+    if books:out["bookmakers"]=books
+    for key in ("mac_sonucu","alt_ust","kg_var"):
+        if key in odds and not books:out[key]=odds[key]
+    return out or None
+
+def _prematch_standings(match, standings_map):
+    lid,season=str(match.get("lig_id")),str(match.get("sezon"))
+    rows=standings_map.get(lid+":"+season) or standings_map.get(lid) or []
+    ids={str(match.get("ev_id")),str(match.get("dep_id"))}
+    return [{k:r[k] for k in ("team_id","team_name","norm_team","played","goals_for","goals_against","form","season") if k in r}
+            for r in rows if isinstance(r,dict) and str(r.get("team_id")) in ids and str(r.get("season"))==season]
+
+def _valid_prematch_snapshot(snap, match, kick, now):
+    if not isinstance(snap,dict) or snap.get("schema")!=PREMATCH_MODEL_SCHEMA:
+        return False
+    try:
+        captured=datetime.fromisoformat(str(snap["captured_at"]).replace("Z","+00:00"))
+        return (str(snap["fixture_id"])==str(match["id"]) and int(snap["kickoff_ts"])==int(kick.timestamp())
+                and captured<kick and captured<=now and isinstance(snap.get("inputs"),dict))
+    except (KeyError,ValueError,TypeError,OverflowError):
+        return False
+
+def capture_prematch_models(matches, existing_by_id, standings_map, now=None):
+    now=now or datetime.now(timezone.utc)
+    cutoff=(now.astimezone(TR_TZ)-timedelta(days=RETENTION_DAYS)).date().isoformat()
+    for m in matches:
+        previous=(existing_by_id.get(str(m.get("id"))) or {}).get("prematch_model")
+        # Never copy an earlier fixture's model into a different scheduled kickoff.
+        m.pop("prematch_model",None)
+        try:kick=datetime.fromisoformat(str(m["tarih_saat_utc"]).replace("Z","+00:00"))
+        except (KeyError,ValueError,TypeError):continue
+        if str(m.get("tarih_tr") or "")<cutoff:
+            continue
+        if _valid_prematch_snapshot(previous,m,kick,now):
+            m["prematch_model"]=previous
+            if previous.get("frozen") is True:continue
+        else:previous=None
+        if kick.astimezone(TR_TZ).date()>(now.astimezone(TR_TZ)+timedelta(days=1)).date():continue
+        sc=m.get("skor") or {}
+        if (m.get("durum_kod")!="NS" or now>=kick or sc.get("ev") not in (None,0)
+            or sc.get("deplasman") not in (None,0) or (m.get("dakika") or 0) not in (0,"0")):
+            continue
+        ev=_prematch_team_input(m.get("ev_istatistik"));dep=_prematch_team_input(m.get("dep_istatistik"))
+        d=m.get("detay") or {}
+        standings=_prematch_standings(m,standings_map)
+        # Do not freeze a completely empty fixture, or replace a useful prior draft with incomplete data.
+        stand_by_id={str(r.get("team_id")):r for r in standings}
+        ev_st=stand_by_id.get(str(m.get("ev_id")),{})
+        dep_st=stand_by_id.get(str(m.get("dep_id")),{})
+        has_team_data=bool(ev.get("oynanan") and dep.get("oynanan") or ev_st.get("played") and dep_st.get("played"))
+        if not has_team_data and not (ev.get("son_mac_analizi") and dep.get("son_mac_analizi")):
+            continue
+        # All model inputs needed by computeMatchLambdas and selection evidence; only
+        # starting-XI identity is needed for quality scoring, not full squad profiles.
+        lu=d.get("kadrolar")
+        lrows=lineup_rows(lu)
+        lineups=[]
+        for row in lrows:
+            if not isinstance(row,dict):continue
+            if row.get("source") in {"squad_cache","players_fallback"}:continue
+            starters=row.get("startXI") or row.get("starters") or []
+            lineups.append({"team":row.get("team") or {"id":row.get("team_id")},
+                            "startXI":[{"player":{k:p.get(k) for k in ("id","name","number") if k in p}}
+                                       for x in starters if isinstance(x,dict) for p in [x.get("player") or x.get("oyuncu") or x] if isinstance(p,dict)]})
+        detail={"form_son5":d.get("form_son5") if isinstance(d.get("form_son5"),dict) else {}}
+        if lineups:detail["kadrolar"]=lineups
+        for field in ("sakatlar","injuries","sakatliklar"):
+            if isinstance(d.get(field),list):detail[field]=[{}] if d[field] else []
+        if d.get("sakat_ceza"):detail["sakat_ceza"]=d["sakat_ceza"]
+        odds=_prematch_compact_odds(d.get("oranlar"))
+        # Preserve a known pre-match quote on a temporary empty/failed provider response.
+        prior_odds=((previous or {}).get("inputs") or {}).get("detay",{}).get("oranlar")
+        if prior_odds and (not odds or not (odds.get("bookmakers") or odds.get("mac_sonucu") or odds.get("alt_ust") or odds.get("kg_var"))):
+            odds=prior_odds
+        if odds is not None:detail["oranlar"]=odds
+        inputs={"ev_istatistik":ev,"dep_istatistik":dep,"detay":detail,"standings":standings}
+        both_forms=bool((ev.get("form_son5") or detail["form_son5"].get("ev") or detail["form_son5"].get("home") or ev_st.get("form")) and
+                        (dep.get("form_son5") or detail["form_son5"].get("deplasman") or detail["form_son5"].get("away") or dep_st.get("form")))
+        # 35 points team data + 25 form matches baseline minimum 55.
+        def has_goals(stat,side,standing):
+            def valid(v):
+                try:return v is not None and str(v)!="" and 0<=float(v)<100000
+                except (ValueError,TypeError):return False
+            for kind in ("atilan","yenilen"):
+                recent=(stat.get("son_mac_analizi") or {})
+                recent=recent.get("10") or recent.get("5") or recent.get("20") or {}
+                direct=any(valid(obj.get(kind+"_ort")) or valid(obj.get(kind)) for obj in (stat,stat.get(side) or {}) if obj.get("oynanan"))
+                if not (direct or recent.get("n") and valid(recent.get(kind+"_ort")) or standing.get("played") and valid(standing.get("goals_for" if kind=="atilan" else "goals_against"))):
+                    return False
+            return True
+        usable_goals=has_goals(ev,"ic_saha",ev_st) and has_goals(dep,"deplasman",dep_st)
+        if previous and not usable_goals:continue
+        freeze=has_team_data and both_forms and usable_goals and (kick-now).total_seconds()<=PREMATCH_LOCK_HOURS*3600
+        if previous and not both_forms and (previous.get("inputs") or {}).get("ev_istatistik",{}).get("form_son5") and (previous.get("inputs") or {}).get("dep_istatistik",{}).get("form_son5"):
+            continue
+        m["prematch_model"]={"schema":PREMATCH_MODEL_SCHEMA,"fixture_id":str(m["id"]),
+            "kickoff_ts":int(kick.timestamp()),"captured_at":now.isoformat(),"frozen":bool(freeze),"inputs":inputs}
+
 def save_matches(filepath, matches):
     ids=set()
     for m in matches or []:
@@ -1588,6 +1746,7 @@ def main():
     standings_map=sync_standings(now_tr,active_pairs=active_pairs) if should_sync_standings(STANDINGS_FILE) else load_standings_map(STANDINGS_FILE)
     result = preserve_finished_data(result, existing_matches)
     enrich_matches_from_apisports(result,existing_by_id,standings_map)
+    capture_prematch_models(result, existing_by_id, standings_map)
 
     print(f"Pencere icin toplam {len(result)} mac bulundu.")
     if result:
