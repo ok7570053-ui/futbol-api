@@ -8,7 +8,7 @@ on:
       force_standings:
         description: "Puan durumlarini zorla guncelle"
         type: boolean
-        default: true
+        default: false
         required: false
 
 concurrency:
@@ -21,7 +21,7 @@ permissions:
 jobs:
   sync:
     # Elle calistirilan tag'lere degil, yalnizca dallara yayinla.
-    if: github.ref_type == 'branch'
+    if: github.ref_type == 'branch' && github.ref_name == github.event.repository.default_branch
     runs-on: ubuntu-latest
     timeout-minutes: 20
     defaults:
@@ -29,13 +29,13 @@ jobs:
         shell: bash
     steps:
       - name: Repo cek
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           ref: ${{ github.ref }}
-          fetch-depth: 0
+          fetch-depth: 1
 
       - name: Python kur
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.11"
 
@@ -60,8 +60,9 @@ jobs:
           RETENTION_DAYS: "3"
           # Bunlar abonelik limitleri degil, yerel istek butcesi ve sinirlaridir.
           RUN_MAX_REQUESTS: ${{ vars.RUN_MAX_REQUESTS || '500' }}
-          DAILY_RESERVE: ${{ vars.DAILY_RESERVE || '20' }}
-          MAX_REQ_PER_MIN: ${{ vars.MAX_REQ_PER_MIN || '240' }}
+          RUN_MAX_SECONDS: ${{ vars.RUN_MAX_SECONDS || '240' }}
+          DAILY_RESERVE: ${{ vars.DAILY_RESERVE || '1000' }}
+          MAX_REQ_PER_MIN: ${{ vars.MAX_REQ_PER_MIN || '350' }}
           MIN_REQ_INTERVAL: ${{ vars.MIN_REQ_INTERVAL || '0.15' }}
           SYNC_ACTIVE_LEAGUES: ${{ vars.SYNC_ACTIVE_LEAGUES || '1' }}
           MAX_ACTIVE_STANDINGS_PER_RUN: ${{ vars.MAX_ACTIVE_STANDINGS_PER_RUN || '25' }}
@@ -75,15 +76,36 @@ jobs:
           ENABLE_TEAM_FORM: ${{ vars.ENABLE_TEAM_FORM || '1' }}
         run: |
           set -euo pipefail
-          python -u guncelle.py | tee "$RUNNER_TEMP/futbol-sync.log"
-          if grep -Eq '"(QUOTA_EXHAUSTED|RATE_LIMITED|PLAN_RESTRICTED|API_ERROR|NETWORK_ERROR|REQUEST_TIMEOUT|HTTP_ERROR|INVALID_API_KEY|MALFORMED_RESPONSE)"[[:space:]]*:[[:space:]]*[1-9]' "$RUNNER_TEMP/futbol-sync.log"; then
+          timeout --signal=TERM --kill-after=10s 330s python -u guncelle.py | tee "$RUNNER_TEMP/futbol-sync.log"
+          if grep -Eq '"(QUOTA_EXHAUSTED|RATE_LIMITED|PLAN_RESTRICTED|API_ERROR|NETWORK_ERROR|REQUEST_TIMEOUT|HTTP_SERVER_ERROR|HTTP_ERROR|INVALID_API_KEY|MALFORMED_RESPONSE|PARTIAL_RESPONSE)"[[:space:]]*:[[:space:]]*[1-9]' "$RUNNER_TEMP/futbol-sync.log"; then
             echo "::warning::Mac bulteni alindi; bazi detay istekleri eksik veya basarisiz. Veri kalite raporunu inceleyin."
+          fi
+
+      - name: Veri kalite ve kota raporu
+        if: always()
+        run: |
+          {
+            echo "### Futbol veri senkronizasyonu"
+            if [[ -f "$RUNNER_TEMP/futbol-sync.log" ]]; then
+              echo ' ```text'
+              grep -E '^\[(API_REPORT|DATA_QUALITY|JSON_SIZE|SIZE_WARNING|SYNC_HINT|SOURCE_PARTIAL)\]' "$RUNNER_TEMP/futbol-sync.log" || true
+              echo ' ```'
+            else
+              echo "Veri islemi baslamadi."
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"
+          if [[ -f "$RUNNER_TEMP/futbol-sync.log" ]] && grep -q '^\[SIZE_WARNING\]' "$RUNNER_TEMP/futbol-sync.log"; then
+            echo "::warning::JSON boyutu guvenlik esigine yaklasiyor."
+          fi
+          if [[ -f "$RUNNER_TEMP/futbol-sync.log" ]] && grep -q '^\[SOURCE_PARTIAL\]' "$RUNNER_TEMP/futbol-sync.log"; then
+            echo "::warning::Saglayici bazi bozuk mac satirlari dondurdu; onceki kayitlar korundu."
           fi
 
       - name: JSON dogrula
         run: |
           python - <<'PY'
           import json
+          from datetime import datetime, timezone
           from pathlib import Path
 
           def reject_constant(value):
@@ -93,9 +115,12 @@ jobs:
               return json.loads(Path(path).read_text(encoding="utf-8"), parse_constant=reject_constant)
 
           payload = load("maclar.json")
-          if isinstance(payload, list):
-              matches = payload  # Eski v14 formatini koru.
-          elif isinstance(payload, dict) and isinstance(payload.get("matches"), list):
+          # A green Action without a freshly generated bulletin is not a healthy sync.
+          if isinstance(payload, dict):
+              stamp = datetime.fromisoformat(str(payload.get("generated_at") or payload.get("generatedAt") or "").replace("Z", "+00:00"))
+              if stamp.tzinfo is None or not -60 <= (datetime.now(timezone.utc)-stamp).total_seconds() <= 600:
+                  raise ValueError("Yeni snapshot uretilmedi; onceki dosya korunuyor.")
+          if isinstance(payload, dict) and isinstance(payload.get("matches"), list):
               matches = payload["matches"]
               if "count" in payload and payload["count"] != len(matches):
                   raise ValueError("maclar.json count uyusmazligi")
@@ -141,7 +166,7 @@ jobs:
             exit 0
           fi
           # Veri uretilirken uzak dal degismisse eski snapshot'i rebase etme.
-          git fetch --no-tags origin "$GITHUB_REF"
+          git fetch --depth=1 --no-tags origin "$GITHUB_REF"
           if [[ "$(git rev-parse HEAD)" != "$(git rev-parse FETCH_HEAD)" ]]; then
             echo "::error::Uzak dal degisti; eski snapshot yayinlanmadi. Workflow'u yeniden calistirin."
             exit 1
