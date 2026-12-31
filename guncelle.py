@@ -7,6 +7,7 @@ import re
 import tempfile
 import time
 import unicodedata
+from email.utils import parsedate_to_datetime
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 import requests
@@ -32,8 +33,8 @@ MAX_ACTIVE_STANDINGS_PER_RUN = int(os.environ.get("MAX_ACTIVE_STANDINGS_PER_RUN"
 STANDINGS_MAX_AGE_HOURS = float(os.environ.get("STANDINGS_MAX_AGE_HOURS", "6"))
 APISPORTS_SEASON = int(os.environ.get("APISPORTS_SEASON", "2026"))
 
-MAX_REQ_PER_MIN = int(os.environ.get("MAX_REQ_PER_MIN", "240"))
-MIN_REQ_INTERVAL = float(os.environ.get("MIN_REQ_INTERVAL", "0.15"))
+MAX_REQ_PER_MIN = max(1,min(350,int(os.environ.get("MAX_REQ_PER_MIN", "350"))))
+MIN_REQ_INTERVAL = max(0,float(os.environ.get("MIN_REQ_INTERVAL", "0.15")))
 ENABLE_PLAYERS = os.environ.get("ENABLE_PLAYERS", "1").lower() in {"1", "true", "yes"}
 MAX_PLAYER_BACKFILL_PER_RUN = int(os.environ.get("MAX_PLAYER_BACKFILL_PER_RUN", "120"))
 
@@ -44,11 +45,24 @@ _REQ_TIMESTAMPS = deque()
 _LAST_REQ_AT = 0.0
 _MEMORY_FORM_CACHE = {}
 _MEMORY_SQUAD_CACHE = {}
-RUN_MAX_REQUESTS = int(os.getenv("RUN_MAX_REQUESTS", "500"))
-DAILY_RESERVE = int(os.getenv("DAILY_RESERVE", "20"))
+RUN_MAX_REQUESTS = max(3,min(500,int(os.getenv("RUN_MAX_REQUESTS", "500"))))
+RUN_MAX_SECONDS = max(60,min(240,int(os.getenv("RUN_MAX_SECONDS", "240"))))
+FALLBACK_RUN_LIMIT = 190
+SYNC_INTERVAL_MIN = 5
+_ADAPTIVE_CAP = None
+_PROVIDER_RATE_BLOCK_UNTIL = 0.0
+JSON_WARN_MIB = 70
+JSON_MAX_MIB = 90
+_RUN_DEADLINE = None
+_HTTP_SESSION = None
+_API_CIRCUIT = None
+_CONSEC_TRANSIENT_FAILURES = 0
+_ENDPOINT_COUNTS = Counter()
+_LOCAL_SKIP_CODES = {"SKIPPED_RUN_BUDGET", "SKIPPED_DAILY_RESERVE", "SKIPPED_DAILY_PACING", "SKIPPED_DEADLINE", "SKIPPED_CIRCUIT"}
+DAILY_RESERVE = max(0,int(os.getenv("DAILY_RESERVE", "1000")))
 LINEUP_WINDOW_MIN = int(os.getenv("LINEUP_WINDOW_MIN", "90"))
 MAX_TEAM_STATS_PER_RUN = int(os.getenv("MAX_TEAM_STATS_PER_RUN", "180"))
-ODDS_CHECK_INTERVAL_HOURS = float(os.getenv("ODDS_CHECK_INTERVAL_HOURS", "0.25"))
+ODDS_CHECK_INTERVAL_HOURS = max(0.25,min(0.75,float(os.getenv("ODDS_CHECK_INTERVAL_HOURS", "0.5"))))
 MAX_PRIORITY_ODDS_PER_RUN = max(0, int(os.getenv("MAX_PRIORITY_ODDS_PER_RUN", "100")))
 # Give today/near-tomorrow matches a price-reference opportunity before optional detail calls.
 PRIORITY_ODDS_WINDOW_MIN = max(300, min(1440, int(os.getenv("PRIORITY_ODDS_WINDOW_MIN", "1440"))))
@@ -152,69 +166,141 @@ def _headers():
     }
 
 
+def _pause(seconds):
+    if _RUN_DEADLINE is not None and time.monotonic() + seconds >= _RUN_DEADLINE:
+        return False
+    if seconds > 0:
+        time.sleep(seconds)
+    return True
+
+
+def daily_fair_cap(remaining, request_count, now=None):
+    """Distribute actual daily balance to its next 00:00 UTC reset.
+    Reserve is reserved for primary fixtures, not consumed by detail fanout.
+    With no quota header, use a conservative per-run fallback."""
+    if remaining is None:
+        return min(RUN_MAX_REQUESTS,FALLBACK_RUN_LIMIT)
+    now=(now or datetime.now(timezone.utc)).astimezone(timezone.utc)
+    reset=(now+timedelta(days=1)).replace(hour=0,minute=0,second=0,microsecond=0)
+    slots=max(1,math.ceil((reset-now).total_seconds()/(SYNC_INTERVAL_MIN*60)))
+    # Later runs may use more when earlier scheduled jobs were missed; never exceed hard cap.
+    return min(RUN_MAX_REQUESTS,request_count+max(0,(remaining-DAILY_RESERVE)//slots))
+
+
+def available_optional_requests():
+    cap=_ADAPTIVE_CAP if _ADAPTIVE_CAP is not None else daily_fair_cap(_DAILY_REMAINING,_REQUEST_COUNT)
+    remaining=max(0,min(RUN_MAX_REQUESTS,cap)-_REQUEST_COUNT)
+    if _DAILY_REMAINING is not None:
+        remaining=min(remaining,max(0,_DAILY_REMAINING-DAILY_RESERVE))
+    if _API_CIRCUIT or (_RUN_DEADLINE is not None and time.monotonic()>=_RUN_DEADLINE):
+        return 0
+    return remaining
+
+
+def retry_after_seconds(value):
+    try:return max(1.,float(value))
+    except (TypeError,ValueError):
+        try:
+            dt=parsedate_to_datetime(str(value))
+            if dt.tzinfo is None:dt=dt.replace(tzinfo=timezone.utc)
+            return max(1.,(dt-datetime.now(timezone.utc)).total_seconds())
+        except (TypeError,ValueError,OverflowError):return 20.
+
+
 def _wait_for_rate_slot():
     global _LAST_REQ_AT
-    now = time.monotonic()
-
-    gap = now - _LAST_REQ_AT
-    if gap < MIN_REQ_INTERVAL:
-        time.sleep(MIN_REQ_INTERVAL - gap)
-
-    now = time.monotonic()
-    while _REQ_TIMESTAMPS and (now - _REQ_TIMESTAMPS[0]) >= 60.0:
-        _REQ_TIMESTAMPS.popleft()
-
-    if len(_REQ_TIMESTAMPS) >= MAX_REQ_PER_MIN:
-        sleep_for = 60.0 - (now - _REQ_TIMESTAMPS[0]) + 0.5
-        if sleep_for > 0:
-            print(f"[PACE] Dakikalik limit kovasi dolu, {sleep_for:.1f}s bekleniyor...")
-            time.sleep(sleep_for)
-            now = time.monotonic()
-            while _REQ_TIMESTAMPS and (now - _REQ_TIMESTAMPS[0]) >= 60.0:
-                _REQ_TIMESTAMPS.popleft()
-
-    ts = time.monotonic()
-    _REQ_TIMESTAMPS.append(ts)
-    _LAST_REQ_AT = ts
+    while True:
+        now=time.monotonic()
+        while _REQ_TIMESTAMPS and now-_REQ_TIMESTAMPS[0]>=60.0:
+            _REQ_TIMESTAMPS.popleft()
+        # A lower limit from the provider may require waiting for several old requests.
+        gap=max(MIN_REQ_INTERVAL,60.0/MAX_REQ_PER_MIN)
+        wait=max(0.,gap-(now-_LAST_REQ_AT),_PROVIDER_RATE_BLOCK_UNTIL-now)
+        if len(_REQ_TIMESTAMPS)>=MAX_REQ_PER_MIN:
+            wait=max(wait,60.05-(now-_REQ_TIMESTAMPS[len(_REQ_TIMESTAMPS)-MAX_REQ_PER_MIN]))
+        if wait<=0:
+            if _RUN_DEADLINE is not None and now>=_RUN_DEADLINE:return False
+            _REQ_TIMESTAMPS.append(now);_LAST_REQ_AT=now
+            return True
+        if not _pause(wait):return False
 
 
-def _safe_get_response(path, params=None):
-    global _LAST_API_STATUS, _DAILY_REMAINING, _REQUEST_COUNT, MAX_REQ_PER_MIN
+def _safe_get_response(path, params=None, *, essential=False, _expected_page=None, _expected_total=None):
+    global _LAST_API_STATUS, _DAILY_REMAINING, _REQUEST_COUNT, MAX_REQ_PER_MIN, _HTTP_SESSION, _API_CIRCUIT, _ADAPTIVE_CAP, _PROVIDER_RATE_BLOCK_UNTIL, _CONSEC_TRANSIENT_FAILURES
     def fail(status):
-        global _LAST_API_STATUS
+        global _LAST_API_STATUS, _API_CIRCUIT, _CONSEC_TRANSIENT_FAILURES
+        if status in {"QUOTA_EXHAUSTED", "RATE_LIMITED", "INVALID_API_KEY"}:
+            _API_CIRCUIT = status
+        if status in {"NETWORK_ERROR","REQUEST_TIMEOUT","HTTP_SERVER_ERROR"}:
+            _CONSEC_TRANSIENT_FAILURES+=1
+            if _CONSEC_TRANSIENT_FAILURES>=5:_API_CIRCUIT="TRANSIENT_FAILURES"
         _LAST_API_STATUS = status
         _API_COUNTS[status] += 1
         return None
     if not APISPORTS_KEY:
         return fail("INVALID_API_KEY")
     for attempt in range(3):
-        if _REQUEST_COUNT >= RUN_MAX_REQUESTS or (_DAILY_REMAINING is not None and _DAILY_REMAINING <= DAILY_RESERVE):
-            return fail("QUOTA_EXHAUSTED")
-        _wait_for_rate_slot()
+        if _API_CIRCUIT:
+            return fail("SKIPPED_CIRCUIT")
+        if _REQUEST_COUNT >= RUN_MAX_REQUESTS:
+            return fail("SKIPPED_RUN_BUDGET")
+        if _DAILY_REMAINING is not None:
+            if _DAILY_REMAINING <= 0:
+                return fail("QUOTA_EXHAUSTED")
+            if not essential and _DAILY_REMAINING <= DAILY_RESERVE:
+                return fail("SKIPPED_DAILY_RESERVE")
+        if not essential and not available_optional_requests():
+            if _RUN_DEADLINE is not None and time.monotonic()>=_RUN_DEADLINE:
+                return fail("SKIPPED_DEADLINE")
+            return fail("SKIPPED_DAILY_PACING")
+        if not _wait_for_rate_slot():
+            return fail("SKIPPED_DEADLINE")
+        remaining = 25 if _RUN_DEADLINE is None else _RUN_DEADLINE - time.monotonic()
+        if remaining < 1:
+            return fail("SKIPPED_DEADLINE")
         _REQUEST_COUNT += 1
+        if _DAILY_REMAINING is not None:
+            _DAILY_REMAINING=max(0,_DAILY_REMAINING-1)  # conservative if header is missing
+        _ENDPOINT_COUNTS[path] += 1
         try:
-            resp = requests.get(f"{APISPORTS_BASE_URL}{path}", headers=_headers(), params=params, timeout=25)
+            if _HTTP_SESSION is None:
+                _HTTP_SESSION = requests.Session()
+            # Connection reuse; bounded connect/read timeouts, no automatic POST retries.
+            resp = _HTTP_SESSION.get(f"{APISPORTS_BASE_URL}{path}", headers=_headers(), params=params,
+                                     timeout=(min(5, remaining), min(20, remaining)))
             headers = {str(k).lower(): v for k,v in resp.headers.items()}
             try:
                 if "x-ratelimit-requests-remaining" in headers:
-                    _DAILY_REMAINING = int(headers["x-ratelimit-requests-remaining"])
+                    balance = int(headers["x-ratelimit-requests-remaining"])
+                    if balance>=0:
+                        _DAILY_REMAINING=balance
+                        proposed=daily_fair_cap(balance,_REQUEST_COUNT)
+                        _ADAPTIVE_CAP=proposed if _ADAPTIVE_CAP is None else min(_ADAPTIVE_CAP,proposed)
                 if "x-ratelimit-limit" in headers:
                     MAX_REQ_PER_MIN = max(1,min(MAX_REQ_PER_MIN,int(headers["x-ratelimit-limit"])))
+                if "x-ratelimit-remaining" in headers and int(headers["x-ratelimit-remaining"])<=0:
+                    _PROVIDER_RATE_BLOCK_UNTIL=max(_PROVIDER_RATE_BLOCK_UNTIL,time.monotonic()+60.05)
             except (ValueError, TypeError):
                 pass
             if resp.status_code == 429:
-                if _DAILY_REMAINING is not None and _DAILY_REMAINING <= DAILY_RESERVE:
+                if _DAILY_REMAINING is not None and _DAILY_REMAINING <= 0:
                     return fail("QUOTA_EXHAUSTED")
                 if attempt < 2:
-                    try: delay=max(1,float(headers.get("retry-after",20)))
-                    except (ValueError,TypeError): delay=20
+                    delay=retry_after_seconds(headers.get("retry-after",20))
                     if delay > 60: return fail("RATE_LIMITED")
-                    time.sleep(delay)
+                    if not _pause(delay): return fail("RATE_LIMITED")
                     continue
                 return fail("RATE_LIMITED")
             if resp.status_code in (401,403): return fail("INVALID_API_KEY" if resp.status_code==401 else "PLAN_RESTRICTED")
-            if resp.status_code >= 500 and attempt < 2:
-                time.sleep(2**attempt); continue
+            if resp.status_code == 499 or resp.status_code >= 500:
+                status="REQUEST_TIMEOUT" if resp.status_code==499 else "HTTP_SERVER_ERROR"
+                if attempt==2 or not _pause(2**attempt):return fail(status)
+                continue
+            if resp.status_code == 204:
+                if _expected_page is not None:return fail("PARTIAL_RESPONSE")
+                _LAST_API_STATUS="SUCCESS_EMPTY";_API_COUNTS[_LAST_API_STATUS]+=1
+                _CONSEC_TRANSIENT_FAILURES=0
+                return []
             if resp.status_code != 200: return fail("HTTP_ERROR")
             payload=resp.json()
             if not isinstance(payload,dict): return fail("MALFORMED_RESPONSE")
@@ -222,14 +308,50 @@ def _safe_get_response(path, params=None):
             if errors:
                 msg=str(errors).lower()
                 if "rate" in msg and "limit" in msg: return fail("RATE_LIMITED")
-                if "quota" in msg or "request limit" in msg: return fail("QUOTA_EXHAUSTED")
+                if "quota" in msg or ("daily" in msg and ("limit" in msg or "request" in msg)):return fail("QUOTA_EXHAUSTED")
+                if "request limit" in msg:
+                    # Ambiguous provider limit without daily confirmation is not a daily quota claim.
+                    return fail("RATE_LIMITED")
                 if "plan" in msg or "subscription" in msg: return fail("PLAN_RESTRICTED")
                 return fail("API_ERROR")
             if "response" not in payload or not isinstance(payload["response"],(list,dict)):
                 return fail("MALFORMED_RESPONSE")
             result=payload["response"]
+            if path=="/teams/statistics":
+                if result and not isinstance(result,dict):return fail("MALFORMED_RESPONSE")
+            elif not isinstance(result,list):
+                return fail("MALFORMED_RESPONSE")
+            if isinstance(result,list) and not (path=="/fixtures" and (params or {}).get("date")) and any(not isinstance(row,dict) for row in result):
+                return fail("MALFORMED_RESPONSE")
+            if isinstance(result,list) and "results" in payload:
+                try:
+                    if int(payload["results"])!=len(result):return fail("PARTIAL_RESPONSE")
+                except (ValueError,TypeError):return fail("MALFORMED_RESPONSE")
+            paging=payload.get("paging")
+            if paging is not None or _expected_page is not None:
+                try:page,total=int(paging["current"]),int(paging["total"])
+                except (KeyError,TypeError,ValueError):return fail("PARTIAL_RESPONSE")
+                if total==0 and page in (0,1) and not result and _expected_page is None:total,page=1,1
+                if not 1<=page<=total<=100:return fail("PARTIAL_RESPONSE")
+                if _expected_page is not None:
+                    if page!=_expected_page or total!=_expected_total or not isinstance(result,list) or not result:
+                        return fail("PARTIAL_RESPONSE")
+                elif page!=1:
+                    return fail("PARTIAL_RESPONSE")
+                elif total>1:
+                    if not isinstance(result,list) or not result:return fail("PARTIAL_RESPONSE")
+                    complete=list(result)
+                    for page_number in range(2,total+1):
+                        part=_safe_get_response(path,{**(params or {}),"page":page_number},essential=essential,
+                                                _expected_page=page_number,_expected_total=total)
+                        if not isinstance(part,list) or not part:
+                            if _LAST_API_STATUS in _LOCAL_SKIP_CODES:return None
+                            return fail("PARTIAL_RESPONSE")
+                        complete.extend(part)
+                    result=complete
             _LAST_API_STATUS="SUCCESS" if result else "SUCCESS_EMPTY"
             _API_COUNTS[_LAST_API_STATUS]+=1
+            _CONSEC_TRANSIENT_FAILURES=0
             return result
         except requests.Timeout:
             if attempt==2: return fail("REQUEST_TIMEOUT")
@@ -237,7 +359,7 @@ def _safe_get_response(path, params=None):
             if attempt==2: return fail("NETWORK_ERROR")
         except ValueError:
             return fail("MALFORMED_RESPONSE")
-        time.sleep(2**attempt)
+        if not _pause(2**attempt): return fail("SKIPPED_DEADLINE")
     return fail("NETWORK_ERROR")
 
 
@@ -534,13 +656,19 @@ def _build_squad_cache_fallback(match, squad_cache):
     }
 
 
-def _atomic_json_write(filepath, data):
+def _atomic_json_write(filepath, data, *, max_mib=JSON_MAX_MIB):
     directory = os.path.dirname(os.path.abspath(filepath)) or "."
     fd, tmp_path = tempfile.mkstemp(prefix=".tmp_", suffix=".json", dir=directory)
     try:
         with os.fdopen(fd, "w", encoding="utf-8") as f:
             # Compact JSON reduces transfer size and parse allocation without losing data.
             json.dump(data, f, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
+        size_mib = os.path.getsize(tmp_path) / (1024*1024)
+        print(f"[JSON_SIZE] {filepath}: {size_mib:.2f} MiB")
+        if size_mib >= max_mib:
+            raise ValueError(f"{filepath}: {size_mib:.2f} MiB, exceeds safety threshold {max_mib} MiB; previous file preserved")
+        if size_mib >= JSON_WARN_MIB:
+            print(f"[SIZE_WARNING] {filepath}: {size_mib:.2f} MiB; storage review needed")
         os.replace(tmp_path, filepath)
     except Exception:
         if os.path.exists(tmp_path):
@@ -730,16 +858,29 @@ def refresh_prematch_odds(match, previous, now):
     old = (previous or {}).get("detay") or {}
     current = d.get("oranlar") or old.get("oranlar") or {}
     d["oranlar"] = current or None
-    if age_hours(current.get("checked_at") or current.get("fetched_at")) < ODDS_CHECK_INTERVAL_HOURS:
+    try:mins=(datetime.fromisoformat(match["tarih_saat_utc"].replace("Z","+00:00"))-now).total_seconds()/60
+    except (KeyError,ValueError,TypeError):mins=0
+    interval=0.25 if mins<=90 or current.get("fetch_status")=="ERROR" else ODDS_CHECK_INTERVAL_HOURS
+    if current.get("fetch_status")=="SUCCESS_EMPTY" and mins>90:interval=max(interval,0.5)
+    if age_hours(current.get("checked_at") or current.get("fetched_at")) < interval:
         return False
     cov = ((d.get("coverage") or old.get("coverage") or {}).get("coverage") or {})
     if cov.get("odds") is False:
         return False
     latest = fetch_odds_internal(match["id"])
+    if latest.get("request_status") in _LOCAL_SKIP_CODES:
+        return False
     # Even an empty or failed response is an explicit snapshot state; old quotes must not
     # silently return as open, but their previous timestamp is retained for audit.
-    if latest.get("fetch_status") == "ERROR":
+    if latest.get("fetch_status") in {"ERROR","SUCCESS_EMPTY"}:
         latest["previous_fetched_at"] = current.get("fetched_at")
+        # Archive the last successful raw quote separately, not as the current market.
+        # Keep active bookmakers empty on ERROR, preserving the existing prematch
+        # model's fallback behavior and the app's freshness checks.
+        prior = current if current.get("fetch_status") == "SUCCESS" else current.get("last_successful_quote")
+        if isinstance(prior, dict) and prior.get("bookmakers"):
+            latest["last_successful_quote"] = {k:v for k,v in prior.items() if k != "last_successful_quote"}
+            latest["previous_fetched_at"] = prior.get("fetched_at")
     d["oranlar"] = latest
     return True
 
@@ -990,6 +1131,13 @@ def team_stats_payload(raw):
     return {**section("total"),"ic_saha":section("home"),"deplasman":section("away"),"sezon_istatistikleri":raw,"gol_dakikalari":{"atilan":(goals.get("for") or {}).get("minute"),"yenilen":(goals.get("against") or {}).get("minute")},"form_son5":_normalize_form_str(raw.get("form")),"source":"apisports_team_statistics","fetched_at":utc_now()}
 
 
+def safe_team_stats_payload(raw):
+    try:return team_stats_payload(raw)
+    except (TypeError,ValueError,AttributeError,KeyError,IndexError):
+        print("[SOURCE_PARTIAL] team statistics detail is malformed; existing cache preserved")
+        return None
+
+
 def historical_rows(rows,team_id,cutoff,exclude=None):
     out=[]
     for r in rows if isinstance(rows,list) else []:
@@ -1016,13 +1164,33 @@ def recent_summary(rows):
     return {str(n):{**summary(rows[-n:]),"home":summary([r for r in rows[-n:] if r["home_or_away"]=="home"]),"away":summary([r for r in rows[-n:] if r["home_or_away"]=="away"])} for n in (5,10,15,20)}
 
 
+def retry_record_due(meta, *, empty_hours=1., error_hours=0.25):
+    if not isinstance(meta,dict) or meta.get("status")=="SUCCESS":return True
+    interval=empty_hours if meta.get("status")=="SUCCESS_EMPTY" else error_hours
+    return age_hours(meta.get("attempted_at"))>=interval
+
+
+def entity_tags(m):
+    lk=f"{m.get('lig_id')}:{m.get('sezon')}"
+    tags=[f"coverage:{lk}"]
+    for tid in (m.get("ev_id"),m.get("dep_id")):
+        if tid is not None:tags.extend((f"team:{lk}:{tid}",f"recent:{tid}",f"squad:{tid}"))
+    return tags
+
+
 def enrich_matches_from_apisports(matches, existing_by_id, standings_map):
     global _CACHE_HITS
     if not APISPORTS_KEY or not matches:return
     now=datetime.now(timezone.utc);standing=compute_team_stats_from_standings(standings_map)
     # Existing published JSON provides a persistent, timestamped cache across Actions runs.
-    team_cache={}; recent_cache={}; squad_cache={};coverage_cache={};calls=Counter()
+    team_cache={}; recent_cache={}; squad_cache={};coverage_cache={};calls=Counter();attempts={}
     for old in existing_by_id.values():
+        records=(old.get("detay") or {}).get("sync_retry")
+        if isinstance(records,dict):
+            for tag in entity_tags(old):
+                meta=records.get(tag)
+                if isinstance(meta,dict) and age_hours(meta.get("attempted_at"))<age_hours((attempts.get(tag) or {}).get("attempted_at")):
+                    attempts[tag]=meta
         for side,tidkey in (("ev_istatistik","ev_id"),("dep_istatistik","dep_id")):
             st=old.get(side) or {}; tid=old.get(tidkey); key=(str(old.get("lig_id")),str(old.get("sezon")),str(tid))
             if st.get("source")=="apisports_team_statistics" and age_hours(st.get("fetched_at"))<FORM_CACHE_TTL_HOURS:
@@ -1033,31 +1201,62 @@ def enrich_matches_from_apisports(matches, existing_by_id, standings_map):
             if age_hours(entry.get("fetched_at"))<SQUAD_CACHE_TTL_HOURS:squad_cache[tid]=entry
         cov=(old.get("detay") or {}).get("coverage")
         if isinstance(cov,dict) and age_hours(cov.get("fetched_at"))<168:coverage_cache[(str(old.get("lig_id")),str(old.get("sezon")))]=cov
+    def entity_due(tag,empty_hours=1.):
+        return retry_record_due(attempts.get(tag),empty_hours=empty_hours)
+    def entity_request(tag,path,params,valid=lambda value:bool(value)):
+        value=_safe_get_response(path,params)
+        status=_LAST_API_STATUS
+        if status not in _LOCAL_SKIP_CODES:
+            attempts[tag]={"status":("SUCCESS_EMPTY" if status in {"SUCCESS","SUCCESS_EMPTY"} and not valid(value) else status),
+                           "attempted_at":utc_now()}
+        return value
     def request_detail(m,key,path,params,ttl,eligible=True,final=False):
         d=m["detay"];meta=d.setdefault("data_meta",{});old=meta.get(key) or {};current=d.get(key)
         if not eligible:return None,False
         if final and old.get("is_final") and age_hours(old.get("fetched_at"))<72:return current,False
         if final and old.get("status")=="SUCCESS_EMPTY" and old.get("match_status_at_fetch")==m.get("durum_kod") and age_hours(old.get("attempted_at"))<12 and age_hours(m.get("tarih_saat_utc"))>3:return current,False
-        if not final and age_hours(old.get("attempted_at") or old.get("fetched_at"))<ttl:return current,False
+        if not final:
+            interval=ttl if old.get("status") in {None,"SUCCESS","SUCCESS_EMPTY"} else min(ttl,0.25)
+            if age_hours(old.get("attempted_at") or old.get("fetched_at"))<interval:return current,False
         if final and old.get("match_status_at_fetch")==m.get("durum_kod") and age_hours(old.get("attempted_at"))<0.25:return current,False
         value=_safe_get_response(path,params);status=_LAST_API_STATUS
+        if status in _LOCAL_SKIP_CODES:return current,False
         meta[key]={**old,"status":status,"attempted_at":utc_now()}
         if value is not None:
             meta[key].update({"fetched_at":utc_now(),"match_status_at_fetch":m.get("durum_kod"),"is_final":bool(final and value and (now-datetime.fromisoformat(m["tarih_saat_utc"].replace("Z","+00:00"))).total_seconds()>9000),"source":"apisports"})
             return value,True
         return current,False
     # prioritize live fixtures, then imminent NS, then completed fixtures
+    def minutes_to(m):
+        try:return (datetime.fromisoformat(m["tarih_saat_utc"].replace("Z","+00:00"))-now).total_seconds()/60
+        except (KeyError,ValueError,TypeError):return float("inf")
+    def upcoming_tier(m):
+        mins=minutes_to(m)
+        return 0 if 0<mins<=300 else 1 if 300<mins<=720 else 2
+    def oldest_attempt(m):
+        records=(m.get("detay") or {}).get("data_meta") or {}
+        return max((str(r.get("attempted_at") or "") for r in records.values() if isinstance(r,dict)),default="")
     def priority(m):
-        code=m.get("durum_kod");return (0 if code in LIVE_CODES else 1 if code=="NS" else 2,m.get("tarih_saat_utc") or "")
+        code=m.get("durum_kod");mins=minutes_to(m)
+        if code in LIVE_CODES:return (0,0,oldest_attempt(m),m.get("tarih_saat_utc") or "")
+        if code=="NS" and 0<mins<=LINEUP_WINDOW_MIN:return (1,0,oldest_attempt(m),m.get("tarih_saat_utc") or "")
+        if code=="NS":return (2,upcoming_tier(m),oldest_attempt(m),m.get("tarih_saat_utc") or "")
+        return (3,0 if -360<=mins<=0 else 1,oldest_attempt(m),m.get("tarih_saat_utc") or "")
+    def odds_priority(m):
+        quote=(m.get("detay") or {}).get("oranlar") or {}
+        return (upcoming_tier(m),str(quote.get("checked_at") or quote.get("fetched_at") or ""),m.get("tarih_saat_utc") or "")
+    def core_priority(m):
+        stamps=[str((attempts.get(tag) or {}).get("attempted_at") or "") for tag in entity_tags(m) if tag.startswith(("team:","recent:"))]
+        return (upcoming_tier(m),min(stamps,default=""),m.get("tarih_saat_utc") or "")
     # Prepare the upcoming-team inputs before costly optional details and old match backfills.
     # A budgeted first pass prevents one fixture's squad/odds/H2H from starving other forecasts.
-    initial_budget=max(0,RUN_MAX_REQUESTS-_REQUEST_COUNT)
-    if _DAILY_REMAINING is not None:initial_budget=min(initial_budget,max(0,_DAILY_REMAINING-DAILY_RESERVE))
+    initial_budget=available_optional_requests()
+    urgent=any(m.get("durum_kod") in LIVE_CODES or (m.get("durum_kod")=="NS" and 0<minutes_to(m)<=LINEUP_WINDOW_MIN) for m in matches)
     # Check upcoming prices before team/squad/H2H requests can consume the available quota.
     # Budget is bounded, including daily reserve; no invented/placeholder prices.
-    priority_odds_budget = min(MAX_PRIORITY_ODDS_PER_RUN, max(0, int(initial_budget * .25)))
-    for upcoming in sorted(matches, key=lambda x: x.get("tarih_saat_utc") or ""):
-        if priority_odds_budget <= 0:
+    priority_odds_budget = min(MAX_PRIORITY_ODDS_PER_RUN, max(0, int(initial_budget * (.15 if urgent else .25))))
+    for upcoming in sorted(matches, key=odds_priority):
+        if priority_odds_budget <= 0 or not available_optional_requests():
             break
         if upcoming.get("durum_kod") != "NS" or not upcoming.get("id"):
             continue
@@ -1068,9 +1267,9 @@ def enrich_matches_from_apisports(matches, existing_by_id, standings_map):
         if 0 < mins <= PRIORITY_ODDS_WINDOW_MIN:
             if refresh_prematch_odds(upcoming, existing_by_id.get(str(upcoming["id"])), now):
                 priority_odds_budget -= 1
-    core_budget=int(initial_budget*0.60)
-    for upcoming in sorted(matches,key=lambda x:x.get("tarih_saat_utc") or ""):
-        if core_budget<=0:break
+    core_budget=int(initial_budget*(.45 if urgent else .60))
+    for upcoming in sorted(matches,key=core_priority):
+        if core_budget<=0 or not available_optional_requests():break
         if upcoming.get("durum_kod")!="NS":continue
         try:
             if datetime.fromisoformat(upcoming["tarih_saat_utc"].replace("Z","+00:00"))<=now:continue
@@ -1079,81 +1278,112 @@ def enrich_matches_from_apisports(matches, existing_by_id, standings_map):
         for tid in (upcoming.get("ev_id"),upcoming.get("dep_id")):
             if not tid or core_budget<=0:continue
             key=(str(lid),str(season),str(tid))
-            if lid and season and key not in team_cache and calls["team"]<MAX_TEAM_STATS_PER_RUN:
+            tag=f"team:{lid}:{season}:{tid}"
+            if lid and season and key not in team_cache and calls["team"]<MAX_TEAM_STATS_PER_RUN and entity_due(tag,3.):
                 calls["team"]+=1;core_budget-=1
-                raw=_safe_get_response("/teams/statistics",{"team":tid,"league":lid,"season":season});team_cache[key]=team_stats_payload(raw)
-            if ENABLE_TEAM_FORM and core_budget>0 and str(tid) not in recent_cache and calls["recent"]<MAX_TEAM_FORM_PER_RUN:
+                raw=entity_request(tag,"/teams/statistics",{"team":tid,"league":lid,"season":season},lambda v: isinstance(v,dict) and isinstance(v.get("fixtures"),dict) and bool(v.get("fixtures")));team_cache[key]=safe_team_stats_payload(raw)
+            tag=f"recent:{tid}"
+            if ENABLE_TEAM_FORM and core_budget>0 and str(tid) not in recent_cache and calls["recent"]<MAX_TEAM_FORM_PER_RUN and entity_due(tag,1.):
                 calls["recent"]+=1;core_budget-=1
-                rows=_safe_get_response("/fixtures",{"team":tid,"last":20,"status":"FT-AET-PEN"});recent_cache[str(tid)]=(rows,utc_now()) if isinstance(rows,list) else (None,None)
-    for m in sorted(matches,key=priority):
-        fid=m.get("id");old=existing_by_id.get(str(fid)) or {};code=m.get("durum_kod")
-        if not fid:continue
-        incoming_detail=m.get("detay") or {}
-        latest_odds=incoming_detail.get("oranlar")
-        d=merge_present(old.get("detay") or {},incoming_detail)
-        if isinstance(latest_odds,dict) and latest_odds.get("fetch_status"):
-            d["oranlar"]=latest_odds
-        m["detay"]=d
-        try:kickoff=datetime.fromisoformat(m["tarih_saat_utc"].replace("Z","+00:00"));mins=(kickoff-now).total_seconds()/60
-        except (KeyError,ValueError,TypeError):continue
-        finished=code in SPORTING_DONE; live=code in LIVE_CODES;prematch=code=="NS" and mins>0
-        leaguekey=(str(m.get("lig_id")),str(m.get("sezon")))
-        if leaguekey not in coverage_cache and (prematch or live) and m.get("sezon") and m.get("lig_id"):
-            rows=_safe_get_response("/leagues",{"id":m["lig_id"],"season":m["sezon"]})
-            cov=next((x.get("coverage") for row in rows or [] for x in row.get("seasons") or [] if str(x.get("year"))==str(m.get("sezon"))),None) if isinstance(rows,list) else None
-            coverage_cache[leaguekey]={"coverage":cov,"fetched_at":utc_now()} if cov is not None else {"coverage":None}
-        if leaguekey in coverage_cache:d["coverage"]=coverage_cache[leaguekey]
-        cov=(d.get("coverage") or {}).get("coverage") or {};fc=cov.get("fixtures") or {}
-        for side,tidkey in (("ev_istatistik","ev_id"),("dep_istatistik","dep_id")):
-            tid=m.get(tidkey);key=(*leaguekey,str(tid));st=merge_present(old.get(side),standing.get((leaguekey[0]+":"+leaguekey[1],str(tid)))) or {}
-            # finished matches retain prior data; never recalculate their pre-match model
-            if prematch and tid and m.get("sezon") and m.get("lig_id") and key not in team_cache and calls["team"]<MAX_TEAM_STATS_PER_RUN:
-                calls["team"]+=1;raw=_safe_get_response("/teams/statistics",{"team":tid,"league":m["lig_id"],"season":m["sezon"]});team_cache[key]=team_stats_payload(raw)
-            if prematch and team_cache.get(key):st=merge_present(st,team_cache[key]);_CACHE_HITS+=1
-            if prematch and ENABLE_TEAM_FORM and tid and str(tid) not in recent_cache and calls["recent"]<MAX_TEAM_FORM_PER_RUN:
-                calls["recent"]+=1;rows=_safe_get_response("/fixtures",{"team":tid,"last":20,"status":"FT-AET-PEN"});recent_cache[str(tid)]=(rows,utc_now()) if isinstance(rows,list) else (None,None)
-            if prematch and str(tid) in recent_cache and recent_cache[str(tid)][0] is not None:
-                raw,ts=recent_cache[str(tid)];hist=historical_rows(raw,tid,min(now,kickoff),fid);st.update({"recent_raw":raw,"recent_fetched_at":ts,"son_maclar":hist,"son_mac_analizi":recent_summary(hist),"form_son5":"".join("G" if x["goals_for"]>x["goals_against"] else "M" if x["goals_for"]<x["goals_against"] else "B" for x in hist[-5:])});_CACHE_HITS+=1
-            m[side]=st or None
-        d["form_son5"]={"ev":(m.get("ev_istatistik") or {}).get("form_son5") or "","deplasman":(m.get("dep_istatistik") or {}).get("form_son5") or ""}
-        if live or finished:
-            rows,ok=request_detail(m,"statistics_raw","/fixtures/statistics",{"fixture":fid},0.05,fc.get("statistics_fixtures") is not False,finished)
-            if ok and rows:
-                if len({team_id_of(x) for x in rows if x.get("statistics")})<2:d["data_meta"]["statistics_raw"]["is_final"]=False
-                d["statistics_raw"]=rows;oz,ham,xh,xa=build_stats_payload(rows,m.get("ev_id"),m.get("dep_id"));d["istatistik_ozet"]=merge_present(d.get("istatistik_ozet"),oz);d["istatistik_ham"]=merge_present(d.get("istatistik_ham"),ham);d["xg_ev"]=merge_present(d.get("xg_ev"),xh);d["xg_dep"]=merge_present(d.get("xg_dep"),xa)
-                for key in ("xgot","expected_goals_on_target"):
-                    if oz and key in oz:d["xgot_ev"]=merge_present(d.get("xgot_ev"),oz[key].get("ev"));d["xgot_dep"]=merge_present(d.get("xgot_dep"),oz[key].get("deplasman"))
-            rows,ok=request_detail(m,"events","/fixtures/events",{"fixture":fid},0.05,fc.get("events") is not False,finished)
-            if ok:d["events"]=rows;d["olay_sayisi"],d["gol_dakikalari"]=extract_goal_minutes(rows)
-            if ENABLE_PLAYERS and (live or calls["player_backfill"]<MAX_PLAYER_BACKFILL_PER_RUN):
-                if finished:calls["player_backfill"]+=1
-                rows,ok=request_detail(m,"oyuncular","/fixtures/players",{"fixture":fid},0.1,fc.get("statistics_players") is not False,finished)
-                if ok and _has_valid_players(rows):
-                    d["oyuncular"]=merge_team_players(d.get("oyuncular"),rows)
-                    if len({team_id_of(x) for x in rows if x.get("players")})<2:d["data_meta"]["oyuncular"]["is_final"]=False
-        if live or finished or (prematch and mins<=LINEUP_WINDOW_MIN):
-            rows,ok=request_detail(m,"kadrolar","/fixtures/lineups",{"fixture":fid},0.15,fc.get("lineups") is not False,finished)
-            if ok:
-                lineup=official_lineups(rows,m,d.get("kadrolar"));
-                if lineup:d["kadrolar"]=lineup
-                if len(lineup)<2 or any(len(x.get("startXI") or [])!=11 for x in lineup):d["data_meta"]["kadrolar"]["is_final"]=False
-        # general team squad is NOT a confirmed starting XI
-        if prematch:
-            squads=d.setdefault("team_squads",{})
-            for tid in (m.get("ev_id"),m.get("dep_id")):
-                tid=str(tid or "")
-                if not tid:continue
-                if tid not in squad_cache:
-                    rows=_safe_get_response("/players/squads",{"team":tid});squad_cache[tid]={"players":rows,"source":"apisports_squad","fetched_at":utc_now()} if isinstance(rows,list) and rows else None
-                if squad_cache[tid]:squads[tid]=squad_cache[tid]
-            rows,ok=request_detail(m,"sakatliklar","/injuries",{"fixture":fid},1,cov.get("injuries") is not False)
-            if ok:d["sakatliklar"]=rows
-            if cov.get("odds") is not False:
-                refresh_prematch_odds(m,old,now)
-            if m.get("ev_id") and m.get("dep_id"):
-                rows,ok=request_detail(m,"h2h","/fixtures/headtohead",{"h2h":f"{m['ev_id']}-{m['dep_id']}","last":10},24)
-                if ok:d["h2h"]=[r for r in rows if str((r.get("fixture") or {}).get("id"))!=str(fid) and ((r.get("fixture") or {}).get("status") or {}).get("short") in SPORTING_DONE]
-        m["detay"]=d
+                rows=entity_request(tag,"/fixtures",{"team":tid,"last":20,"status":"FT-AET-PEN"});recent_cache[str(tid)]=(rows,utc_now()) if isinstance(rows,list) and rows else (None,None)
+    ranked=sorted(matches,key=priority)
+    urgent_rows=[m for m in ranked if priority(m)[0]<2]
+    upcoming_rows=deque(m for m in ranked if priority(m)[0]==2)
+    finished_rows=deque(m for m in ranked if priority(m)[0]==3)
+    # Interleave two upcoming fixtures and one archival detail job, after live/imminent fixtures.
+    detail_order=list(urgent_rows)
+    while upcoming_rows or finished_rows:
+        for _ in range(2):
+            if upcoming_rows:detail_order.append(upcoming_rows.popleft())
+        if finished_rows:detail_order.append(finished_rows.popleft())
+    for m in detail_order:
+        checkpoint=deepcopy(m)
+        try:
+            fid=m.get("id");old=existing_by_id.get(str(fid)) or {};code=m.get("durum_kod")
+            if not fid:continue
+            incoming_detail=m.get("detay") or {}
+            latest_odds=incoming_detail.get("oranlar")
+            d=merge_present(old.get("detay") or {},incoming_detail)
+            if isinstance(latest_odds,dict) and latest_odds.get("fetch_status"):
+                d["oranlar"]=latest_odds
+            m["detay"]=d
+            try:kickoff=datetime.fromisoformat(m["tarih_saat_utc"].replace("Z","+00:00"));mins=(kickoff-now).total_seconds()/60
+            except (KeyError,ValueError,TypeError):continue
+            finished=code in SPORTING_DONE; live=code in LIVE_CODES;prematch=code=="NS" and mins>0
+            leaguekey=(str(m.get("lig_id")),str(m.get("sezon")))
+            ctag=f"coverage:{leaguekey[0]}:{leaguekey[1]}"
+            if leaguekey not in coverage_cache and (prematch or live) and m.get("sezon") and m.get("lig_id") and entity_due(ctag,6.):
+                rows=entity_request(ctag,"/leagues",{"id":m["lig_id"],"season":m["sezon"]})
+                cov=next((x.get("coverage") for row in rows or [] for x in row.get("seasons") or [] if str(x.get("year"))==str(m.get("sezon"))),None) if isinstance(rows,list) else None
+                if cov is None and (attempts.get(ctag) or {}).get("status")=="SUCCESS":
+                    attempts[ctag]["status"]="SUCCESS_EMPTY"
+                coverage_cache[leaguekey]={"coverage":cov,"fetched_at":utc_now()} if cov is not None else (d.get("coverage") or {"coverage":None})
+            if leaguekey in coverage_cache:d["coverage"]=coverage_cache[leaguekey]
+            cov=(d.get("coverage") or {}).get("coverage") or {};fc=cov.get("fixtures") or {}
+            for side,tidkey in (("ev_istatistik","ev_id"),("dep_istatistik","dep_id")):
+                tid=m.get(tidkey);key=(*leaguekey,str(tid));st=merge_present(old.get(side),standing.get((leaguekey[0]+":"+leaguekey[1],str(tid)))) or {}
+                # finished matches retain prior data; never recalculate their pre-match model
+                tag=f"team:{leaguekey[0]}:{leaguekey[1]}:{tid}"
+                if prematch and tid and m.get("sezon") and m.get("lig_id") and key not in team_cache and calls["team"]<MAX_TEAM_STATS_PER_RUN and entity_due(tag,3.):
+                    calls["team"]+=1;raw=entity_request(tag,"/teams/statistics",{"team":tid,"league":m["lig_id"],"season":m["sezon"]},lambda v:isinstance(v,dict) and isinstance(v.get("fixtures"),dict) and bool(v.get("fixtures")));team_cache[key]=safe_team_stats_payload(raw)
+                if prematch and team_cache.get(key):st=merge_present(st,team_cache[key]);_CACHE_HITS+=1
+                tag=f"recent:{tid}"
+                if prematch and ENABLE_TEAM_FORM and tid and str(tid) not in recent_cache and calls["recent"]<MAX_TEAM_FORM_PER_RUN and entity_due(tag,1.):
+                    calls["recent"]+=1;rows=entity_request(tag,"/fixtures",{"team":tid,"last":20,"status":"FT-AET-PEN"});recent_cache[str(tid)]=(rows,utc_now()) if isinstance(rows,list) and rows else (None,None)
+                if prematch and str(tid) in recent_cache and recent_cache[str(tid)][0] is not None:
+                    raw,ts=recent_cache[str(tid)];hist=historical_rows(raw,tid,min(now,kickoff),fid);st.update({"recent_raw":raw,"recent_fetched_at":ts,"son_maclar":hist,"son_mac_analizi":recent_summary(hist),"form_son5":"".join("G" if x["goals_for"]>x["goals_against"] else "M" if x["goals_for"]<x["goals_against"] else "B" for x in hist[-5:])});_CACHE_HITS+=1
+                m[side]=st or None
+            d["form_son5"]={"ev":(m.get("ev_istatistik") or {}).get("form_son5") or "","deplasman":(m.get("dep_istatistik") or {}).get("form_son5") or ""}
+            if live or finished:
+                rows,ok=request_detail(m,"statistics_raw","/fixtures/statistics",{"fixture":fid},0.05,fc.get("statistics_fixtures") is not False,finished)
+                if ok and rows:
+                    if len({team_id_of(x) for x in rows if x.get("statistics")})<2:d["data_meta"]["statistics_raw"]["is_final"]=False
+                    d["statistics_raw"]=rows;oz,ham,xh,xa=build_stats_payload(rows,m.get("ev_id"),m.get("dep_id"));d["istatistik_ozet"]=merge_present(d.get("istatistik_ozet"),oz);d["istatistik_ham"]=merge_present(d.get("istatistik_ham"),ham);d["xg_ev"]=merge_present(d.get("xg_ev"),xh);d["xg_dep"]=merge_present(d.get("xg_dep"),xa)
+                    for key in ("xgot","expected_goals_on_target"):
+                        if oz and key in oz:d["xgot_ev"]=merge_present(d.get("xgot_ev"),oz[key].get("ev"));d["xgot_dep"]=merge_present(d.get("xgot_dep"),oz[key].get("deplasman"))
+                rows,ok=request_detail(m,"events","/fixtures/events",{"fixture":fid},0.05,fc.get("events") is not False,finished)
+                if ok:d["events"]=rows;d["olay_sayisi"],d["gol_dakikalari"]=extract_goal_minutes(rows)
+                if ENABLE_PLAYERS and (live or calls["player_backfill"]<MAX_PLAYER_BACKFILL_PER_RUN):
+                    if finished:calls["player_backfill"]+=1
+                    rows,ok=request_detail(m,"oyuncular","/fixtures/players",{"fixture":fid},0.1,fc.get("statistics_players") is not False,finished)
+                    if ok and _has_valid_players(rows):
+                        d["oyuncular"]=merge_team_players(d.get("oyuncular"),rows)
+                        if len({team_id_of(x) for x in rows if x.get("players")})<2:d["data_meta"]["oyuncular"]["is_final"]=False
+            if live or finished or (prematch and mins<=LINEUP_WINDOW_MIN):
+                rows,ok=request_detail(m,"kadrolar","/fixtures/lineups",{"fixture":fid},0.15,fc.get("lineups") is not False,finished)
+                if ok:
+                    lineup=official_lineups(rows,m,d.get("kadrolar"));
+                    if lineup:d["kadrolar"]=lineup
+                    if len(lineup)<2 or any(len(x.get("startXI") or [])!=11 for x in lineup):d["data_meta"]["kadrolar"]["is_final"]=False
+            # general team squad is NOT a confirmed starting XI
+            if prematch:
+                squads=d.setdefault("team_squads",{})
+                for tid in (m.get("ev_id"),m.get("dep_id")):
+                    tid=str(tid or "")
+                    if not tid:continue
+                    tag=f"squad:{tid}"
+                    if tid not in squad_cache and entity_due(tag,6.):
+                        rows=entity_request(tag,"/players/squads",{"team":tid});squad_cache[tid]={"players":rows,"source":"apisports_squad","fetched_at":utc_now()} if isinstance(rows,list) and rows else None
+                    if squad_cache.get(tid):squads[tid]=squad_cache[tid]
+                rows,ok=request_detail(m,"sakatliklar","/injuries",{"fixture":fid},1,cov.get("injuries") is not False)
+                if ok:d["sakatliklar"]=rows
+                if cov.get("odds") is not False:
+                    refresh_prematch_odds(m,old,now)
+                if m.get("ev_id") and m.get("dep_id"):
+                    rows,ok=request_detail(m,"h2h","/fixtures/headtohead",{"h2h":f"{m['ev_id']}-{m['dep_id']}","last":10},24)
+                    if ok:d["h2h"]=[r for r in rows if str((r.get("fixture") or {}).get("id"))!=str(fid) and ((r.get("fixture") or {}).get("status") or {}).get("short") in SPORTING_DONE]
+            m["detay"]=d
+        except (TypeError,ValueError,AttributeError,KeyError,IndexError,OverflowError) as exc:
+            # One malformed detail must not erase genuine historical data or fail the full bulletin.
+            m.clear();m.update(checkpoint)
+            print(f"[SOURCE_PARTIAL] fixture {m.get('id')}: detail parse {type(exc).__name__}; previous detail retained")
+
+    # Persist only each fixture's own bounded retry records, including negative responses;
+    # local budget skips never acquire an attempted_at.
+    for m in matches:
+        tags=entity_tags(m)
+        records={tag:attempts[tag] for tag in tags if tag in attempts}
+        if records:m.setdefault("detay",{})["sync_retry"]=records
 
 
 def merge_team_players(old,new):
@@ -1215,60 +1445,87 @@ def sync_standings(now_tr, extra_league_ids=None, active_pairs=None):
     for lid in league_ids:
         matches=[(l,y) for l,y in (active_pairs or []) if l==lid]
         pairs.extend(matches or [(lid,season)])
-    if SYNC_ACTIVE_LEAGUES:
-        pairs.extend([x for x in (active_pairs or []) if x not in pairs][:MAX_ACTIVE_STANDINGS_PER_RUN])
     meta={}
     try:
         with open(STANDINGS_FILE,encoding="utf-8") as f:meta=json.load(f).get("league_meta") or {}
     except (OSError,ValueError,AttributeError):pass
-    changed=False
+    if not isinstance(meta,dict):meta={}
+    meta={k:v for k,v in meta.items() if isinstance(v,dict)}
+    force=os.getenv("FORCE_STANDINGS","").lower() in {"1","true","yes"}
+    def due(pair):
+        key=f"{pair[0]}:{pair[1]}";record=meta.get(key) or {}
+        if force:return True
+        if leagues_out.get(key) and age_hours(record.get("fetched_at"))<STANDINGS_MAX_AGE_HOURS:return False
+        minimum=3. if record.get("status")=="SUCCESS_EMPTY" else 0.25
+        return age_hours(record.get("attempted_at"))>=minimum
+    if SYNC_ACTIVE_LEAGUES:
+        active=[x for x in (active_pairs or []) if x not in pairs and due(x)]
+        active.sort(key=lambda p:str((meta.get(f"{p[0]}:{p[1]}") or {}).get("attempted_at") or ""))
+        pairs.extend(active[:MAX_ACTIVE_STANDINGS_PER_RUN])
+    changed=False;attempted=False
+    standings_budget=available_optional_requests() if force else int(available_optional_requests()*.15)
+    start_requests=_REQUEST_COUNT
     for lid,actual_season in dict.fromkeys(pairs):
         key=f"{lid}:{actual_season}"
-        if not os.getenv("FORCE_STANDINGS", "").lower() in {"1","true","yes"} and leagues_out.get(key) and age_hours((meta.get(key) or {}).get("fetched_at"))<STANDINGS_MAX_AGE_HOURS:continue
+        if not due((lid,actual_season)):continue
+        if not available_optional_requests() or _REQUEST_COUNT-start_requests>=standings_budget:break
         resp=_safe_get_response("/standings",{"league":lid,"season":actual_season})
-        meta[key]={**(meta.get(key) or {}),"status":_LAST_API_STATUS,"attempted_at":utc_now()}
+        if _LAST_API_STATUS in _LOCAL_SKIP_CODES:continue
+        meta[key]={**(meta.get(key) or {}),"status":_LAST_API_STATUS,"attempted_at":utc_now()};attempted=True
         if resp is None:
             continue
         rows_out = []
-        if resp:
-            groups = ((resp[0].get("league") or {}).get("standings")) or []
-            table = [row for grp in groups if isinstance(grp,list) for row in grp if isinstance(row,dict)]
-            for r in table:
-                team = r.get("team") or {}
-                all_s = r.get("all") or {}
-                goals = all_s.get("goals") or {}
-                rows_out.append({
-                    "rank": r.get("rank"),
-                    "group": r.get("group"),
-                    "team_id": team.get("id"),
-                    "team_name": team.get("name"),
-                    "norm_team": norm_team(team.get("name")),
-                    "logo": team.get("logo"),
-                    "played": all_s.get("played"),
-                    "win": all_s.get("win"),
-                    "draw": all_s.get("draw"),
-                    "lose": all_s.get("lose"),
-                    "goals_for": goals.get("for"),
-                    "goals_against": goals.get("against"),
-                    "goal_diff": r.get("goalsDiff"),
-                    "points": r.get("points"),
-                    "form": _normalize_form_str(r.get("form")) or r.get("form"),
-                })
+        try:
+            if resp:
+                groups = ((resp[0].get("league") or {}).get("standings")) or []
+                table = [row for grp in groups if isinstance(grp,list) for row in grp if isinstance(row,dict)]
+                for r in table:
+                    team = r.get("team") or {}
+                    all_s = r.get("all") or {}
+                    goals = all_s.get("goals") or {}
+                    rows_out.append({
+                        "rank": r.get("rank"),
+                        "group": r.get("group"),
+                        "team_id": team.get("id"),
+                        "team_name": team.get("name"),
+                        "norm_team": norm_team(team.get("name")),
+                        "logo": team.get("logo"),
+                        "played": all_s.get("played"),
+                        "win": all_s.get("win"),
+                        "draw": all_s.get("draw"),
+                        "lose": all_s.get("lose"),
+                        "goals_for": goals.get("for"),
+                        "goals_against": goals.get("against"),
+                        "goal_diff": r.get("goalsDiff"),
+                        "points": r.get("points"),
+                        "form": _normalize_form_str(r.get("form")) or r.get("form"),
+                    })
+        except (TypeError,ValueError,KeyError,AttributeError,IndexError,OverflowError) as exc:
+            meta[key]["status"]="MALFORMED_RESPONSE"
+            print(f"[SOURCE_PARTIAL] standings {key}: parse {type(exc).__name__}; previous table retained")
+            continue
+
+        if not rows_out:meta[key]["status"]="SUCCESS_EMPTY"
         if rows_out:
             for row in rows_out: row["season"]=actual_season
             leagues_out[key]=rows_out;leagues_out[str(lid)]=rows_out;meta[key]["fetched_at"]=utc_now();changed=True
 
     now_iso = datetime.now(timezone.utc).isoformat()
+    old_stamp=None
+    try:
+        with open(STANDINGS_FILE,encoding="utf-8") as f:old_stamp=json.load(f).get("updatedAt")
+    except (OSError,ValueError,AttributeError):pass
+    stamp=now_iso if changed else old_stamp
     payload = {
-        "updatedAt": now_iso,
-        "generatedAt": now_iso,
-        "generated_at": now_iso,
-        "updated_at": now_iso,
+        "updatedAt": stamp,
+        "generatedAt": stamp,
+        "generated_at": stamp,
+        "updated_at": stamp,
         "season": season,
         "leagues": leagues_out,
         "league_meta":meta,
     }
-    if changed: _atomic_json_write(STANDINGS_FILE, payload)
+    if changed or attempted: _atomic_json_write(STANDINGS_FILE, payload)
     print(f"{STANDINGS_FILE} guncellendi ({len(leagues_out)} lig).")
     return leagues_out
 
@@ -1281,21 +1538,41 @@ def fetch_matches(target_date_str, prev_date_str, now_tr, existing_by_id, standi
     matches = []
     seen_ids = set()
     successful_days = set()
+    suspicious_empty=set()
 
-    required_days = (prev_date_str,target_date_str)
+    required_days = (target_date_str,prev_date_str)
     next_day = (datetime.fromisoformat(target_date_str)+timedelta(days=1)).date().isoformat()
     requested_days = (*required_days,next_day) if LOOKAHEAD_DAYS else required_days
     for d_str in requested_days:
-        day_fixtures = _safe_get_response("/fixtures", {"date": d_str, "timezone": "Europe/Istanbul"})
+        day_fixtures = _safe_get_response("/fixtures", {"date": d_str, "timezone": "Europe/Istanbul"}, essential=True)
         raw_count = 0 if day_fixtures is None else len(day_fixtures)
         print(f"[DEBUG] {d_str} -> {raw_count} raw fixture")
         if not isinstance(day_fixtures,list):
             print(f"[ERROR] Gunluk mac listesi alinamadi: {d_str} ({_LAST_API_STATUS})")
             continue
-        successful_days.add(d_str)
+        valid_rows=[]
         for item in day_fixtures:
-            if not isinstance(item, dict):
-                continue
+            if not isinstance(item,dict) or not isinstance(item.get("fixture"),dict):continue
+            fx=item["fixture"];teams=item.get("teams") or {}
+            try:
+                kick=datetime.fromisoformat(str(fx.get("date")).replace("Z","+00:00"))
+                if kick.tzinfo is None or kick.astimezone(TR_TZ).date().isoformat()!=d_str or fx.get("id") is None or not fx.get("status",{}).get("short") or not all((teams.get(k) or {}).get("id") is not None and (teams.get(k) or {}).get("name") for k in ("home","away")):continue
+            except (ValueError,TypeError,AttributeError):continue
+            try:
+                format_fixture(item,target_date_str,prev_date_str,forced_day=d_str)
+            except (TypeError,ValueError,KeyError,AttributeError,IndexError,OverflowError):continue
+            valid_rows.append(item)
+        invalid=len(day_fixtures)-len(valid_rows)
+        if invalid and (not valid_rows or invalid/max(1,len(day_fixtures))>.05):
+            print(f"[ERROR] {d_str}: {invalid} malformed provider fixture rows; previous bulletin preserved")
+            continue
+        if invalid:
+            print(f"[SOURCE_PARTIAL] {d_str}: {invalid} malformed rows skipped; prior matching records retained")
+        if not day_fixtures and any(str(m.get("tarih_tr"))==d_str for m in existing_by_id.values()):
+            print(f"[SOURCE_PARTIAL] {d_str}: empty response conflicts with prior nonempty bulletin; prior rows retained and other days continue")
+            suspicious_empty.add(d_str)
+        successful_days.add(d_str)
+        for item in valid_rows:
             fid = (item.get("fixture") or {}).get("id")
             key = str(fid) if fid is not None else json.dumps(item, sort_keys=True, default=str)
             if key in seen_ids:
@@ -1307,15 +1584,21 @@ def fetch_matches(target_date_str, prev_date_str, now_tr, existing_by_id, standi
 
     # Iki gunluk kaynak penceresi eksiksiz cekilmeden snapshot yayinlama.
     # Kismi bulten eski kayitlarin guvenilirligini bozmamali.
-    if not set(required_days).issubset(successful_days):
+    if not set(required_days).issubset(successful_days) or set(required_days).issubset(suspicious_empty):
         print("[ERROR] Eksik mac bulteni; onceki snapshot korunacak.")
         return None
 
     if LOOKAHEAD_DAYS and next_day not in successful_days:
         print("[WARN] Yarin bulteni alinamadi; varsa onceki kayitlar korunacak.")
     backfills = 0
-    for old in sorted(existing_by_id.values(),key=lambda m: str(m.get("tarih_tr") or ""), reverse=True):
-        if backfills >= MAX_RESULT_BACKFILL_PER_RUN:
+    def backfill_history(m):
+        return ((m.get("detay") or {}).get("data_meta") or {}).get("fixture_backfill") or {}
+    def backfill_order(m):
+        try:ordinal=datetime.fromisoformat(str(m.get("tarih_tr") or "")).toordinal()
+        except (ValueError,TypeError):ordinal=0
+        return (str(backfill_history(m).get("attempted_at") or ""),-ordinal)
+    for old in sorted(existing_by_id.values(),key=backfill_order):
+        if backfills >= MAX_RESULT_BACKFILL_PER_RUN or not available_optional_requests():
             break
         fid=old.get("id");code=old.get("durum_kod")
         # Avoid per-fixture retries for an unavailable optional future bulletin.
@@ -1331,11 +1614,21 @@ def fetch_matches(target_date_str, prev_date_str, now_tr, existing_by_id, standi
             or (target.get("durum_kod") in {"AET","PEN"} and any(((target.get("score") or {}).get("fulltime") or {}).get(k) is None for k in ("home","away"))))
         if (found and not missing_terminal) or (not found and code in FINISHED_CODES and not missing_terminal):
             continue
+        if age_hours(backfill_history(old).get("attempted_at"))<0.25:continue
         backfills += 1
         rows=_safe_get_response("/fixtures",{"id":fid})
+        if _LAST_API_STATUS not in _LOCAL_SKIP_CODES:
+            record={"status":_LAST_API_STATUS,"attempted_at":utc_now()}
+            if not isinstance(old.get("detay"),dict):old["detay"]={}
+            if not isinstance(old["detay"].get("data_meta"),dict):old["detay"]["data_meta"]={}
+            old["detay"]["data_meta"]["fixture_backfill"]=record
+            if found:found.setdefault("detay",{}).setdefault("data_meta",{})["fixture_backfill"]=record
         if isinstance(rows,list) and rows:
-            formatted=format_fixture(rows[0],target_date_str,prev_date_str,forced_day="existing")
-            if formatted:
+            try:formatted=format_fixture(rows[0],target_date_str,prev_date_str,forced_day="existing")
+            except (TypeError,ValueError,AttributeError,KeyError,IndexError,OverflowError):
+                formatted=None;print(f"[SOURCE_PARTIAL] fixture {fid}: malformed backfill retained")
+            if formatted and str(formatted.get("id"))==str(fid):
+                formatted.setdefault("detay",{}).setdefault("data_meta",{})["fixture_backfill"]=backfill_history(old)
                 if found:
                     matches[matches.index(found)] = formatted
                 else:
@@ -1346,14 +1639,14 @@ def fetch_matches(target_date_str, prev_date_str, now_tr, existing_by_id, standi
     return matches
 
 
-def preserve_finished_data(new_matches, existing_matches):
-    cutoff_date = (datetime.now(TR_TZ) - timedelta(days=RETENTION_DAYS)).strftime("%Y-%m-%d")
+def preserve_finished_data(new_matches, existing_matches, now_tr=None):
+    cutoff_date = ((now_tr or datetime.now(TR_TZ)) - timedelta(days=RETENTION_DAYS)).strftime("%Y-%m-%d")
 
     by_id = {}
     for old_m in (existing_matches or []):
         if isinstance(old_m, dict) and old_m.get("id") is not None:
             old_date = str(old_m.get("tarih_tr") or "")
-            if old_date and old_date < cutoff_date and old_m.get("durum_kod") in FINISHED_CODES:
+            if old_date and old_date < cutoff_date:
                 continue
             by_id[str(old_m["id"])] = old_m
 
@@ -1361,6 +1654,7 @@ def preserve_finished_data(new_matches, existing_matches):
     seen_ids = set()
 
     for m in new_matches:
+        if m.get("tarih_tr") and m["tarih_tr"] < cutoff_date:continue
         mid = str(m.get("id"))
         seen_ids.add(mid)
         old_m = by_id.get(mid)
@@ -1495,16 +1789,17 @@ def preserve_finished_data(new_matches, existing_matches):
 def load_existing_matches(filepath):
     if not os.path.exists(filepath):
         return []
-    try:
-        with open(filepath, "r", encoding="utf-8") as f:
-            content = json.load(f)
-            if isinstance(content, list):
-                return content
-            if isinstance(content, dict) and isinstance(content.get("matches"), list):
-                return content["matches"]
-    except Exception as e:
-        print(f"Mevcut {filepath} okunamadi: {e}")
-    return []
+    with open(filepath, "r", encoding="utf-8") as f:
+        content = json.load(f)
+    rows = content if isinstance(content, list) else content.get("matches") if isinstance(content, dict) else None
+    if not isinstance(rows, list) or (isinstance(content, dict) and "count" in content and content["count"] != len(rows)):
+        raise ValueError("Existing match JSON invalid: refusing to replace archive")
+    ids=set()
+    for row in rows:
+        if not isinstance(row, dict) or row.get("id") is None or str(row["id"]) in ids:
+            raise ValueError("Existing match JSON has invalid or duplicate ID: refusing to replace archive")
+        ids.add(str(row["id"]))
+    return rows
 
 
 # Small, immutable pre-match input record. This is NOT a second prediction engine.
@@ -1665,12 +1960,41 @@ def capture_prematch_models(matches, existing_by_id, standings_map, now=None):
         m["prematch_model"]={"schema":PREMATCH_MODEL_SCHEMA,"fixture_id":str(m["id"]),
             "kickoff_ts":int(kick.timestamp()),"captured_at":now.isoformat(),"frozen":bool(freeze),"inputs":inputs}
 
+def compact_recent_raw(matches):
+    """Only remove unused provider fields from the internal form cache, not public history or model inputs."""
+    for match in matches:
+        for side in ("ev_istatistik", "dep_istatistik"):
+            st = match.get(side)
+            if not isinstance(st, dict) or not isinstance(st.get("recent_raw"), list):
+                continue
+            compact = []
+            for r in st["recent_raw"]:
+                if not isinstance(r, dict):
+                    compact.append(r)
+                    continue
+                f, t, l, score = (r.get(k) or {} for k in ("fixture", "teams", "league", "score"))
+                if not all(isinstance(x, dict) for x in (f,t,l,score)):
+                    compact.append(r)
+                    continue
+                def pick(obj, keys):
+                    return {k: obj[k] for k in keys if k in obj} if isinstance(obj, dict) else obj
+                compact.append({
+                    "fixture": {**pick(f, ("id", "date")), "status": pick(f.get("status") or {}, ("short",))},
+                    "teams": {k:pick(t.get(k) or {}, ("id", "name")) for k in ("home", "away")},
+                    "league": pick(l, ("id", "season")),
+                    "score": pick(score, ("fulltime", "halftime")),
+                    "goals": r.get("goals")
+                })
+            st["recent_raw"] = compact
+
+
 def save_matches(filepath, matches):
     ids=set()
     for m in matches or []:
         if not isinstance(m,dict) or m.get("id") is None or str(m["id"]) in ids or not m.get("ev_sahibi") or not m.get("deplasman"):
             raise ValueError("Invalid or duplicate fixture; prior JSON preserved")
         ids.add(str(m["id"]))
+    compact_recent_raw(matches or [])
     now_iso = datetime.now(timezone.utc).isoformat()
     payload = {
         "updatedAt": now_iso,
@@ -1719,10 +2043,12 @@ def print_match_summary(matches):
 def print_run_artifacts_summary(match_count):
     files_present = [f for f in (OUTPUT_FILE, STANDINGS_FILE) if os.path.exists(f)]
     print(f"[SYNC_HINT] retention_days={RETENTION_DAYS} matches={match_count} files={','.join(files_present)}")
-    print(json.dumps({"requests":_REQUEST_COUNT,"daily_remaining":_DAILY_REMAINING,"api_status_counts":dict(_API_COUNTS),"cache_hits":_CACHE_HITS},ensure_ascii=False))
+    print("[API_REPORT]",json.dumps({"requests":_REQUEST_COUNT,"daily_remaining":_DAILY_REMAINING,"adaptive_request_cap":_ADAPTIVE_CAP,"local_rate_limit":MAX_REQ_PER_MIN,"optional_requests_remaining":available_optional_requests(),"api_status_counts":dict(_API_COUNTS),"endpoint_requests":dict(_ENDPOINT_COUNTS),"cache_hits":_CACHE_HITS,"circuit":_API_CIRCUIT},ensure_ascii=False))
 
 
 def main():
+    global _RUN_DEADLINE
+    _RUN_DEADLINE = time.monotonic() + RUN_MAX_SECONDS
     if not APISPORTS_KEY:
         print("[ERROR] API key missing; existing files unchanged.")
         return 2
@@ -1743,25 +2069,27 @@ def main():
         return 1
 
     active_pairs=sorted({(int(m["lig_id"]),int(m["sezon"])) for m in result if m.get("lig_id") is not None and m.get("sezon") is not None})
-    standings_map=sync_standings(now_tr,active_pairs=active_pairs) if should_sync_standings(STANDINGS_FILE) else load_standings_map(STANDINGS_FILE)
-    result = preserve_finished_data(result, existing_matches)
+    standings_map=sync_standings(now_tr,active_pairs=active_pairs)
+    result = preserve_finished_data(result, existing_matches, now_tr)
     enrich_matches_from_apisports(result,existing_by_id,standings_map)
     capture_prematch_models(result, existing_by_id, standings_map)
 
     print(f"Pencere icin toplam {len(result)} mac bulundu.")
     if result:
         print_match_summary(result)
-        save_matches(OUTPUT_FILE, result)
+        try:
+            save_matches(OUTPUT_FILE, result)
+        except Exception:
+            print_run_artifacts_summary(len(existing_matches))
+            raise
         print(f"{OUTPUT_FILE} guncellendi ({len(result)} mac).")
         print_run_artifacts_summary(len(result))
     else:
-        if existing_matches:
-            print(f"Yeni mac 0 geldi; mevcut {OUTPUT_FILE} korundu.")
-            print_run_artifacts_summary(len(existing_matches))
-        else:
-            save_matches(OUTPUT_FILE, [])
-            print(f"Mac yok; {OUTPUT_FILE} bos liste [] olarak kaydedildi.")
-            print_run_artifacts_summary(0)
+        # Required bulletins were validated; archive retention has already run.
+        # Do not preserve out-of-window historical matches forever on a genuine empty day.
+        save_matches(OUTPUT_FILE, [])
+        print(f"Mac yok; {OUTPUT_FILE} bos liste [] olarak kaydedildi.")
+        print_run_artifacts_summary(0)
 
 
     return 0
