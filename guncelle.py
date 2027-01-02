@@ -71,6 +71,7 @@ _LAST_API_STATUS = "NOT_REQUESTED"
 _DAILY_REMAINING = None
 _REQUEST_COUNT = 0
 _API_COUNTS = Counter()
+_BULLETIN_STATUS = {}
 _CACHE_HITS = 0
 _RUN_CACHE = {}
 SPORTING_DONE = {"FT", "AET", "PEN"}
@@ -1531,6 +1532,8 @@ def sync_standings(now_tr, extra_league_ids=None, active_pairs=None):
 
 
 def fetch_matches(target_date_str, prev_date_str, now_tr, existing_by_id, standings_map, enrich=True):
+    global _BULLETIN_STATUS
+    _BULLETIN_STATUS={}
     if not APISPORTS_KEY:
         print("UYARI: APISPORTS_KEY ortam degiskeni bulunamadi.")
         return None
@@ -1539,6 +1542,7 @@ def fetch_matches(target_date_str, prev_date_str, now_tr, existing_by_id, standi
     seen_ids = set()
     successful_days = set()
     suspicious_empty=set()
+    partial_days=set()
 
     required_days = (target_date_str,prev_date_str)
     next_day = (datetime.fromisoformat(target_date_str)+timedelta(days=1)).date().isoformat()
@@ -1567,6 +1571,7 @@ def fetch_matches(target_date_str, prev_date_str, now_tr, existing_by_id, standi
             print(f"[ERROR] {d_str}: {invalid} malformed provider fixture rows; previous bulletin preserved")
             continue
         if invalid:
+            partial_days.add(d_str)
             print(f"[SOURCE_PARTIAL] {d_str}: {invalid} malformed rows skipped; prior matching records retained")
         if not day_fixtures and any(str(m.get("tarih_tr"))==d_str for m in existing_by_id.values()):
             print(f"[SOURCE_PARTIAL] {d_str}: empty response conflicts with prior nonempty bulletin; prior rows retained and other days continue")
@@ -1588,6 +1593,7 @@ def fetch_matches(target_date_str, prev_date_str, now_tr, existing_by_id, standi
         print("[ERROR] Eksik mac bulteni; onceki snapshot korunacak.")
         return None
 
+    _BULLETIN_STATUS={"preservedDays":sorted(suspicious_empty),"partialDays":sorted(partial_days),"unavailableDays":sorted(set(requested_days)-successful_days)}
     if LOOKAHEAD_DAYS and next_day not in successful_days:
         print("[WARN] Yarin bulteni alinamadi; varsa onceki kayitlar korunacak.")
     backfills = 0
@@ -1640,13 +1646,15 @@ def fetch_matches(target_date_str, prev_date_str, now_tr, existing_by_id, standi
 
 
 def preserve_finished_data(new_matches, existing_matches, now_tr=None):
-    cutoff_date = ((now_tr or datetime.now(TR_TZ)) - timedelta(days=RETENTION_DAYS)).strftime("%Y-%m-%d")
+    now_tr=now_tr or datetime.now(TR_TZ)
+    cutoff_date = (now_tr - timedelta(days=RETENTION_DAYS)).strftime("%Y-%m-%d")
+    future_cutoff = (now_tr + timedelta(days=LOOKAHEAD_DAYS)).strftime("%Y-%m-%d")
 
     by_id = {}
     for old_m in (existing_matches or []):
         if isinstance(old_m, dict) and old_m.get("id") is not None:
             old_date = str(old_m.get("tarih_tr") or "")
-            if old_date and old_date < cutoff_date:
+            if old_date and not cutoff_date <= old_date <= future_cutoff:
                 continue
             by_id[str(old_m["id"])] = old_m
 
@@ -1654,7 +1662,7 @@ def preserve_finished_data(new_matches, existing_matches, now_tr=None):
     seen_ids = set()
 
     for m in new_matches:
-        if m.get("tarih_tr") and m["tarih_tr"] < cutoff_date:continue
+        if m.get("tarih_tr") and not cutoff_date <= m["tarih_tr"] <= future_cutoff:continue
         mid = str(m.get("id"))
         seen_ids.add(mid)
         old_m = by_id.get(mid)
@@ -1787,6 +1795,11 @@ def preserve_finished_data(new_matches, existing_matches, now_tr=None):
 
 
 def load_existing_matches(filepath):
+    root=Path(filepath).resolve().parent
+    # After migration only complete authoritative state is read. Never silently
+    # restart from the light compatibility view if a state shard is damaged.
+    if (root/"data/state_manifest.json").exists():
+        return read_transport(root,"state")[1]
     if not os.path.exists(filepath):
         return []
     with open(filepath, "r", encoding="utf-8") as f:
@@ -1988,24 +2001,285 @@ def compact_recent_raw(matches):
             st["recent_raw"] = compact
 
 
-def save_matches(filepath, matches):
-    ids=set()
-    for m in matches or []:
-        if not isinstance(m,dict) or m.get("id") is None or str(m["id"]) in ids or not m.get("ev_sahibi") or not m.get("deplasman"):
-            raise ValueError("Invalid or duplicate fixture; prior JSON preserved")
-        ids.add(str(m["id"]))
-    compact_recent_raw(matches or [])
-    now_iso = datetime.now(timezone.utc).isoformat()
-    payload = {
-        "updatedAt": now_iso,
-        "generatedAt": now_iso,
-        "generated_at": now_iso,
-        "retentionDays": RETENTION_DAYS,
-        "count": len(matches or []),
-        "matches": matches or [],
-    }
-    _atomic_json_write(filepath, payload)
+# Versioned transport, independent of sporting model and provider request logic.
+# The authoritative state retains full records. Clients receive all fields understood
+# by the existing UI/model; server-only raw caches and unrelated odds markets stay in state.
+from pathlib import Path
+import hashlib
+import shutil
 
+FEED_SCHEMA = 2
+STATE_TARGET_BYTES = 8 * 1024 * 1024
+FEED_TARGET_BYTES = 2 * 1024 * 1024
+MAX_SHARD_BYTES = 16 * 1024 * 1024
+LEGACY_MAX_BYTES = 60 * 1024 * 1024
+# Exact label names used by HTML marketBetFamily. Values, flags and bookmaker order
+# are deliberately NOT pruned, including empty/duplicate bookmakers.
+FEED_MARKET_NAMES = frozenset("""
+match winner|1x2|full time result|double chance|both teams score|both teams to score|btts|goals over/under|total goals over/under|total home|home team total goals|home goals over/under|home team goals over/under|total away|away team total goals|away goals over/under|away team goals over/under|first half winner|first half result|1st half winner|second half winner|second half result|2nd half winner|goals over/under first half|first half goals over/under|goals over/under 1st half|goals over/under second half|second half goals over/under|goals over/under 2nd half|both teams score first half|both teams to score first half|first half both teams to score|both teams score second half|both teams to score second half|second half both teams to score|home team total goals first half|home goals over/under first half|first half home team goals over/under|away team total goals first half|away goals over/under first half|first half away team goals over/under|home team total goals second half|home goals over/under second half|second half home team goals over/under|away team total goals second half|away goals over/under second half|second half away team goals over/under|ht/ft double|half time/full time|halftime/fulltime|half time/full time result|ht/ft
+""".strip().split("|"))
+
+def feed_bytes(value):
+    return json.dumps(value,ensure_ascii=False,separators=(",",":"),allow_nan=False).encode("utf-8")
+
+def feed_hash(content):
+    return hashlib.sha256(content).hexdigest()
+
+def feed_day(value):
+    value=str(value or "")
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}",value):
+        raise ValueError("Invalid fixture day")
+    datetime.fromisoformat(value)
+    return value
+
+def compact_transport_odds(odds):
+    if not isinstance(odds,dict):return odds
+    out=dict(odds)
+    if isinstance(odds.get("bookmakers"),list):
+        books=[]
+        for book in odds["bookmakers"]:
+            if not isinstance(book,dict) or not isinstance(book.get("bets"),list):
+                books.append(book);continue
+            kept=[]
+            for bet in book["bets"]:
+                if not isinstance(bet,dict):continue
+                word=re.sub(r"\s*/\s*","/",re.sub(r"\s+"," ",str(bet.get("name") or "").strip().lower().replace("-"," ").replace("_"," ")))
+                if word in FEED_MARKET_NAMES:kept.append(bet)
+            books.append({**book,"bets":kept})
+        out["bookmakers"]=books
+    # Old quote is kept in full state; current UI uses only its timestamp.
+    # Also retain supported previous offers for audit, without recursive copies.
+    prior=odds.get("last_successful_quote")
+    if isinstance(prior,dict):
+        out["last_successful_quote"]=compact_transport_odds({k:v for k,v in prior.items() if k!="last_successful_quote"})
+    return out
+
+def transport_row(row):
+    out=dict(row)
+    for side in ("ev_istatistik","dep_istatistik"):
+        if isinstance(row.get(side),dict):
+            # These raw provider arrays are not read in the Android/UI code.
+            out[side]={k:v for k,v in row[side].items() if k not in ("recent_raw","sezon_istatistikleri")}
+    if isinstance(row.get("detay"),dict):
+        d=dict(row["detay"])
+        if "oranlar" in d:d["oranlar"]=compact_transport_odds(d["oranlar"])
+        out["detay"]=d
+    # prematch_model, scores, form, lineups, xG, player stats and all selection
+    # inputs are intentionally unchanged. No recalculation or result leakage.
+    return out
+
+def transport_legacy_lite(row):
+    # Emergency compatibility projection only; every fixture and locked input
+    # survives. Full detail is available in the versioned new-app feed.
+    out=transport_row(row)
+    if isinstance(out.get("detay"),dict):
+        out["detay"]={k:v for k,v in out["detay"].items() if k not in
+            ("team_squads","oyuncular","h2h","events","statistics_raw")}
+    return out
+
+def build_compatibility_payload(base,rows):
+    # Legacy clients cannot read shards. Use bounded projections only if necessary.
+    # The versioned feed and full state are never reduced by legacy limits.
+    base={**base,"generatedAt":base["generated_at"]}
+    projected=[transport_row(r) for r in rows]
+    legacy={**base,"matches":projected}
+    raw=feed_bytes(legacy)
+    if len(raw)<=LEGACY_MAX_BYTES:return legacy,raw
+    lite=[transport_legacy_lite(r) for r in rows]
+    legacy={**base,"matches":lite,"compatibilityLite":True}
+    raw=feed_bytes(legacy)
+    if len(raw)<=80*1024*1024:return legacy,raw
+    # Very extreme days: preserve all IDs, scores, teams, and frozen inputs first.
+    # Strip ONLY optional details from legacy, not from the authoritative feed.
+    keys=("id","fixture_id","ev_id","dep_id","ev_sahibi","deplasman","ev_logo","dep_logo",
+          "lig","lig_id","lig_kodu","sezon","tarih_tr","tarih_iso","tarih_saat_utc","kickoff_ts","saat_tr",
+          "durum","durum_kod","dakika","skor","score","skor_yazi","iy_skor_yaz","fetched_at","normal_sure","anahtar",
+          "prematch_model","ev_istatistik","dep_istatistik","sakat_ceza")
+    slim=[]
+    for row in projected:
+        item={k:row[k] for k in keys if k in row}
+        if isinstance(row.get("detay"),dict):
+            item["detay"]={k:row["detay"][k] for k in ("form_son5","kadrolar","sakatlar","sakatliklar","sakat_ceza","injuries","coverage","oranlar","xg_ev","xg_dep") if k in row["detay"]}
+        slim.append(item)
+    legacy={**base,"matches":slim,"compatibilityLite":True,"compatibilityCore":True}
+    raw=feed_bytes(legacy)
+    if len(raw)<=80*1024*1024:return legacy,raw
+    # Last resort for obsolete clients: all scores and fixture identity stay visible.
+    # Missing optional inputs are absent, never fabricated. New clients still get
+    # all records and the complete frozen inputs, no impact on their prediction lock.
+    essential=[{k:r[k] for k in keys if k in r and k not in ("ev_istatistik","dep_istatistik","prematch_model")} for r in projected]
+    legacy={**base,"matches":essential,"compatibilityLite":True,"compatibilityCore":True,"compatibilityEmergency":True}
+    raw=feed_bytes(legacy)
+    if len(raw)>80*1024*1024:raise ValueError("Even fixture identities exceed legacy limit; service operator intervention needed")
+    budget=80*1024*1024-len(raw)-1024
+    # Keep the maximum number of complete model inputs, today/tomorrow first;
+    # never leave partial frozen model objects.
+    ordered=sorted(range(len(projected)),key=lambda i:(str(projected[i].get("tarih_tr") or ""),i),reverse=True)
+    omitted=0
+    for i in ordered:
+        extra=len(feed_bytes(slim[i]))-len(feed_bytes(essential[i]))
+        if extra<=budget:essential[i]=slim[i];budget-=extra
+        else:omitted+=1
+    legacy["legacyModelOmitted"]=omitted
+    raw=feed_bytes(legacy)
+    if len(raw)>80*1024*1024:raise ValueError("Compatibility budget error")
+    print(f"[SIZE_WARNING] Legacy clients have {omitted} fixtures with score/identity only; v2 full feed unchanged.")
+    return legacy,raw
+
+def validate_feed_rows(rows,day=None):
+    if not isinstance(rows,list):raise ValueError("Feed rows must be a list")
+    seen=set()
+    for row in rows:
+        if not isinstance(row,dict) or row.get("id") is None or not str(row["id"]).strip() or str(row["id"]) in seen:
+            raise ValueError("Invalid or duplicate fixture")
+        if row.get("fixture_id") is not None and str(row["fixture_id"])!=str(row["id"]):
+            raise ValueError("Fixture ID mismatch")
+        if not row.get("ev_sahibi") or not row.get("deplasman"):raise ValueError("Missing team")
+        d=feed_day(row.get("tarih_tr"))
+        if day is not None and day!=d:raise ValueError("Fixture date mismatch")
+        seen.add(str(row["id"]))
+    return seen
+
+def chunk_rows(rows,target):
+    # Account for JSON separators; single unusually large rows are allowed up
+    # to a hard cap, never truncated or dropped.
+    chunk=[];size=64
+    for row in rows:
+        size_row=len(feed_bytes(row))+1
+        if size_row+64>MAX_SHARD_BYTES:raise ValueError("Single fixture exceeds shard safety limit")
+        if chunk and size+size_row>target:
+            yield chunk;chunk=[];size=64
+        chunk.append(row);size+=size_row
+    if chunk:yield chunk
+
+def shard_write(root,kind,day,rows):
+    descriptors=[]
+    target=STATE_TARGET_BYTES if kind=="state" else FEED_TARGET_BYTES
+    for i,chunk in enumerate(chunk_rows(rows,target)):
+        # No per-run timestamp inside a shard: unchanged bytes reuse unchanged path.
+        raw=feed_bytes({"schema":FEED_SCHEMA,"day":day,"count":len(chunk),"matches":chunk})
+        if len(raw)>MAX_SHARD_BYTES:raise ValueError("Shard exceeds safety limit")
+        digest=feed_hash(raw)
+        path=f"data/{kind}/{day}-{i:03d}-{digest}.json" if kind=="feed" else f"data/state/{day}-{i:03d}.json"
+        file=root/path;file.parent.mkdir(parents=True,exist_ok=True);file.write_bytes(raw)
+        descriptors.append({"path":path,"sha256":digest,"bytes":len(raw),"count":len(chunk)})
+    return descriptors
+
+def read_shard(root,descriptor,kind,day=None):
+    path=descriptor.get("path","")
+    pattern=r"data/state/\d{4}-\d{2}-\d{2}-\d{3}\.json" if kind=="state" else r"data/feed/\d{4}-\d{2}-\d{2}-\d{3}-[0-9a-f]{64}\.json"
+    if not re.fullmatch(pattern,path):raise ValueError("Invalid shard path")
+    raw=(root/path).read_bytes()
+    if len(raw)!=descriptor["bytes"] or len(raw)>MAX_SHARD_BYTES or feed_hash(raw)!=descriptor["sha256"]:
+        raise ValueError("Shard checksum mismatch: "+path)
+    obj=json.loads(raw)
+    if obj.get("schema")!=FEED_SCHEMA or obj.get("day")!=day or obj.get("count")!=descriptor["count"] or len(obj["matches"])!=descriptor["count"]:
+        raise ValueError("Shard schema/count mismatch: "+path)
+    validate_feed_rows(obj["matches"],day)
+    return obj["matches"]
+
+def read_transport(root,kind):
+    path=root/"data"/("manifest.json" if kind=="feed" else "state_manifest.json")
+    obj=json.loads(path.read_bytes())
+    if obj.get("schema")!=FEED_SCHEMA or not isinstance(obj.get("days"),dict):
+        raise ValueError("Invalid transport manifest")
+    rows=[]
+    for day,entry in obj["days"].items():
+        feed_day(day);before=len(rows)
+        for part in entry["parts"]:rows.extend(read_shard(root,part,kind,day))
+        if len(rows)-before!=entry["count"]:raise ValueError("Date count mismatch")
+    if len(rows)!=obj["count"]:raise ValueError("Manifest count mismatch")
+    validate_feed_rows(rows)
+    return obj,rows
+
+def validate_transport(root, fresh=False):
+    root=Path(root)
+    state,srows=read_transport(root,"state")
+    feed,frows=read_transport(root,"feed")
+    if state["generated_at"]!=feed["generated_at"]:raise ValueError("Generation mismatch")
+    if fresh:
+        age=(datetime.now(timezone.utc)-datetime.fromisoformat(feed["generated_at"])).total_seconds()
+        if not -60<=age<=600:raise ValueError("Feed not freshly generated")
+    legacy=json.loads((root/"maclar.json").read_bytes())
+    if legacy.get("generated_at")!=feed["generated_at"] or legacy.get("count")!=len(legacy["matches"]):
+        raise ValueError("Legacy generation/count mismatch")
+    byid=lambda rows:{str(r["id"]):r for r in rows}
+    s,f,l=byid(srows),byid(frows),byid(legacy["matches"])
+    if s.keys()!=f.keys() or s.keys()!=l.keys():raise ValueError("Fixture lost between views")
+    for fid,row in s.items():
+        if f[fid]!=transport_row(row):raise ValueError("Feed projection differs from authoritative state")
+    expected_legacy,_=build_compatibility_payload({k:v for k,v in feed.items() if k not in ("days","previous_paths","standings")},srows)
+    if l!=byid(expected_legacy["matches"]):raise ValueError("Legacy projection mismatch")
+    if feed.get("standings"):
+        desc=feed["standings"];p=desc["path"]
+        if not re.fullmatch(r"data/feed/standings-[0-9a-f]{64}\.json",p):raise ValueError("Invalid standings path")
+        raw=(root/p).read_bytes()
+        if len(raw)!=desc["bytes"] or feed_hash(raw)!=desc["sha256"]:raise ValueError("Standings checksum")
+        data=json.loads(raw)
+        if not isinstance(data,dict) or not isinstance(data.get("leagues",data.get("ligler")),dict):raise ValueError("Invalid standings")
+    print(f"[TRANSPORT] verified {len(s)} fixtures, {sum(len(d['parts']) for d in feed['days'].values())} feed shards")
+    return feed
+
+def save_versioned_matches(filepath,matches):
+    root=Path(filepath).resolve().parent
+    # Preserve source archive only after the entire candidate generation is validated.
+    validate_feed_rows(matches)
+    compact_recent_raw(matches)
+    now_iso=datetime.now(timezone.utc).isoformat()
+    groups={}
+    for row in matches:groups.setdefault(row["tarih_tr"],[]).append(row)
+    base={"schema":FEED_SCHEMA,"generated_at":now_iso,"updatedAt":now_iso,
+          "retentionDays":RETENTION_DAYS,"count":len(matches),"sourceHealth":dict(_BULLETIN_STATUS)}
+    old_feed={}
+    manifest_file=root/"data/manifest.json"
+    if manifest_file.exists():old_feed=json.loads(manifest_file.read_bytes())
+    with tempfile.TemporaryDirectory(prefix=".sync-stage-",dir=root) as tmp:
+        stage=Path(tmp);state={**base,"days":{}};feed={**base,"days":{}}
+        projected=[]
+        for day,rows in sorted(groups.items()):
+            # Preserve original sporting selection order (including same-day tie order).
+            public=[transport_row(r) for r in rows];projected.extend(public)
+            state["days"][day]={"count":len(rows),"parts":shard_write(stage,"state",day,rows)}
+            feed["days"][day]={"count":len(rows),"parts":shard_write(stage,"feed",day,public)}
+        standings_path=Path(STANDINGS_FILE).resolve()
+        if standings_path.exists():
+            raw=standings_path.read_bytes();digest=feed_hash(raw)
+            if len(raw)>MAX_SHARD_BYTES:raise ValueError("Standings shard exceeds safety limit")
+            path=f"data/feed/standings-{digest}.json";file=stage/path
+            file.parent.mkdir(parents=True,exist_ok=True);file.write_bytes(raw)
+            feed["standings"]={"path":path,"sha256":digest,"bytes":len(raw)}
+        # The previous generation stays reachable across CDN/manifest races.
+        previous_paths=[d["path"] for ent in old_feed.get("days",{}).values() for d in ent.get("parts",[])]
+        if old_feed.get("standings"):previous_paths.append(old_feed["standings"]["path"])
+        previous_paths=[p for p in previous_paths if re.fullmatch(r"data/feed/(?:\d{4}-\d{2}-\d{2}-\d{3}|standings)-[0-9a-f]{64}\.json",p)]
+        feed["previous_paths"]=sorted(set(previous_paths))
+        legacy,raw=build_compatibility_payload(base,[r for _,rr in sorted(groups.items()) for r in rr])
+        (stage/"maclar.json").write_bytes(raw)
+        (stage/"data").mkdir(exist_ok=True)
+        (stage/"data/state_manifest.json").write_bytes(feed_bytes(state))
+        (stage/"data/manifest.json").write_bytes(feed_bytes(feed))
+        validate_transport(stage)
+        live_paths={str(p.relative_to(stage)) for p in stage.rglob("*.json")}
+        live_paths.update(previous_paths)
+        # Publishing is a SINGLE Git commit (workflow); manifest installed last.
+        files=sorted(stage.rglob("*.json"),key=lambda p:(p.name=="manifest.json",p.name=="state_manifest.json"))
+        for p in files:
+            dest=root/p.relative_to(stage);dest.parent.mkdir(parents=True,exist_ok=True)
+            if dest.exists() and dest.read_bytes()==p.read_bytes():continue
+            os.replace(p,dest)
+        for directory in (root/"data/state",root/"data/feed"):
+            if directory.exists():
+                for p in directory.glob("*.json"):
+                    if str(p.relative_to(root)) not in live_paths:p.unlink()
+        print("[JSON_SIZE]",f"maclar.json: {len(raw)/1048576:.2f} MiB")
+        print("[FEED_REPORT]",json.dumps({"fixtures":len(matches),"legacyMiB":round(len(raw)/1048576,2),
+            "feedMiB":round(sum(x["bytes"] for d in feed["days"].values() for x in d["parts"])/1048576,2),
+            "stateMiB":round(sum(x["bytes"] for d in state["days"].values() for x in d["parts"])/1048576,2),
+            "shards":sum(len(d["parts"]) for d in feed["days"].values()),"compatibilityLite":bool(legacy.get("compatibilityLite")),"legacyModelOmitted":legacy.get("legacyModelOmitted",0)}))
+
+
+def save_matches(filepath,matches):
+    return save_versioned_matches(filepath,matches)
 
 def print_match_summary(matches):
     live_count = sum(
@@ -2073,6 +2347,9 @@ def main():
     result = preserve_finished_data(result, existing_matches, now_tr)
     enrich_matches_from_apisports(result,existing_by_id,standings_map)
     capture_prematch_models(result, existing_by_id, standings_map)
+    # If the run crossed Istanbul midnight, expire only records outside the promised window.
+    publication_day=datetime.now(TR_TZ).date()
+    result=[r for r in result if (publication_day-timedelta(days=RETENTION_DAYS)).isoformat() <= r["tarih_tr"] <= (publication_day+timedelta(days=LOOKAHEAD_DAYS)).isoformat()]
 
     print(f"Pencere icin toplam {len(result)} mac bulundu.")
     if result:
@@ -2096,4 +2373,8 @@ def main():
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    import sys
+    if sys.argv[1:]==["--validate-feed"]:
+        validate_transport(Path(OUTPUT_FILE).resolve().parent,fresh=True)
+    else:
+        raise SystemExit(main())
