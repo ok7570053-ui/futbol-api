@@ -76,7 +76,7 @@ jobs:
           ENABLE_TEAM_FORM: ${{ vars.ENABLE_TEAM_FORM || '1' }}
         run: |
           set -euo pipefail
-          timeout --signal=TERM --kill-after=10s 330s python -u guncelle.py | tee "$RUNNER_TEMP/futbol-sync.log"
+          timeout --signal=TERM --kill-after=10s 480s python -u guncelle.py | tee "$RUNNER_TEMP/futbol-sync.log"
           if grep -Eq '"(QUOTA_EXHAUSTED|RATE_LIMITED|PLAN_RESTRICTED|API_ERROR|NETWORK_ERROR|REQUEST_TIMEOUT|HTTP_SERVER_ERROR|HTTP_ERROR|INVALID_API_KEY|MALFORMED_RESPONSE|PARTIAL_RESPONSE)"[[:space:]]*:[[:space:]]*[1-9]' "$RUNNER_TEMP/futbol-sync.log"; then
             echo "::warning::Mac bulteni alindi; bazi detay istekleri eksik veya basarisiz. Veri kalite raporunu inceleyin."
           fi
@@ -88,7 +88,7 @@ jobs:
             echo "### Futbol veri senkronizasyonu"
             if [[ -f "$RUNNER_TEMP/futbol-sync.log" ]]; then
               echo ' ```text'
-              grep -E '^\[(API_REPORT|DATA_QUALITY|JSON_SIZE|SIZE_WARNING|SYNC_HINT|SOURCE_PARTIAL)\]' "$RUNNER_TEMP/futbol-sync.log" || true
+              grep -E '^\[(API_REPORT|DATA_QUALITY|JSON_SIZE|SIZE_WARNING|SYNC_HINT|SOURCE_PARTIAL|TRANSPORT|FEED_REPORT)\]' "$RUNNER_TEMP/futbol-sync.log" || true
               echo ' ```'
             else
               echo "Veri islemi baslamadi."
@@ -103,50 +103,7 @@ jobs:
 
       - name: JSON dogrula
         run: |
-          python - <<'PY'
-          import json
-          from datetime import datetime, timezone
-          from pathlib import Path
-
-          def reject_constant(value):
-              raise ValueError(f"Gecersiz JSON sayisi: {value}")
-
-          def load(path):
-              return json.loads(Path(path).read_text(encoding="utf-8"), parse_constant=reject_constant)
-
-          payload = load("maclar.json")
-          # A green Action without a freshly generated bulletin is not a healthy sync.
-          if isinstance(payload, dict):
-              stamp = datetime.fromisoformat(str(payload.get("generated_at") or payload.get("generatedAt") or "").replace("Z", "+00:00"))
-              if stamp.tzinfo is None or not -60 <= (datetime.now(timezone.utc)-stamp).total_seconds() <= 600:
-                  raise ValueError("Yeni snapshot uretilmedi; onceki dosya korunuyor.")
-          if isinstance(payload, dict) and isinstance(payload.get("matches"), list):
-              matches = payload["matches"]
-              if "count" in payload and payload["count"] != len(matches):
-                  raise ValueError("maclar.json count uyusmazligi")
-          else:
-              raise ValueError("maclar.json semasi gecersiz")
-          seen = set()
-          for match in matches:
-              if not isinstance(match, dict):
-                  raise ValueError("Gecersiz mac kaydi")
-              fid = match.get("id")
-              if fid is None or not str(fid).strip() or str(fid) in seen:
-                  raise ValueError("Bos veya tekrar eden fixture ID")
-              if match.get("fixture_id") is not None and str(match["fixture_id"]) != str(fid):
-                  raise ValueError("Fixture ID uyusmazligi")
-              if not match.get("ev_sahibi") or not match.get("deplasman"):
-                  raise ValueError("Takim bilgisi eksik")
-              seen.add(str(fid))
-          print(f"[OK] maclar.json: {len(matches)} benzersiz mac")
-          if Path("standings.json").exists():
-              standings = load("standings.json")
-              if not isinstance(standings, dict) or not isinstance(standings.get("leagues", standings.get("ligler")), dict):
-                  raise ValueError("standings.json semasi gecersiz")
-              print("[OK] standings.json")
-          else:
-              print("::warning::standings.json yok; puan durumu verisi henuz olusmamis olabilir.")
-          PY
+          python guncelle.py --validate-feed
 
       - name: Degisiklik varsa guvenli pushla
         run: |
@@ -161,6 +118,7 @@ jobs:
               exit 1
             fi
           done
+          git add -A -- data
           if git diff --cached --quiet; then
             echo "Degisiklik yok, push atlandi."
             exit 0
